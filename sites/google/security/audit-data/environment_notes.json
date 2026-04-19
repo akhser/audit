@@ -1,0 +1,22 @@
+{
+  "possible_mitm_detected": true,
+  "mitm_ca_issuer_observed": "CN=ca.capital-com.goskope.com, O=capital-com",
+  "mitm_vendor": "Netskope",
+  "headers_potentially_altered_by_mitm": [
+    "Permissions-Policy (confirmed stripped)"
+  ],
+  "headers_confirmed_real_via_independent_channel": [
+    "CSP-Report-Only",
+    "X-Frame-Options",
+    "Accept-CH",
+    "HSTS absence",
+    "XCTO absence",
+    "Referrer-Policy absence",
+    "COOP/COEP/CORP absence"
+  ],
+  "independent_channel_used": [
+    "hackertarget httpheaders",
+    "SSL Labs v3 analyze"
+  ],
+  "transport_verdict": "WITHHELD_pending_clean_egress_rerun_but_independent_channel_confirms_grade_B_and_no_HSTS_on_root"
+}

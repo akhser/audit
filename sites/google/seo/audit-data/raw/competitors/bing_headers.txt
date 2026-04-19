@@ -1,0 +1,34 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Cache-Control: private
+X-EventID: 69e4fcccf7ae4c5981a546885c992bfb
+UserAgentReductionOptOut: A7kgTC5xdZ2WIVGZEfb1hUoNuvjzOZX3VIV/BA6C18kQOOF50Q0D3oWoAm49k3BQImkujKILc7JmPysWk3CSjwUAAACMeyJvcmlnaW4iOiJodHRwczovL3d3dy5iaW5nLmNvbTo0NDMiLCJmZWF0dXJlIjoiU2VuZEZ1bGxVc2VyQWdlbnRBZnRlclJlZHVjdGlvbiIsImV4cGlyeSI6MTY4NDg4NjM5OSwiaXNTdWJkb21haW4iOnRydWUsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0=
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Permissions-Policy: unload=()
+Content-Security-Policy: script-src https: 'strict-dynamic' 'report-sample' 'wasm-unsafe-eval' 'nonce-rV2xp88rWw507GCDtGdAKSFQQgzFv7h5F9H91plX+3w='; base-uri 'self';report-to csp-endpoint
+Report-To: {"group":"csp-endpoint","max_age":86400,"endpoints":[{"url":"https://aefd.nelreports.net/api/report?cat=bingcsp"}]}
+Report-To: {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://aefd.nelreports.net/api/report?cat=binghp&ndcParam=QWthbWFp"}]}
+Report-To: {"group":"crossorigin-errors","max_age":604800,"endpoints":[{"url":"https://aefd.nelreports.net/api/report?cat=binghp"}]}
+P3P: CP="NON UNI COM NAV STA LOC CURa DEVa PSAa PSDa OUR IND"
+nel: {"report_to":"network-errors","max_age":604800,"success_fraction":0.01,"failure_fraction":1.0,"include_subdomains":true}
+cross-origin-embedder-policy-report-only: 'same-origin; report-to=\"crossorigin-errors\"'
+cross-origin-opener-policy-report-only: 'require-corp; report-to=\"crossorigin-errors\"'
+X-Frame-Options: SAMEORIGIN
+Date: Sun, 19 Apr 2026 16:03:24 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+Connection: Transfer-Encoding
+Set-Cookie: MUID=1756DC90A1EE63A211AACBD0A09A629E; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: MUIDB=1756DC90A1EE63A211AACBD0A09A629E; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; HttpOnly
+Set-Cookie: _EDGE_S=F=1&SID=3BFEE2DC478460F125BAF59C46F061B3; domain=.bing.com; path=/; HttpOnly
+Set-Cookie: _EDGE_V=1; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; HttpOnly
+Set-Cookie: __Host-XY=CfDJ8IykvUS-IVVNrph3fqYz1xI-CO_OjdNdM07v1RwvDmQj8j3uGY9p7-rXycEzkGnk4wSY8S8f2JzdhZLJsNjuiCC4--q7P1YEnZRgKjTvvxBQNec3RZVGd6kwkdz-L-O8AHVwlcc1N_4fhkCCZrKFRIDVR4z0av4vgNltjUQYfW7iN0uiC_4w9SPi06YRfKJSbfiLM9Tif9afmNMQeFDUE720qv_nTFeKGjz0o3XOmsp7Zb5iBa6N22I34pcLGxuwCBYJ8McOOhjKpQNz4Wai-dU; expires=Sun, 03-May-2026 23:03:24 GMT; path=/; secure; HttpOnly; SameSite=Lax
+Set-Cookie: SRCHD=AF=NOFORM; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: SRCHUID=V=2&GUID=D3A61D625DC74500A2D58D2C96F63000&dmnchg=1; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: SRCHUSR=DOB=20260419; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: SRCHHPGUSR=SRCHLANG=pl; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: _SS=SID=3BFEE2DC478460F125BAF59C46F061B3; domain=.bing.com; path=/; secure; SameSite=None
+Set-Cookie: ULC=; domain=.bing.com; expires=Sat, 18-Apr-2026 16:03:24 GMT; path=/; secure; SameSite=None
+Set-Cookie: _HPVN=CS=eyJQbiI6eyJDbiI6MSwiU3QiOjAsIlFzIjowLCJQcm9kIjoiUCJ9LCJTYyI6eyJDbiI6MSwiU3QiOjAsIlFzIjowLCJQcm9kIjoiSCJ9LCJReiI6eyJDbiI6MSwiU3QiOjAsIlFzIjowLCJQcm9kIjoiVCJ9LCJBcCI6dHJ1ZSwiTXV0ZSI6dHJ1ZSwiTGFkIjoiMjAyNi0wNC0xOVQwMDowMDowMFoiLCJJb3RkIjowLCJHd2IiOjAsIlRucyI6MCwiRGZ0IjpudWxsLCJNdnMiOjAsIkZsdCI6MCwiSW1wIjoxLCJUb2JuIjowfQ==; domain=.bing.com; expires=Fri, 14-May-2027 16:03:24 GMT; path=/; secure; SameSite=None
+X-CDN-TraceID: 0.99ce2e17.1776614604.82572233
+

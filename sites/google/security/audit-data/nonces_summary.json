@@ -1,0 +1,7 @@
+{
+  "samples": 20,
+  "unique": 20,
+  "all_unique": true,
+  "avg_len": 22.0,
+  "entropy_bits_per_char": 5.863
+}

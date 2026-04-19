@@ -1,0 +1,29 @@
+{
+  "version": "v7.2",
+  "target": "https://www.google.com/",
+  "run_mode": "outside_observer",
+  "owner_proofs_present": {
+    "gsc_access": false,
+    "ga4_access": false,
+    "psi_api_key": false,
+    "crux_api_key": false,
+    "dns_access": false,
+    "server_log_access": false
+  },
+  "api_access_probe": {
+    "psi_api_anonymous":   { "status": "BLOCKED", "blocker_reason": "google_captcha_page_returned_not_api_json", "raw_path": "audit-data/raw/psi_anon.json" },
+    "crux_api_anonymous":  { "status": "BLOCKED", "blocker_reason": "no_api_key_available", "note": "CrUX API requires key; no fallback" },
+    "webpagetest_public":  { "status": "BLOCKED", "blocker_reason": "cloudflare_block_on_anonymous_tier_from_corporate_egress", "raw_path": "audit-data/raw/wpt_attempt.json" },
+    "local_lighthouse":    { "status": "SUCCESS", "tool": "lighthouse@12 (npx)", "runs_completed": 4 }
+  },
+  "bot_gate_probe": {
+    "home":    { "status": "PASS", "final_url": "https://www.google.com/" },
+    "search":  { "status": "BLOCKED", "blocker_reason": "sorry_captcha_redirect_in_prior_v7_1_run", "recommendation": "skip Lighthouse on /search to avoid polluting lab score with captcha HTML" },
+    "prefs":   { "status": "PASS", "final_url": "https://www.google.com/preferences?hl=en" }
+  },
+  "mitm_probe": {
+    "possible_mitm_detected": true,
+    "impact_on_performance_numbers": "TTFB and TLS handshake numbers from local channel are ADDITIVE for the proxy hop; LCP/FCP/CLS/TBT are measured client-side on the proxy-decrypted response and are not meaningfully affected beyond the small extra RTT."
+  },
+  "scoring_rule_reminder": "overall_0_100 MUST be null whenever any axis is BLOCKED (§B.2)"
+}

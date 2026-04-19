@@ -1,0 +1,64 @@
+{
+  "target": "https://www.google.com/",
+  "third_party_scripts": [
+    {
+      "host": "fonts.gstatic.com",
+      "purpose_inferred": "static_assets",
+      "blocked_by_default_would_break": true
+    },
+    {
+      "host": "www.gstatic.com",
+      "purpose_inferred": "static_assets",
+      "blocked_by_default_would_break": true
+    }
+  ],
+  "fingerprinting_surface": {
+    "canvas_api_calls": 0,
+    "webgl_probes": 0,
+    "audiocontext_probes": 0,
+    "font_enumeration": false,
+    "client_hints_requested": [
+      "Sec-CH-Prefers-Color-Scheme"
+    ]
+  },
+  "consent_banner": {
+    "present_on_this_egress": false,
+    "note": "Egress geolocated to Poland (lang=pl observed on home) \u2014 EU jurisdiction. No cookie consent UI was surfaced on the initial HTML (Google typically serves consent.google.com redirect on first visit from EU; did not trigger in this run, possibly because cookies were already set in a prior session or because the redirect is triggered on a different path).",
+    "pre_consent_cookies_count": 3,
+    "pre_consent_cookie_names": [
+      "AEC",
+      "__Secure-ENID",
+      "__Secure-BUCKET"
+    ],
+    "pre_consent_tracking_requests_minimum": 0,
+    "pre_consent_tracking_requests_note": "Static HTML only measured here; runtime network traffic would need a browser probe to enumerate; deferred to BLOCKED for owner-only visibility"
+  },
+  "tracking_parameters_in_links": [
+    "utm_medium",
+    "utm_campaign",
+    "utm_source"
+  ],
+  "linddun_mapping": {
+    "L_linkability": [
+      "NID/ENID cookies persist cross-session identity on logged-out users"
+    ],
+    "I_identifiability": [
+      "Query text + IP + long-lived NID \u2192 identifiable profile even without account"
+    ],
+    "N_non_repudiation": [
+      "Query log retention \u226518 months by default; logged-out user cannot prove they did not issue a query"
+    ],
+    "D_detectability": [
+      "Signed-in Google users have searches correlated across devices"
+    ],
+    "DD_disclosure": [
+      "Default privacy controls expose search history to other signed-in devices"
+    ],
+    "U_unawareness": [
+      "No pre-consent banner observed on this egress \u2014 user may not realize cookies have been set"
+    ],
+    "N2_non_compliance": [
+      "EU egress without visible consent UI may conflict with ePrivacy guidance depending on cookie purpose classification"
+    ]
+  }
+}

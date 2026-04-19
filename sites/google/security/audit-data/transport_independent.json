@@ -1,0 +1,60 @@
+{
+  "version": "v6.2",
+  "target": "www.google.com",
+  "purpose": "MITM-independent transport observations (elite-additions-v2 §A.4)",
+  "sources": {
+    "hackertarget_httpheaders": {
+      "endpoint": "https://api.hackertarget.com/httpheaders/?q=www.google.com",
+      "status": "SUCCESS",
+      "raw_path": "audit-data/raw/independent_tls/hackertarget_headers.txt",
+      "observed_security_headers": {
+        "strict_transport_security":  { "present": false, "note": "Google relies on HSTS preload list for *.google.com, not HSTS header on root" },
+        "content_security_policy":    { "present": false, "note": "Not Enforce — see CSP-Report-Only below" },
+        "content_security_policy_report_only": { "present": true, "value": "object-src 'none'; base-uri 'self'; script-src 'nonce-X' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:; report-uri https://csp.withgoogle.com/csp/gws/other-hp" },
+        "x_frame_options":            { "present": true,  "value": "SAMEORIGIN" },
+        "x_xss_protection":           { "present": true,  "value": "0" },
+        "x_content_type_options":     { "present": false, "note": "CONFIRMED ABSENT via independent channel — not a MITM artifact" },
+        "referrer_policy":            { "present": false, "note": "CONFIRMED ABSENT via independent channel" },
+        "cross_origin_opener_policy": { "present": false, "note": "CONFIRMED ABSENT via independent channel" },
+        "cross_origin_embedder_policy": { "present": false, "note": "CONFIRMED ABSENT via independent channel" },
+        "cross_origin_resource_policy": { "present": false, "note": "CONFIRMED ABSENT via independent channel" },
+        "permissions_policy":         { "present": true,  "value": "unload=()", "note": "STRIPPED by local Netskope MITM (local view showed absent, independent view shows present)" },
+        "accept_ch":                  { "present": true,  "value": "Sec-CH-Prefers-Color-Scheme" },
+        "alt_svc":                    { "present": true,  "value": "h3=:443; ma=2592000, h3-29=:443; ma=2592000" },
+        "p3p":                        { "present": true,  "value": "CP=\"This is not a P3P policy! See g.co/p3phelp for more info.\"" }
+      }
+    },
+    "ssllabs_api": {
+      "endpoint": "https://api.ssllabs.com/api/v3/analyze?host=www.google.com",
+      "status": "PARTIAL (16 endpoints; first 3 READY, rest IN_PROGRESS at poll time)",
+      "raw_paths": [
+        "audit-data/raw/independent_tls/ssllabs_start.json",
+        "audit-data/raw/independent_tls/ssllabs_poll.json",
+        "audit-data/raw/independent_tls/ssllabs_poll2.json"
+      ],
+      "observed_grades": [
+        { "ip": "2001:4860:4826:7700::", "grade": "B" },
+        { "ip": "2001:4860:4827:7700::", "grade": "B" },
+        { "ip": "2001:4860:4828:7700::", "grade": "B" }
+      ],
+      "interpretation": "Grade B (not A/A+) — likely reflects missing HSTS header on root, acceptance of TLS 1.0/1.1 pending verification from endpoint details, or other transport-policy nits. Published Google policy is to not force HSTS on the root because legacy clients on the apex exist. NOT MITM-induced — SSL Labs probes from its own egress."
+    },
+    "crtsh_ct_lookup": {
+      "endpoint": "https://crt.sh/?q=%25.google.com&output=json",
+      "status": "BLOCKED (timeout — corporate egress likely blocking CT log service or crt.sh rate-limiting from this IP)",
+      "raw_path": null,
+      "blocker_reason": "corporate_egress_timeout",
+      "required_before_score": ["clean_egress_rerun"]
+    },
+    "local_openssl_reference": {
+      "status": "MITM_CONFIRMED",
+      "issuer_observed": "CN=ca.capital-com.goskope.com, O=capital-com",
+      "purpose": "Reference only — NOT used to make transport claims about the real target"
+    }
+  },
+  "cross_reference_to_local_findings": {
+    "permissions_policy_discrepancy": "Local MITM view reported absent, independent view shows present — local view WAS WRONG. Any prior report item about missing Permissions-Policy on www.google.com is a FALSE FINDING attributable to MITM stripping.",
+    "csp_report_only_confirmation": "Both MITM and independent view show CSP is Report-Only (not Enforce). This is NOT a MITM artifact.",
+    "hsts_confirmation": "Both MITM and independent view show HSTS absent. This is NOT a MITM artifact — it is Google's actual policy on the root."
+  }
+}

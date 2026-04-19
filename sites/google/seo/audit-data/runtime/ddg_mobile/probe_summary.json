@@ -1,0 +1,142 @@
+{
+  "url": "https://duckduckgo.com/",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://duckduckgo.com/",
+  "timingsMs": {
+    "totalSinceGoto": 3600
+  },
+  "cwv": {
+    "error": "TypeError: Failed to fetch dynamically imported module: https://unpkg.com/web-vitals@4?module"
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 159,
+        "duration": 281.69999998807907,
+        "blockingDuration": 0,
+        "renderStart": 433.69999998807907,
+        "styleAndLayoutStart": 433.69999998807907,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 11,
+            "invoker": "https://duckduckgo.com/_next/static/chunks/main-e01866fd58586c66.js",
+            "sourceURL": "https://duckduckgo.com/_next/static/chunks/main-e01866fd58586c66.js",
+            "forcedStyleAndLayoutDuration": 0
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 633.3999999761581,
+        "duration": 208.69999998807907,
+        "blockingDuration": 156.014,
+        "renderStart": 831.2999999523163,
+        "styleAndLayoutStart": 841,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 195,
+            "invoker": "MessagePort.onmessage",
+            "sourceURL": "https://duckduckgo.com/_next/static/chunks/framework-676ac3c731e183b1.js",
+            "forcedStyleAndLayoutDuration": 124
+          },
+          {
+            "name": "script",
+            "duration": 8,
+            "invoker": "FrameRequestCallback",
+            "sourceURL": "https://duckduckgo.com/_next/static/chunks/9166-f79cf75186244b55.js",
+            "forcedStyleAndLayoutDuration": 8
+          }
+        ]
+      }
+    ],
+    "longtasks": [
+      {
+        "startTime": 633.3999999761581,
+        "duration": 195,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 41294,
+      "encodedBodySize": 40994,
+      "decodedBodySize": 173156,
+      "domContentLoaded": 632.2999999523163,
+      "loadEventEnd": 633.0999999642372
+    },
+    "cookieJarCount": 0,
+    "cookiePreview": "",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1, user-scalable=1 , viewport-fit=auto",
+      "description": "The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "en-US",
+    "scriptsTotal": 38,
+    "scriptsWithNonce": 0,
+    "h1Count": 3,
+    "linksTotal": 103,
+    "consentBannerHeuristic": [
+      "cookie",
+      "privacy"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 6104575,
+      "files": 36
+    },
+    "css": {
+      "total": 599706,
+      "used": 105881,
+      "files": 9
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 82.3445154792515
+  },
+  "network": {
+    "requestCount": 115,
+    "responseCount": 114,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "warning",
+      "text": "A preload for 'https://duckduckgo.com/country.json' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute."
+    },
+    {
+      "type": "error",
+      "text": "Loading the script 'https://unpkg.com/web-vitals@4?module' violates the following Content Security Policy directive: \"script-src blob:  https://duck.ai https://*.duck.ai https://duckduckgo.com https://*.duckduckgo.com https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/ https://spreadprivacy.com 'unsafe-inline' 'unsafe-eval'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+    }
+  ]
+}

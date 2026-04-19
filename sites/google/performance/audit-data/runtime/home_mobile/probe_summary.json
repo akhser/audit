@@ -1,0 +1,118 @@
+{
+  "url": "https://www.google.com/",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://www.google.com/",
+  "timingsMs": {
+    "totalSinceGoto": 7560
+  },
+  "cwv": {
+    "FCP": {
+      "value": 368,
+      "id": "v4-1776615435490-3996581233054",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 219.5,
+      "id": "v4-1776615435490-1619621242153",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 221.80000001192093,
+        "duration": 129.0999999642372,
+        "blockingDuration": 0,
+        "renderStart": 349.80000001192093,
+        "styleAndLayoutStart": 349.80000001192093,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 13,
+            "invoker": "https://www.google.com/",
+            "sourceURL": "https://www.google.com/",
+            "forcedStyleAndLayoutDuration": 11
+          },
+          {
+            "name": "script",
+            "duration": 8,
+            "invoker": "https://www.google.com/",
+            "sourceURL": "https://www.google.com/",
+            "forcedStyleAndLayoutDuration": 4
+          }
+        ]
+      }
+    ],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 76844,
+      "encodedBodySize": 76544,
+      "decodedBodySize": 263940,
+      "domContentLoaded": 406.30000001192093,
+      "loadEventEnd": 508.5
+    },
+    "cookieJarCount": 0,
+    "cookiePreview": "",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width,initial-scale=1.0",
+      "description": null,
+      "robots": null,
+      "referrer": "origin"
+    },
+    "documentLang": "pl",
+    "scriptsTotal": 12,
+    "scriptsWithNonce": 12,
+    "h1Count": 1,
+    "linksTotal": 18,
+    "consentBannerHeuristic": [
+      "cookie",
+      "zaakceptuj",
+      "privacy"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 855747,
+      "files": 13
+    },
+    "css": {
+      "total": 93114,
+      "used": 19318,
+      "files": 47
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 79.25338831969414
+  },
+  "network": {
+    "requestCount": 28,
+    "responseCount": 27,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": []
+}

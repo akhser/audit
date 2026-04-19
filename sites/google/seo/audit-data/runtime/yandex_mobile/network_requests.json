@@ -1,0 +1,737 @@
+[
+  {
+    "id": "D197C0D6DDD9A1A7D819A61FBE4AFA68",
+    "url": "https://yandex.com/",
+    "method": "GET",
+    "resourceType": "Document",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.064601,
+    "wallTime": 1776615639.111784
+  },
+  {
+    "id": "74188.2",
+    "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.428928,
+    "wallTime": 1776615639.476115
+  },
+  {
+    "id": "74188.3",
+    "url": "https://yastatic.net/react/19.2.1/react-with-dom.min.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.429032,
+    "wallTime": 1776615639.4762
+  },
+  {
+    "id": "74188.4",
+    "url": "https://yastatic.net/s3/home-static/_/nova/3a9a1a1cd15949e0bfd7152800a6b3e729e0a77c0c8664f63aa35c97b89cf538.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.429059,
+    "wallTime": 1776615639.476231
+  },
+  {
+    "id": "74188.5",
+    "url": "https://yastatic.net/s3/home/fonts/ys/3/text-variable-full.woff2",
+    "method": "GET",
+    "resourceType": "Font",
+    "initiator": {
+      "type": "parser",
+      "url": "https://yandex.com/",
+      "lineNumber": 7,
+      "columnNumber": 178323
+    },
+    "ts": 275642.531497,
+    "wallTime": 1776615639.578683
+  },
+  {
+    "id": "74188.13",
+    "url": "https://yandex.com/suggest/suggest-endings?srv=morda_com_touch&wiz=TrWth&uil=en&fact=1&v=4&icon=1&mob=1&tpah=1&sn=7&bemjson=0&platform=touch&verified_nav=1&rich_phone=1&history=1&use_favicon=1&nav_favicon=1&wizard_icon=1&mt_wizard=1&stocks_wizard=1&stocks_detail_level=2&carousel=1&new_weather=1&funky_weather=1&nav_text=1&long_facts_view=1&fulltext_great_again=10&entity_max_count=1&hl=1&maybe_ads=1&yu=4466073271776615639&lr=10472&safeclick=1&skip_clickdaemon_host=1&abtestids=1543205&yabsexp=1543205&yasm_testid=1543205&money_boosting_model=money_regressor_with_new_dssm_factors_zr_025&money_boosting_thresh=0&money_log_fix=1&disable_ml_boosting_restriction=1&money_boosting_coeff=0.7&nav_prefix_threshold=0.4&nav_money_boosting_coeff=0.5&svg=1&part=&pos=0&suggest_reqid=446607327177661563956397119933259&hs=undefined",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "MBEM.ajax",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 44406
+          },
+          {
+            "functionName": "_request",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 96764
+          },
+          {
+            "functionName": "e.<computed>",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 8978
+          },
+          {
+            "functionName": "",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 4409
+          },
+          {
+            "functionName": "_request",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 107557
+          },
+          {
+            "functionName": "e.<computed>",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 8978
+          },
+          {
+            "functionName": "",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 4409
+          },
+          {
+            "functionName": "_update",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 19036
+          },
+          {
+            "functionName": "_update",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 66665
+          },
+          {
+            "functionName": "e.<computed>",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 8978
+          },
+          {
+            "functionName": "",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 4409
+          },
+          {
+            "functionName": "e.<computed>",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 9017
+          },
+          {
+            "functionName": "",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 4409
+          },
+          {
+            "functionName": "",
+            "scriptId": "16",
+            "url": "https://yastatic.net/s3/home-static/_/nova/CJivoyG4.js",
+            "lineNumber": 0,
+            "columnNumber": 27223
+          }
+        ]
+      }
+    },
+    "ts": 275642.669396,
+    "wallTime": 1776615639.716595
+  },
+  {
+    "id": "74188.15",
+    "url": "https://an.yandex.ru/system/context.js",
+    "method": "HEAD",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "T",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 1949
+          },
+          {
+            "functionName": "e",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 2315
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 2094
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 2232
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 2428
+          },
+          {
+            "functionName": "callWithParams",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 10,
+            "columnNumber": 1681
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 11,
+            "columnNumber": 314
+          },
+          {
+            "functionName": "fn",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 12,
+            "columnNumber": 2
+          },
+          {
+            "functionName": "listener",
+            "scriptId": "13",
+            "url": "https://yandex.com/",
+            "lineNumber": 12,
+            "columnNumber": 195
+          }
+        ]
+      }
+    },
+    "ts": 275642.681489,
+    "wallTime": 1776615639.728685
+  },
+  {
+    "id": "74188.16",
+    "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "15",
+            "url": "https://yastatic.net/s3/home-static/_/nova/3a9a1a1cd15949e0bfd7152800a6b3e729e0a77c0c8664f63aa35c97b89cf538.js",
+            "lineNumber": 0,
+            "columnNumber": 61229
+          }
+        ]
+      }
+    },
+    "ts": 275642.687544,
+    "wallTime": 1776615639.73473
+  },
+  {
+    "id": "74188.17",
+    "url": "https://yandex.com/clck/click",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "_",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8716
+          },
+          {
+            "functionName": "d",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8610
+          }
+        ]
+      }
+    },
+    "ts": 275642.708355,
+    "wallTime": 1776615639.755575
+  },
+  {
+    "id": "74188.18",
+    "url": "https://yandex.com/clck/counter",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 15722
+          },
+          {
+            "functionName": "K",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 15738
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 19469
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 19355
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 13549
+          }
+        ]
+      }
+    },
+    "ts": 275642.71789,
+    "wallTime": 1776615639.76509
+  },
+  {
+    "id": "74188.19",
+    "url": "https://yandex.com/clck/click/reqid=1776615639419499-12845161817446607327-balancer-l7leveler-kubr-yp-klg-92-BAL/slots=1414230,0,0;1479495,0,42;1509075,0,74;1515381,0,26;1530131,0,5;1531836,0,86;1534723,0,61;1534988,0,10;1543205,0,72/table=morda_baobab",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "e.sendBySendBeacon",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 11039
+          },
+          {
+            "functionName": "e.sendData",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 10837
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 10447
+          }
+        ]
+      }
+    },
+    "ts": 275642.794219,
+    "wallTime": 1776615639.841425
+  },
+  {
+    "id": "74188.20",
+    "url": "https://mc.yandex.com/metrika/advert.gif",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275643.116176,
+    "wallTime": 1776615640.163361
+  },
+  {
+    "id": "74188.21",
+    "url": "https://mc.yandex.com/watch/3?wmode=7&page-url=https%3A%2F%2Fyandex.com%2F&page-ref=&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A1h8a0283oo1wmanxkth2rcqqxbgd6%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aen-US%3Av%3A2470%3Acn%3A1%3Adp%3A0%3Als%3A610338177489%3Ahid%3A419499903%3Az%3A-240%3Ai%3A20260419122040%3Aet%3A1776615640%3Ac%3A1%3Arn%3A337827463%3Arqn%3A1%3Au%3A177661564041255218%3Aw%3A390x844%3As%3A390x844x24%3Ask%3A1%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Aeu%3A1%3Ans%3A1776615639111%3Ast%3A1776615640%3At%3AYandex%20%E2%80%94%20fast%20Internet%20search&t=rqnt(1)aw(1)rcm(1)yu(4466073271776615639)ti(2)",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "cf",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 71,
+            "columnNumber": 378
+          },
+          {
+            "functionName": "cf",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 71,
+            "columnNumber": 103
+          },
+          {
+            "functionName": "He",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 61,
+            "columnNumber": 368
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 62,
+            "columnNumber": 95
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 65,
+            "columnNumber": 240
+          }
+        ]
+      }
+    },
+    "ts": 275643.118595,
+    "wallTime": 1776615640.165787
+  },
+  {
+    "id": "74188.22",
+    "url": "https://yandex.com/clck/click",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "_",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8716
+          },
+          {
+            "functionName": "d",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8610
+          }
+        ]
+      }
+    },
+    "ts": 275643.135599,
+    "wallTime": 1776615640.182809
+  },
+  {
+    "id": "74188.21",
+    "url": "https://mc.yandex.com/watch/3/1?wmode=7&page-url=https%3A%2F%2Fyandex.com%2F&page-ref&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A1h8a0283oo1wmanxkth2rcqqxbgd6%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aen-US%3Av%3A2470%3Acn%3A1%3Adp%3A0%3Als%3A610338177489%3Ahid%3A419499903%3Az%3A-240%3Ai%3A20260419122040%3Aet%3A1776615640%3Ac%3A1%3Arn%3A337827463%3Arqn%3A1%3Au%3A177661564041255218%3Aw%3A390x844%3As%3A390x844x24%3Ask%3A1%3Aco%3A0%3Ahdl%3A1%3Antf%3A1%3Aeu%3A1%3Ans%3A1776615639111%3Ast%3A1776615640%3At%3AYandex%20%E2%80%94%20fast%20Internet%20search&t=rqnt%281%29aw%281%29rcm%281%29yu%284466073271776615639%29ti%282%29",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275643.441832,
+    "wallTime": 1776615640.489061
+  },
+  {
+    "id": "74188.23",
+    "url": "https://yastatic.net/s3/gdpr/v3/gdpr.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "Te",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 67,
+            "columnNumber": 314
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 149,
+            "columnNumber": 498
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 7,
+            "columnNumber": 175
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 19,
+            "columnNumber": 144
+          },
+          {
+            "functionName": "",
+            "scriptId": "24",
+            "url": "https://mc.yandex.ru/metrika/watch_serp.js",
+            "lineNumber": 175,
+            "columnNumber": 412
+          }
+        ]
+      }
+    },
+    "ts": 275643.640488,
+    "wallTime": 1776615640.687705
+  },
+  {
+    "id": "74188.24",
+    "url": "https://yandex.com/portal/set/any?sk=y202446a4d63bafec2756422cbaa5b186&gif=1&szm=1:844x390:390x844",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275644.692236,
+    "wallTime": 1776615641.73945
+  },
+  {
+    "id": "74188.25",
+    "url": "https://yandex.com/clck/click",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "_",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8716
+          },
+          {
+            "functionName": "d",
+            "scriptId": "5",
+            "url": "https://yandex.com/",
+            "lineNumber": 0,
+            "columnNumber": 8610
+          }
+        ]
+      }
+    },
+    "ts": 275645.70368,
+    "wallTime": 1776615642.750904
+  },
+  {
+    "id": "74188.26",
+    "url": "https://yandex.com/clck/counter",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 15722
+          },
+          {
+            "functionName": "K",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 15738
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 19469
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 19355
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 13549
+          }
+        ]
+      }
+    },
+    "ts": 275645.718092,
+    "wallTime": 1776615642.765291
+  },
+  {
+    "id": "74188.27",
+    "url": "https://yandex.com/clck/click/reqid=1776615639419499-12845161817446607327-balancer-l7leveler-kubr-yp-klg-92-BAL/slots=1414230,0,0;1479495,0,42;1509075,0,74;1515381,0,26;1530131,0,5;1531836,0,86;1534723,0,61;1534988,0,10;1543205,0,72/table=morda_baobab",
+    "method": "POST",
+    "resourceType": "Ping",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "e.sendBySendBeacon",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 11039
+          },
+          {
+            "functionName": "e.sendData",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 10837
+          },
+          {
+            "functionName": "",
+            "scriptId": "19",
+            "url": "https://yandex.com/",
+            "lineNumber": 13,
+            "columnNumber": 10447
+          }
+        ]
+      }
+    },
+    "ts": 275645.793583,
+    "wallTime": 1776615642.840817
+  },
+  {
+    "id": "74188.29",
+    "url": "https://csp.yandex.net/csp?project=morda&from=morda.touch.com&showid=1776615639419499-12845161817446607327-balancer-l7leveler-kubr-yp-klg-92-BAL&h=home-mordago-stable-web-backend-579.sas.yp-c.yandex.net&yandexuid=4466073271776615639&&version=2026-04-17-1107&adb=0",
+    "method": "POST",
+    "resourceType": "Other",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "eval",
+            "scriptId": "35",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 18
+          },
+          {
+            "functionName": "evaluate",
+            "scriptId": "28",
+            "url": "",
+            "lineNumber": 303,
+            "columnNumber": 15
+          },
+          {
+            "functionName": "",
+            "scriptId": "34",
+            "url": "",
+            "lineNumber": 0,
+            "columnNumber": 43
+          }
+        ]
+      }
+    },
+    "ts": 275646.299636,
+    "wallTime": 1776615643.346819
+  },
+  {
+    "id": "74188.28",
+    "url": "https://unpkg.com/web-vitals@4?module",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "eval",
+            "scriptId": "35",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 18
+          },
+          {
+            "functionName": "evaluate",
+            "scriptId": "28",
+            "url": "",
+            "lineNumber": 303,
+            "columnNumber": 15
+          },
+          {
+            "functionName": "",
+            "scriptId": "34",
+            "url": "",
+            "lineNumber": 0,
+            "columnNumber": 43
+          }
+        ]
+      }
+    },
+    "ts": 275646.299742,
+    "wallTime": 1776615643.346898
+  }
+]

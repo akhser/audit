@@ -1,0 +1,99 @@
+{
+  "home_desktop": {
+    "performance": 0.97,
+    "accessibility": 0.96,
+    "best-practices": 0.96,
+    "seo": 0.83,
+    "a11y_failing": [],
+    "seo_failing": [
+      {
+        "id": "meta-description",
+        "title": "Document does not have a meta description",
+        "score": 0
+      },
+      {
+        "id": "viewport",
+        "title": "Does not have a `<meta name=\"viewport\">` tag with `width` or `initial-scale`",
+        "score": 0
+      },
+      {
+        "id": "crawlable-anchors",
+        "title": "Links are not crawlable",
+        "score": 0
+      }
+    ],
+    "bp_failing": [
+      {
+        "id": "uses-http2",
+        "title": "Use HTTP/2",
+        "score": 0
+      }
+    ]
+  },
+  "home_mobile": {
+    "performance": 0.82,
+    "accessibility": 0.96,
+    "best-practices": 1,
+    "seo": 0.83,
+    "a11y_failing": [],
+    "seo_failing": [
+      {
+        "id": "meta-description",
+        "title": "Document does not have a meta description",
+        "score": 0
+      },
+      {
+        "id": "crawlable-anchors",
+        "title": "Links are not crawlable",
+        "score": 0
+      }
+    ],
+    "bp_failing": [
+      {
+        "id": "uses-passive-event-listeners",
+        "title": "Does not use passive listeners to improve scrolling performance",
+        "score": 0.5
+      }
+    ]
+  },
+  "prefs_desktop": {
+    "performance": 1,
+    "accessibility": 1,
+    "best-practices": 0.96,
+    "seo": 0.83,
+    "a11y_failing": [],
+    "seo_failing": [
+      {
+        "id": "meta-description",
+        "title": "Document does not have a meta description",
+        "score": 0
+      },
+      {
+        "id": "viewport",
+        "title": "Does not have a `<meta name=\"viewport\">` tag with `width` or `initial-scale`",
+        "score": 0
+      },
+      {
+        "id": "crawlable-anchors",
+        "title": "Links are not crawlable",
+        "score": 0
+      }
+    ],
+    "bp_failing": []
+  },
+  "prefs_mobile": {
+    "performance": 0.95,
+    "accessibility": null,
+    "best-practices": null,
+    "seo": null,
+    "a11y_failing": [],
+    "seo_failing": [],
+    "bp_failing": [
+      {
+        "id": "uses-passive-event-listeners",
+        "title": "Does not use passive listeners to improve scrolling performance",
+        "score": 0.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "home_desktop": {
+    "finalUrl": "https://www.google.com/",
+    "perf_score": 0.97,
+    "FCP_ms": 790.1278,
+    "LCP_ms": 1155.1725999999999,
+    "TBT_ms": 0,
+    "CLS": 0,
+    "SI_ms": 853.6984753991001,
+    "TTI_ms": 1155.1725999999999
+  },
+  "home_mobile": {
+    "finalUrl": "https://www.google.com/",
+    "perf_score": 0.82,
+    "FCP_ms": 2442.319,
+    "LCP_ms": 3990.73824,
+    "TBT_ms": 0,
+    "CLS": 0,
+    "SI_ms": 4299.240298000575,
+    "TTI_ms": 3990.7382400000006
+  },
+  "prefs_desktop": {
+    "finalUrl": "https://www.google.com/preferences?hl=en",
+    "perf_score": 1,
+    "FCP_ms": 384.0595,
+    "LCP_ms": 384.0595,
+    "TBT_ms": 0,
+    "CLS": 0,
+    "SI_ms": 384.0595,
+    "TTI_ms": 384.0595
+  },
+  "prefs_mobile": {
+    "finalUrl": "https://www.google.com/preferences?hl=en",
+    "perf_score": 0.95,
+    "FCP_ms": 1699.0877,
+    "LCP_ms": 2786.8181,
+    "TBT_ms": 0,
+    "CLS": 0.001104,
+    "SI_ms": 2663.465875967059,
+    "TTI_ms": 2786.8181
+  }
+}

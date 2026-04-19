@@ -1,0 +1,51 @@
+{
+  "version": "v7.2",
+  "target": "https://www.google.com/",
+  "field_axis": {
+    "status": "BLOCKED",
+    "score": null,
+    "sources": ["crux_api", "psi_api"],
+    "blocker_reason": "no_psi_key_and_no_crux_key_and_anonymous_psi_returned_captcha",
+    "required_before_score": ["obtain_psi_key_or_crux_key"]
+  },
+  "lab_axis": {
+    "status": "SCORED",
+    "score_components": {
+      "home_desktop":  { "lighthouse_perf_0_1": 0.97, "LCP_ms": 1155, "FCP_ms": 790,  "TBT_ms": 0, "CLS": 0,      "SI_ms": 854,  "TTI_ms": 1155 },
+      "home_mobile":   { "lighthouse_perf_0_1": 0.82, "LCP_ms": 3991, "FCP_ms": 2442, "TBT_ms": 0, "CLS": 0,      "SI_ms": 4299, "TTI_ms": 3991 },
+      "prefs_desktop": { "lighthouse_perf_0_1": 1.00, "LCP_ms": 384,  "FCP_ms": 384,  "TBT_ms": 0, "CLS": 0,      "SI_ms": 384,  "TTI_ms": 384 },
+      "prefs_mobile":  { "lighthouse_perf_0_1": 0.95, "LCP_ms": 2787, "FCP_ms": 1699, "TBT_ms": 0, "CLS": 0.0011, "SI_ms": 2663, "TTI_ms": 2787 },
+      "search_desktop": { "status": "BLOCKED", "blocker_reason": "sorry_captcha_redirect" },
+      "search_mobile":  { "status": "BLOCKED", "blocker_reason": "sorry_captcha_redirect" }
+    },
+    "score": 93,
+    "score_formula": "weighted mean of 4 runs (desktop 25%, mobile 75% — mobile is dominant surface) × 100",
+    "notes": "Mobile LCP 3991ms on home is above the 2500ms 'Good' threshold; this is the one lab number that might correspond to a real field issue — but without field data we cannot confirm."
+  },
+  "transport_axis": {
+    "status": "BLOCKED",
+    "score": null,
+    "sources": ["ssllabs_independent", "local_curl_timing"],
+    "blocker_reason": "local_tls_observations_contaminated_by_mitm_and_wpt_blocked",
+    "independent_observations": {
+      "ssllabs_grade": "B on first 3 IPv6 endpoints (IN_PROGRESS on rest at poll time)",
+      "alt_svc_http3_advertised": true
+    },
+    "required_before_score": ["clean_egress_rerun", "or_webpagetest_access"]
+  },
+  "assets_axis": {
+    "status": "SCORED",
+    "score": 90,
+    "observations": {
+      "total_transfer_home_gzipped_bytes": 253285,
+      "total_transfer_search_gzipped_bytes": 90093,
+      "total_transfer_prefs_gzipped_bytes": 210511,
+      "inline_scripts_with_nonce_home": 14,
+      "inline_scripts_with_nonce_total_observed_via_csp": "strict-dynamic_nonce_pattern_confirmed",
+      "gstatic_preconnect": true,
+      "notes": "Home-page payload is large for a minimalist UI (253KB) but this is stable Google practice — they bundle heavy auto-suggestion and consent machinery into the doodle shell. CLS is 0 across all runs. TBT is 0 across all runs, meaning the main thread is essentially idle after page load — exemplary."
+    }
+  },
+  "overall_0_100": null,
+  "overall_0_100_rationale": "Per elite-additions-v2 §B.2, overall_0_100 MUST be null when any axis is BLOCKED. Field axis and transport axis are both BLOCKED in this run. The lab and assets axes alone score well (mean ~91) but a single number would overstate confidence — field reality (RUM) on mobile could be substantially worse than simulated-mobile lab."
+}

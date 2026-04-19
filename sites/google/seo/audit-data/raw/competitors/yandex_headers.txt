@@ -1,0 +1,33 @@
+HTTP/1.1 200 Ok
+Report-To: { "group": "network-errors", "max_age": 100, "endpoints": [{"url": "https://dr.yandex.net/nel", "priority": 1}, {"url": "https://dr2.yandex.net/nel", "priority": 2}]}
+Expires: Sun, 19 Apr 2026 16:03:25 GMT
+Date: Sun, 19 Apr 2026 16:03:25 GMT
+Last-Modified: Sun, 19 Apr 2026 16:03:25 GMT
+Content-Security-Policy: img-src *.verify.yandex.ru *.ya.ru *.yandex.ru ya.ru yabs.yandex.by yabs.yandex.com.tr yabs.yandex.kz yabs.yandex.ru yabs.yandex.uz yandex.ru yandex.com favicon.yandex.net yastatic.net avatars.mds.yandex.net blob: data: 'self' mc.admetrica.ru mc.yandex.com *.mc.yandex.ru adstat.yandex.ru mc.yandex.ru;script-src 'nonce-AoHlI4pOPutnrouVB5wHiw==' mc.yandex.com yandex.com surveys.yandex.ru yastatic.net mc.yandex.ru *.mc.yandex.ru adstat.yandex.ru 'unsafe-eval';child-src *.ya.ru *.yandex.ru ya.ru yandex.ru yandex.com mc.yandex.ru mc.yandex.md mc.yandex.com *.ya.ru *.yandex.ru ya.ru yandex.ru;style-src 'unsafe-inline' yastatic.net;report-uri https://csp.yandex.net/csp?project=morda&from=morda.big.com&showid=1776614605234443-12388651508098417897-balancer-l7leveler-kubr-yp-vla-160-BAL&h=home-mordago-stable-web-backend-509.vla.yp-c.yandex.net&yandexuid=3984178971776614605&&version=2026-04-17-1107&adb=0;media-src yastatic.net;connect-src *.strm.yandex.net mc.yandex.com yandex.com surveys.yandex.ru yastatic.net yastat.net mc.yandex.ru *.mc.yandex.ru adstat.yandex.ru mc.admetrica.ru yandexmetrica.com:* *.yandex.net an.yandex.ru yandex.ru;object-src 'none';base-uri 'none';default-src 'self' yastatic.net yastat.net;font-src yastatic.net
+P3P: policyref="/w3c/p3p.xml", CP="NON DSP ADM DEV PSD IVDo OUR IND STP PHY PRE NAV UNI"
+X-Frame-Options: DENY
+Vary: Cookie,Accept-Language,Accept-Encoding
+Set-Cookie: yandex_gid=10472; Path=/; Domain=yandex.com; Expires=Tue, 19 May 2026 16:03:25 GMT; Secure; SameSite=None
+Set-Cookie: yp=1779206605.ygu.1; Path=/; Domain=yandex.com; Expires=Tue, 18 Apr 2028 16:03:25 GMT; SameSite=None; Secure
+Set-Cookie: yuidss=3984178971776614605; Path=/; Domain=yandex.com; Expires=Tue, 18 Apr 2028 16:03:25 GMT; SameSite=None; Secure
+Set-Cookie: is_gdpr=1; Path=/; Domain=.yandex.com; Expires=Tue, 18 Apr 2028 16:03:25 GMT; SameSite=None; Secure
+Set-Cookie: is_gdpr_b=CPvkNBCTgAMYASgB; Path=/; Domain=.yandex.com; Expires=Tue, 18 Apr 2028 16:03:25 GMT; SameSite=None; Secure
+Set-Cookie: _yasc=9WyyIFd9MqcxqxPpzMhU/gxBL+64/5KXTqeGp7J191hJJP76fzP4pyz7+0RrzyIH/s+8; domain=.yandex.com; path=/; expires=Wed, 16 Apr 2036 16:03:25 GMT; secure
+Set-Cookie: pi=Wb5Y21j9e+SMER2qg4HZymtbQANmq0+BnAE1eY/1/q4L64LtGnexoq5q9MfCUPqZWjNX7bjtL3DKhbu9HgYN3Hrjpog=; Expires=Tue, 18-Apr-2028 16:03:25 GMT; Domain=.yandex.com; Path=/; Secure; HttpOnly; SameSite=None; Partitioned
+Set-Cookie: i=+kuF/AzxKM0TlPgbZwt/Bq+Qf7xT58NmPqshf3wyYfUN9syhvhNk8ZKXF7ph0hsOyepdnT8LPGvICSXh2H66LrHAHN0=; Expires=Tue, 18-Apr-2028 16:03:25 GMT; Domain=.yandex.com; Path=/; Secure; HttpOnly; SameSite=None
+Set-Cookie: yandexuid=3984178971776614605; Expires=Tue, 18-Apr-2028 16:03:25 GMT; Domain=.yandex.com; Path=/; Secure; SameSite=None
+Set-Cookie: yashr=7176753291776614605; Path=/; Domain=.yandex.com; Expires=Mon, 19 Apr 2027 16:03:25 GMT; SameSite=None; Secure; HttpOnly; Partitioned
+Set-Cookie: bh=YM35k88GahncytG2Abvxn6sE+taGzAjS0e3rA53UzocI; Path=/; Domain=.yandex.com; Expires=Mon, 24 May 2027 16:03:25 GMT; SameSite=None; Secure
+Content-Type: text/html; charset=UTF-8
+Link: <https://yastatic.net/s3/home-static/_/nova/BBDNVDGv.js>;  rel="preload"; as="script"; crossorigin="anonymous";
+Link: <https://yastatic.net/react/19.2.1/react-with-dom.min.js>;  rel="preload"; as="script"; crossorigin="anonymous";
+Link: <https://yastatic.net/s3/home-static/_/nova/3688e28bae97941f17d33dda4afedef188417da19fbae83b3af6baa42fdbf1ad.js>;  rel="preload"; as="script"; crossorigin="anonymous";
+Reporting-Endpoints: default="https://yandex.com/portal/front/reports/?slots=912284%2C0%2C28&region=10472&reqid=1776614605234443-12388651508098417897-balancer-l7leveler-kubr-yp-vla-160-BAL&dc=vla&page=desktop.global&enableOtherTypes=0"
+Accept-CH: Sec-CH-UA-Platform-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Platform, Sec-CH-UA-Full-Version, Sec-CH-Viewport-Width, Viewport-Width, DPR, Device-Memory, RTT, Downlink, ECT, Width, Sec-Ch-Viewport-Height
+X-Yandex-Req-Id: 1776614605234443-12388651508098417897-balancer-l7leveler-kubr-yp-vla-160-BAL
+NEL: {"report_to": "network-errors", "max_age": 100, "success_fraction": 0.001, "failure_fraction": 0.1}
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-cache,no-store,max-age=0,must-revalidate
+Transfer-Encoding: chunked
+

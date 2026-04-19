@@ -1,0 +1,50 @@
+{
+  "version": "v3.2",
+  "target": "https://www.google.com/",
+  "peer_category": "search_engine",
+  "peers_fetched": ["bing.com", "duckduckgo.com", "yandex.com"],
+  "signal_matrix": {
+    "meta_description_present": {
+      "google": false, "bing": true, "duckduckgo": true, "yandex": true,
+      "interpretation": "Google is alone in omitting meta description. Peer baseline: present."
+    },
+    "canonical_link_present": {
+      "google": false, "bing": false, "duckduckgo": true, "yandex": false,
+      "interpretation": "Only DDG declares canonical. Not a gap relative to peer median, but DDG clearly treats it as best-practice."
+    },
+    "og_title": {
+      "google": false, "bing": "Info (trivial)", "duckduckgo": true, "yandex": true,
+      "interpretation": "Google omits; DDG and Yandex provide. Bing's value is a placeholder."
+    },
+    "og_image": {
+      "google": false, "bing": true, "duckduckgo": true, "yandex": true,
+      "interpretation": "Google alone omits. Peer baseline: present."
+    },
+    "twitter_card": {
+      "google": false, "bing": false, "duckduckgo": true, "yandex": false
+    },
+    "viewport_meta": {
+      "google": false, "bing": true, "duckduckgo": true, "yandex": false,
+      "interpretation": "SURPRISE — Google's homepage does not declare viewport meta. Mobile rendering relies entirely on CSS + UA sniff."
+    },
+    "json_ld_structured_data": {
+      "google": 0, "bing": 0, "duckduckgo": 0, "yandex": 0,
+      "interpretation": "None of the four declare structured data on the homepage. Category norm."
+    },
+    "hreflang_links_count": {
+      "google": 0, "bing": 0, "duckduckgo": 38, "yandex": 11,
+      "interpretation": "Google + Bing rely on server-side geo+language dispatch (google.com -> google.pl flow observed in earlier HSTS-era runs). DDG and Yandex declare hreflang explicitly. Not a gap for Google's architecture, but DDG's declarative approach is more robust to edge cases."
+    },
+    "h1_count": {
+      "google": 1, "bing": 1, "duckduckgo": 2, "yandex": 0
+    },
+    "robots_meta": {
+      "google": null, "bing": null, "duckduckgo": null, "yandex": null,
+      "interpretation": "None declare robots meta — relying on robots.txt."
+    }
+  },
+  "peer_average_signals_present": 3.75,
+  "google_signals_present":      0,
+  "gap_magnitude": "Google is the LOWEST on observable-SEO-signal density among peers.",
+  "interpretation_for_category": "A search engine does not need observable on-page SEO signals for its own homepage to appear in its own index — the entity graph is self-populated. But the signals would still matter for: (1) being cited correctly in peer search engines (Bing, DDG, Yandex results for 'google'), (2) being rendered correctly when shared on social platforms, (3) being parsed correctly by LLMs and agents. This is a strategic choice, not an optimization gap."
+}

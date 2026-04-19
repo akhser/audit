@@ -1,0 +1,14 @@
+{
+  "version": "v6.3",
+  "source": "Mozilla Observatory v2 API (observatory-api.mdn.mozilla.net) — public, MITM-independent egress",
+  "scan_date": "2026-04-19",
+  "grades": {
+    "www.google.com":  { "grade": "C+", "score": 60, "tests_passed": 6, "tests_failed": 4, "scan_id": 92673671, "details_url": "https://developer.mozilla.org/en-US/observatory/analyze?host=www.google.com" },
+    "www.bing.com":    { "grade": "B",  "score": 70, "tests_passed": 7, "tests_failed": 3, "scan_id": 92674308 },
+    "duckduckgo.com":  { "grade": "B",  "score": 75, "tests_passed": 8, "tests_failed": 2, "scan_id": 92674326 },
+    "yandex.com":      { "grade": "B+", "score": 80, "tests_passed": 7, "tests_failed": 3, "scan_id": 92674345 }
+  },
+  "peer_ranking_low_to_high": ["www.google.com (60, C+)", "www.bing.com (70, B)", "duckduckgo.com (75, B)", "yandex.com (80, B+)"],
+  "headline_finding": "Google is the LOWEST-graded of the four major search engines on the MITM-independent Mozilla Observatory v2 algorithm. 4 of 10 header-policy tests fail (vs 2 for DDG, 3 for Bing/Yandex). This is a peer-relative, verifiable security-posture gap, not an audit opinion.",
+  "interpretation": "Mozilla Observatory scores header-based defense-in-depth: CSP enforce mode, HSTS, Referrer-Policy, XCTO, X-Frame-Options, COOP, Permissions-Policy, Subresource Integrity, cookie attributes. Google's choice to run CSP in Report-Only only, no HSTS on root, no Referrer-Policy header, no XCTO, no COOP/COEP/CORP is deliberate but the combined effect of those choices is what caps the grade at C+. Yandex achieves B+ with the same category constraints, proving the grade is achievable for a search engine."
+}

@@ -1,0 +1,159 @@
+{
+  "url": "https://www.google.com/search?q=google&hl=en",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dgoogle%26hl%3Den%26sei%3DIwDladyXJK2YkdUPn632sQc%26safe%3Dactive&hl=en&q=EgSjdL1cGKOAlM8GIjDU2yVNbYfL0d0vmc7_l65GbwOiShtaYJvq63Ii8zJ2CI4JV3nPxolHyUE3M30GVD4yAVJaAUM",
+  "timingsMs": {
+    "totalSinceGoto": 8415
+  },
+  "cwv": {
+    "FCP": {
+      "value": 484,
+      "id": "v4-1776615463755-1503781181804",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 462.10000002384186,
+      "id": "v4-1776615463755-2292970738210",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 1071.699999988079,
+        "duration": 55.80000001192093,
+        "blockingDuration": 0,
+        "renderStart": 1125.1000000238419,
+        "styleAndLayoutStart": 1125.1000000238419,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 36,
+            "invoker": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+            "sourceURL": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+            "forcedStyleAndLayoutDuration": 0
+          },
+          {
+            "name": "script",
+            "duration": 15,
+            "invoker": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=normal&s=bSAEMCB0xM3i5MMz6aGfrBENg4QWUO-ZQ4f1tEhrAnLSZUe11xd1zwfNztcknICOxsqbf6c43iItN9WXSKgsC6KuLMXmZ7zsj5U0mEujajFspq61vSJlKjswlhMTnHvhPZb5FE90cMFb6qM6D0jKkMJ23RHaooqudzgcQEPc87XjSZaftBmxvKDUfcH8LyyZOqIurUEcW5KEp5RlV-cymsCO32msIItjnDR35--8KsOuX5kViQvsUCEZfhr--wTh8jILMYvMCZSG5MPRlCbmE_ieMNkd7Fk&anchor-ms=20000&execute-ms=30000&cb=o98ko7kjhqis",
+            "sourceURL": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=normal&s=bSAEMCB0xM3i5MMz6aGfrBENg4QWUO-ZQ4f1tEhrAnLSZUe11xd1zwfNztcknICOxsqbf6c43iItN9WXSKgsC6KuLMXmZ7zsj5U0mEujajFspq61vSJlKjswlhMTnHvhPZb5FE90cMFb6qM6D0jKkMJ23RHaooqudzgcQEPc87XjSZaftBmxvKDUfcH8LyyZOqIurUEcW5KEp5RlV-cymsCO32msIItjnDR35--8KsOuX5kViQvsUCEZfhr--wTh8jILMYvMCZSG5MPRlCbmE_ieMNkd7Fk&anchor-ms=20000&execute-ms=30000&cb=o98ko7kjhqis",
+            "forcedStyleAndLayoutDuration": 1
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1437.1000000238419,
+        "duration": 53.69999998807907,
+        "blockingDuration": 0,
+        "renderStart": 1490.300000011921,
+        "styleAndLayoutStart": 1490.300000011921,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 34,
+            "invoker": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+            "sourceURL": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+            "forcedStyleAndLayoutDuration": 0
+          },
+          {
+            "name": "script",
+            "duration": 17,
+            "invoker": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&bft=0dAFcWeA7cP6A8jNnLh-r_1lfHAd1XlOvrPuP1aObqBQbynPcUXYY_qEbQW_C-E8Cy6L2mtpGWvZxe6aU7WTJI7QcL1Ciw_VHRXg",
+            "sourceURL": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&bft=0dAFcWeA7cP6A8jNnLh-r_1lfHAd1XlOvrPuP1aObqBQbynPcUXYY_qEbQW_C-E8Cy6L2mtpGWvZxe6aU7WTJI7QcL1Ciw_VHRXg",
+            "forcedStyleAndLayoutDuration": 0
+          }
+        ]
+      }
+    ],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 3678,
+      "encodedBodySize": 3378,
+      "decodedBodySize": 3378,
+      "domContentLoaded": 466.69999998807907,
+      "loadEventEnd": 1318.8999999761581
+    },
+    "cookieJarCount": 0,
+    "cookiePreview": "",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "initial-scale=1",
+      "description": null,
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "",
+    "scriptsTotal": 3,
+    "scriptsWithNonce": 0,
+    "h1Count": 0,
+    "linksTotal": 3,
+    "consentBannerHeuristic": []
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 8291501,
+      "files": 11
+    },
+    "css": {
+      "total": 199052,
+      "used": 49023,
+      "files": 4
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 75.37176215260334
+  },
+  "network": {
+    "requestCount": 20,
+    "responseCount": 17,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    },
+    {
+      "type": "warning",
+      "text": "An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "pageerror",
+      "text": "ReferenceError: solveSimpleChallenge is not defined"
+    },
+    {
+      "type": "warning",
+      "text": "An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing."
+    }
+  ]
+}

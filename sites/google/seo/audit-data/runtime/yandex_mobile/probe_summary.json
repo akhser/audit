@@ -1,0 +1,97 @@
+{
+  "url": "https://yandex.com/",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://yandex.com/",
+  "timingsMs": {
+    "totalSinceGoto": 4271
+  },
+  "cwv": {
+    "error": "TypeError: Failed to fetch dynamically imported module: https://unpkg.com/web-vitals@4?module"
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 363.30000001192093,
+        "duration": 106.09999996423721,
+        "blockingDuration": 0,
+        "renderStart": 463.60000002384186,
+        "styleAndLayoutStart": 463.60000002384186,
+        "scripts": []
+      }
+    ],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 80663,
+      "encodedBodySize": 80363,
+      "decodedBodySize": 365422,
+      "domContentLoaded": 617.3000000119209,
+      "loadEventEnd": 617.5
+    },
+    "cookieJarCount": 9,
+    "cookiePreview": "yp=1779207639.ygu.1; is_gdpr=1; is_gdpr_b=CPvkNBCTgAMYASgB; yandexuid=4466073271776615639; _yasc=oF/Ayq2pAPR4LsMW7VNN7Malg60ittUgV6xvQDv+p24gD0r8c+z5bERSoEnRuzs0D+LsS3Q=; bh=EkEiSGVhZGxlc3NDaHJvbWUiO3",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no",
+      "description": "Yandex finds anything: webpages, images, music, good. Solve any problem — from everyday to a scientific one. Search by text, voice or image.",
+      "robots": null,
+      "referrer": "origin"
+    },
+    "documentLang": "en",
+    "scriptsTotal": 23,
+    "scriptsWithNonce": 21,
+    "h1Count": 2,
+    "linksTotal": 4,
+    "consentBannerHeuristic": [
+      "cookie"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 2864391,
+      "files": 21
+    },
+    "css": {
+      "total": 205712,
+      "used": 21491,
+      "files": 4
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 89.55287003188924
+  },
+  "network": {
+    "requestCount": 22,
+    "responseCount": 19,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "log",
+      "text": "%c%s color: inherit Yandex.Metrika counter is initialized"
+    },
+    {
+      "type": "error",
+      "text": "Loading the script 'https://unpkg.com/web-vitals@4?module' violates the following Content Security Policy directive: \"script-src 'nonce-npfalz70FyReuakuaN4SJQ==' blob: mc.yandex.com yandex.com surveys.yandex.ru yastatic.net mc.yandex.ru *.mc.yandex.ru adstat.yandex.ru 'unsafe-eval'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked."
+    }
+  ]
+}

@@ -1,5 +1,22 @@
 # Global Review Criteria v1 — Cross-Audit Acceptance Gate
 
+> **v1.3 (2026-04-19, post v2 peer-grade demonstration):** Additionally extended
+> by `./elite-additions-v3.md` Sections G, H, I, J. Section G makes the
+> Playwright runtime browser probe (`./runners/runtime_browser_probe.js`)
+> a mandatory artifact per URL × form-factor. Section H mandates an
+> MITM-independent peer-relative security grade via Mozilla Observatory v2
+> (`peer_security_grades.json`). Section I forbids `--preset=perf` and requires
+> Lighthouse DEFAULT preset so accessibility + best-practices + SEO categories
+> are captured. Absence of any of these on an applicable target is a P0 defect
+> under §9. All §§ remain binding as modified by v1.2 AND v1.3.
+>
+> **v1.2 (2026-04-19):** This file is extended by `./elite-additions-v2.md`
+> Sections A and F. Section A adds the reproducible expert-score rubric,
+> owner-vs-observer run mode, clean-egress rerun directive, independent crypto
+> verification (crt.sh / SSL Labs), and replaces the binary `Passed: True/False`
+> verdict with `PASS | FAIL | INCOMPLETE | ENV_UNFIT`. All §§ below are binding
+> as modified by that file.
+>
 > This file defines the external quality gate for the audit system as a whole.
 > `seo-audit-prompt-v3.md`, `performance-audit-prompt-v7.md`, and
 > `security-audit-prompt-v6.md` MUST treat this file as binding acceptance criteria.
@@ -260,3 +277,83 @@ Do not raise scores by softening the rubric.
 Do not mark a book as covered because the prompt mentions its name.
 Do not mark an expert as satisfied because the report sounds sophisticated.
 The audit passes only when the collected evidence and resulting analysis justify the score.
+
+---
+
+## 8. BLOCKED state — required schema (v1.1, added 2026-04-19)
+
+The prior google.com run produced `passed=True, min_expert=9.1` while the
+underlying prompt-execution was `FAIL` on all three audits. Root cause: the
+gate JSONs (`expert_review.json`, `book_coverage.json`, `gap_register.json`,
+`iteration_log.json`) had no representation for "evidence unavailable", so
+missing evidence defaulted to implicit PASS. v1.1 fixes this.
+
+### 8.1 Required fields on every scored entry
+
+Every entry in `expert_review.json` and `book_coverage.json` MUST have:
+
+```json
+{
+  "id": "expert_pandu_nayak" | "book_art_of_seo",
+  "status": "SCORED" | "BLOCKED" | "NOT_APPLICABLE",
+  "score": 7.5 | null,
+  "score_max": 10.0 | 100,
+  "blocker_reason": null | "no_psi_key" | "no_gsc_access" | "mitm_egress" | "bot_gated_surface" | "category_mismatch" | "not_site_owner" | "not_project_owner",
+  "evidence_paths": ["audit-data/..."],
+  "required_before_score": ["clean_egress_rerun" | "obtain_psi_key" | "..."]
+}
+```
+
+`status: "BLOCKED"` entries MUST carry `score: null`. They are NOT counted as
+PASS and NOT counted as FAIL. The gate verdict logic is:
+
+### 8.2 Gate verdict logic
+
+```
+let scored     = entries where status = "SCORED"
+let blocked    = entries where status = "BLOCKED"
+let applicable = entries where status ∈ {"SCORED", "BLOCKED"}
+
+IF blocked/applicable > 30%:
+    verdict = "INCOMPLETE"   # too many blockers to grade; fix environment, re-run
+ELIF any(entry.score < threshold for entry in scored):
+    verdict = "FAIL"
+ELSE:
+    verdict = "PASS"
+```
+
+`INCOMPLETE` is a distinct outcome from `PASS` and `FAIL`. A run that is ≥30%
+BLOCKED is neither — it is a prompt/environment fitness problem that must be
+resolved before a PASS or FAIL verdict is meaningful.
+
+### 8.3 Integrated summary schema
+
+`integrated_review_summary.md` must include a top-line table:
+
+| Audit | scored | blocked | not_applicable | verdict |
+|---|---:|---:|---:|---|
+| SEO | n | n | n | PASS / FAIL / INCOMPLETE |
+| Performance | n | n | n | ... |
+| Security | n | n | n | ... |
+| Integrated | n | n | n | ... |
+
+Inflating score by hiding BLOCKED rows is a P0 violation of §7.
+
+---
+
+## 9. Forbidden gate-level shortcuts (v1.1)
+
+The following patterns, observed in the prior google.com run, are now explicit
+anti-patterns and any runner/tool that produces them fails acceptance:
+
+- Computing `min_expert_score` only over entries that have a numeric score,
+  silently dropping BLOCKED rows.
+- Aggregating `book_coverage_percent` without naming which methods were not
+  attempted vs not applicable vs attempted-but-blocked.
+- Emitting `integrated_review_summary.md` with `Passed: True` when any
+  sub-audit has `status: INCOMPLETE` or when any Phase-0 blocker is active.
+- Assigning `10.0/100` as a "default" when the verification matrix is
+  materially incomplete.
+- Using prompt-file name-drops (e.g. "Applied [SOUDERS] framework") as book-
+  coverage evidence without linking to the specific output row where the
+  method was executed.

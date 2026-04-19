@@ -1,0 +1,45 @@
+{
+  "version": "v6.2",
+  "target": "https://www.google.com/",
+  "source_of_truth": "independent channel (hackertarget) for header presence; HTML body inspection for meta/script",
+  "trusted_types": {
+    "header_present": false,
+    "policy": "absent",
+    "require_trusted_types_for_script": false,
+    "violations_reported_to": null,
+    "recommendation": "Enable Trusted Types with require-trusted-types-for 'script' — highest-impact XSS sink-hardening, works alongside nonce/strict-dynamic"
+  },
+  "partitioned_cookies": {
+    "count_total_observed": 5,
+    "count_partitioned": 0,
+    "unpartitioned_third_party_candidates": [
+      { "name": "__Secure-ENID",  "domain": ".google.com", "first_or_third_party": "first",  "could_benefit_from_partitioning": false },
+      { "name": "AEC",            "domain": ".google.com", "first_or_third_party": "first",  "could_benefit_from_partitioning": false },
+      { "name": "__Secure-BUCKET","domain": ".google.com", "first_or_third_party": "first",  "could_benefit_from_partitioning": false },
+      { "name": "NID",            "domain": ".google.com", "first_or_third_party": "first/sso","could_benefit_from_partitioning": true, "note": "Used in cross-service SSO; CHIPS (Partitioned attribute) applies when google.com is embedded on third-party sites" },
+      { "name": "__Secure-STRP",  "domain": ".google.com", "first_or_third_party": "first",  "could_benefit_from_partitioning": false }
+    ]
+  },
+  "chips_eligibility": {
+    "applicable": true,
+    "reason": "Google properties embed across the web (Maps, Search widget, reCAPTCHA); observed cookies set with domain=.google.com become third-party in embedded contexts after Chrome's 3P-cookie deprecation",
+    "cookies_needing_chips_attribute": ["NID","__Secure-ENID"]
+  },
+  "coep_report_only": { "present": false, "endpoint": null },
+  "coop":             { "present": false, "value": null, "with_report_only": false },
+  "corp":             { "present": false, "value": null },
+  "document_policy":  { "present": false, "value": null },
+  "origin_trial_tokens": [
+    {"note": "HTML body contains <script nonce> elements; no explicit origin-trial meta tag observed on homepage. Not dispositive — origin trials are often sent via response header Origin-Trial which was not seen."}
+  ],
+  "client_hints": {
+    "accept_ch":    "Sec-CH-Prefers-Color-Scheme",
+    "critical_ch":  null,
+    "accept_ch_lifetime": null,
+    "note": "Minimal Client Hints surface — only color-scheme requested. No UA-CH requested at this entry point."
+  },
+  "cross_origin_isolation_achievable": {
+    "answer": "NO",
+    "reason": "Without COOP:same-origin + COEP:require-corp, the homepage is not in a cross-origin-isolated context; SharedArrayBuffer and high-resolution timers would not work if the product needed them."
+  }
+}

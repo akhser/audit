@@ -1,0 +1,106 @@
+{
+  "url": "https://www.bing.com/",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://www.bing.com/",
+  "timingsMs": {
+    "totalSinceGoto": 7491
+  },
+  "cwv": {
+    "FCP": {
+      "value": 284,
+      "id": "v4-1776615642544-8232250589032",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 173,
+      "id": "v4-1776615642544-1108018589841",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 65679,
+      "encodedBodySize": 65379,
+      "decodedBodySize": 144280,
+      "domContentLoaded": 289.2999999523163,
+      "loadEventEnd": 371.2999999523163
+    },
+    "cookieJarCount": 7,
+    "cookiePreview": "MUID=11E56D1233AE6A8F2BC47A5232246B02; SRCHD=AF=NOFORM; SRCHUID=V=2&GUID=F46F3CDF411D441C92F0ECB294A7DACF&dmnchg=1; _SS=SID=246946D61AB16919260651961B3B6853; SRCHUSR=DOB=20260419&DS=1; SRCHHPGUSR=SRCH",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "description": "Search with Microsoft Bing and use the power of AI to find information, explore webpages, images, videos, maps, and more. A smart search engine for the forever curious.",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "en",
+    "scriptsTotal": 45,
+    "scriptsWithNonce": 17,
+    "h1Count": 1,
+    "linksTotal": 38,
+    "consentBannerHeuristic": [
+      "cookie",
+      "consent",
+      "privacy"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 4872219,
+      "files": 36
+    },
+    "css": {
+      "total": 133124,
+      "used": 17094,
+      "files": 9
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 87.15934016405757
+  },
+  "network": {
+    "requestCount": 89,
+    "responseCount": 88,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "pageerror",
+      "text": "ReferenceError: sj_evt is not defined"
+    },
+    {
+      "type": "pageerror",
+      "text": "ReferenceError: sj_be is not defined"
+    },
+    {
+      "type": "pageerror",
+      "text": "ReferenceError: _w is not defined"
+    }
+  ]
+}

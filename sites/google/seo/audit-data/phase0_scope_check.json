@@ -1,0 +1,22 @@
+{
+  "version": "v3.2",
+  "target": "https://www.google.com/",
+  "run_mode": "outside_observer",
+  "owner_proofs_present": {
+    "gsc_access": false, "ga4_access": false, "psi_api_key": false, "crux_api_key": false, "dns_access": false, "server_log_access": false
+  },
+  "target_type_classification": "search_engine",
+  "self_referential_target": true,
+  "self_referential_note": "Auditing Google with tools built by Google's competitors. Any 'why is this not indexed' question is self-undermining.",
+  "hard_blockers": {
+    "category_mismatch_soft": true,
+    "category_mismatch_rationale": "A search engine is the owner of the discovery graph, not a tenant in it. Conventional indexation/hreflang/canonical signal-utility is inverted for this target type.",
+    "bot_blocked_primary_surface": {"surface": "/search", "status": "BLOCKED", "rationale": "/search returns 90KB JS-only shell; headless probes redirected to /sorry captcha"},
+    "owner_data_unavailable": true
+  },
+  "competitor_set_for_normalization": [
+    "https://www.bing.com/",
+    "https://duckduckgo.com/",
+    "https://yandex.com/"
+  ]
+}

@@ -1,0 +1,3365 @@
+[
+  {
+    "id": "B5863E41DB30CBBE79889C6F4099E018",
+    "url": "https://www.bing.com/",
+    "method": "GET",
+    "resourceType": "Document",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.06471,
+    "wallTime": 1776615639.111889
+  },
+  {
+    "id": "74190.2",
+    "url": "https://www.bing.com/rp/0yKRkahHgilUPDT6ZPRr5FxoCu8.br.css",
+    "method": "GET",
+    "resourceType": "Other",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 4,
+      "columnNumber": 171
+    },
+    "ts": 275642.252841,
+    "wallTime": 1776615639.300034
+  },
+  {
+    "id": "74190.3",
+    "url": "https://www.bing.com/rp/x5filocM3n9wrEHQHUbXi0_r1yo.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 6,
+      "columnNumber": 175
+    },
+    "ts": 275642.265996,
+    "wallTime": 1776615639.313178
+  },
+  {
+    "id": "74190.5",
+    "url": "https://www.bing.com/rp/LXu4eYVt3NhFk3Ud9ZbhZ_PYFaA.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 8,
+      "columnNumber": 166
+    },
+    "ts": 275642.266379,
+    "wallTime": 1776615639.313556
+  },
+  {
+    "id": "74190.6",
+    "url": "https://www.bing.com/rp/JXkjDPywJD9oeuWPLy7bD8Jc6mw.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 8,
+      "columnNumber": 327
+    },
+    "ts": 275642.26642,
+    "wallTime": 1776615639.31359
+  },
+  {
+    "id": "74190.7",
+    "url": "https://www.bing.com/rp/bhhdQJeg8xXgunZIeh8xsZViHi0.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 8,
+      "columnNumber": 488
+    },
+    "ts": 275642.266446,
+    "wallTime": 1776615639.313619
+  },
+  {
+    "id": "74190.8",
+    "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 13,
+      "columnNumber": 166
+    },
+    "ts": 275642.266475,
+    "wallTime": 1776615639.313643
+  },
+  {
+    "id": "74190.9",
+    "url": "https://www.bing.com/rp/71mLq5OSx9PI8jgeJllXdk39KxM.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 15,
+      "columnNumber": 166
+    },
+    "ts": 275642.266498,
+    "wallTime": 1776615639.313667
+  },
+  {
+    "id": "74190.14",
+    "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAxNCIgZmlsbD0id2hpdGUiIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcg MCAwIDIwIDE0Ij48cGF0aCBkPSJNMCAwdjJoMjB2LTJoLTIwem0wIDhoMjB2LTJoLTIwdjJ6bTAgNmgyMHYtMmgtMjB2MnoiLz48L3N2Zz4=",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 13,
+      "columnNumber": 175
+    },
+    "ts": 275642.33818,
+    "wallTime": 1776615639.385363
+  },
+  {
+    "id": "74190.15",
+    "url": "data:image/svg+xml,%3Csvg%20fill%3D%22none%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0D%0A%20%20%3Cpath%20d%3D%22m19.6667%200c2.3932%200%204.3333%201.94011%204.3333%204.33333v4c0%20.55228-.4477%201-1%201s-1-.44772-1-1v-4c0-1.28866-1.0447-2.33333-2.3333-2.33333h-4c-.5523%200-1-.44772-1-1s.4477-1%201-1zm-15.33337%200c-2.39324%200-4.33333%201.94009-4.33333%204.33333v4c0%20.55228.44772%201%201%201s1-.44772%201-1v-4c0-1.28866%201.04467-2.33333%202.33333-2.33333h4c.55228%200%201-.44772%201-1s-.44772-1-1-1zm15.33337%2024c2.3932%200%204.3333-1.9401%204.3333-4.3333v-4c0-.5523-.4477-1-1-1s-1%20.4477-1%201v4c0%201.2886-1.0447%202.3333-2.3333%202.3333h-4c-.5523%200-1%20.4477-1%201s.4477%201%201%201zm-19.6667-4.3333c0%202.3932%201.94009%204.3333%204.33333%204.3333h4c.55228%200%201-.4477%201-1s-.44772-1-1-1h-4c-1.28866%200-2.33333-1.0447-2.33333-2.3333v-4c0-.5523-.44772-1-1-1s-1%20.4477-1%201zm12-3.6667c2.2092%200%204-1.7908%204-4s-1.7908-4-4-4-4%201.7908-4%204%201.7908%204%204%204zm0-2c-1.1045%200-2-.8955-2-2s.8955-2%202-2%202%20.8955%202%202-.8955%202-2%202zm-6-6.66667c.73639%200%201.33333-.59694%201.33333-1.33333%200-.73637-.59694-1.33333-1.33333-1.33333-.73637%200-1.33333.59696-1.33333%201.33333%200%20.73639.59696%201.33333%201.33333%201.33333z%22%20fill%3D%22currentColor%22%2F%3E%0D%0A%3C%2Fsvg%3E%0D%0A",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 13,
+      "columnNumber": 175
+    },
+    "ts": 275642.338714,
+    "wallTime": 1776615639.385891
+  },
+  {
+    "id": "74190.16",
+    "url": "https://www.bing.com/rp/29PIludr0ouX7uObDIN9ORIKUhg.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://www.bing.com/",
+      "lineNumber": 13,
+      "columnNumber": 175
+    },
+    "ts": 275642.338857,
+    "wallTime": 1776615639.386032
+  },
+  {
+    "id": "74190.18",
+    "url": "https://r.bing.com/rs/2A/6z/cir3,cc,nc/_cqGUn_II8zZMpR1xdbbvFA8_48.css?or=w",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "n",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 4930
+          }
+        ]
+      }
+    },
+    "ts": 275642.354569,
+    "wallTime": 1776615639.401754
+  },
+  {
+    "id": "74190.19",
+    "url": "https://r.bing.com/rb/2A/cir3,cc,nc/lXThjhXHtVFTxNHQUHEoZ2Y-xjY.css?bu=CPkCiQKJAsoCiQKJAokCmwI&or=w",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "n",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 4930
+          }
+        ]
+      }
+    },
+    "ts": 275642.354629,
+    "wallTime": 1776615639.401799
+  },
+  {
+    "id": "74190.20",
+    "url": "https://r.bing.com/rs/2A/4h/cc,nc/4PRBJAfIvdmgyFOSepob3sG79T4.css?or=w",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "n",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 4930
+          }
+        ]
+      }
+    },
+    "ts": 275642.354653,
+    "wallTime": 1776615639.401823
+  },
+  {
+    "id": "74190.21",
+    "url": "https://www.bing.com/fd/ls/l?IG=13C66133649D45AF965AFB9F8E063EE5&CID=11E56D1233AE6A8F2BC47A5232246B02&Type=Event.CPT&DATA={%22pp%22:{%22S%22:%22L%22,%22FC%22:-1,%22BC%22:-1,%22SE%22:-1,%22TC%22:-1,%22H%22:-1,%22BP%22:103,%22CT%22:103,%22IL%22:0},%22net%22:%22undefined%22}&P=SERP&DA=DUBE01&dl=5",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.4369,
+    "wallTime": 1776615639.484085
+  },
+  {
+    "id": "74190.22",
+    "url": "https://www.bing.com/rp/bEZbIKq8tIp18r3KjeqtTeoX_xM.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440246,
+    "wallTime": 1776615639.487439
+  },
+  {
+    "id": "74190.23",
+    "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440326,
+    "wallTime": 1776615639.487503
+  },
+  {
+    "id": "74190.24",
+    "url": "https://www.bing.com/rp/9uYIRoQB-ThMq970XKGeKvrMhL0.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440375,
+    "wallTime": 1776615639.487548
+  },
+  {
+    "id": "74190.25",
+    "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440409,
+    "wallTime": 1776615639.487586
+  },
+  {
+    "id": "74190.26",
+    "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440449,
+    "wallTime": 1776615639.487625
+  },
+  {
+    "id": "74190.27",
+    "url": "https://www.bing.com/rp/ZDuP1RxmIvW4zmuvz53att_oXdo.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440485,
+    "wallTime": 1776615639.487663
+  },
+  {
+    "id": "74190.28",
+    "url": "https://www.bing.com/rp/5RUBu5dEYIDzWQtuZRVAHjBjuyc.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440529,
+    "wallTime": 1776615639.487711
+  },
+  {
+    "id": "74190.29",
+    "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440578,
+    "wallTime": 1776615639.487763
+  },
+  {
+    "id": "74190.30",
+    "url": "https://www.bing.com/rp/hDHPS9j7i--2wTM9ZXk0Xpp6P7E.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440635,
+    "wallTime": 1776615639.487817
+  },
+  {
+    "id": "74190.31",
+    "url": "https://www.bing.com/rp/WV56hu6_YRLIETuF8F98rl8bCwI.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10314
+          }
+        ]
+      }
+    },
+    "ts": 275642.440854,
+    "wallTime": 1776615639.488028
+  },
+  {
+    "id": "74190.32",
+    "url": "https://www.bing.com/rp/KLrSbzDKMog0mCiPcB9iwoEvlE4.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440892,
+    "wallTime": 1776615639.488066
+  },
+  {
+    "id": "74190.33",
+    "url": "https://www.bing.com/rp/ClBkzRTD0QLpIATX2q7eWktfr_k.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440926,
+    "wallTime": 1776615639.488108
+  },
+  {
+    "id": "74190.34",
+    "url": "https://www.bing.com/rp/MjkKTrIX9w2UKVd1W1WV1Gj2zWM.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.440971,
+    "wallTime": 1776615639.488144
+  },
+  {
+    "id": "74190.35",
+    "url": "https://www.bing.com/rp/IWWDkg9NbXT1FbzwmU9P51lRmUc.br.js",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "vi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11281
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10396
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10334
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "k",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10342
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10322
+          }
+        ]
+      }
+    },
+    "ts": 275642.441015,
+    "wallTime": 1776615639.488261
+  },
+  {
+    "id": "74190.36",
+    "url": "https://www.bing.com/rp/bEZbIKq8tIp18r3KjeqtTeoX_xM.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "yi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11674
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10431
+          },
+          {
+            "functionName": "u.onreadystatechange",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11273
+          }
+        ]
+      }
+    },
+    "ts": 275642.464873,
+    "wallTime": 1776615639.512069
+  },
+  {
+    "id": "74190.37",
+    "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.511191,
+    "wallTime": 1776615639.55838
+  },
+  {
+    "id": "74190.41",
+    "url": "blob:https://www.bing.com/210358f6-4f08-426d-9e45-1258e0fbbec5",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dynamicImportScript",
+            "scriptId": "21",
+            "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+            "lineNumber": 0,
+            "columnNumber": 5957
+          },
+          {
+            "functionName": "",
+            "scriptId": "21",
+            "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+            "lineNumber": 0,
+            "columnNumber": 6095
+          },
+          {
+            "functionName": "",
+            "scriptId": "21",
+            "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+            "lineNumber": 0,
+            "columnNumber": 37753
+          }
+        ]
+      }
+    },
+    "ts": 275642.513586,
+    "wallTime": 1776615639.560798
+  },
+  {
+    "id": "74190.42",
+    "url": "blob:https://www.bing.com/50b9eee4-5e77-45ab-9fb4-a3fcf720bfde",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "url": "blob:https://www.bing.com/210358f6-4f08-426d-9e45-1258e0fbbec5",
+      "lineNumber": 0,
+      "columnNumber": 16
+    },
+    "ts": 275642.514031,
+    "wallTime": 1776615639.561201
+  },
+  {
+    "id": "74190.43",
+    "url": "https://www.bing.com/rp/9uYIRoQB-ThMq970XKGeKvrMhL0.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "yi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11674
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10431
+          },
+          {
+            "functionName": "u.onreadystatechange",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11273
+          }
+        ]
+      }
+    },
+    "ts": 275642.51431,
+    "wallTime": 1776615639.56149
+  },
+  {
+    "id": "74190.44",
+    "url": "blob:https://www.bing.com/07c63af8-b627-4533-b698-fa6b422557cd",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "default",
+            "scriptId": "23",
+            "url": "blob:https://www.bing.com/50b9eee4-5e77-45ab-9fb4-a3fcf720bfde",
+            "lineNumber": 0,
+            "columnNumber": 25
+          },
+          {
+            "functionName": "",
+            "scriptId": "21",
+            "url": "https://www.bing.com/rp/DWZSY9SRnkHaYWjJ109REMim90A.br.js",
+            "lineNumber": 0,
+            "columnNumber": 6561
+          }
+        ]
+      }
+    },
+    "ts": 275642.514969,
+    "wallTime": 1776615639.562148
+  },
+  {
+    "id": "74190.45",
+    "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.521107,
+    "wallTime": 1776615639.568302
+  },
+  {
+    "id": "74190.46",
+    "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.524061,
+    "wallTime": 1776615639.571241
+  },
+  {
+    "id": "74190.47",
+    "url": "https://www.bing.com/rp/ZDuP1RxmIvW4zmuvz53att_oXdo.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.534178,
+    "wallTime": 1776615639.581366
+  },
+  {
+    "id": "74190.48",
+    "url": "https://www.bing.com/images/sbi?mmasync=1&ptn=Homepage&IID=SBI&IG=13C66133649D45AF965AFB9F8E063EE5&",
+    "method": "GET",
+    "resourceType": "Fetch",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13025
+          },
+          {
+            "functionName": "s",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1995
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1267
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1166
+          },
+          {
+            "functionName": "__awaiter",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 960
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12564
+          },
+          {
+            "functionName": "q",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 1892
+          },
+          {
+            "functionName": "",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 942
+          },
+          {
+            "functionName": "l",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 881
+          }
+        ]
+      }
+    },
+    "ts": 275642.540971,
+    "wallTime": 1776615639.588173
+  },
+  {
+    "id": "74190.49",
+    "url": "https://www.bing.com/hp/api/v1/carousel?&format=json&ecount=20&efirst=0&&",
+    "method": "GET",
+    "resourceType": "Fetch",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13025
+          },
+          {
+            "functionName": "s",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1995
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1267
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1166
+          },
+          {
+            "functionName": "__awaiter",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 960
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12564
+          },
+          {
+            "functionName": "q",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 1892
+          },
+          {
+            "functionName": "",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 942
+          },
+          {
+            "functionName": "l",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 881
+          }
+        ]
+      }
+    },
+    "ts": 275642.541244,
+    "wallTime": 1776615639.58842
+  },
+  {
+    "id": "74190.50",
+    "url": "https://www.bing.com/hp/api/v1/nearbycard?format=json&",
+    "method": "GET",
+    "resourceType": "Fetch",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13025
+          },
+          {
+            "functionName": "s",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1995
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1267
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1166
+          },
+          {
+            "functionName": "__awaiter",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 960
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12564
+          },
+          {
+            "functionName": "q",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 1892
+          },
+          {
+            "functionName": "",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 942
+          },
+          {
+            "functionName": "l",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 881
+          }
+        ]
+      }
+    },
+    "ts": 275642.541323,
+    "wallTime": 1776615639.588498
+  },
+  {
+    "id": "74190.51",
+    "url": "https://www.bing.com/hp/api/model",
+    "method": "GET",
+    "resourceType": "Fetch",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13025
+          },
+          {
+            "functionName": "s",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1995
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1267
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1166
+          },
+          {
+            "functionName": "__awaiter",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 960
+          },
+          {
+            "functionName": "",
+            "scriptId": "27",
+            "url": "https://www.bing.com/rp/eU7nAQOphc-BbrGf6bDCIOaB1UA.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12564
+          },
+          {
+            "functionName": "q",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 1892
+          },
+          {
+            "functionName": "",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 942
+          },
+          {
+            "functionName": "l",
+            "scriptId": "26",
+            "url": "https://www.bing.com/rp/n23ANye7L3wtUcgKxoGHb7_ezc4.br.js",
+            "lineNumber": 5,
+            "columnNumber": 881
+          }
+        ]
+      }
+    },
+    "ts": 275642.541566,
+    "wallTime": 1776615639.588745
+  },
+  {
+    "id": "74190.52",
+    "url": "https://www.bing.com/th?id=OHR.TranBA_ROW7860007942_768x1366.webp",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.543925,
+    "wallTime": 1776615639.591097
+  },
+  {
+    "id": "74190.53",
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 17' fill='none'%3E%3Cpath fill='currentColor' d='M11.5 5.502a1.002 1.002 0 1 1-2.004 0 1.002 1.002 0 0 1 2.004 0Z'/%3E%3Cpath fill='currentColor' d='M2 4.5A2.5 2.5 0 0 1 4.5 2h7A2.5 2.5 0 0 1 14 4.5v4.4s-.239-.241-.5-.33c-.185-.063-.5-.075-.5-.075V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v7c0 .232.052.45.146.647l3.652-3.652a1.7 1.7 0 0 1 2.404 0l2.1 2.1s-.114.273-.252.415c-.137.14-.445.29-.445.29l-2.11-2.098a.7.7 0 0 0-.99 0l-3.652 3.652c.196.094.415.146.647.146h3.995s.013.204.105.5c.092.296.306.5.306.5H4.5A2.5 2.5 0 0 1 2 11.5v-7Z'/%3E%3Cpath fill='currentColor' stroke='currentColor' stroke-width='2' d='M13.02 11.642c-.15.287-.342.552-.573.783a3.208 3.208 0 0 1-.798.58A3.206 3.206 0 0 1 13 14.358a3.204 3.204 0 0 1 1.361-1.363 3.207 3.207 0 0 1-1.34-1.353Z'/%3E%3C/svg%3E",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://r.bing.com/rb/2A/cir3,cc,nc/lXThjhXHtVFTxNHQUHEoZ2Y-xjY.css?bu=CPkCiQKJAsoCiQKJAokCmwI&or=w"
+    },
+    "ts": 275642.544617,
+    "wallTime": 1776615639.591788
+  },
+  {
+    "id": "74190.54",
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 17' fill='none'%3E%3Cpath fill='currentColor' d='M6 6v4a.5.5 0 0 0 .735.44l3.749-1.999a.5.5 0 0 0 0-.882l-3.749-2A.5.5 0 0 0 6 6.001Z'/%3E%3Cpath fill='currentColor' d='M3.25 2A2.25 2.25 0 0 0 1 4.25v7.5A2.25 2.25 0 0 0 3.25 14h7.15s-.222-.305-.3-.5c-.078-.195-.1-.5-.1-.5H3.25C2.56 13 2 12.44 2 11.75v-7.5C2 3.56 2.56 3 3.25 3h9.5c.69 0 1.25.56 1.25 1.25V8.6s.335-.1.53-.1.47.1.47.1V4.25A2.25 2.25 0 0 0 12.75 2h-9.5Z'/%3E%3Cpath fill='currentColor' stroke='currentColor' stroke-width='2' d='M14.52 11.642c-.15.287-.342.552-.573.783a3.208 3.208 0 0 1-.798.58 3.206 3.206 0 0 1 1.351 1.353 3.204 3.204 0 0 1 1.361-1.363 3.207 3.207 0 0 1-1.34-1.353Z'/%3E%3C/svg%3E",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://r.bing.com/rb/2A/cir3,cc,nc/lXThjhXHtVFTxNHQUHEoZ2Y-xjY.css?bu=CPkCiQKJAsoCiQKJAokCmwI&or=w"
+    },
+    "ts": 275642.544892,
+    "wallTime": 1776615639.592061
+  },
+  {
+    "id": "74190.55",
+    "url": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none'%3E%3Cpath fill='currentColor' d='M12.566 1.592a1.889 1.889 0 0 1 2.671 0l1.17 1.171a1.889 1.889 0 0 1 0 2.671l-8.52 8.52a2 2 0 0 1-.907.519l-3.093.856a.75.75 0 0 1-.927-.926l.856-3.094a2 2 0 0 1 .52-.907l8.23-8.81Zm1.964.707a.889.889 0 0 0-1.257 0L5.043 10.53a1 1 0 0 0-.26.453l-.598 2.161 2.16-.598a1 1 0 0 0 .454-.26l8.438-8.438a.889.889 0 0 0 0-1.257l-1.17-1.17.463.832Z'/%3E%3Cpath fill='currentColor' stroke='currentColor' stroke-width='2' d='M13.02 14.642c-.15.287-.342.552-.573.783a3.208 3.208 0 0 1-.798.58A3.206 3.206 0 0 1 13 17.358a3.204 3.204 0 0 1 1.361-1.363 3.207 3.207 0 0 1-1.34-1.353Z'/%3E%3C/svg%3E",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://r.bing.com/rb/2A/cir3,cc,nc/lXThjhXHtVFTxNHQUHEoZ2Y-xjY.css?bu=CPkCiQKJAsoCiQKJAokCmwI&or=w"
+    },
+    "ts": 275642.545164,
+    "wallTime": 1776615639.592335
+  },
+  {
+    "id": "74190.56",
+    "url": "https://www.bing.com/rp/5RUBu5dEYIDzWQtuZRVAHjBjuyc.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "yi",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11674
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10431
+          },
+          {
+            "functionName": "u.onreadystatechange",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11273
+          }
+        ]
+      }
+    },
+    "ts": 275642.550908,
+    "wallTime": 1776615639.598106
+  },
+  {
+    "id": "74190.57",
+    "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.567986,
+    "wallTime": 1776615639.615186
+  },
+  {
+    "id": "74190.58",
+    "url": "https://www.bing.com/notifications/render?bnptrigger=%7B%22PartnerId%22%3A%22HomePage%22%2C%22IID%22%3A%22Bnp%22%2C%22Attributes%22%3A%7B%22RawRequestURL%22%3A%22%2F%22%7D%7D&IG=13C66133649D45AF965AFB9F8E063EE5&IID=Bnp",
+    "method": "GET",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "u.Submit",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3254
+          },
+          {
+            "functionName": "Req",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 17819
+          },
+          {
+            "functionName": "e",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 2877
+          },
+          {
+            "functionName": "o",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3110
+          },
+          {
+            "functionName": "",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3346
+          },
+          {
+            "functionName": "",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3388
+          }
+        ]
+      }
+    },
+    "ts": 275642.571447,
+    "wallTime": 1776615639.618641
+  },
+  {
+    "id": "74190.59",
+    "url": "https://www.bing.com/rp/hDHPS9j7i--2wTM9ZXk0Xpp6P7E.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.571596,
+    "wallTime": 1776615639.618787
+  },
+  {
+    "id": "74190.60",
+    "url": "https://www.bing.com/rp/WV56hu6_YRLIETuF8F98rl8bCwI.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.572777,
+    "wallTime": 1776615639.619961
+  },
+  {
+    "id": "74190.61",
+    "url": "https://www.bing.com/rp/0yKRkahHgilUPDT6ZPRr5FxoCu8.br.css",
+    "method": "GET",
+    "resourceType": "Stylesheet",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "loadAutoSuggestCss",
+            "scriptId": "33",
+            "url": "",
+            "lineNumber": 1,
+            "columnNumber": 121
+          },
+          {
+            "functionName": "",
+            "scriptId": "33",
+            "url": "",
+            "lineNumber": 1,
+            "columnNumber": 140
+          },
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13392
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.573997,
+    "wallTime": 1776615639.621186
+  },
+  {
+    "id": "74190.62",
+    "url": "https://www.bing.com/rp/KLrSbzDKMog0mCiPcB9iwoEvlE4.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13407
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.574174,
+    "wallTime": 1776615639.621354
+  },
+  {
+    "id": "74190.63",
+    "url": "https://www.bing.com/rp/ClBkzRTD0QLpIATX2q7eWktfr_k.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.575007,
+    "wallTime": 1776615639.622187
+  },
+  {
+    "id": "74190.64",
+    "url": "https://www.bing.com/rp/MjkKTrIX9w2UKVd1W1WV1Gj2zWM.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13407
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.575599,
+    "wallTime": 1776615639.622779
+  },
+  {
+    "id": "74190.65",
+    "url": "https://www.bing.com/rp/IWWDkg9NbXT1FbzwmU9P51lRmUc.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "pt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11711
+          },
+          {
+            "functionName": "bt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12006
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11841
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.576174,
+    "wallTime": 1776615639.623355
+  },
+  {
+    "id": "74190.66",
+    "url": "https://www.bing.com/web/xlsc.aspx?dl=1&f=8",
+    "method": "POST",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "nt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 20075
+          },
+          {
+            "functionName": "vt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 23697
+          },
+          {
+            "functionName": "e",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 2877
+          },
+          {
+            "functionName": "o",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3110
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 15417
+          },
+          {
+            "functionName": "dec",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 15947
+          },
+          {
+            "functionName": "d",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12177
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11801
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.57888,
+    "wallTime": 1776615639.626081
+  },
+  {
+    "id": "74190.67",
+    "url": "https://www.bing.com/rp/mT1cnTkjEhBUTpHXbB8F4UhxFnc.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "dt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13551
+          },
+          {
+            "functionName": "yt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 10593
+          },
+          {
+            "functionName": "lt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 9790
+          },
+          {
+            "functionName": "sa_loader",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 13810
+          },
+          {
+            "functionName": "h",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 16028
+          },
+          {
+            "functionName": "c",
+            "scriptId": "17",
+            "url": "https://www.bing.com/",
+            "lineNumber": 14,
+            "columnNumber": 16626
+          },
+          {
+            "functionName": "e",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 2877
+          },
+          {
+            "functionName": "o",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3110
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 15417
+          },
+          {
+            "functionName": "dec",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 15947
+          },
+          {
+            "functionName": "d",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12177
+          },
+          {
+            "functionName": "wt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11801
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 11746
+          },
+          {
+            "functionName": "gt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 13769
+          },
+          {
+            "functionName": "u.onreadystatechange.u.onload",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 12622
+          }
+        ]
+      }
+    },
+    "ts": 275642.57909,
+    "wallTime": 1776615639.626278
+  },
+  {
+    "id": "74190.68",
+    "url": "https://www.bing.com/rp/f21jlSMmEDN43OaavcdaB-7Phq0.svg",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.622292,
+    "wallTime": 1776615639.669473
+  },
+  {
+    "id": "74190.74",
+    "url": "https://www.bing.com/rp/ocEt0h8hUeda41yHUYWzy5RxOGE.png",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.622391,
+    "wallTime": 1776615639.669567
+  },
+  {
+    "id": "74190.75",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_7DB13690E947F295F4C768F1146B941A&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.63919,
+    "wallTime": 1776615639.686376
+  },
+  {
+    "id": "74190.76",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_31A4E06CE8177CC29CEBD8BAA5A27544&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639254,
+    "wallTime": 1776615639.686427
+  },
+  {
+    "id": "74190.77",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_E26FBE91EED720997C5DCFB3C17F8D4E&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639285,
+    "wallTime": 1776615639.686455
+  },
+  {
+    "id": "74190.78",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_CE8326B82073D2417511A0391F2246E5&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.63931,
+    "wallTime": 1776615639.686483
+  },
+  {
+    "id": "74190.79",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_91A803289570DFDC719B6184874B0303&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639347,
+    "wallTime": 1776615639.686518
+  },
+  {
+    "id": "74190.80",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_72B5C512C5455FA78F0A44E23AD4C71C&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639382,
+    "wallTime": 1776615639.686551
+  },
+  {
+    "id": "74190.81",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_8B698AF8EA19B178842183A52647BA3F&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639404,
+    "wallTime": 1776615639.686572
+  },
+  {
+    "id": "74190.82",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_8E1928E3B38892167BAC81333AC17DA6&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.63943,
+    "wallTime": 1776615639.686596
+  },
+  {
+    "id": "74190.83",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_67ED9737BBFBB5FB90DC77B7A7F644F4&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639456,
+    "wallTime": 1776615639.686625
+  },
+  {
+    "id": "74190.84",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_73BB22218D98A23D67C5296F5FDFC539&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639481,
+    "wallTime": 1776615639.686654
+  },
+  {
+    "id": "74190.85",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_2E6A3884CD066857F0848FB94811B4A8&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639518,
+    "wallTime": 1776615639.686688
+  },
+  {
+    "id": "74190.86",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_016B11E627CCDF002D2801BC54889665&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.63955,
+    "wallTime": 1776615639.686718
+  },
+  {
+    "id": "74190.87",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_79A1014C0E89AA10912635325727E986&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639573,
+    "wallTime": 1776615639.686741
+  },
+  {
+    "id": "74190.88",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_E9E7E2187CB84C30EBB9CB5247E1223A&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639598,
+    "wallTime": 1776615639.686767
+  },
+  {
+    "id": "74190.89",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_8E0CD1951674554DF80A4DDE0718E673&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639621,
+    "wallTime": 1776615639.686789
+  },
+  {
+    "id": "74190.90",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_315DE8EE6227399A7B21BD67BC3DF84C&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639645,
+    "wallTime": 1776615639.686813
+  },
+  {
+    "id": "74190.91",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_5A4F486A9F4D82451B505826C5215FD6&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639665,
+    "wallTime": 1776615639.686831
+  },
+  {
+    "id": "74190.92",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_4FE4312B8225D81DFA5F62206BA3ADCB&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639683,
+    "wallTime": 1776615639.68685
+  },
+  {
+    "id": "74190.93",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_21943A493672DB2382D0604757081FB5&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639705,
+    "wallTime": 1776615639.686871
+  },
+  {
+    "id": "74190.94",
+    "url": "https://www.bing.com/th?id=OPN.TOBP2_34B732D9020ED4DED0CD129FAAEC9036&w=186&h=88&c=7&rs=2&qlt=80&pid=PopNow",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.639725,
+    "wallTime": 1776615639.686894
+  },
+  {
+    "id": "74190.95",
+    "url": "data:image/svg+xml,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M3.67274%2014.6344L10.5656%208L3.67274%201.36561C3.34721%201.05229%203.34721%200.546976%203.67274%200.234989C3.99826%20-0.078331%204.52327%20-0.078331%204.84741%200.234989L12.3276%207.43469C12.4828%207.58268%2012.5714%207.78934%2012.5714%208C12.5714%208.21066%2012.4828%208.41732%2012.3276%208.56531L4.84741%2015.765C4.52188%2016.0783%203.99688%2016.0783%203.67274%2015.765C3.34859%2015.4517%203.34721%2014.9464%203.67274%2014.6344Z%22%20fill%3D%22%23767676%22%2F%3E%0A%3C%2Fsvg%3E%0A",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "parser",
+      "url": "https://r.bing.com/rb/2A/cir3,cc,nc/lXThjhXHtVFTxNHQUHEoZ2Y-xjY.css?bu=CPkCiQKJAsoCiQKJAokCmwI&or=w"
+    },
+    "ts": 275642.643854,
+    "wallTime": 1776615639.691039
+  },
+  {
+    "id": "74190.96",
+    "url": "https://www.bing.com/rp/88F_WFp57AEhbuX2xUzJp0yKLEM.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "e",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1187
+          },
+          {
+            "functionName": "a",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1123
+          },
+          {
+            "functionName": "t.onreadystatechange",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3079
+          }
+        ]
+      }
+    },
+    "ts": 275642.661357,
+    "wallTime": 1776615639.708544
+  },
+  {
+    "id": "74190.97",
+    "url": "https://www.bing.com/rp/yKh0uqkIwSUyvehcKw9OqkTv4cU.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "e",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1187
+          },
+          {
+            "functionName": "a",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1123
+          },
+          {
+            "functionName": "t.onreadystatechange",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3079
+          }
+        ]
+      }
+    },
+    "ts": 275642.661427,
+    "wallTime": 1776615639.708605
+  },
+  {
+    "id": "74190.98",
+    "url": "https://www.bing.com/rp/qwce00QJxdHzNxXh5H1mBc8QgBU.br.js",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "e",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1187
+          },
+          {
+            "functionName": "a",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 1123
+          },
+          {
+            "functionName": "t.onreadystatechange",
+            "scriptId": "30",
+            "url": "https://www.bing.com/rp/LDPtmbi_w4y1oa90D_hi6HqB1QI.br.js",
+            "lineNumber": 0,
+            "columnNumber": 3079
+          }
+        ]
+      }
+    },
+    "ts": 275642.666894,
+    "wallTime": 1776615639.714092
+  },
+  {
+    "id": "74190.100",
+    "url": "data:image/svg+xml,%EF%BB%BF%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0D%0A%20%20%20%20%3Cpath%20d%3D%22M0.118121%200.287593L0.195262%200.195262C0.426684%20-0.0361595%200.785917%20-0.0618733%201.04574%200.118121L1.13807%200.195262L8%207.05733L14.8619%200.195262C15.0934%20-0.0361595%2015.4526%20-0.0618733%2015.7124%200.118121L15.8047%200.195262C16.0362%200.426684%2016.0619%200.785917%2015.8819%201.04574L15.8047%201.13807L8.94267%208L15.8047%2014.8619C16.0362%2015.0934%2016.0619%2015.4526%2015.8819%2015.7124L15.8047%2015.8047C15.5733%2016.0362%2015.2141%2016.0619%2014.9543%2015.8819L14.8619%2015.8047L8%208.94267L1.13807%2015.8047C0.906649%2016.0362%200.547417%2016.0619%200.287593%2015.8819L0.195262%2015.8047C-0.0361595%2015.5733%20-0.0618733%2015.2141%200.118121%2014.9543L0.195262%2014.8619L7.05733%208L0.195262%201.13807C-0.0361595%200.906649%20-0.0618733%200.547417%200.118121%200.287593L0.195262%200.195262L0.118121%200.287593Z%22%20fill%3D%22white%22%2F%3E%0D%0A%3C%2Fsvg%3E%0D%0A",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.668284,
+    "wallTime": 1776615639.715462
+  },
+  {
+    "id": "74190.99",
+    "url": "https://www.bing.com/rp/3Q-Qtx1VliX3e9Su_cQ43faPcLA.svg",
+    "method": "GET",
+    "resourceType": "Image",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275642.669988,
+    "wallTime": 1776615639.717161
+  },
+  {
+    "id": "74190.102",
+    "url": "https://www.bing.com/web/xlsc.aspx?dl=1&f=8",
+    "method": "POST",
+    "resourceType": "XHR",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "nt",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 20075
+          },
+          {
+            "functionName": "",
+            "scriptId": "13",
+            "url": "https://www.bing.com/rp/c4tYYUaTG5S_xyz2-QT0VNOsL8s.br.js",
+            "lineNumber": 0,
+            "columnNumber": 19390
+          }
+        ]
+      }
+    },
+    "ts": 275644.623222,
+    "wallTime": 1776615641.670446
+  },
+  {
+    "id": "74190.103",
+    "url": "https://unpkg.com/web-vitals@4?module",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "script",
+      "stack": {
+        "callFrames": [
+          {
+            "functionName": "eval",
+            "scriptId": "57",
+            "url": "",
+            "lineNumber": 2,
+            "columnNumber": 18
+          },
+          {
+            "functionName": "evaluate",
+            "scriptId": "50",
+            "url": "",
+            "lineNumber": 303,
+            "columnNumber": 15
+          },
+          {
+            "functionName": "",
+            "scriptId": "56",
+            "url": "",
+            "lineNumber": 0,
+            "columnNumber": 43
+          }
+        ]
+      }
+    },
+    "ts": 275645.362083,
+    "wallTime": 1776615642.409277
+  },
+  {
+    "id": "74190.103",
+    "url": "https://unpkg.com/web-vitals@4.2.4/dist/web-vitals.js?module",
+    "method": "GET",
+    "resourceType": "Script",
+    "initiator": {
+      "type": "other"
+    },
+    "ts": 275645.438941,
+    "wallTime": 1776615642.48617
+  }
+]

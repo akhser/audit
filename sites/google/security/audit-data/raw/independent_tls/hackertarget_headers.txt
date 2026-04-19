@@ -1,0 +1,29 @@
+HTTP/1.1 302 Found
+Location: https://www.google.com/?gws_rd=ssl
+Cache-Control: private
+Content-Type: text/html; charset=UTF-8
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-G7-w0oIfPSEXY1adPInHXQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Permissions-Policy: unload=()
+Date: Sun, 19 Apr 2026 15:48:48 GMT
+Server: gws
+Content-Length: 231
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: __Secure-STRP=AEEP7gJwRpgbv0fARhyA9M2ikvdk0fp9kYKhYdfg0gw_zl3d3VMDj57CNSfYb9KZPKbZzxa9OfQ6LvrFd6MfXBx6JVGcK6P_gOCs; expires=Sun, 19-Apr-2026 15:53:48 GMT; path=/; domain=.google.com; Secure; SameSite=strict, AEC=AaJma5tvIU6PqSwbHCjDWE_W1D5Z-67P_YOg6wQ6C70E7FYxF172cGznrJU; expires=Fri, 16-Oct-2026 15:48:48 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+
+HTTP/1.1 200 OK
+Date: Sun, 19 Apr 2026 15:48:48 GMT
+Expires: -1
+Cache-Control: private, max-age=0
+Content-Type: text/html; charset=UTF-8
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-d1u1eZNkBCAPXLR_BYtb-Q' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Accept-CH: Sec-CH-Prefers-Color-Scheme
+Permissions-Policy: unload=()
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Content-Encoding: gzip
+Server: gws
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: __Secure-STRP=; expires=Mon, 01-Jan-1990 00:00:00 GMT; path=/; domain=www.google.com; Secure, __Secure-STRP=; expires=Mon, 01-Jan-1990 00:00:00 GMT; path=/; domain=.www.google.com; Secure, __Secure-STRP=; expires=Mon, 01-Jan-1990 00:00:00 GMT; path=/; domain=google.com; Secure, __Secure-STRP=; expires=Mon, 01-Jan-1990 00:00:00 GMT; path=/; domain=.google.com; Secure, NID=530=DW6iifT7sWkLRQyd_JM8H4q4HYU0JHXcXm4HymmJa2R758LmG3JupfoTeH-Z9UJHdLrzrytsz7dZXQWMcRiqYHIJSyY9Xyyd4k8eXD4KsHeVAJ57psAhGK49e5i0qFyuYiQrHV8_rtv2f66nGtTl0qex9lqjaAcLnCzGnSUizqEcquO9MOfK37LMXmHnlivpwlJCRnb4JcBUX2hKemJ2z2JVDEDDTXZ52iYR98-Xwg; expires=Mon, 19-Oct-2026 15:48:48 GMT; path=/; domain=.google.com; Secure; HttpOnly, __Secure-BUCKET=CD8; expires=Fri, 16-Oct-2026 15:48:48 GMT; path=/; domain=.google.com; Secure; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Transfer-Encoding: chunked

@@ -1,5 +1,29 @@
 # SEO Audit System v3 — Multi-Phase Executable Prompt
 
+> **Changelog v3.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
+> Additionally extended by `./elite-additions-v3.md` Sections G, I, J. Phase 1
+> MUST consume runtime probe output (`audit-data/runtime/<slug>_<ff>/probe_summary.json`)
+> for post-hydration DOM facts: `runtime.metaTags.viewport`, `.description`,
+> `.robots`, `.referrer`, `.documentLang`, `h1Count`. Static-HTML "no viewport"
+> or "no referrer" findings MUST be cross-checked against the runtime DOM before
+> promotion. Phase 2 MUST fold Lighthouse SEO category score into the signal
+> table (not performance-only). Failing-audit enumeration from
+> `lighthouse_all_categories.json` (top 5 per category) is mandatory output.
+>
+> **Changelog v3.2 (2026-04-19, post 30-expert review):** Extended by
+> `./elite-additions-v2.md` Sections A, D, E, F. Phase 0 now populates
+> `run_mode` (owner vs outside_observer); Phase 1 MUST fetch competitor
+> baselines for search_engine/megasite targets (Bing/DDG/Yandex or inferred
+> peers); `expert_review.json` uses the reproducible rubric in A.1.
+>
+> **Changelog v3.1 (2026-04-19, real-run on google.com + integrated review):**
+> Added **Phase 0 Scope-Fitness Pre-Check** (target-type, owner-access, self-referential, bot-blocked)
+> — if any hard blocker fires, the audit short-circuits to a structured
+> `category_mismatch` / `blocked_at_source` verdict rather than producing a false-complete
+> report. Added explicit **BLOCKED-state schema** for the global-gate JSONs so that honest
+> "evidence unavailable" does not get promoted to synthetic PASS (this was the failure mode
+> of the prior google.com run). See new "PHASE 0" section below.
+>
 > **Changelog vs v2:** Reworked based on real-world execution on botanic.com.pl + expert re-review.
 > v2→v3 fixes: (1) Entity Strategy Roadmap now mandatory output template, not prose description.
 > (2) Schema @id connectivity added to Verification Matrix. (3) Completeness Self-Check moved to
@@ -85,6 +109,63 @@ current_organic_traffic_share: null  # % of total traffic from organic
 ```
 
 ---
+
+========================================================================
+# PHASE 0: SCOPE-FITNESS PRE-CHECK (v3.1, run BEFORE Phase 1)
+========================================================================
+
+> **Why this phase exists:** The prior google.com run produced a confident PASS
+> despite (a) every on-page SEO signal being intentionally absent on Google,
+> (b) `/search?q=*` returning a JS-only shell + `/sorry` captcha to bots,
+> (c) the auditor having no GSC / analytics access for the target.
+> Executing the full prompt on a target it cannot characterise is the root
+> cause of bypass-style fake PASSes.
+>
+> Phase 0 produces a structured verdict. Only verdict = `PROCEED` continues to Phase 1.
+
+## 0.1 Target-type classification
+
+Classify the target into one of:
+
+- `content_site` / `blog` / `corporate` / `marketing` / `landing`
+- `e_commerce`
+- `saas` / `web_app`
+- `platform` (marketplace, aggregator, UGC at scale)
+- `search_engine` (the target IS a search engine)
+- `megasite` (>10M pages, cross-product like google.com, microsoft.com)
+- `infrastructure` (CDN, registrar, cloud provider homepages)
+
+## 0.2 Hard blockers — any one fires ⇒ structured short-circuit
+
+| Blocker | Test | If fires ⇒ |
+|---|---|---|
+| `category_mismatch` | target-type ∈ {`search_engine`, `megasite`, `infrastructure`} AND audit is generic | emit `verdict=category_mismatch`, use `platform-fitness` prompt instead |
+| `self_referential` | target is a SERP rendering engine and the audit depends on querying SERPs for the target | emit `verdict=self_referential`, explain in report |
+| `bot_blocked_primary_surface` | primary-fetch returns `/sorry`, captcha, JS-only shell, or 403/429 on ≥2 of 3 target URLs | emit `verdict=bot_blocked`, list blocked surfaces |
+| `owner_data_unavailable` | no GSC, no analytics, no server logs AND target is not owned by auditor | emit `verdict=no_owner_data`, continue but cap expert scores ≤ 7 |
+| `field_data_unavailable` | PSI returns 429 on ≥3/3 attempts AND CrUX returns 403 on ≥3/3 attempts | emit `verdict=no_field_data`, continue on lab + header surface only |
+
+## 0.3 Phase 0 output
+
+Write `./audit-data/phase0_scope_check.json`:
+
+```json
+{
+  "target_url": "...",
+  "target_type": "...",
+  "owner_access": { "gsc": false, "analytics": false, "logs": false },
+  "paid_tool_access": { "ahrefs": false, "semrush": false, "majestic": false },
+  "api_keys": { "psi": false, "crux": false },
+  "blockers_triggered": ["..."],
+  "verdict": "PROCEED | category_mismatch | self_referential | bot_blocked | no_owner_data | no_field_data",
+  "score_cap": null | 7.0,
+  "next_step": "proceed_phase_1 | short_circuit_report"
+}
+```
+
+If verdict ≠ `PROCEED`: skip Phases 1-3 and produce a one-page "Scope Mismatch Report"
+in Phase 4 explaining the blocker and the correct next step (different prompt,
+different target, or obtain the missing access).
 
 ========================================================================
 # PHASE 1: DATA COLLECTION
@@ -225,9 +306,19 @@ Save SERP-extracted data with `"confidence": "medium"`.
    ```
    web_fetch("https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=ENCODED_URL&strategy=mobile&category=performance")
    ```
-2. Fallback: `web_fetch("https://page-speed.dev/DOMAIN")`
-3. Fallback: `web_search("pagespeed DOMAIN CWV")`
-4. Fallback: estimate from D1 HTML (JS weight, image count, render-blocking resources)
+   **If HTTP 429 ("Quota exceeded for anonymous project"):** save the 429 response body
+   to `./audit-data/psi_status.json` as BLOCKED evidence — do not fabricate CWV numbers.
+   Anonymous PSI quota is 0/day since 2024-ish; a free key (25k/day) is required:
+   https://developers.google.com/speed/docs/insights/v5/get-started.
+2. CrUX queryRecord endpoint — requires API key, 403 without. If 403, save as BLOCKED evidence.
+3. Fallback: `web_fetch("https://page-speed.dev/DOMAIN")`
+4. Fallback: `web_search("pagespeed DOMAIN CWV")`
+5. Fallback: **local Lighthouse v12** (`npx --yes lighthouse@12 <url> --only-categories=performance`)
+   — **label explicitly as `source=lab_simulated`**, never substitute for field.
+6. Fallback: estimate from D1 HTML (JS weight, image count, render-blocking resources) — `source=heuristic`.
+
+**Each captured metric must carry `source` ∈ {`psi`, `crux_current`, `crux_history`, `lab_simulated`, `heuristic`, `BLOCKED`}**.
+A report that mixes lab with field without labeling is a scoring violation.
 
 **Extract per URL:**
 ```json
@@ -256,7 +347,13 @@ Save SERP-extracted data with `"confidence": "medium"`.
 
 ---
 
-### D5: SERP Analysis (MANDATORY)
+### D5: SERP Analysis (MANDATORY unless Phase 0 blocker `self_referential` fires)
+
+**Bot-block handling:** if `web_fetch` against `google.com/search?q=*` returns a
+`/sorry/index?continue=...` URL, a `<noscript>…meta refresh to /httpservice/retry/enablejs…</noscript>`
+shell, or the HTML size is significantly smaller than a SERP (observed: 91 KB shell vs ~500 KB real SERP),
+mark D5 as `BLOCKED: bot_gate_on_serp` and save the shell/captcha page as evidence.
+Do NOT retry with different UAs — Google's anti-automation is intentional and each retry is noise.
 
 **Method:**
 1. `web_search("site:DOMAIN")` → indexed count estimate

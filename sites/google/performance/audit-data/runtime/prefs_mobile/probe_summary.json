@@ -1,0 +1,93 @@
+{
+  "url": "https://www.google.com/preferences?hl=en",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://www.google.com/preferences?hl=en",
+  "timingsMs": {
+    "totalSinceGoto": 7297
+  },
+  "cwv": {
+    "FCP": {
+      "value": 256,
+      "id": "v4-1776615462638-9244917475741",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 215.39999997615814,
+      "id": "v4-1776615462638-4125610570268",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 58073,
+      "encodedBodySize": 57773,
+      "decodedBodySize": 215137,
+      "domContentLoaded": 442.69999998807907,
+      "loadEventEnd": 641.6999999880791
+    },
+    "cookieJarCount": 0,
+    "cookiePreview": "",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width,initial-scale=1.0",
+      "description": null,
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "en-PL",
+    "scriptsTotal": 9,
+    "scriptsWithNonce": 9,
+    "h1Count": 1,
+    "linksTotal": 15,
+    "consentBannerHeuristic": [
+      "cookie",
+      "accept all",
+      "privacy"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 739658,
+      "files": 10
+    },
+    "css": {
+      "total": 88296,
+      "used": 15460,
+      "files": 7
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 82.49071305608409
+  },
+  "network": {
+    "requestCount": 22,
+    "responseCount": 21,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": []
+}

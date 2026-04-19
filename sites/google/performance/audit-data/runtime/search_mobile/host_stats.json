@@ -1,0 +1,34 @@
+{
+  "www.google.com": {
+    "count": 6,
+    "bytes": 5217,
+    "ips": [
+      "142.251.151.119"
+    ],
+    "sample": "https://www.google.com/search?q=google&hl=en"
+  },
+  "www.gstatic.com": {
+    "count": 6,
+    "bytes": 46163,
+    "ips": [
+      "142.250.181.227"
+    ],
+    "sample": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js"
+  },
+  "fonts.gstatic.com": {
+    "count": 2,
+    "bytes": 35745,
+    "ips": [
+      "142.250.130.94"
+    ],
+    "sample": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+  },
+  "unpkg.com": {
+    "count": 1,
+    "bytes": 252,
+    "ips": [
+      "104.18.0.22"
+    ],
+    "sample": "https://unpkg.com/web-vitals@4.2.4/dist/web-vitals.js?module"
+  }
+}

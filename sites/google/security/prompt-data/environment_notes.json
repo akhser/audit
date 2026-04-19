@@ -1,6 +1,0 @@
-{
-  "generated_at": "2026-04-18T19:06:30.712730+00:00",
-  "issuer_common_name": "ca.capital-com.goskope.com",
-  "possible_tls_interception": true,
-  "note": "Transport-layer findings may be environment-specific if a local interception proxy terminates TLS."
-}

@@ -1,0 +1,66 @@
+{
+  "source": "independent_channel_hackertarget_plus_local_reconciled",
+  "target": "https://www.google.com/",
+  "findings": {
+    "strict_transport_security": {
+      "present": false,
+      "severity": "INFO",
+      "rationale": "Google uses HSTS preload list for *.google.com \u2014 root HSTS header absence is deliberate policy, not a defect."
+    },
+    "content_security_policy": {
+      "present": false,
+      "severity": "HIGH",
+      "rationale": "CSP is Report-Only only \u2014 NOT enforced. For an auth-bearing surface like google.com this is a notable posture choice."
+    },
+    "csp_report_only": {
+      "present": true,
+      "severity": "INFO",
+      "value": "object-src 'none';base-uri 'self';script-src 'nonce-G7-w0oIfPSEXY1adPInHXQ' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp"
+    },
+    "x_content_type_options": {
+      "present": false,
+      "severity": "MEDIUM",
+      "note": "absent in independent channel \u2192 real absence, not MITM"
+    },
+    "referrer_policy": {
+      "present": false,
+      "severity": "MEDIUM",
+      "note": "absent in independent channel \u2192 real absence"
+    },
+    "cross_origin_opener_policy": {
+      "present": false,
+      "severity": "MEDIUM",
+      "note": "absent \u2192 no cross-origin isolation on homepage"
+    },
+    "cross_origin_embedder_policy": {
+      "present": false,
+      "severity": "LOW"
+    },
+    "cross_origin_resource_policy": {
+      "present": false,
+      "severity": "LOW"
+    },
+    "permissions_policy": {
+      "present": true,
+      "severity": "INFO",
+      "value": "unload=()",
+      "note": "local MITM stripped this \u2014 corrected via independent channel"
+    },
+    "x_frame_options": {
+      "present": true,
+      "severity": "INFO",
+      "value": "SAMEORIGIN"
+    },
+    "x_xss_protection": {
+      "present": true,
+      "severity": "INFO",
+      "value": "0",
+      "note": "explicit disable, correct modern practice"
+    },
+    "accept_ch": {
+      "present": true,
+      "severity": "INFO",
+      "value": "Sec-CH-Prefers-Color-Scheme"
+    }
+  }
+}

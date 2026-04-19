@@ -1,0 +1,30 @@
+{
+  "prefs_mobile": {
+    "performance": 0.95,
+    "accessibility": null,
+    "best-practices": null,
+    "seo": null,
+    "pwa": null
+  },
+  "home_desktop": {
+    "performance": 0.97,
+    "accessibility": 0.96,
+    "best-practices": 0.96,
+    "seo": 0.83,
+    "pwa": null
+  },
+  "home_mobile": {
+    "performance": 0.82,
+    "accessibility": null,
+    "best-practices": null,
+    "seo": null,
+    "pwa": null
+  },
+  "prefs_desktop": {
+    "performance": 1,
+    "accessibility": 1,
+    "best-practices": 0.96,
+    "seo": 0.83,
+    "pwa": null
+  }
+}

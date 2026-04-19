@@ -1,0 +1,23 @@
+HTTP/1.1 200 OK
+Date: Sun, 19 Apr 2026 16:03:23 GMT
+Expires: -1
+Cache-Control: private, max-age=0
+Content-Type: text/html; charset=UTF-8
+Link: </shared_dict/homepage/eebc8069fe70ffe9d3d610a6f905550f71eaccf48d5737bf7020e6af3943575e.dict>; rel="compression-dictionary"
+Strict-Transport-Security: max-age=31536000
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-4Q4S0eN8GadZ0PnHtGLQbA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Cross-Origin-Opener-Policy: same-origin-allow-popups; report-to="gws"
+Report-To: {"group":"gws","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/gws/other"}]}
+Accept-CH: Sec-CH-Prefers-Color-Scheme, Downlink, RTT, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version, Sec-CH-UA-Arch, Sec-CH-UA-Model, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version-List, Sec-CH-UA-WoW64
+Permissions-Policy: unload=()
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Server: gws
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: AEC=AaJma5s700NovLatnsVf6ZCuwnzpq1fL1pMDvsI69gNlc8wLr8tp2uyJLck; expires=Fri, 16-Oct-2026 16:03:23 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+Set-Cookie: __Secure-ENID=33.SE=eDH1f0RP3FWyoyjs4ig92DOsse_U-q4taHbg8hxYe4JaOxf_96nFhcIJcOAKvv970wbEb6FYTmw7pdlW_AviPudKAgI26oCRmRuyr7QHJpR1UovR7z5ejqaqKI_E2MZnVjR9k3jLFXc4DsIeshCMqsvvHzJ4vQnrJdM0wAf23BSHkyzDKdPBplgG7hPWFsy-1EOY81Uu7cEtubX932ipnLKyG_qi1WvyHXLmFJ78wCRZMta6OAuHvYfROsyqXDScS6P9RWIs; expires=Thu, 20-May-2027 08:21:41 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+Set-Cookie: __Secure-BUCKET=CPUB; expires=Fri, 16-Oct-2026 16:03:23 GMT; path=/; domain=.google.com; Secure; HttpOnly
+Accept-Ranges: none
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+

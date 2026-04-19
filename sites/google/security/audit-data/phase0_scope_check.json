@@ -1,0 +1,43 @@
+{
+  "version": "v6.2",
+  "target": "https://www.google.com/",
+  "urls": [
+    "https://www.google.com/",
+    "https://www.google.com/search?q=google&hl=en",
+    "https://www.google.com/preferences?hl=en"
+  ],
+  "run_mode": "outside_observer",
+  "owner_proofs_present": {
+    "gsc_access": false,
+    "ga4_access": false,
+    "psi_api_key": false,
+    "crux_api_key": false,
+    "dns_access": false,
+    "server_log_access": false
+  },
+  "target_type": "search_engine",
+  "self_referential_risk": "high_the_author_is_anthropic_auditing_google_a_competitor",
+  "hard_blockers": {
+    "category_mismatch": false,
+    "self_referential_only": false,
+    "bot_blocked_primary_surface": {
+      "blocked": true,
+      "surface": "/search?q=google&hl=en",
+      "evidence": "curl returns 90KB JS-only shell; headless Chromium redirected by /sorry captcha in prior v6.1 run"
+    },
+    "owner_data_unavailable": true,
+    "field_data_unavailable": "will_be_tested_in_performance_phase0"
+  },
+  "mitm_probe": {
+    "expected_ca_family": ["Google Trust Services", "GTS CA", "DigiCert Google"],
+    "observed_issuer": "CN=ca.capital-com.goskope.com, O=capital-com (Netskope corporate MITM)",
+    "possible_mitm_detected": true,
+    "mitigation": "hackertarget + ssllabs + crt.sh used as independent transport channels (A.4)"
+  },
+  "independent_channels": {
+    "hackertarget_headers": "SUCCESS (2400 bytes, real Google headers captured)",
+    "ssllabs_analyze":      "SUCCESS_PARTIAL (grade B on first 3 endpoints, 16 endpoints being scanned)",
+    "crtsh_ct_lookup":      "BLOCKED (corporate egress timeout on both JSON and HTML endpoints)",
+    "google_ct_logs_direct": "NOT_ATTEMPTED (coreutils timeout cmd not available on darwin zsh default)"
+  }
+}

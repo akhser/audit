@@ -1,0 +1,123 @@
+{
+  "url": "https://www.google.com/",
+  "form_factor": "desktop",
+  "navErr": null,
+  "finalUrl": "https://www.google.com/",
+  "timingsMs": {
+    "totalSinceGoto": 8655
+  },
+  "cwv": {
+    "FCP": {
+      "value": 488,
+      "id": "v4-1776615463971-7475823812884",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 220.89999997615814,
+      "id": "v4-1776615463971-7005042433576",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 266.5999999642372,
+        "duration": 202.70000004768372,
+        "blockingDuration": 0,
+        "renderStart": 466.89999997615814,
+        "styleAndLayoutStart": 467,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 13,
+            "invoker": "https://www.google.com/",
+            "sourceURL": "https://www.google.com/",
+            "forcedStyleAndLayoutDuration": 10
+          },
+          {
+            "name": "script",
+            "duration": 7,
+            "invoker": "https://www.google.com/",
+            "sourceURL": "https://www.google.com/",
+            "forcedStyleAndLayoutDuration": 4
+          }
+        ]
+      }
+    ],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 77332,
+      "encodedBodySize": 77032,
+      "decodedBodySize": 255512,
+      "domContentLoaded": 565,
+      "loadEventEnd": 862.8999999761581
+    },
+    "cookieJarCount": 0,
+    "cookiePreview": "",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": null,
+      "description": null,
+      "robots": null,
+      "referrer": "origin"
+    },
+    "documentLang": "pl",
+    "scriptsTotal": 21,
+    "scriptsWithNonce": 21,
+    "h1Count": 1,
+    "linksTotal": 22,
+    "consentBannerHeuristic": [
+      "cookie",
+      "zaakceptuj",
+      "privacy"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 5432833,
+      "files": 22
+    },
+    "css": {
+      "total": 95675,
+      "used": 23469,
+      "files": 54
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 75.47008100339691
+  },
+  "network": {
+    "requestCount": 51,
+    "responseCount": 50,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "info",
+      "text": "Autofocus processing was blocked because a document already has a focused element."
+    }
+  ]
+}

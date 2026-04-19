@@ -1,0 +1,4 @@
+issuer=emailAddress=certadmin@netskope.com, CN=ca.capital-com.goskope.com, OU=760e7a70ae951e8aea3b3c369ac9a829, O=capital-com, ST=GB, C=GB
+subject=CN=www.google.com
+notBefore=Mar 16 19:28:30 2026 GMT
+notAfter=Apr 15 19:28:30 2027 GMT

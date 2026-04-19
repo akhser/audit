@@ -1,5 +1,47 @@
 # Security Audit System v6 — Amendment to v5
 
+> **Changelog v6.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
+> Additionally extended by `./elite-additions-v3.md` Sections G, H, J. CDP-based
+> MITM detection is now authoritative: if
+> `probe_summary.securityDetailsByHost[primary].sctCount == 0` AND issuer does
+> not match the major public-CA regex, set `environment_notes.possible_mitm_detected=true`
+> regardless of openssl result. Trusted Types enforcement MUST be checked at
+> runtime (`runtime.featureDetection.trustedTypes` AND presence of a declared
+> policy) — not from CSP header alone. `peer_security_grades.json` (Mozilla
+> Observatory v2, target + ≥3 peers) is mandatory for every applicable target —
+> absence is a P0 defect. The grade is MITM-independent by construction and
+> therefore usable even from corporate-proxied egress.
+>
+> **Changelog v6.2 (2026-04-19, post 30-expert review):** Extended by
+> `./elite-additions-v2.md` Sections A, C, E, F. Phase 1 now runs crt.sh / SSL
+> Labs as an MITM-independent transport channel (mandatory regardless of local
+> MITM state); Phase 2 produces `stride_model.json` covering all six STRIDE
+> categories, `modern_web_platform_checks.json` (Trusted Types / CHIPS /
+> Partitioned cookies / COEP-Report-Only / COOP / Document-Policy / Origin
+> Trials), and `privacy_inventory.json` (third-party scripts, fingerprinting
+> surface, consent-banner pre-consent tracking, LINDDUN mapping).
+> `expert_review.json` uses the A.1 reproducible rubric.
+>
+> **Changelog v6.1 (2026-04-19, real-run on google.com + integrated review):**
+> The prior google.com run emitted `10.0 / 100` while the 90-row matrix was incomplete
+> and the observed TLS chain belonged to a Netskope MITM proxy, not Google. v6.1 fixes
+> the root causes:
+>
+> 1. **Mandatory MITM / corporate-egress probe** (new §0.A below). If the observed
+>    `s_client` issuer does not match the target's expected CA family, every TLS,
+>    HSTS, COOP/COEP/CORP, Referrer-Policy, Permissions-Policy, X-Content-Type-Options
+>    finding MUST be labeled `[MITM-OBSCURED]` and withheld from the numeric score.
+> 2. **Matrix completeness is a hard gate.** No `overall_0_100` may be emitted until
+>    every one of the ~90 verification-matrix rows carries either a real observation
+>    or a typed BLOCKER code (`BLK-OWNER`, `BLK-CODE`, `[MITM]`, `N/A`).
+>    Unfilled rows = score `null`, not score `10.0`.
+> 3. **Explicit BLOCKED schema** for `expert_review.json` / `book_coverage.json` —
+>    BLOCKED entries carry `status: "BLOCKED"`, `score: null`, `blocker_reason: "..."`.
+>    Any tooling that computes score `10.0` by ignoring BLOCKED rows must be rejected.
+> 4. **Passive-surface vs owner-surface separation.** When the auditor is not the site
+>    owner, all code / SAST / JWT-rotation / OAuth-client / infra-IaC rows are
+>    automatically `BLK-OWNER` with `score: null` — they do not default to PASS.
+>
 > **Read v5 first.** v6 is a targeted amendment that closes every gap raised by the expert
 > panel and every under-applied book. This file REPLACES the listed sections of v5 and ADDS
 > new data-collection steps + analysis blocks. Nothing else in v5 changes.
@@ -14,6 +56,41 @@
 ---
 
 ## Changelog v5 → v6
+
+---
+
+## §0.A MITM / corporate-egress probe (v6.1 — MANDATORY, FIRST step of Phase 1)
+
+Run exactly once, before any TLS/header finding is recorded:
+
+```bash
+echo | openssl s_client -connect <target>:443 -servername <target> -showcerts 2>/dev/null \
+  | openssl x509 -noout -issuer -subject -dates > audit-data/raw/tls_issuer.txt
+```
+
+Parse the issuer CN and O. Compare against the target's expected CA family:
+
+- `google.com`, `youtube.com`, `*.googleapis.com` → `Google Trust Services`, `GTS`
+- `microsoft.com`, `*.microsoft.com` → `Microsoft Corporation`, `DigiCert`
+- any public-facing target → a well-known public CA
+
+If the observed issuer contains any of: `goskope.com` (Netskope), `zscaler.net`,
+`bluecoat.com`, `websense.com`, a corporate internal CA pattern
+(`ca.<company>.<tld>`, `<company> Root CA`), or anything that is clearly not
+the expected CA family:
+
+- Set `environment_notes.json.possible_mitm_detected = true`.
+- Set `environment_notes.json.observed_tls_issuer = "<issuer CN / O>"`.
+- Tag EVERY finding under: TLS version, cipher, cert chain, HSTS, HSTS-preload,
+  Strict-Transport-Security header, Expect-CT, COOP/COEP/CORP, Referrer-Policy,
+  Permissions-Policy, X-Content-Type-Options, HTTP/2-vs-HTTP/3 probe — with
+  `environment_caveat: "[MITM-OBSCURED]"`.
+- `overall_0_100` MUST NOT be emitted; instead emit per-axis scores with the MITM-
+  affected axes carrying `status: "blocked_clean_egress_required"`.
+- The final report MUST carry a Section 0 "Environment caveat" block as the first
+  readable content, quoting the observed issuer.
+
+---
 
 ## GLOBAL ACCEPTANCE GATE
 

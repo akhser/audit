@@ -1,9 +1,0 @@
-{
-  "target_url": "https://www.google.com/",
-  "site_slug": "google",
-  "pages": {
-    "homepage": "https://www.google.com/",
-    "search": "https://www.google.com/search?q=google&hl=en",
-    "preferences": "https://www.google.com/preferences?hl=en"
-  }
-}

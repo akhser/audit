@@ -1,5 +1,42 @@
 # Performance Audit System v7 — Multi-Phase Executable Prompt
 
+> **Changelog v7.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
+> Additionally extended by `./elite-additions-v3.md` Sections G, I, J. The
+> `field_axis` MAY be filled from the runtime probe's web-vitals v4
+> attribution (`cwv.LCP/CLS/INP/FCP/TTFB`) when PSI/CrUX remain BLOCKED — this
+> is `source: "runtime_probe"` not `"field"`, but carries real user-timing
+> attribution (LCP element, INP interactionTarget, CLS largestShiftTarget).
+> The `assets_axis` MUST consume `coverage.jsUnusedPercent` and
+> `cssUnusedPercent` from the probe. LoAF and longtasks from `runtime.loaf` /
+> `runtime.longtasks` replace the v2 "multi-axis ambiguity" with concrete
+> measurements. Lighthouse MUST run with DEFAULT preset — `--preset=perf` is
+> forbidden (it drops a11y/BP/SEO categories, a regression observed in v2).
+>
+> **Changelog v7.2 (2026-04-19, post 30-expert review):** Extended by
+> `./elite-additions-v2.md` Sections A, B, E, F. Phase 0 populates `run_mode`;
+> Phase 1 additionally attempts anonymous WebPageTest when PSI/CrUX keys absent;
+> `performance_composite.json` requires `field_axis | lab_axis | transport_axis
+> | assets_axis` each SCORED or BLOCKED, `overall_0_100: null` when any axis
+> BLOCKED. `expert_review.json` uses the A.1 reproducible rubric.
+>
+> **Changelog v7.1 (2026-04-19, real-run on google.com + integrated review):**
+> 1. Added **Phase 0 Scope-Fitness Pre-Check** — PSI/CrUX key presence,
+>    bot-gate probe, MITM-egress detection. Without PSI key, anonymous PSI is
+>    0/day quota ⇒ any pass assigned without the key ignoring HTTP 429 is the bypass
+>    the prior google.com run produced.
+> 2. **Field vs lab labeling now mandatory.** Every CWV number must carry `source` ∈
+>    {`psi`, `crux_current`, `crux_history`, `lab_simulated`, `heuristic`, `BLOCKED`}.
+>    The single composite 0–100 score is **dropped** when field data is BLOCKED —
+>    emit the multi-axis score instead (field/lab/transport/assets) with per-axis
+>    `DONE | BLOCKED`.
+> 3. **`/sorry` captcha / anti-bot redirect** handling is now explicit: if Lighthouse's
+>    final URL is `/sorry/index?...`, mark that run BLOCKED and do not use its 0-KB
+>    result as a legitimate measurement.
+> 4. **Corporate-egress MITM detection:** if any upstream header expected from the target
+>    (HSTS, COOP/COEP/CORP, XCTO) is suspiciously absent and a non-target issuer CN is
+>    visible in `openssl s_client` (e.g. `ca.*.goskope.com`), tag all transport findings
+>    as `[MITM-OBSCURED]` and hold the TLS/HSTS score until re-run from a clean egress.
+>
 > **Changelog vs v6:** Closing pass — convergence edition.
 > v6 → v7 fixes (each closes a specific 9.0-borderline concern):
 > 1. **Speculation Rules API** detection (Chrome 122+ prerender/prefetch). [Osmani LJDP 2023]
@@ -165,6 +202,66 @@ rum_endpoint: null     # if RUM already deployed, ingest payload
 ```
 
 ---
+
+========================================================================
+# PHASE 0: SCOPE-FITNESS PRE-CHECK (v7.1, run BEFORE Phase 1)
+========================================================================
+
+> **Why:** The prior google.com run under v7 produced `9.2 / 92` despite PSI 0/6,
+> CrUX 0/3, and `/sorry` captcha on 2/6 Lighthouse runs. The composite score was
+> mechanically computed from lab data alone and presented as if it were field-validated.
+> Phase 0 prevents that failure mode by making blockers explicit **before** scoring.
+
+## 0.1 API access probe (one-time)
+
+- Attempt PSI with any key supplied via env (`PSI_API_KEY`). Record `psi_available: true|false`.
+- Attempt CrUX with `CRUX_API_KEY`. Record `crux_available: true|false`.
+- Anonymous PSI returns HTTP 429 `Quota exceeded` — treat as `psi_available: false`, save 429 body as BLOCKED evidence.
+
+## 0.2 Bot-gate / captcha probe (one-time per target URL)
+
+- `curl -sSL <target>` and inspect final URL. If redirected to `/sorry/`, captcha-service,
+  or a `<noscript>` shell with meta-refresh to an enable-js endpoint, set `bot_gated: true`
+  for that URL.
+- If `bot_gated` on ≥ 1/3 target URLs, the SERP-like surface cannot be measured headless;
+  note this as a per-URL BLOCKED flag in the per-URL matrix.
+
+## 0.3 Corporate-egress MITM probe (one-time)
+
+- `echo | openssl s_client -connect www.google.com:443 -servername www.google.com -showcerts 2>/dev/null | openssl x509 -noout -issuer`
+- If issuer CN contains `goskope.com`, `zscaler`, `bluecoat`, `netskope`, a corporate-root-CA
+  naming pattern, or any non-target-family CA, set `mitm_egress: true`.
+- If `mitm_egress: true`, ALL transport/TLS/HSTS/COOP/COEP/CORP/XCTO findings carry
+  `[MITM-OBSCURED]` label. No composite-score attempt on those axes until re-run from
+  clean egress.
+
+## 0.4 Phase 0 output
+
+Write `./audit-data/phase0_scope_check.json`:
+
+```json
+{
+  "target_urls": ["..."],
+  "psi_available": false,
+  "crux_available": false,
+  "bot_gated_urls": ["..."],
+  "mitm_egress": true,
+  "observed_tls_issuer": "...",
+  "score_axes_available": {
+    "field": false,
+    "lab": true,
+    "transport": false,
+    "assets": true
+  }
+}
+```
+
+## 0.5 Scoring rule under Phase 0 blockers
+
+- Never emit a single `overall_0_100` when any of `score_axes_available` is false.
+- Instead emit per-axis `DONE | BLOCKED` with per-axis numeric where applicable.
+- `expert_review.json` entries for the blocked axes MUST carry `status: "BLOCKED"`,
+  `score: null`, `blocker: "<reason>"` — NOT a fabricated ≥9.0 score.
 
 ========================================================================
 # PHASE 1: DATA COLLECTION

@@ -1,0 +1,50 @@
+{
+  "www.google.com": {
+    "count": 32,
+    "bytes": 25782,
+    "ips": [
+      "142.251.151.119"
+    ],
+    "sample": "https://www.google.com/"
+  },
+  "fonts.gstatic.com": {
+    "count": 3,
+    "bytes": 1159,
+    "ips": [
+      "142.250.130.94"
+    ],
+    "sample": "https://fonts.gstatic.com/s/i/productlogos/googleg/v6/24px.svg"
+  },
+  "www.gstatic.com": {
+    "count": 2,
+    "bytes": 1583,
+    "ips": [
+      "142.250.181.227"
+    ],
+    "sample": "https://www.gstatic.com/og/_/ss/k=og.asy.PXfFwtDVIOE.L.W.O/m=ll_tdm,adcgm3,ll_fw,abld/excm=/d=1/ed=1/ct=zgms/rs=AA2YrTvY29noFlUgEGdzjy7zc6OF"
+  },
+  "ogads-pa.clients6.google.com": {
+    "count": 2,
+    "bytes": 785,
+    "ips": [
+      "142.250.130.95"
+    ],
+    "sample": "https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData"
+  },
+  "play.google.com": {
+    "count": 2,
+    "bytes": 600,
+    "ips": [
+      "142.250.109.100"
+    ],
+    "sample": "https://play.google.com/log?format=json&hasfast=true"
+  },
+  "unpkg.com": {
+    "count": 1,
+    "bytes": 252,
+    "ips": [
+      "104.18.0.22"
+    ],
+    "sample": "https://unpkg.com/web-vitals@4.2.4/dist/web-vitals.js?module"
+  }
+}

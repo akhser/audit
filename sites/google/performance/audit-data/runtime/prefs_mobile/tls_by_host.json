@@ -1,0 +1,84 @@
+{
+  "www.google.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "subject": "www.google.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "keyExchange": "",
+    "keyExchangeGroup": "X25519",
+    "sanList": [
+      "www.google.com"
+    ],
+    "sctCount": 0,
+    "validFrom": 1773689310,
+    "validTo": 1807817310
+  },
+  "fonts.gstatic.com": {
+    "issuer": "WE2",
+    "subject": "*.gstatic.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "keyExchange": "",
+    "keyExchangeGroup": "X25519MLKEM768",
+    "sanList": [
+      "*.gstatic.com",
+      "gstatic.com",
+      "*.metric.gstatic.com"
+    ],
+    "sctCount": 0,
+    "validFrom": 1774859814,
+    "validTo": 1782117413
+  },
+  "www.gstatic.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "subject": "www.gstatic.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "keyExchange": "",
+    "keyExchangeGroup": "X25519",
+    "sanList": [
+      "www.gstatic.com"
+    ],
+    "sctCount": 0,
+    "validFrom": 1773689327,
+    "validTo": 1807817327
+  },
+  "play.google.com": {
+    "issuer": "WE2",
+    "subject": "*.google.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "keyExchange": "",
+    "keyExchangeGroup": "X25519MLKEM768",
+    "sanList": [
+      "*.google.com",
+      "*.appengine.google.com",
+      "*.bdn.dev",
+      "*.origin-test.bdn.dev",
+      "*.cloud.google.com",
+      "*.crowdsource.google.com"
+    ],
+    "sctCount": 0,
+    "validFrom": 1774859717,
+    "validTo": 1782117316
+  },
+  "ogads-pa.clients6.google.com": {
+    "issuer": "WE2",
+    "subject": "*.googleapis.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "keyExchange": "",
+    "keyExchangeGroup": "X25519MLKEM768",
+    "sanList": [
+      "*.googleapis.com",
+      "googleapis.com",
+      "cloudendpointsapis.com",
+      "*.cloudendpointsapis.com",
+      "*.p.googleapis.com",
+      "*.clients6.google.com"
+    ],
+    "sctCount": 0,
+    "validFrom": 1774859812,
+    "validTo": 1782117411
+  }
+}

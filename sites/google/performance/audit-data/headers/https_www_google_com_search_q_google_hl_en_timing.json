@@ -1,8 +1,0 @@
-{
-  "namelookup": 0.003882,
-  "connect": 0.005009,
-  "appconnect": 0.032902,
-  "starttransfer": 0.169602,
-  "total": 0.233969,
-  "http_version": "1.1"
-}
