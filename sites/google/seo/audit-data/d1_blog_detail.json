@@ -1,0 +1,79 @@
+{
+  "url": "https://blog.google/innovation-and-ai/technology/ai/",
+  "fetch_method": "direct",
+  "confidence": "high",
+  "title": {
+    "text": "Official Google AI news and updates | Google Blog",
+    "length": 49
+  },
+  "meta_description": {
+    "text": "Explore the cutting-edge work Google is doing in AI and machine learning.",
+    "length": 73
+  },
+  "meta_robots": null,
+  "canonical": {
+    "href": "https://blog.google/innovation-and-ai/technology/ai/",
+    "self_referencing": true
+  },
+  "html_lang": "en-us",
+  "viewport": {
+    "content": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+    "user_scalable": true
+  },
+  "h1": [
+    {
+      "text": "AI"
+    }
+  ],
+  "headings": {
+    "h2": [
+      "AI Impact Summit 2026: How we’re partnering to make AI work for everyone",
+      "Gemini App",
+      "Research",
+      "Developers",
+      "All the Latest"
+    ],
+    "h3": [
+      "New ways to create personalized images in the Gemini app",
+      "The Gemini app is now on Mac",
+      "The Gemini app can now generate interactive simulations and models.",
+      "Building superconducting and neutral atom quantum computers",
+      "Our new study explores how AI can reduce the climate impact of air travel.",
+      "Groundsource: using AI to help communities better predict natural disasters",
+      "Prepay for the Gemini API to get more control over your spend",
+      "Introducing Learn Mode: your personal coding tutor in Google Colab",
+      "Gemma 4: Byte for byte, the most capable open models"
+    ],
+    "h4": [],
+    "hierarchy_skips": []
+  },
+  "json_ld": [],
+  "hreflang": null,
+  "images_without_alt": 11,
+  "total_images": 12,
+  "scripts": [],
+  "total_js_references": 0,
+  "critical_css_inline": true,
+  "content_in_raw_html": true,
+  "noscript_present": true,
+  "resource_hints": {
+    "preconnect": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "preload": [
+      "/static/keyword/css/blog/index.min.css?version=pr20260415-1638",
+      "https://fonts.googleapis.com/css?family=Google+Sans:400,500,600,700|Product+Sans:400&display=swap&lang=en",
+      "https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.css"
+    ],
+    "fetchpriority": []
+  },
+  "visible_text_word_count": 747,
+  "ad_density_estimate": "medium",
+  "nav_links": [],
+  "internal_links_count": 1,
+  "external_links_count": 200,
+  "raw_html_size_bytes": 408862,
+  "status": 200,
+  "error": null
+}

@@ -1,0 +1,104 @@
+{
+  "hops": [
+    {
+      "label": "hop1_home_cold",
+      "url": "https://botanic.com.pl/",
+      "wallClockMs": 3526,
+      "nav": {
+        "type": "navigate",
+        "ttfb": 51,
+        "dcl": 713.9000000059605,
+        "load": 1976.5,
+        "transferSize": 37218,
+        "decodedBodySize": 221261
+      },
+      "resourceStats": {
+        "count": 100,
+        "fromCacheCount": 0,
+        "fromCacheRate": 0,
+        "totalTransferBytes": 12514258,
+        "totalDecodedBytes": 14033479
+      }
+    },
+    {
+      "label": "hop2_home_warm",
+      "url": "https://botanic.com.pl/",
+      "wallClockMs": 1911,
+      "nav": {
+        "type": "navigate",
+        "ttfb": 20,
+        "dcl": 145.90000000596046,
+        "load": 360.90000000596046,
+        "transferSize": 37287,
+        "decodedBodySize": 221261
+      },
+      "resourceStats": {
+        "count": 93,
+        "fromCacheCount": 62,
+        "fromCacheRate": 0.6666666666666666,
+        "totalTransferBytes": 0,
+        "totalDecodedBytes": 14022085
+      }
+    },
+    {
+      "label": "hop3_category",
+      "url": "https://botanic.com.pl/szklarnie",
+      "wallClockMs": 2040,
+      "nav": {
+        "type": "navigate",
+        "ttfb": 28.30000001192093,
+        "dcl": 325.80000001192093,
+        "load": 480.80000001192093,
+        "transferSize": 35596,
+        "decodedBodySize": 242355
+      },
+      "resourceStats": {
+        "count": 99,
+        "fromCacheCount": 41,
+        "fromCacheRate": 0.41414141414141414,
+        "totalTransferBytes": 126229,
+        "totalDecodedBytes": 2840880
+      }
+    },
+    {
+      "label": "hop4_product",
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+      "wallClockMs": 8844,
+      "nav": {
+        "type": "navigate",
+        "ttfb": 29.5,
+        "dcl": 721.2000000178814,
+        "load": 7283.4000000059605,
+        "transferSize": 44911,
+        "decodedBodySize": 275001
+      },
+      "resourceStats": {
+        "count": 207,
+        "fromCacheCount": 111,
+        "fromCacheRate": 0.5362318840579711,
+        "totalTransferBytes": 600474,
+        "totalDecodedBytes": 8603573
+      }
+    },
+    {
+      "label": "hop5_back_to_category",
+      "url": "https://botanic.com.pl/szklarnie",
+      "wallClockMs": 1642,
+      "nav": {
+        "type": "navigate",
+        "ttfb": 28.30000001192093,
+        "dcl": 325.80000001192093,
+        "load": 480.80000001192093,
+        "transferSize": 35596,
+        "decodedBodySize": 242355
+      },
+      "resourceStats": {
+        "count": 6,
+        "fromCacheCount": 0,
+        "fromCacheRate": 0,
+        "totalTransferBytes": 0,
+        "totalDecodedBytes": 0
+      }
+    }
+  ]
+}

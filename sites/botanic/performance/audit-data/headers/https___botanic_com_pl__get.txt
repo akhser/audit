@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Date: Fri, 17 Apr 2026 16:03:54 GMT
+Content-Type: text/html; charset="utf-8"
+Connection: keep-alive
+Keep-Alive: timeout=20
+Strict-Transport-Security: max-age=60; includeSubdomains
+X-Tracking-Event: 8
+X-Tracking-Object: 0
+X-Tracking-Boxes: ["b16"]
+Content-Encoding: gzip
+x-fmc: 5
+Server: DCSaaS/httpd
+X-Content-Type-Options: nosniff
+X-Powered-By: DCSaaS
+Transfer-Encoding: chunked
+

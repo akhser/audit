@@ -1,0 +1,46 @@
+{
+  "competitors": [
+    {
+      "url": "https://www.bing.com/",
+      "status": 200,
+      "title": "Wyszukiwanie — Microsoft Bing",
+      "meta_description": "Wyszukuj za pomocą usługi Microsoft Bing i wykorzystuj moc sztucznej inteligencji do znajdowania informacji, przeglądania stron internetowych, obrazów, wideo, map i nie tylko. Inteligentna wyszukiwarka dla zawsze ciekawych osób.",
+      "h1": [],
+      "json_ld_types": [],
+      "visible_text_word_count": 4,
+      "internal_links_count": 0,
+      "total_images": 1,
+      "images_without_alt": 0,
+      "total_js_references": 31
+    },
+    {
+      "url": "https://duckduckgo.com/",
+      "status": 200,
+      "title": "DuckDuckGo - Protection. Privacy. Peace of mind.",
+      "meta_description": "The Internet privacy company that empowers you to seamlessly take control of your personal information online, without any tradeoffs.",
+      "h1": [
+        "DuckDuckGo",
+        "DuckDuckGo"
+      ],
+      "json_ld_types": [],
+      "visible_text_word_count": 25,
+      "internal_links_count": 1,
+      "total_images": 2,
+      "images_without_alt": 0,
+      "total_js_references": 28
+    },
+    {
+      "url": "https://search.yahoo.com/",
+      "status": 200,
+      "title": "Yahoo Search - Web Search",
+      "meta_description": "The search engine that helps you find exactly what you're looking for. Find the most relevant information, video, images, and answers from all across the Web.",
+      "h1": [],
+      "json_ld_types": [],
+      "visible_text_word_count": 124,
+      "internal_links_count": 8,
+      "total_images": 12,
+      "images_without_alt": 0,
+      "total_js_references": 3
+    }
+  ]
+}

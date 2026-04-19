@@ -1,0 +1,205 @@
+{
+  "url": "https://blog.google/",
+  "fetch_method": "direct",
+  "confidence": "high",
+  "title": {
+    "text": "The Keyword | Google Product and Technology News and Stories",
+    "length": 60
+  },
+  "meta_description": {
+    "text": "Get the latest news and stories about Google products, technology and innovation on the Keyword, Google's official blog.",
+    "length": 120
+  },
+  "meta_robots": null,
+  "canonical": {
+    "href": "https://blog.google/",
+    "self_referencing": true
+  },
+  "html_lang": "en-us",
+  "viewport": {
+    "content": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+    "user_scalable": true
+  },
+  "h1": [
+    {
+      "text": "New ways to create personalized images in the Gemini app"
+    }
+  ],
+  "headings": {
+    "h2": [
+      "Video spotlight",
+      "The latest from our CEO",
+      "Get the latest news from Google in your inbox.",
+      "All stories"
+    ],
+    "h3": [
+      "A new way to explore the web with AI Mode in Chrome",
+      "Voting is live: Help choose the next Doodle for Google winner",
+      "Gemini is stopping harmful ads before people ever see them",
+      "Your inbox, your business",
+      "More Videos",
+      "“No technology has me dreaming bigger than AI”"
+    ],
+    "h4": [
+      "Your inbox, your business",
+      "Change your Google Account username in a few simple steps",
+      "Explore Benjamin Franklin’s scientific discoveries on NotebookLM",
+      "Watch James Manyika talk AI and creativity with LL COOL J",
+      "Identify tax scams fast with Circle to Search & Lens"
+    ],
+    "hierarchy_skips": []
+  },
+  "json_ld": [
+    {
+      "raw": "{ \"@context\" : \"https://schema.org\", \"@type\" : \"WebSite\", \"name\" : \"The Keyword\", \"description\" : \"Get the latest news and stories about Google products, technology and innovation on the Keyword, Google&#x27;s official blog.\", \"url\" : \"https://blog.google/\" }",
+      "type": "WebSite",
+      "id": null,
+      "properties": {
+        "name": "The Keyword",
+        "url": "https://blog.google/"
+      }
+    }
+  ],
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://blog.google/"
+    },
+    {
+      "lang": "en-us",
+      "href": "https://blog.google/"
+    },
+    {
+      "lang": "de-de",
+      "href": "https://blog.google/intl/de-de/"
+    },
+    {
+      "lang": "en-au",
+      "href": "https://blog.google/intl/en-au/"
+    },
+    {
+      "lang": "en-in",
+      "href": "https://blog.google/intl/en-in/"
+    },
+    {
+      "lang": "en-ca",
+      "href": "https://blog.google/intl/en-ca/"
+    },
+    {
+      "lang": "fr-ca",
+      "href": "https://blog.google/intl/fr-ca/"
+    },
+    {
+      "lang": "pt-br",
+      "href": "https://blog.google/intl/pt-br/"
+    },
+    {
+      "lang": "es",
+      "href": "https://blog.google/intl/es-419/"
+    },
+    {
+      "lang": "it-it",
+      "href": "https://blog.google/intl/it-it/"
+    },
+    {
+      "lang": "fr-fr",
+      "href": "https://blog.google/intl/fr-fr/"
+    },
+    {
+      "lang": "ar",
+      "href": "https://blog.google/intl/ar-mena/"
+    },
+    {
+      "lang": "en-eg",
+      "href": "https://blog.google/intl/en-mena/"
+    },
+    {
+      "lang": "en-ng",
+      "href": "https://blog.google/intl/en-africa/"
+    },
+    {
+      "lang": "pl-pl",
+      "href": "https://blog.google/intl/pl-pl/"
+    },
+    {
+      "lang": "ko-kr",
+      "href": "https://blog.google/intl/ko-kr/"
+    },
+    {
+      "lang": "ja-jp",
+      "href": "https://blog.google/intl/ja-jp/"
+    },
+    {
+      "lang": "es-es",
+      "href": "https://blog.google/intl/es-es/"
+    },
+    {
+      "lang": "nl-nl",
+      "href": "https://blog.google/intl/nl-nl/"
+    },
+    {
+      "lang": "id-id",
+      "href": "https://blog.google/intl/id-id/"
+    },
+    {
+      "lang": "cs-cz",
+      "href": "https://blog.google/intl/cs-cz/"
+    },
+    {
+      "lang": "tr-tr",
+      "href": "https://blog.google/intl/tr-tr/"
+    },
+    {
+      "lang": "zh-hant",
+      "href": "https://blog.google/intl/zh-tw/"
+    },
+    {
+      "lang": "th-th",
+      "href": "https://blog.google/intl/th-th/"
+    },
+    {
+      "lang": "pt-pt",
+      "href": "https://blog.google/intl/pt-pt/"
+    },
+    {
+      "lang": "en-nz",
+      "href": "https://blog.google/intl/en-nz/"
+    },
+    {
+      "lang": "sv-se",
+      "href": "https://blog.google/intl/sv-se/"
+    },
+    {
+      "lang": "el-gr",
+      "href": "https://blog.google/intl/el-gr/"
+    }
+  ],
+  "images_without_alt": 6,
+  "total_images": 16,
+  "scripts": [],
+  "total_js_references": 0,
+  "critical_css_inline": true,
+  "content_in_raw_html": true,
+  "noscript_present": true,
+  "resource_hints": {
+    "preconnect": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com"
+    ],
+    "preload": [
+      "https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap",
+      "/static/keyword/css/blog/index.min.css?version=pr20260415-1638",
+      "https://fonts.googleapis.com/css?family=Google+Sans:400,500,600,700|Product+Sans:400&display=swap&lang=en",
+      "https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.css"
+    ],
+    "fetchpriority": []
+  },
+  "visible_text_word_count": 836,
+  "ad_density_estimate": "medium",
+  "nav_links": [],
+  "internal_links_count": 1,
+  "external_links_count": 197,
+  "raw_html_size_bytes": 338495,
+  "status": 200,
+  "error": null
+}

@@ -1,0 +1,190 @@
+{
+  "url": "https://botanic.com.pl/",
+  "runs": [
+    {
+      "label": "baseline",
+      "blockHosts": [],
+      "blockedCount": 0,
+      "wallClockMs": 5075,
+      "err": null,
+      "metrics": {
+        "lcp": 932,
+        "fcp": 684,
+        "load": 2009.699999988079,
+        "dcl": 713.6999999880791,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_www.google-analytics.com",
+      "blockHosts": [
+        "www.google-analytics.com"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3494,
+      "err": null,
+      "metrics": {
+        "lcp": 252,
+        "fcp": 252,
+        "load": 432.60000002384186,
+        "dcl": 211.80000001192093,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_www.googletagmanager.com",
+      "blockHosts": [
+        "www.googletagmanager.com"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3426,
+      "err": null,
+      "metrics": {
+        "lcp": 168,
+        "fcp": 168,
+        "load": 364.39999997615814,
+        "dcl": 191.5,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_connect.facebook.net",
+      "blockHosts": [
+        "connect.facebook.net"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3348,
+      "err": null,
+      "metrics": {
+        "lcp": 132,
+        "fcp": 132,
+        "load": 292.2000000178814,
+        "dcl": 155.2000000178814,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_stats.g.doubleclick.net",
+      "blockHosts": [
+        "stats.g.doubleclick.net"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3326,
+      "err": null,
+      "metrics": {
+        "lcp": 136,
+        "fcp": 136,
+        "load": 267,
+        "dcl": 156.30000001192093,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_www.google.com",
+      "blockHosts": [
+        "www.google.com"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3385,
+      "err": null,
+      "metrics": {
+        "lcp": 132,
+        "fcp": 132,
+        "load": 323.09999999403954,
+        "dcl": 155.2999999821186,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_s.shpstr.pl",
+      "blockHosts": [
+        "s.shpstr.pl"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3312,
+      "err": null,
+      "metrics": {
+        "lcp": 192,
+        "fcp": 192,
+        "load": 247.5,
+        "dcl": 147.19999998807907,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_static.shoper.pl",
+      "blockHosts": [
+        "static.shoper.pl"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3345,
+      "err": null,
+      "metrics": {
+        "lcp": 132,
+        "fcp": 132,
+        "load": 285.40000000596046,
+        "dcl": 158.59999999403954,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_cdn.shoper.pl",
+      "blockHosts": [
+        "cdn.shoper.pl"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3318,
+      "err": null,
+      "metrics": {
+        "lcp": 132,
+        "fcp": 132,
+        "load": 257.19999998807907,
+        "dcl": 152.90000000596046,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    },
+    {
+      "label": "block_all_known_3p",
+      "blockHosts": [
+        "www.google-analytics.com",
+        "www.googletagmanager.com",
+        "connect.facebook.net",
+        "stats.g.doubleclick.net",
+        "www.google.com",
+        "s.shpstr.pl",
+        "static.shoper.pl",
+        "cdn.shoper.pl"
+      ],
+      "blockedCount": 0,
+      "wallClockMs": 3316,
+      "err": null,
+      "metrics": {
+        "lcp": 124,
+        "fcp": 124,
+        "load": 254.5,
+        "dcl": 149.80000001192093,
+        "bodyText": 10525,
+        "visibleImages": 143,
+        "jsErrors": 0
+      }
+    }
+  ]
+}

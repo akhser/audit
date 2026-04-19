@@ -1,0 +1,158 @@
+{
+  "vitals": [],
+  "loaf": [
+    {
+      "duration": 61.79999998211861,
+      "blockingDuration": 0,
+      "startTime": 1319.4000000059605,
+      "renderStart": 1378.800000011921,
+      "styleAndLayoutStart": 1378.800000011921,
+      "scripts": [
+        {
+          "name": "script",
+          "duration": 45,
+          "invokerType": "classic-script",
+          "sourceURL": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+          "sourceFunctionName": "",
+          "forcedStyleAndLayoutDuration": 0
+        },
+        {
+          "name": "script",
+          "duration": 12,
+          "invokerType": "classic-script",
+          "sourceURL": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=normal&s=ip9mz9kbJ1i7cGzsk5DyLPZkZmcnQ_tj9G7POQcBg9_cG5hKngW30EIPSKCJ-0eltfg4lAzJ_5ZERRfeSpRX2Xx0tlvWHfmFga_F7HaDiBRvD8kgzHyqj5C49xof8k1KKZzjr6zQ9LF60Zj7bSvKzVYTWzMWZNQrOUZUvVssyTipX-SsLCmCLxMWuphPkFlcDQ_T5e55-JU2I4YAKep-0EFx7IvuUDKSC0AxN4Jq-63EyCc-8XZDV3xIqhtq7-cKBqe3EE5hxo00kZu9-o1_6z_dtwEfJWo&anchor-ms=20000&execute-ms=30000&cb=f53i4krdgw3m",
+          "sourceFunctionName": "",
+          "forcedStyleAndLayoutDuration": 0
+        }
+      ]
+    }
+  ],
+  "longTasks": [],
+  "directAPI": {
+    "lcp": {
+      "value": 636,
+      "element": "DIV",
+      "url": "",
+      "size": 26100
+    },
+    "cls": 0,
+    "longestInteraction": 0
+  },
+  "navTiming": {
+    "navigation": {
+      "redirect": 488.69999998807907,
+      "dns": 0,
+      "tcp": 0,
+      "tls": 0,
+      "request": 49.5,
+      "response": 0.5,
+      "domInteractive": 600.1999999880791,
+      "domContentLoaded": 600.3000000119209,
+      "loadEvent": 1432.5,
+      "transferSize": 3678,
+      "encodedBodySize": 3378,
+      "decodedBodySize": 3378,
+      "nextHopProtocol": "http/1.1",
+      "type": "navigate",
+      "activationStart": 0
+    },
+    "resources": [
+      {
+        "name": "https://www.google.com/recaptcha/enterprise.js",
+        "initiatorType": "script",
+        "nextHopProtocol": "http/1.1",
+        "startTime": 599,
+        "redirect": 0,
+        "dns": 0,
+        "tcp": 0,
+        "tls": 0,
+        "ttfb": 47.19999998807907,
+        "download": 0.5,
+        "total": 51.19999998807907,
+        "transferSize": 1320,
+        "encodedBodySize": 1020,
+        "decodedBodySize": 1638,
+        "renderBlockingStatus": "non-blocking"
+      },
+      {
+        "name": "https://www.gstatic.com/recaptcha/releases/gTpTIWhbKpxADzTzkcabhXN4/recaptcha__en.js",
+        "initiatorType": "script",
+        "nextHopProtocol": "h2",
+        "startTime": 651.5,
+        "redirect": 0,
+        "dns": 13.799999982118607,
+        "tcp": 117.40000000596046,
+        "tls": 82.90000000596046,
+        "ttfb": 40.29999998211861,
+        "download": 142.40000000596046,
+        "total": 314.59999999403954,
+        "transferSize": 370582,
+        "encodedBodySize": 370282,
+        "decodedBodySize": 868023,
+        "renderBlockingStatus": "non-blocking"
+      },
+      {
+        "name": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&size=normal&s=ip9mz9kbJ1i7cGzsk5DyLPZkZmcnQ_tj9G7POQcBg9_cG5hKngW30EIPSKCJ-0eltfg4lAzJ_5ZERRfeSpRX2Xx0tlvWHfmFga_F7HaDiBRvD8kgzHyqj5C49xof8k1KKZzjr6zQ9LF60Zj7bSvKzVYTWzMWZNQrOUZUvVssyTipX-SsLCmCLxMWuphPkFlcDQ_T5e55-JU2I4YAKep-0EFx7IvuUDKSC0AxN4Jq-63EyCc-8XZDV3xIqhtq7-cKBqe3EE5hxo00kZu9-o1_6z_dtwEfJWo&anchor-ms=20000&execute-ms=30000&cb=f53i4krdgw3m",
+        "initiatorType": "iframe",
+        "nextHopProtocol": "http/1.1",
+        "startTime": 1025,
+        "redirect": 0,
+        "dns": 0,
+        "tcp": 0,
+        "tls": 0,
+        "ttfb": 65.5,
+        "download": 21.80000001192093,
+        "total": 121.5,
+        "transferSize": 29185,
+        "encodedBodySize": 28885,
+        "decodedBodySize": 55398,
+        "renderBlockingStatus": "non-blocking"
+      },
+      {
+        "name": "https://www.google.com/favicon.ico",
+        "initiatorType": "other",
+        "nextHopProtocol": "http/1.1",
+        "startTime": 1433.4000000059605,
+        "redirect": 0,
+        "dns": 0,
+        "tcp": 0,
+        "tls": 0,
+        "ttfb": 36.80000001192093,
+        "download": 0.19999998807907104,
+        "total": 37.29999998211861,
+        "transferSize": 1794,
+        "encodedBodySize": 1494,
+        "decodedBodySize": 5430,
+        "renderBlockingStatus": "non-blocking"
+      },
+      {
+        "name": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=gTpTIWhbKpxADzTzkcabhXN4&k=6LdLLIMbAAAAAIl-KLj9p1ePhM-4LCCDbjtJLqRO&bft=0dAFcWeA7AexdOyUgeTBzVviCqUh7uHFtbBX3qA1tK3QsH4m67R6AEfTZLolcM7u8bqu2eT_F0_D8pmLBR2werW39RbB0qquaKxA",
+        "initiatorType": "iframe",
+        "nextHopProtocol": "http/1.1",
+        "startTime": 1545.699999988079,
+        "redirect": 0,
+        "dns": 0,
+        "tcp": 0,
+        "tls": 0,
+        "ttfb": 45.900000005960464,
+        "download": 1.699999988079071,
+        "total": 109.40000000596046,
+        "transferSize": 2543,
+        "encodedBodySize": 2243,
+        "decodedBodySize": 17200,
+        "renderBlockingStatus": "non-blocking"
+      }
+    ],
+    "derived": {
+      "connectionReuseRate": 1,
+      "cacheHitRate": 0,
+      "uniqueHosts": 2,
+      "totalTransferBytes": 405424,
+      "totalDecodedBytes": 947689,
+      "renderBlockingCount": 0
+    }
+  },
+  "navigationType": "navigate",
+  "clickedCTA": null,
+  "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2021)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+}

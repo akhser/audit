@@ -1,0 +1,95 @@
+[
+  {
+    "url": "https://www.google.com/",
+    "method": "lighthouse_local_estimate",
+    "field_data": {
+      "lcp_ms": null,
+      "lcp_rating": null,
+      "inp_ms": null,
+      "inp_rating": null,
+      "cls": null,
+      "cls_rating": null
+    },
+    "lab_data": {
+      "fcp_ms": 2449.95035,
+      "lcp_ms": 3412.1537,
+      "tbt_ms": 1,
+      "cls": 0,
+      "speed_index": 4163.668400013367
+    },
+    "lcp_element": null,
+    "lcp_root_cause": "Derived from local Lighthouse summary",
+    "total_js_bytes_gzip": 81640,
+    "total_image_bytes": 9605,
+    "total_css_bytes": 4090,
+    "total_page_weight_bytes": 278517,
+    "ttfb_ms": 175,
+    "render_blocking_resources": 0,
+    "js_execution_time_ms": 175.14,
+    "mainthread_work_ms": 383.49200000000053,
+    "confidence": "medium",
+    "notes": "Imported from the local performance audit runner."
+  },
+  {
+    "url": "https://www.google.com/search?q=google&hl=en",
+    "method": "lighthouse_local_estimate",
+    "field_data": {
+      "lcp_ms": null,
+      "lcp_rating": null,
+      "inp_ms": null,
+      "inp_rating": null,
+      "cls": null,
+      "cls_rating": null
+    },
+    "lab_data": {
+      "fcp_ms": 4231.2979000000005,
+      "lcp_ms": 7736.7636,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index": 5031.7955400126
+    },
+    "lcp_element": null,
+    "lcp_root_cause": "Derived from local Lighthouse summary",
+    "total_js_bytes_gzip": 602124,
+    "total_image_bytes": 4909,
+    "total_css_bytes": 2328,
+    "total_page_weight_bytes": 1052657,
+    "ttfb_ms": 174,
+    "render_blocking_resources": 0,
+    "js_execution_time_ms": 340.884000000004,
+    "mainthread_work_ms": 671.2000000000035,
+    "confidence": "medium",
+    "notes": "Imported from the local performance audit runner."
+  },
+  {
+    "url": "https://www.google.com/preferences?hl=en",
+    "method": "lighthouse_local_estimate",
+    "field_data": {
+      "lcp_ms": null,
+      "lcp_rating": null,
+      "inp_ms": null,
+      "inp_rating": null,
+      "cls": null,
+      "cls_rating": null
+    },
+    "lab_data": {
+      "fcp_ms": 1669.8803,
+      "lcp_ms": 2788.35075,
+      "tbt_ms": 0,
+      "cls": 0.001107,
+      "speed_index": 2651.6393032384344
+    },
+    "lcp_element": null,
+    "lcp_root_cause": "Derived from local Lighthouse summary",
+    "total_js_bytes_gzip": 81640,
+    "total_image_bytes": 2632,
+    "total_css_bytes": 3895,
+    "total_page_weight_bytes": 155923,
+    "ttfb_ms": 165,
+    "render_blocking_resources": 0,
+    "js_execution_time_ms": 125.27600000000002,
+    "mainthread_work_ms": 298.0319999999999,
+    "confidence": "medium",
+    "notes": "Imported from the local performance audit runner."
+  }
+]

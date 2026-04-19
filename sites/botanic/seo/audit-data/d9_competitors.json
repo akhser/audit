@@ -1,0 +1,55 @@
+{
+  "competitors": [
+    {
+      "url": "https://e-szklarnia.pl/",
+      "status": 200,
+      "title": "Szklarnie z poliwęglanu ogrodowe, poliwęglan komorowy, lity i akcesoria",
+      "meta_description": "W ofercie naszej firmy można znaleźć szklarnie z poliwęglanu ogrodowe i POLIWĘGLAN komorowy, poliwęglan lity i akcesoria",
+      "h1": [
+        "SZKLARNIE I PŁYTY POLIWĘGLANOWE, WSZYSTKO DLA TWOJEGO OGRODU"
+      ],
+      "json_ld_types": [
+        "Store",
+        [
+          "LocalBusiness",
+          "Organization",
+          "WebSite"
+        ]
+      ],
+      "visible_text_word_count": 1218,
+      "internal_links_count": 111,
+      "total_images": 43,
+      "images_without_alt": 12,
+      "total_js_references": 86
+    },
+    {
+      "url": "https://polskaszklarnia.eu/",
+      "status": 200,
+      "title": "Polska szklarnia - Szklarnie z poliwęglanu od producenta",
+      "meta_description": "Polska szklarnia – producent szklarni z poliwęglanu od 2009 roku. Darmowa dostawa w całej Polsce w 2-7 dni, 5 lat gwarancji, płatność przy odbiorze. Zamów solidną szklarnię z montażem!",
+      "h1": [
+        "100% wysokiej jakości produktów",
+        "Szklarnie z poliwęglanu od producenta, niskie ceny"
+      ],
+      "json_ld_types": [],
+      "visible_text_word_count": 1239,
+      "internal_links_count": 42,
+      "total_images": 75,
+      "images_without_alt": 75,
+      "total_js_references": 33
+    },
+    {
+      "url": "https://nowaszklarnia.pl/",
+      "status": 200,
+      "title": "Szklarnie ogrodowe z poliwęglanu od producenta Nowaszklarnia.pl",
+      "meta_description": "Zamów szklarnię ogrodowe od producenta. Szklarnie z poliwęglanu z ochroną UV. Stalowy profil. Odporność na silny wiatr",
+      "h1": [],
+      "json_ld_types": [],
+      "visible_text_word_count": 1215,
+      "internal_links_count": 52,
+      "total_images": 51,
+      "images_without_alt": 51,
+      "total_js_references": 28
+    }
+  ]
+}

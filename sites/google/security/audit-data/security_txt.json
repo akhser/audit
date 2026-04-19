@@ -1,0 +1,20 @@
+{
+  "candidates": [
+    {
+      "origin": "https://www.google.com",
+      "url": "https://www.google.com/.well-known/security.txt",
+      "status": 200,
+      "contact_present": true,
+      "expires_present": true,
+      "body": "Contact: https://g.co/vulnz\nContact: mailto:security@google.com\nEncryption: https://services.google.com/corporate/publickey.txt\nAcknowledgments: https://bughunters.google.com/\nPolicy: https://g.co/vrp\nHiring: https://g.co/SecurityPrivacyEngJobs\nExpires: 2030-04-01T00:00:00z\n"
+    },
+    {
+      "origin": "https://www.google.com",
+      "url": "https://www.google.com/security.txt",
+      "status": 404,
+      "contact_present": false,
+      "expires_present": false,
+      "body": null
+    }
+  ]
+}

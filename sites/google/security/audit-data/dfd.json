@@ -1,0 +1,161 @@
+{
+  "context": {
+    "entities": [
+      {
+        "id": "E1",
+        "name": "End user browser"
+      },
+      {
+        "id": "E2",
+        "name": "Target origin / edge"
+      },
+      {
+        "id": "E3",
+        "name": "Identity / auth origin",
+        "present": false
+      }
+    ],
+    "processes": [
+      {
+        "id": "P1",
+        "name": "Homepage delivery"
+      },
+      {
+        "id": "P1.1",
+        "name": "Header and cookie issuance"
+      },
+      {
+        "id": "P1.2",
+        "name": "Client-side script execution"
+      },
+      {
+        "id": "P1.3",
+        "name": "Identity discovery surface",
+        "present": false
+      }
+    ],
+    "data_stores": [
+      {
+        "id": "DS1",
+        "name": "Browser cookie jar",
+        "classification": "session-secret / telemetry"
+      },
+      {
+        "id": "DS2",
+        "name": "Server certificate and PKI state",
+        "classification": "public trust metadata"
+      },
+      {
+        "id": "DS3",
+        "name": "Security contact / policy documents",
+        "classification": "public"
+      }
+    ],
+    "data_flows": [
+      {
+        "id": "DF1-a",
+        "from": "E1",
+        "to": "P1",
+        "description": "HTTPS request"
+      },
+      {
+        "id": "DF1-b",
+        "from": "P1",
+        "to": "E1",
+        "description": "HTML + headers + cookies"
+      },
+      {
+        "id": "DF2-a",
+        "from": "P1.1",
+        "to": "DS1",
+        "description": "4 observed cookies"
+      },
+      {
+        "id": "DF3-a",
+        "from": "P1.3",
+        "to": "E1",
+        "description": "No discovery document observed"
+      }
+    ],
+    "trust_boundaries": [
+      {
+        "id": "TB1",
+        "type": "network",
+        "between": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "id": "TB2",
+        "type": "role",
+        "between": [
+          "E2",
+          "E3"
+        ],
+        "present": false
+      }
+    ]
+  },
+  "session_decomposition": [
+    {
+      "id": "DF-session-wire",
+      "focus": "cookie on the wire",
+      "stride": [
+        "Tampering",
+        "Information disclosure"
+      ]
+    },
+    {
+      "id": "DS-session-cache",
+      "focus": "session state at rest",
+      "stride": [
+        "Tampering",
+        "Repudiation",
+        "Information disclosure",
+        "Denial of service"
+      ]
+    }
+  ],
+  "assumption_log": [
+    {
+      "id": "A1",
+      "statement": "The target origin terminates TLS before issuing cookies.",
+      "impact_if_false": "Cookie confidentiality and integrity guarantees collapse.",
+      "evidence_source": "TLS probe + Set-Cookie observations",
+      "verified": true
+    },
+    {
+      "id": "A2",
+      "statement": "Observed cookies represent only the unauthenticated public surface.",
+      "impact_if_false": "Authenticated or geo-specific risks may be missed.",
+      "evidence_source": "Passive homepage-only collection",
+      "verified": false
+    },
+    {
+      "id": "A3",
+      "statement": "Security.txt and OAuth discovery endpoints are authoritative when present.",
+      "impact_if_false": "Contact / auth guidance in the report may be incomplete.",
+      "evidence_source": "Well-known endpoint fetches",
+      "verified": true
+    }
+  ],
+  "attack_trees": [
+    {
+      "goal": "Session compromise on public web surface",
+      "tree": [
+        "OR: exploit client-side script weakness and extract tokens",
+        "OR: abuse weak cookie policy or missing HttpOnly/Secure flags",
+        "OR: pivot through auth discovery / redirect misconfiguration if identity endpoints are exposed"
+      ]
+    },
+    {
+      "goal": "Policy bypass without direct origin compromise",
+      "tree": [
+        "OR: rely on report-only CSP without enforced equivalent",
+        "OR: exploit missing response hardening headers",
+        "OR: clickjack / opener abuse if protective controls are absent"
+      ]
+    }
+  ]
+}

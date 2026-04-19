@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Content-Type: application/xhtml+xml; charset=ISO-8859-1
+Content-Security-Policy: object-src 'none';base-uri 'self';script-src 'nonce-O1j3ZLl-6Ee7KjZKsl3n1Q' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/xsrp
+Accept-CH: Sec-CH-Prefers-Color-Scheme
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Date: Sat, 18 Apr 2026 12:19:23 GMT
+Server: gws
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Expires: Sat, 18 Apr 2026 12:19:23 GMT
+Cache-Control: private
+Set-Cookie: __Secure-ENID=33.SE=Mr1eyNQ_dGSPeyn4__aMr3gVBElYNqy5CxjiNlBDTjyqsWmszcnF1tmdrFIFSzMYs-_US8F0ozC1eFQUGhpIu54J4dQaBaUxypTxrGFPvgfOvTGuXLFbFpY-I_8S4dsl9ei3_Sg3XraV1TQ2ZN45zLhVsBKWWfKsVvc0FzBKiyWZi5rBh-nLSqPxeRdjEpj-rJkJz43AfX1JsT_Mtpu0pfU0mGse7gWx273leKFoVAqzQyl7oWjzgNHFxQOl63cdrBWdGe2d; expires=Wed, 19-May-2027 04:37:41 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax
+Set-Cookie: __Secure-BUCKET=CIQB; expires=Thu, 15-Oct-2026 12:19:23 GMT; path=/; domain=.google.com; Secure; HttpOnly
+Accept-Ranges: none
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+

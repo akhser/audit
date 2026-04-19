@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "reason": "PSI API 429 Quota exceeded for anonymous project (quota=0/day without API key)",
+  "fallback": "use local Lighthouse (npx) + curl/puppeteer probes for field-proxy signals",
+  "recommendation": "Set PSI_API_KEY env var for next run; free tier = 25,000 queries/day with key"
+}

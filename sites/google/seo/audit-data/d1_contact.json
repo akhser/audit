@@ -1,0 +1,173 @@
+{
+  "url": "https://about.google/company-info/contact-google/",
+  "fetch_method": "direct",
+  "confidence": "high",
+  "title": {
+    "text": "Google support: Contact information, product help, office locations - About Google",
+    "length": 82
+  },
+  "meta_description": {
+    "text": "Google is here to help. Discover our office locations and different ways to contact us so we can provide you with the support you need.",
+    "length": 135
+  },
+  "meta_robots": null,
+  "canonical": {
+    "href": "https://about.google/company-info/contact-google/",
+    "self_referencing": true
+  },
+  "html_lang": "en-US",
+  "viewport": {
+    "content": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5",
+    "user_scalable": true
+  },
+  "h1": [
+    {
+      "text": "Hi, how can we help?"
+    }
+  ],
+  "headings": {
+    "h2": [
+      "Ask questions or report an issue with a Google product or service.",
+      "If you’re a member of the press, email us at press@google.com",
+      "Learn more about our teams and job openings.",
+      "See Google offices around the world.",
+      "Businesses and organizations",
+      "Footer links"
+    ],
+    "h3": [
+      "Resources",
+      "Outreach and initiatives",
+      "Research and technology",
+      "More about us"
+    ],
+    "h4": [],
+    "hierarchy_skips": []
+  },
+  "json_ld": [
+    {
+      "raw": "{\"@context\":\"http://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://about.google/company-info/contact-google/\",\"description\":\"Google is here to help. Discover our office locations and different ways to contact us so we can provide you with the support you need.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"About Google\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.gstatic.com/marketing-cms/assets/images/f5/d3/a7f9db7045429cb6dc6be56bdcbe/google-logo-about.svg\"}},\"name\":\"Google support: Contact information, product help, office locations - About Google\"}",
+      "type": "WebSite",
+      "id": null,
+      "properties": {
+        "name": "Google support: Contact information, product help, office locations - About Google",
+        "url": "https://about.google/company-info/contact-google/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "About Google",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.gstatic.com/marketing-cms/assets/images/f5/d3/a7f9db7045429cb6dc6be56bdcbe/google-logo-about.svg"
+          }
+        }
+      }
+    }
+  ],
+  "hreflang": [
+    {
+      "lang": "x-default",
+      "href": "https://about.google/company-info/contact-google/"
+    },
+    {
+      "lang": "es-419",
+      "href": "https://about.google/intl/es_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "pt-BR",
+      "href": "https://about.google/intl/pt_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "tr",
+      "href": "https://about.google/intl/tr_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "pl",
+      "href": "https://about.google/intl/pl_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "it",
+      "href": "https://about.google/intl/it_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "de",
+      "href": "https://about.google/intl/de_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "fr",
+      "href": "https://about.google/intl/fr_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "nl",
+      "href": "https://about.google/intl/nl_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "ar",
+      "href": "https://about.google/intl/ar_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "ko",
+      "href": "https://about.google/intl/ko_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "ja",
+      "href": "https://about.google/intl/ja_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "zh-TW",
+      "href": "https://about.google/intl/zh-TW_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "zh-CN",
+      "href": "https://about.google/intl/zh-CN_ALL/company-info/contact-google/"
+    },
+    {
+      "lang": "id",
+      "href": "https://about.google/intl/id_ALL/company-info/contact-google/"
+    }
+  ],
+  "images_without_alt": 0,
+  "total_images": 3,
+  "scripts": [
+    {
+      "src": "https://www.gstatic.com/marketing-cms/reviewed-scripts/gtm/gtm.js?id=GTM-WQZB4J&cookieCategory=2A",
+      "size_estimate": null
+    },
+    {
+      "src": "https://www.gstatic.com/marketing-cms/reviewed-scripts/about_google/datalayerInitializer.js",
+      "size_estimate": null
+    },
+    {
+      "src": "https://www.gstatic.com/marketing-cms/reviewed-scripts/prod/about_google-16.0.1/styles/default/All.min.js",
+      "size_estimate": null
+    },
+    {
+      "src": "https://www.gstatic.com/glue/cookienotificationbar/cookienotificationbar.min.js",
+      "size_estimate": null
+    }
+  ],
+  "total_js_references": 4,
+  "critical_css_inline": false,
+  "content_in_raw_html": true,
+  "noscript_present": true,
+  "resource_hints": {
+    "preconnect": [
+      "https://fonts.googleapis.com",
+      "https://fonts.gstatic.com",
+      "https://www.gstatic.com"
+    ],
+    "preload": [
+      "https://fonts.googleapis.com/css?family=Google+Sans+Text:400,500,700,400i,500i,700i|Google+Sans:400,500,700|Google+Sans+Display:400,500,700|Product+Sans:400&lang=en"
+    ],
+    "fetchpriority": []
+  },
+  "visible_text_word_count": 200,
+  "ad_density_estimate": "none",
+  "nav_links": [
+    "https://www.google.com/nonprofits/?utm_source=about.google&utm_medium=referral&utm_campaign=contact-us",
+    "https://google.com/accessibility?utm_source=about.google&utm_medium=referral&utm_campaign=footer"
+  ],
+  "internal_links_count": 3,
+  "external_links_count": 44,
+  "raw_html_size_bytes": 88612,
+  "status": 200,
+  "error": null
+}

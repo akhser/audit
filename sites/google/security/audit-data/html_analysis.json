@@ -1,0 +1,61 @@
+{
+  "url": "https://www.google.com/",
+  "mixed_content_count": 1,
+  "mixed_content_examples": [
+    "href=\"http://www.google.pl/intl/pl/services/\""
+  ],
+  "inline_script_count": 10,
+  "inline_js_bytes": 59435,
+  "external_script_count": 0,
+  "sri_present_count": 0,
+  "sri_coverage_pct": null,
+  "forms_count": 1,
+  "csrf_tokenlike_fields": 0,
+  "form_fields": [
+    [
+      "hl",
+      "source",
+      "biw",
+      "bih",
+      "q",
+      "btnG",
+      "btnI",
+      "iflsig",
+      "gbv"
+    ]
+  ],
+  "pii_field_candidates": [],
+  "sourcemap_refs": [],
+  "target_blank_total": 0,
+  "target_blank_with_noopener": 0,
+  "reverse_tabnabbing_candidates": 0,
+  "base_tag_present": false,
+  "base_href_value": null,
+  "meta_charset": "UTF-8",
+  "charset_in_header": true,
+  "charset_mismatch_header_vs_meta": false,
+  "xcto_nosniff": false,
+  "iframes_total": 0,
+  "iframes_with_sandbox": 0,
+  "open_redirect_tokens": [
+    "location.href",
+    "top.location"
+  ],
+  "trusted_types_policy_names": [],
+  "trusted_types_identity_policy_detected": false,
+  "ssr_state_markers": {
+    "__NEXT_DATA__": false,
+    "__NUXT__": false,
+    "__APOLLO_STATE__": false,
+    "window_initial_state": false
+  },
+  "secret_pattern_matches": {
+    "aws_access_key": false,
+    "google_api_key": false,
+    "jwt_visible_in_html": false,
+    "private_key_pem": false
+  },
+  "speculation_rules_inline": false,
+  "permissions_policy_meta": false,
+  "confidence": "observed"
+}

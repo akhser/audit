@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.bing.com/",
+    "status": "failed",
+    "error": "Runtime error encountered: Protocol error (Target.closeTarget): No target with given id found\nProtocolError: Protocol error (Target.closeTarget): No target with given id found\n    at <instance_members_initializer> (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:99:14)\n    at new Callback (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:103:16)\n    at CallbackRegistry.create (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/common/CallbackRegistry.js:22:26)\n    at Connection._rawSend (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Connection.js:104:26)\n    at Connection.send (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Connection.js:95:21)\n    at CdpPage.close (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Page.js:927:34)\n    at async _cleanup (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/lighthouse/core/gather/navigation-runner.js:247:3)\n    at async gatherFn (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/lighthouse/core/gather/navigation-runner.js:299:5)\n    at async Runner.gather (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/lighthouse/core/runner.js:211:25)\n    at async navigationGather (file:///Users/siarheiakhramenka/IdeaProjects/audit/sites/botanic/performance/.tools/node_modules/lighthouse/core/gather/navigation-runner.js:303:21)",
+    "metrics": {
+      "score": 0.94,
+      "lcp_ms": 788.1479999999999,
+      "fcp_ms": 302.332,
+      "tbt_ms": 20.999999999999773,
+      "cls": 0.000253,
+      "ttfb_ms": 107,
+      "total_bytes": 4558636,
+      "final_url": "https://www.bing.com/"
+    }
+  },
+  {
+    "url": "https://duckduckgo.com/",
+    "status": "failed",
+    "error": "Unhandled Rejection. Reason: Error: Protocol error (Runtime.evaluate): Protocol error (Runtime.evaluate): Session closed. Most likely the page has been closed.",
+    "metrics": {
+      "score": 0.96,
+      "lcp_ms": 1269.548,
+      "fcp_ms": 626.274,
+      "tbt_ms": 4.5,
+      "cls": 0,
+      "ttfb_ms": 122,
+      "total_bytes": 2654367,
+      "final_url": "https://duckduckgo.com/"
+    }
+  }
+]

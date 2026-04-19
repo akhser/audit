@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-04-18T19:06:18.352367+00:00",
+  "psi_collected": 6,
+  "competitor_benchmarks": 2,
+  "gaps": [
+    "CrUX history / tail data not collected without API-backed history",
+    "Third-party resilience probe still not implemented separately"
+  ]
+}

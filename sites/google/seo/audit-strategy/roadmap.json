@@ -1,0 +1,41 @@
+{
+  "target_url": "https://www.google.com/",
+  "generated_at": "2026-04-18",
+  "quick_wins_top_10": [
+    {
+      "priority": 1,
+      "action": "Fix page-experience issues on the slowest sampled templates.",
+      "implementation_steps": [
+        "Use the local performance audit bundle to identify oversized assets.",
+        "Retest after payload and main-thread reductions."
+      ]
+    },
+    {
+      "priority": 2,
+      "action": "Strengthen response-header hygiene and entity trust signals.",
+      "implementation_steps": [
+        "Add or tighten CSP and adjacent security headers where feasible.",
+        "Expand entity corroboration and owned-profile consistency."
+      ]
+    },
+    {
+      "priority": 3,
+      "action": "Convert sampled keyword opportunities into page-specific improvements.",
+      "implementation_steps": [
+        "Map each tracked query to one preferred landing page.",
+        "Remove overlap where multiple sampled pages compete for the same intent."
+      ]
+    }
+  ],
+  "sprint_roadmap": {
+    "sprint_1": {
+      "focus": "Fix core technical hygiene and performance blockers."
+    },
+    "sprint_2": {
+      "focus": "Refine intent mapping, metadata, and trust signals."
+    },
+    "ongoing": {
+      "focus": "Monitor rankings, entity confidence, and regressions."
+    }
+  }
+}

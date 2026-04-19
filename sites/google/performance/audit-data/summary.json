@@ -1,0 +1,134 @@
+[
+  {
+    "label": "homepage",
+    "url": "https://www.google.com/",
+    "mobile": {
+      "score": 0.86,
+      "fcp_ms": 2449.95035,
+      "lcp_ms": 3412.1537,
+      "tbt_ms": 1,
+      "cls": 0,
+      "speed_index": 4163.668400013367,
+      "ttfb_ms": 175,
+      "js_execution_time_ms": 175.14,
+      "mainthread_work_ms": 383.49200000000053,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 278517,
+      "total_js_bytes_gzip": 81640,
+      "total_image_bytes": 9605,
+      "total_css_bytes": 4090,
+      "final_url": "https://www.google.com/"
+    },
+    "desktop": {
+      "score": 0.99,
+      "fcp_ms": 807.4740000000002,
+      "lcp_ms": 843.9850000000001,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index": 807.4740000000002,
+      "ttfb_ms": 162,
+      "js_execution_time_ms": 67.57799999999993,
+      "mainthread_work_ms": 227.2660000000003,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 863209,
+      "total_js_bytes_gzip": 644168,
+      "total_image_bytes": 5050,
+      "total_css_bytes": 3773,
+      "final_url": "https://www.google.com/"
+    },
+    "observed_runtime": {
+      "cache_hit_rate": 0,
+      "connection_reuse_rate": 0.6,
+      "unique_hosts": 5,
+      "total_transfer_bytes": 53886
+    }
+  },
+  {
+    "label": "search",
+    "url": "https://www.google.com/search?q=google&hl=en",
+    "mobile": {
+      "score": 0.64,
+      "fcp_ms": 4231.2979000000005,
+      "lcp_ms": 7736.7636,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index": 5031.7955400126,
+      "ttfb_ms": 174,
+      "js_execution_time_ms": 340.884000000004,
+      "mainthread_work_ms": 671.2000000000035,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 1052657,
+      "total_js_bytes_gzip": 602124,
+      "total_image_bytes": 4909,
+      "total_css_bytes": 2328,
+      "final_url": "https://www.google.com/search?q=google&hl=en&sei=63bjafe9Jvuhi-gPwMfPiQw"
+    },
+    "desktop": {
+      "score": 0.98,
+      "fcp_ms": 494.1304,
+      "lcp_ms": 1027.6369,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index": 826.5509099213291,
+      "ttfb_ms": 180,
+      "js_execution_time_ms": 25.09299999999995,
+      "mainthread_work_ms": 165.19100000000083,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 990690,
+      "total_js_bytes_gzip": 593861,
+      "total_image_bytes": 10562,
+      "total_css_bytes": 3594,
+      "final_url": "https://www.google.com/search?q=google&hl=en&sei=-HbjaeyqGYfU7M8Ps5uImQM"
+    },
+    "observed_runtime": {
+      "cache_hit_rate": 0,
+      "connection_reuse_rate": 1,
+      "unique_hosts": 2,
+      "total_transfer_bytes": 405424
+    }
+  },
+  {
+    "label": "preferences",
+    "url": "https://www.google.com/preferences?hl=en",
+    "mobile": {
+      "score": 0.95,
+      "fcp_ms": 1669.8803,
+      "lcp_ms": 2788.35075,
+      "tbt_ms": 0,
+      "cls": 0.001107,
+      "speed_index": 2651.6393032384344,
+      "ttfb_ms": 165,
+      "js_execution_time_ms": 125.27600000000002,
+      "mainthread_work_ms": 298.0319999999999,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 155923,
+      "total_js_bytes_gzip": 81640,
+      "total_image_bytes": 2632,
+      "total_css_bytes": 3895,
+      "final_url": "https://www.google.com/preferences?hl=en"
+    },
+    "desktop": {
+      "score": 1,
+      "fcp_ms": 392.23699999999997,
+      "lcp_ms": 392.23699999999997,
+      "tbt_ms": 0,
+      "cls": 0,
+      "speed_index": 392.23699999999997,
+      "ttfb_ms": 144,
+      "js_execution_time_ms": 0,
+      "mainthread_work_ms": 67.67099999999998,
+      "render_blocking_resources": 0,
+      "total_page_weight_bytes": 155475,
+      "total_js_bytes_gzip": 81640,
+      "total_image_bytes": 2364,
+      "total_css_bytes": 3895,
+      "final_url": "https://www.google.com/preferences?hl=en"
+    },
+    "observed_runtime": {
+      "cache_hit_rate": 0,
+      "connection_reuse_rate": 0.42857142857142855,
+      "unique_hosts": 5,
+      "total_transfer_bytes": 7771
+    }
+  }
+]

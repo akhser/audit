@@ -1,0 +1,151 @@
+{
+  "target_url": "https://botanic.com.pl/",
+  "auto_detected": {
+    "site_type": "e-commerce",
+    "scale": "<1K",
+    "stack": "Shoper / DCSaaS",
+    "competitors": [
+      "https://e-szklarnia.pl/",
+      "https://polskaszklarnia.eu/",
+      "https://nowaszklarnia.pl/"
+    ]
+  },
+  "collection_log": [
+    {
+      "id": "D1",
+      "status": "complete",
+      "method": "direct",
+      "urls_fetched": [
+        "https://botanic.com.pl/",
+        "https://botanic.com.pl/szklarnie",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+        "https://botanic.com.pl/o-nas",
+        "https://botanic.com.pl/faq",
+        "https://botanic.com.pl/contact",
+        "https://botanic.com.pl/pl/blog",
+        "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62"
+      ],
+      "confidence": "high",
+      "notes": "Raw HTML saved for homepage, category, product, and supporting trust/content pages."
+    },
+    {
+      "id": "D2",
+      "status": "complete",
+      "method": "direct",
+      "urls_fetched": [
+        "https://botanic.com.pl/robots.txt",
+        "https://botanic.com.pl/console/integration/execute/name/GoogleSitemap",
+        "https://botanic.com.pl/llms.txt",
+        "https://botanic.com.pl/ai.txt"
+      ],
+      "confidence": "high",
+      "notes": "Sitemap index discovered via robots.txt. llms.txt and ai.txt returned 404."
+    },
+    {
+      "id": "D3",
+      "status": "complete",
+      "method": "direct",
+      "urls_fetched": [
+        "https://botanic.com.pl/"
+      ],
+      "confidence": "high",
+      "notes": "Header snapshot saved, including HSTS value and compression signal."
+    },
+    {
+      "id": "D4",
+      "status": "complete",
+      "method": "lighthouse_fallback",
+      "urls_fetched": [
+        "https://botanic.com.pl/",
+        "https://botanic.com.pl/szklarnie",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75"
+      ],
+      "confidence": "medium",
+      "notes": "Local Lighthouse provided lab data; public field CWV endpoints returned unavailable/429 during collection."
+    },
+    {
+      "id": "D5",
+      "status": "partial",
+      "method": "serp_proxy",
+      "urls_fetched": [
+        "DDG HTML SERPs for 5 target queries + site: query"
+      ],
+      "confidence": "medium",
+      "notes": "SERP positions and top competitors collected via DuckDuckGo HTML. Google-only SERP features/AI Overviews unavailable."
+    },
+    {
+      "id": "D6",
+      "status": "partial",
+      "method": "brand_serp",
+      "urls_fetched": [
+        "Brand SERP proxy",
+        "https://botanic.com.pl/o-nas"
+      ],
+      "confidence": "medium",
+      "notes": "Entity ambiguity identified; direct Wikidata API lookup blocked with 403."
+    },
+    {
+      "id": "D7",
+      "status": "complete",
+      "method": "manual_proxy",
+      "urls_fetched": [
+        "d1_homepage.json",
+        "d1_category.json",
+        "d1_blog_detail.json"
+      ],
+      "confidence": "medium",
+      "notes": "Entity salience stored as directional proxy only."
+    },
+    {
+      "id": "D8",
+      "status": "partial",
+      "method": "directional",
+      "urls_fetched": [
+        "Content structure + SERP proxy"
+      ],
+      "confidence": "low",
+      "notes": "AI citation readiness assessed directionally; direct AI Overview verification unavailable."
+    },
+    {
+      "id": "D9",
+      "status": "partial",
+      "method": "direct_plus_lighthouse",
+      "urls_fetched": [
+        "https://e-szklarnia.pl/",
+        "https://polskaszklarnia.eu/",
+        "https://nowaszklarnia.pl/"
+      ],
+      "confidence": "medium",
+      "notes": "Competitor homepage content snapshots complete. Lighthouse failed on e-szklarnia.pl with 403."
+    },
+    {
+      "id": "D11",
+      "status": "partial",
+      "method": "indirect_search",
+      "urls_fetched": [
+        "brand mention and review queries"
+      ],
+      "confidence": "low",
+      "notes": "No paid backlink database available; indirect mention discovery only."
+    },
+    {
+      "id": "D12",
+      "status": "complete",
+      "method": "html_detection",
+      "urls_fetched": [
+        "https://botanic.com.pl/"
+      ],
+      "confidence": "medium",
+      "notes": "GA4/GTM, Meta Pixel, and remarketing config detected in source."
+    }
+  ],
+  "waf_blocked": false,
+  "total_tool_calls": null,
+  "data_gaps": [
+    "Google field CWV unavailable from public endpoints during collection.",
+    "Google AI Overview / PAA / zero-click surfaces not directly verifiable with available tooling.",
+    "Backlink profile is indirect only without Ahrefs/Semrush/Majestic.",
+    "Wikidata API returned 403 during direct lookup.",
+    "Competitor Lighthouse for e-szklarnia.pl failed with 403."
+  ]
+}

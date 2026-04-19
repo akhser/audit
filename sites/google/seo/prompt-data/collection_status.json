@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-04-18T19:05:50.236085+00:00",
+  "target_url": "https://www.google.com/",
+  "sampled_pages": 8,
+  "query_count": 5,
+  "competitor_count": 3,
+  "backlink_method": "indirect — no paid tool access",
+  "prompt_gaps": [
+    "No direct Google SERP feature extraction",
+    "No analytics/GSC-backed ROI math",
+    "No first-class QRG competitor assessment dataset"
+  ]
+}

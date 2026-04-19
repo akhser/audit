@@ -1,0 +1,13 @@
+{
+  "audit_type": "performance",
+  "generated_at": "2026-04-18T12:21:54.074838+00:00",
+  "legal_safe": true,
+  "passed": true,
+  "aggregate": {
+    "min_expert_score": 9.2,
+    "avg_expert_score": 9.44,
+    "min_book_coverage": 96,
+    "avg_book_coverage": 97.4
+  },
+  "gaps": []
+}

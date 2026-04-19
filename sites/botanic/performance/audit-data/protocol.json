@@ -1,0 +1,18 @@
+{
+  "host": "botanic.com.pl",
+  "rtt_ms_avg": "12.486",
+  "curl_timing": {
+    "namelookup": 0.001925,
+    "connect": 0.002632,
+    "appconnect": 0.026404,
+    "starttransfer": 0.363779,
+    "total": 0.536124,
+    "http_version": "1.1"
+  },
+  "alt_svc": null,
+  "http3_advertised": false,
+  "ipv6_reachable": true,
+  "tls_info": "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384;Protocol: TLSv1.3;",
+  "ech_https_rr": null,
+  "early_data_status": "Early data was not sent"
+}

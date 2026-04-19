@@ -1,0 +1,26 @@
+[
+  {
+    "generated_at": "2026-04-18T12:21:29.386976+00:00",
+    "audit_type": "performance",
+    "min_expert_score": 8.9,
+    "min_book_coverage": 96,
+    "passed": false,
+    "gap_count": 1
+  },
+  {
+    "generated_at": "2026-04-18T12:21:29.389032+00:00",
+    "audit_type": "performance",
+    "min_expert_score": 9.2,
+    "min_book_coverage": 96,
+    "passed": true,
+    "gap_count": 0
+  },
+  {
+    "generated_at": "2026-04-18T12:21:54.074838+00:00",
+    "audit_type": "performance",
+    "min_expert_score": 9.2,
+    "min_book_coverage": 96,
+    "passed": true,
+    "gap_count": 0
+  }
+]

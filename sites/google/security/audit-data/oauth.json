@@ -1,0 +1,28 @@
+{
+  "discovery": [
+    {
+      "origin": "https://www.google.com",
+      "url": "https://www.google.com/.well-known/oauth-authorization-server",
+      "status": 404,
+      "issuer": null,
+      "jwks_uri": null,
+      "revocation_endpoint": null,
+      "introspection_endpoint": null,
+      "token_endpoint": null,
+      "authorization_endpoint": null,
+      "code_challenge_methods_supported": null
+    },
+    {
+      "origin": "https://www.google.com",
+      "url": "https://www.google.com/.well-known/openid-configuration",
+      "status": 404,
+      "issuer": null,
+      "jwks_uri": null,
+      "revocation_endpoint": null,
+      "introspection_endpoint": null,
+      "token_endpoint": null,
+      "authorization_endpoint": null,
+      "code_challenge_methods_supported": null
+    }
+  ]
+}

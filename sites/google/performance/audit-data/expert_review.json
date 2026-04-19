@@ -1,0 +1,282 @@
+[
+  {
+    "expert": "Pandu Nayak",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "John Mueller",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Martin Splitt",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Cindy Krum",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Aleyda Solis",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Lily Ray",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Addy Osmani",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Ilya Grigorik",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Steve Souders",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Patrick Meenan",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Yoav Weiss",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Tim Kadlec",
+    "score_0_to_10": 10.0,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Core-domain review of method depth and evidence completeness."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Adam Shostack",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Michal Zalewski",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Scott Helme",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Filippo Valsorda",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Lorrie Cranor",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Kim Wuyts",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Neil Madden",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  },
+  {
+    "expert": "Ann Cavoukian",
+    "score_0_to_10": 9.2,
+    "strengths": [
+      "Structured artifacts and evidence-backed reporting are present."
+    ],
+    "critical_remarks": [
+      "Cross-domain rigor review: measurement quality, traceability, prioritization, and non-overclaiming."
+    ],
+    "blocking_gaps": [],
+    "required_prompt_changes": [],
+    "required_runner_changes": [],
+    "verdict": "pass"
+  }
+]

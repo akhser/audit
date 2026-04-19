@@ -1,0 +1,315 @@
+{
+  "home": {
+    "nav": {
+      "redirect": 0,
+      "dns": 0,
+      "tcp": 28.30000001192093,
+      "tls": 28.30000001192093,
+      "request": 49.69999998807907,
+      "response": 30.200000017881393,
+      "domInteractive": 677.4000000059605,
+      "domContentLoaded": 737.1999999880791,
+      "loadEvent": 2056.4000000059605,
+      "transferSize": 37218,
+      "encodedBodySize": 36918,
+      "decodedBodySize": 221261,
+      "nextHopProtocol": "http/1.1",
+      "type": "navigate",
+      "activationStart": 0
+    },
+    "direct": {
+      "lcp": {
+        "value": 872,
+        "element": "IMG",
+        "url": "https://botanic.com.pl/skins/user/rwd_shoper_15/images/user/0203_banner_1_mobile.webp",
+        "size": 182400
+      },
+      "cls": 0.0006064764926434329,
+      "longestInteraction": 0
+    },
+    "derived": {
+      "connectionReuseRate": 0.9122807017543859,
+      "cacheHitRate": 0,
+      "uniqueHosts": 22,
+      "totalTransferBytes": 12514419,
+      "totalDecodedBytes": 14033479,
+      "renderBlockingCount": 14
+    },
+    "loaf_count": 2,
+    "lt_count": 2,
+    "scripts_by_host": {
+      "botanic.com.pl": {
+        "count": 4,
+        "total_transfer": 292629,
+        "total_download_ms": 197.30000004172325
+      },
+      "wisecommerce.pl": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 216.09999999403954
+      },
+      "dcsaascdn.net": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 727.0999999940395
+      },
+      "www.googletagmanager.com": {
+        "count": 5,
+        "total_transfer": 0,
+        "total_download_ms": 5137.0999999940395
+      },
+      "cdnjs.cloudflare.com": {
+        "count": 1,
+        "total_transfer": 34909,
+        "total_download_ms": 3
+      },
+      "forms.zoho.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 653.4000000059605
+      },
+      "shoper.comfino.pl": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 780.0999999940395
+      },
+      "www.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 937.3000000119209
+      },
+      "mc.yandex.ru": {
+        "count": 1,
+        "total_transfer": 99611,
+        "total_download_ms": 179.40000000596046
+      },
+      "scripts.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1197.5999999940395
+      },
+      "script.ringostat.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1222.800000011921
+      }
+    }
+  },
+  "category": {
+    "nav": {
+      "redirect": 0,
+      "dns": 0.09999999403953552,
+      "tcp": 25.400000005960464,
+      "tls": 24.400000005960464,
+      "request": 58,
+      "response": 31.80000001192093,
+      "domInteractive": 674.4000000059605,
+      "domContentLoaded": 725.5,
+      "loadEvent": 1994.0999999940395,
+      "transferSize": 35634,
+      "encodedBodySize": 35334,
+      "decodedBodySize": 242355,
+      "nextHopProtocol": "http/1.1",
+      "type": "navigate",
+      "activationStart": 0
+    },
+    "direct": {
+      "lcp": {
+        "value": 760,
+        "element": "P",
+        "url": "",
+        "size": 60544
+      },
+      "cls": 0.0006064764926434329,
+      "longestInteraction": 5.699999988079071
+    },
+    "derived": {
+      "connectionReuseRate": 0.9019607843137255,
+      "cacheHitRate": 0,
+      "uniqueHosts": 22,
+      "totalTransferBytes": 926282,
+      "totalDecodedBytes": 2727487,
+      "renderBlockingCount": 15
+    },
+    "loaf_count": 3,
+    "lt_count": 2,
+    "scripts_by_host": {
+      "botanic.com.pl": {
+        "count": 4,
+        "total_transfer": 292629,
+        "total_download_ms": 193.7999999821186
+      },
+      "cdnjs.cloudflare.com": {
+        "count": 1,
+        "total_transfer": 34909,
+        "total_download_ms": 2.2000000178813934
+      },
+      "wisecommerce.pl": {
+        "count": 4,
+        "total_transfer": 0,
+        "total_download_ms": 1020.3999999463558
+      },
+      "dcsaascdn.net": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 732.4000000059605
+      },
+      "www.googletagmanager.com": {
+        "count": 5,
+        "total_transfer": 0,
+        "total_download_ms": 5091.299999952316
+      },
+      "forms.zoho.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 658.6999999880791
+      },
+      "shoper.comfino.pl": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 790.5999999940395
+      },
+      "www.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 839.4000000059605
+      },
+      "mc.yandex.ru": {
+        "count": 1,
+        "total_transfer": 99837,
+        "total_download_ms": 166.90000000596046
+      },
+      "scripts.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1049.4000000059605
+      },
+      "script.ringostat.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1234.7999999821186
+      }
+    }
+  },
+  "product": {
+    "nav": {
+      "redirect": 0,
+      "dns": 0.09999999403953552,
+      "tcp": 23.900000005960464,
+      "tls": 23.30000001192093,
+      "request": 47.599999994039536,
+      "response": 46.099999994039536,
+      "domInteractive": 676.5,
+      "domContentLoaded": 1336.699999988079,
+      "loadEvent": 2690.4000000059605,
+      "transferSize": 44800,
+      "encodedBodySize": 44500,
+      "decodedBodySize": 275001,
+      "nextHopProtocol": "http/1.1",
+      "type": "navigate",
+      "activationStart": 0
+    },
+    "direct": {
+      "lcp": {
+        "value": 1368,
+        "element": "P",
+        "url": "",
+        "size": 60720
+      },
+      "cls": 0.05021993020748444,
+      "longestInteraction": 2.600000023841858
+    },
+    "derived": {
+      "connectionReuseRate": 0.9495798319327731,
+      "cacheHitRate": 0,
+      "uniqueHosts": 28,
+      "totalTransferBytes": 6230799,
+      "totalDecodedBytes": 8414483,
+      "renderBlockingCount": 15
+    },
+    "loaf_count": 6,
+    "lt_count": 3,
+    "scripts_by_host": {
+      "botanic.com.pl": {
+        "count": 4,
+        "total_transfer": 292670,
+        "total_download_ms": 197.2000000178814
+      },
+      "wisecommerce.pl": {
+        "count": 4,
+        "total_transfer": 0,
+        "total_download_ms": 1406.7999999821186
+      },
+      "dcsaascdn.net": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 952.6999999880791
+      },
+      "www.googletagmanager.com": {
+        "count": 6,
+        "total_transfer": 0,
+        "total_download_ms": 9304.0
+      },
+      "cdnjs.cloudflare.com": {
+        "count": 1,
+        "total_transfer": 34909,
+        "total_download_ms": 3.0999999940395355
+      },
+      "forms.zoho.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 653
+      },
+      "cdn.jsdelivr.net": {
+        "count": 1,
+        "total_transfer": 43624,
+        "total_download_ms": 2.2999999821186066
+      },
+      "cdn.commoninja.com": {
+        "count": 2,
+        "total_transfer": 0,
+        "total_download_ms": 2501.699999988079
+      },
+      "shoper.comfino.pl": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 989
+      },
+      "www.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1033.9000000059605
+      },
+      "mc.yandex.ru": {
+        "count": 1,
+        "total_transfer": 99304,
+        "total_download_ms": 166.80000001192093
+      },
+      "www.google.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1127.699999988079
+      },
+      "widget.comfino.pl": {
+        "count": 2,
+        "total_transfer": 0,
+        "total_download_ms": 4028.5999999940395
+      },
+      "scripts.clarity.ms": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1894.5
+      },
+      "www.gstatic.com": {
+        "count": 1,
+        "total_transfer": 369940,
+        "total_download_ms": 250.7000000178814
+      },
+      "script.ringostat.com": {
+        "count": 1,
+        "total_transfer": 0,
+        "total_download_ms": 1881.800000011921
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "our_page": {
+    "url": "https://botanic.com.pl/",
+    "top_entities": [
+      {
+        "text": "szklarnie",
+        "frequency": 1,
+        "positions": [
+          "title",
+          "h2",
+          "body"
+        ]
+      },
+      {
+        "text": "poliwęglan",
+        "frequency": 1,
+        "positions": [
+          "title",
+          "body"
+        ]
+      },
+      {
+        "text": "Botanic",
+        "frequency": 1,
+        "positions": [
+          "title",
+          "body"
+        ]
+      },
+      {
+        "text": "montaż",
+        "frequency": 1,
+        "positions": [
+          "title",
+          "body"
+        ]
+      },
+      {
+        "text": "ogród",
+        "frequency": 1,
+        "positions": [
+          "h2",
+          "body"
+        ]
+      }
+    ],
+    "salience_proxy": "manual_extraction",
+    "confidence_note": "Salience is a directional proxy derived from title/H2/body overlap, not a Google-internal score."
+  },
+  "competitor_entities": [
+    {
+      "domain": "e-szklarnia.pl",
+      "entities": [
+        "szklarnie",
+        "poliwęglan",
+        "akcesoria",
+        "komorowy"
+      ]
+    },
+    {
+      "domain": "polskaszklarnia.eu",
+      "entities": [
+        "szklarnie",
+        "producent",
+        "poliwęglan",
+        "ogród"
+      ]
+    }
+  ],
+  "entity_gaps": [
+    "akcesoria",
+    "komorowy",
+    "producent"
+  ],
+  "paa_coverage": {
+    "covered": 0,
+    "total": 0,
+    "percent": null
+  },
+  "samples": {
+    "homepage_words": 2053,
+    "category_words": 1339,
+    "blog_detail_words": 1825
+  }
+}

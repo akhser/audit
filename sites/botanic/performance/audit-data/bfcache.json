@@ -1,0 +1,44 @@
+{
+  "url": "https://botanic.com.pl/",
+  "navigations": [
+    {
+      "step": "initial-load",
+      "resp": {
+        "cache-control": null,
+        "no-store": false
+      }
+    },
+    {
+      "step": "initial-nrr",
+      "nrrInitial": null
+    },
+    {
+      "step": "back-restore",
+      "backReport": {
+        "bfcacheState": {
+          "pageshowEvents": [
+            {
+              "persisted": false,
+              "timeStamp": 1984.5999999940395
+            },
+            {
+              "persisted": true,
+              "timeStamp": 4235.5999999940395
+            }
+          ],
+          "pagehideEvents": [
+            {
+              "persisted": true,
+              "timeStamp": 3622.0999999940395
+            }
+          ],
+          "notRestoredReasons": null
+        },
+        "navigationType": "navigate",
+        "notRestoredReasons": null
+      }
+    }
+  ],
+  "errors": [],
+  "bfcacheRestored": true
+}

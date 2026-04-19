@@ -1,0 +1,575 @@
+{
+  "site_query": [],
+  "brand_query": [
+    {
+      "title": "Google",
+      "url": "https://www.google.com/",
+      "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+    },
+    {
+      "title": "Sign in - Google Accounts",
+      "url": "https://accounts.google.com/",
+      "snippet": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account"
+    },
+    {
+      "title": "Home [search.google]",
+      "url": "https://search.google/",
+      "snippet": "Explore new ways to search. Download the Google app to experience Lens, AR, Search Labs, voice search, and more."
+    },
+    {
+      "title": "google mail",
+      "url": "https://mail.google.com/",
+      "snippet": "Gmail is email that&#x27;s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access."
+    },
+    {
+      "title": "Signing in to Google",
+      "url": "https://myaccount.google.com/intro/signing-in-to-google",
+      "snippet": "Manage your Google Account sign-in process, including email, password, and security settings for seamless access to Google services."
+    },
+    {
+      "title": "Google Search Help",
+      "url": "https://support.google.com/websearch/?hl=en",
+      "snippet": "Official Google Search Help Center where you can find tips and tutorials on using Google Search and other answers to frequently asked questions."
+    },
+    {
+      "title": "Google Drive - Sign in",
+      "url": "https://drive.google.com/",
+      "snippet": "Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use)."
+    },
+    {
+      "title": "Google Images",
+      "url": "https://images.google.com/",
+      "snippet": "Google Images. The most comprehensive image search on the web."
+    },
+    {
+      "title": "Google&#x27;s products and services - About Google",
+      "url": "https://about.google/products/",
+      "snippet": "Explore Google&#x27;s helpful products and services, including Android, Gemini, Pixel and Search."
+    },
+    {
+      "title": "Learn More About Google&#x27;s Secure and Protected Accounts - Google",
+      "url": "https://myaccount.google.com/",
+      "snippet": "Google services, from Chrome to YouTube, work better and help you do more when you&#x27;re signed in. Your account gives you access to helpful features like Autofill, personalized recommendations, and much more — any time on any device."
+    }
+  ],
+  "queries": [
+    {
+      "query": "google search",
+      "intent": "commercial",
+      "serp_features": [],
+      "zero_click": null,
+      "ai_overview_present": null,
+      "ai_overview_cites_us": null,
+      "our_position": 1,
+      "top_3": [
+        {
+          "url": "https://www.google.com/",
+          "type": "homepage",
+          "why_ranks": "Google"
+        },
+        {
+          "url": "https://accounts.google.com/InteractiveLogin?service=safesearchlock",
+          "type": "homepage",
+          "why_ranks": "Google Search"
+        },
+        {
+          "url": "https://www.google.com/intl/en_us/search/howsearchworks/",
+          "type": "homepage",
+          "why_ranks": "Google Search - What Is Google Search And How Does It Work"
+        }
+      ],
+      "site_matches": [
+        {
+          "title": "Google",
+          "url": "https://www.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        },
+        {
+          "title": "Make Google your default search engine - Google Search Help",
+          "url": "https://support.google.com/websearch/answer/464?hl=en",
+          "snippet": "To get results from Google each time you search , you can make Google your default search engine. Set Google as your default on your browser If your browser isn&#x27;t listed below, check its help resources for info about changing search settings."
+        },
+        {
+          "title": "Sign in - Google Accounts",
+          "url": "https://accounts.google.com/",
+          "snippet": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account"
+        },
+        {
+          "title": "Google Search",
+          "url": "https://ogs.google.com/widget/empty",
+          "snippet": "Google Search provides a fast, easy way to find information, images, videos and more across the web."
+        },
+        {
+          "title": "Google Images",
+          "url": "https://images.google.com/",
+          "snippet": "Google Images. The most comprehensive image search on the web."
+        },
+        {
+          "title": "Google Search Help",
+          "url": "https://support.google.com/websearch/?hl=en",
+          "snippet": "Official Google Search Help Center where you can find tips and tutorials on using Google Search and other answers to frequently asked questions."
+        },
+        {
+          "title": "Google Search - What Is Google Search And How Does It Work",
+          "url": "https://www.google.com/intl/en_us/search/howsearchworks/",
+          "snippet": "Uncover what Google Search is, how it works, and the approach Google has taken to make the world&#x27;s information accessible to everyone."
+        },
+        {
+          "title": "Google Search",
+          "url": "https://accounts.google.com/InteractiveLogin?service=safesearchlock",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Sign in to lock SafeSearch."
+        },
+        {
+          "title": "Advanced Search - Google",
+          "url": "https://www.google.com/advanced_search",
+          "snippet": "Explore Google&#x27;s advanced search options to refine your searches and find exactly what you&#x27;re looking for with ease."
+        },
+        {
+          "title": "Google Search Console",
+          "url": "https://search.google.com/search-console/about",
+          "snippet": "Understand how Google Search sees your pages The URL Inspection tool provides detailed crawl, index, and serving information about your pages, directly from the Google index."
+        }
+      ],
+      "results": [
+        {
+          "title": "Google",
+          "url": "https://www.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        },
+        {
+          "title": "Google Search",
+          "url": "https://accounts.google.com/InteractiveLogin?service=safesearchlock",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Sign in to lock SafeSearch."
+        },
+        {
+          "title": "Google Search - What Is Google Search And How Does It Work",
+          "url": "https://www.google.com/intl/en_us/search/howsearchworks/",
+          "snippet": "Learn about the technology, approach, and features of Google Search , the world&#x27;s leading search engine. Discover how Google delivers relevant, reliable, and useful information, and how it protects your privacy and supports creators."
+        },
+        {
+          "title": "Make Google your default search engine - Google Search Help",
+          "url": "https://support.google.com/websearch/answer/464?hl=en",
+          "snippet": "Learn how to set Google as your default search engine on various browsers and devices. Find tips and links to help you customize your search settings, homepage, widget, and language."
+        },
+        {
+          "title": "Google Search - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Google_Search",
+          "snippet": "Google Search (also known simply as Google or google .com) is a search engine operated by Google . It allows users to search for information on the Web by entering keywords or phrases."
+        },
+        {
+          "title": "Google Images",
+          "url": "https://images.google.com/",
+          "snippet": "Google Images. The most comprehensive image search on the web."
+        },
+        {
+          "title": "Trending Now - Google Trends",
+          "url": "https://trends.google.com/trending",
+          "snippet": "See what is trending right now and the latest search trends on Google Trends"
+        },
+        {
+          "title": "Google app for desktop is available globally in English on Windows",
+          "url": "https://blog.google/products-and-platforms/products/search/google-apps-windows-english/",
+          "snippet": "Today, the upgraded Google app for desktop is now available for Windows users globally in English, bringing the best of Google Search right to your desktop. With AI Mode built right in, you can ask whatever&#x27;s on your mind and get helpful AI-powered responses with links to the web."
+        },
+        {
+          "title": "Google Search Console",
+          "url": "https://search.google.com/search-console/about",
+          "snippet": "Understand how Google Search sees your pages The URL Inspection tool provides detailed crawl, index, and serving information about your pages, directly from the Google index."
+        },
+        {
+          "title": "Official Google Search news and updates | Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/",
+          "snippet": "Read the latest news and updates about Google Search , the product that started it all."
+        }
+      ],
+      "paa_questions": [],
+      "related_searches": [],
+      "confidence": "medium",
+      "source": "DuckDuckGo HTML SERP proxy, not Google SERP"
+    },
+    {
+      "query": "gmail",
+      "intent": "commercial",
+      "serp_features": [],
+      "zero_click": null,
+      "ai_overview_present": null,
+      "ai_overview_cites_us": null,
+      "our_position": null,
+      "top_3": [
+        {
+          "url": "https://mail.google.com/mail?hl=pl",
+          "type": "homepage",
+          "why_ranks": "Gmail"
+        },
+        {
+          "url": "https://mail.google.com/mail",
+          "type": "homepage",
+          "why_ranks": "Gmail - Email from Google"
+        },
+        {
+          "url": "https://accounts.google.com/InteractiveLogin?emr=1&ltmpl=default&nojavascript=1&...",
+          "type": "homepage",
+          "why_ranks": "Sign in - Google Accounts"
+        }
+      ],
+      "site_matches": [
+        {
+          "title": "Gmail",
+          "url": "https://mail.google.com/",
+          "snippet": "Gmail is email that&#x27;s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access."
+        },
+        {
+          "title": "Sign in - Google Accounts",
+          "url": "https://accounts.google.com/InteractiveLogin?emr=1&ltmpl=default&nojavascript=1&...",
+          "snippet": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account"
+        },
+        {
+          "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+          "url": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform%3DDesktop",
+          "snippet": "To open Gmail , you can sign in from a computer or add your account to the Gmail app on your phone or tablet. Once you&#x27;re signed in, open your inbox to check your mail."
+        },
+        {
+          "title": "Google",
+          "url": "https://www.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        },
+        {
+          "title": "Gmail: Secure, AI-Powered Email for Everyone | Google Workspace",
+          "url": "https://workspace.google.com/gmail/",
+          "snippet": "Gmail , now powered by Gemini AI. Unlock new ways to write, reply, and organize your emails. Experience a more intelligent and secure inbox."
+        },
+        {
+          "title": "Create a Gmail account - Google Help",
+          "url": "https://support.google.com/mail/answer/56256?hl=en",
+          "snippet": "Create an account Tip: To use Gmail for your business, a Google Workspace account might be better for you than a personal Google Account. With Google Workspace, you get increased storage, professional email addresses, and additional features. Learn about Google Workspace pricing and plans. Try Google Workspace The username I want is taken"
+        },
+        {
+          "title": "Gmail - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en-US",
+          "snippet": "The official Gmail app brings the best of Gmail to your Android phone or tablet with enhanced security protections, multiple account support, and powerful search to find the details you need. Use the power of Google AI to help you write, organize, search, and clear your inbox even faster."
+        },
+        {
+          "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+          "url": "https://support.google.com/mail/answer/8494?hl=en-GB&co=GENIE.Platform%3DDesktop",
+          "snippet": "To open Gmail , you can log in from a computer, or add your account to the Gmail app on your phone or tablet. Once you&#x27;ve signed in, check your email by opening your inbox."
+        },
+        {
+          "title": "Sign in - Google Accounts",
+          "url": "https://accounts.google.com/AccountChooser?hd=fpsmail.org&;continue=://mail.google.co",
+          "snippet": "Sign in to access your Google account and manage your services securely."
+        },
+        {
+          "title": "Signing in to Google",
+          "url": "https://myaccount.google.com/intro/signing-in-to-google",
+          "snippet": "Manage your Google Account sign-in process, including email, password, and security settings for seamless access to Google services."
+        }
+      ],
+      "results": [
+        {
+          "title": "Gmail",
+          "url": "https://mail.google.com/mail?hl=pl",
+          "snippet": "Gmail to intuicyjna, szybka i praktyczna poczta e-mail: 15 GB miejsca, mniej spamu i dostęp z komórki."
+        },
+        {
+          "title": "Gmail - Email from Google",
+          "url": "https://mail.google.com/mail",
+          "snippet": "Gmail is email that&#x27;s intuitive, efficient, and useful. 15 GB of storage, less spam, and mobile access."
+        },
+        {
+          "title": "Sign in - Google Accounts",
+          "url": "https://accounts.google.com/InteractiveLogin?emr=1&ltmpl=default&nojavascript=1&...",
+          "snippet": "Not your computer? Use a private browsing window to sign in. Learn more about using Guest mode Next Create account"
+        },
+        {
+          "title": "Gmail - Email by Google - App Store",
+          "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+          "snippet": "Download Gmail - Email by Google by Google on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Gmail - Email by Google."
+        },
+        {
+          "title": "Sign in to Gmail - Computer - Gmail Help - Google Help",
+          "url": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform%3DDesktop",
+          "snippet": "To open Gmail , you can sign in from a computer or add your account to the Gmail app on your phone or tablet. Once you&#x27;re signed in, open your inbox to check your mail."
+        },
+        {
+          "title": "Gmail: Secure, AI-Powered Email for Everyone | Google Workspace",
+          "url": "https://workspace.google.com/gmail/",
+          "snippet": "Gmail , now powered by Gemini AI. Unlock new ways to write, reply, and organize your emails. Experience a more intelligent and secure inbox."
+        },
+        {
+          "title": "About Gmail - Email. Chat. Video. Phone. - Google",
+          "url": "http://www.gmail.com/mail/help/intl/en-US/about.html?__shortid__=1wZ9",
+          "snippet": "Gmail goes beyond ordinary email You can start a video call with a friend, ping a colleague and write an email - all without leaving your inbox."
+        },
+        {
+          "title": "Beautiful. Fast. Powerful. - Gmail",
+          "url": "https://www.gmail.com/mail/help/intl/en/promos/blue/",
+          "snippet": "Gmail offers a fast, beautiful, and powerful email experience with features like chat, video, and phone integration."
+        },
+        {
+          "title": "Gmail - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en_US",
+          "snippet": "The official Gmail app brings the best of Gmail to your Android phone or tablet with enhanced security protections, multiple account support, and powerful search to find the details you need. Use the power of Google AI to help you write, organize, search, and clear your inbox even faster."
+        },
+        {
+          "title": "Gmail - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gmail",
+          "snippet": "Gmail is a mailbox provider by Google. It is the largest email service worldwide, with 1.8 billion users. [1] It is accessible via a web browser (webmail), mobile app, or through third-party email clients via the POP and IMAP protocols. Users can also connect non- Gmail e-mail accounts to their Gmail inbox. The service was launched as Google Mail in a beta version in 2004. It came out of beta ..."
+        }
+      ],
+      "paa_questions": [],
+      "related_searches": [],
+      "confidence": "medium",
+      "source": "DuckDuckGo HTML SERP proxy, not Google SERP"
+    },
+    {
+      "query": "google maps",
+      "intent": "commercial",
+      "serp_features": [],
+      "zero_click": null,
+      "ai_overview_present": null,
+      "ai_overview_cites_us": null,
+      "our_position": 2,
+      "top_3": [
+        {
+          "url": "https://maps.google.com/",
+          "type": "homepage",
+          "why_ranks": "Google Maps"
+        },
+        {
+          "url": "https://www.google.com/maps/search/directions",
+          "type": "homepage",
+          "why_ranks": "Get directions for driving, transit, walking, and more - Google Maps"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/google-maps/id585027354",
+          "type": "homepage",
+          "why_ranks": "‎Google Maps App - App Store"
+        }
+      ],
+      "site_matches": [],
+      "results": [
+        {
+          "title": "Google Maps",
+          "url": "https://maps.google.com/",
+          "snippet": "Find local businesses, view maps and get driving directions in Google Maps ."
+        },
+        {
+          "title": "Get directions for driving, transit, walking, and more - Google Maps",
+          "url": "https://www.google.com/maps/search/directions",
+          "snippet": "Find places, get directions, and explore the world with Google Maps ."
+        },
+        {
+          "title": "‎Google Maps App - App Store",
+          "url": "https://apps.apple.com/us/app/google-maps/id585027354",
+          "snippet": "Download Google Maps by Google on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Google Maps ."
+        },
+        {
+          "title": "Google Maps - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en-US",
+          "snippet": "Google Maps is a navigation and exploration app that helps you find the best routes, places, and experiences in the world. You can use live traffic data, voice and screen directions, offline maps , Street View, Immersive View, and more features to plan your trips and discover new things."
+        },
+        {
+          "title": "Google Maps",
+          "url": "https://www.google.com/maps/search/",
+          "snippet": "Search for places, businesses, or addresses and explore locations on Google Maps ."
+        },
+        {
+          "title": "Directions, Traffic &amp; Transit - Google Maps",
+          "url": "https://maps.google.com/maps/dir/?entry=wc",
+          "snippet": "Find local businesses, view maps and get driving directions in Google Maps ."
+        },
+        {
+          "title": "Google Maps - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Google_Maps",
+          "snippet": "Google Maps offers satellite imagery, street maps , 360° views, traffic conditions, and route planning for various modes of transportation. It was launched in 2005 by Google , after acquiring several companies that developed the technology and data behind it."
+        },
+        {
+          "title": "Google Maps",
+          "url": "https://maps.l.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        },
+        {
+          "title": "Google Maps",
+          "url": "https://www.google.com/maps/search/,+-",
+          "snippet": "Map data ©2026 Google Terms 10 km Why this ad?"
+        },
+        {
+          "title": "Google Maps",
+          "url": "https://www.google.com/maps/search/?hl=en-US",
+          "snippet": "Map data ©2026 Google Terms 50 km Nearby places"
+        }
+      ],
+      "paa_questions": [],
+      "related_searches": [],
+      "confidence": "medium",
+      "source": "DuckDuckGo HTML SERP proxy, not Google SERP"
+    },
+    {
+      "query": "google translate",
+      "intent": "commercial",
+      "serp_features": [],
+      "zero_click": null,
+      "ai_overview_present": null,
+      "ai_overview_cites_us": null,
+      "our_position": 9,
+      "top_3": [
+        {
+          "url": "https://translate.google.com/",
+          "type": "homepage",
+          "why_ranks": "Google Translate"
+        },
+        {
+          "url": "https://www.wikihow.com/Use-Google-Translate",
+          "type": "homepage",
+          "why_ranks": "How to Use Google Translate on Android, iOS, and Desktop - wikiHow"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/google-translate/id414706506",
+          "type": "homepage",
+          "why_ranks": "Google Translate - App Store"
+        }
+      ],
+      "site_matches": [],
+      "results": [
+        {
+          "title": "Google Translate",
+          "url": "https://translate.google.com/",
+          "snippet": "Google&#x27;s service, offered free of charge, instantly translates words, phrases, and web pages between English and over 100 other languages."
+        },
+        {
+          "title": "How to Use Google Translate on Android, iOS, and Desktop - wikiHow",
+          "url": "https://www.wikihow.com/Use-Google-Translate",
+          "snippet": "An in-depth guide to translating almost anything using your computer or mobile device Did you come across a language you don&#x27;t understand? Whether you&#x27;re learning something new or want quick information, you can use Google Translate on..."
+        },
+        {
+          "title": "Google Translate - App Store",
+          "url": "https://apps.apple.com/us/app/google-translate/id414706506",
+          "snippet": "Download Google Translate by Google on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Google Translate ."
+        },
+        {
+          "title": "Google Translate - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Google_Translate",
+          "snippet": "Learn about Google Translate , a multilingual neural machine translation service developed by Google to translate text, documents and websites. Find out how it evolved from a statistical machine translation service to a deep learning system, and what functions and features it offers."
+        },
+        {
+          "title": "Google Translate",
+          "url": "https://translate.google.com/details",
+          "snippet": "Send feedback Enter text to look up details"
+        },
+        {
+          "title": "Download &amp; use Google Translate",
+          "url": "https://support.google.com/translate/answer/6350850?hl=en&co=GENIE.Platform%3DDesktop",
+          "snippet": "You can translate text, handwriting, photos, and speech in over 200 languages with the Google Translate app. You can also use Translate on the web. You can get help from Google Translate in"
+        },
+        {
+          "title": "Google Translate - Chrome Web Store",
+          "url": "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb",
+          "snippet": "View translations easily as you browse the web. By the Google Translate team."
+        },
+        {
+          "title": "Google Translate adds live translation and language learning",
+          "url": "https://blog.google/products-and-platforms/products/translate/language-learning-live-translate/",
+          "snippet": "Google Translate&#x27;s new AI features make live conversations and language learning easier than ever. Real-time translation now lets you have natural back-and-forth conversations in over 70 languages."
+        },
+        {
+          "title": "Google",
+          "url": "https://www.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        },
+        {
+          "title": "Google Traductor",
+          "url": "https://translate.google.com.pr/",
+          "snippet": "El servicio de Google , que se ofrece sin costo, traduce al instante palabras, frases y páginas web del inglés a más de 100 idiomas."
+        }
+      ],
+      "paa_questions": [],
+      "related_searches": [],
+      "confidence": "medium",
+      "source": "DuckDuckGo HTML SERP proxy, not Google SERP"
+    },
+    {
+      "query": "google drive",
+      "intent": "commercial",
+      "serp_features": [],
+      "zero_click": null,
+      "ai_overview_present": null,
+      "ai_overview_cites_us": null,
+      "our_position": 10,
+      "top_3": [
+        {
+          "url": "https://drive.google.com/",
+          "type": "homepage",
+          "why_ranks": "Google Drive: Sign-in"
+        },
+        {
+          "url": "https://www.about.google/drive/",
+          "type": "homepage",
+          "why_ranks": "Personal Cloud Storage &amp; File Sharing Platform - Google"
+        },
+        {
+          "url": "https://www.tech2geek.net/how-to-sign-in-to-google-drive-and-access-your-files/",
+          "type": "homepage",
+          "why_ranks": "How to Sign In to Google Drive and Access Your Files"
+        }
+      ],
+      "site_matches": [],
+      "results": [
+        {
+          "title": "Google Drive: Sign-in",
+          "url": "https://drive.google.com/",
+          "snippet": "Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use)."
+        },
+        {
+          "title": "Personal Cloud Storage &amp; File Sharing Platform - Google",
+          "url": "https://www.about.google/drive/",
+          "snippet": "Learn about Google Drive&#x27;s file sharing platform that provides a personal, secure cloud storage option to share content with other users."
+        },
+        {
+          "title": "How to Sign In to Google Drive and Access Your Files",
+          "url": "https://www.tech2geek.net/how-to-sign-in-to-google-drive-and-access-your-files/",
+          "snippet": "Other Google Apps: Many other Google applications, such as Google Docs, Sheets, and Slides, offer direct links to Google Drive , allowing you to seamlessly save and access your files."
+        },
+        {
+          "title": "Google Drive - App Store",
+          "url": "https://apps.apple.com/us/app/google-drive/id507874739",
+          "snippet": "Download Google Drive by Google on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Google Drive ."
+        },
+        {
+          "title": "Google Drive - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Google_Drive",
+          "snippet": "Google Drive is a file-hosting service and synchronization service developed by Google . Launched on April 24, 2012, Google Drive allows users to store files in the cloud (on Google servers), synchronize files across devices, and share files. In addition to a web interface, Google Drive offers apps with offline capabilities for Windows and macOS computers, and Android and iOS smartphones and ..."
+        },
+        {
+          "title": "Google Drive: Share Files Online with Secure Cloud Storage | Google ...",
+          "url": "https://workspace.google.com/products/drive/",
+          "snippet": "Learn about Google Drive&#x27;s file sharing platform that provides a personal, secure cloud storage option to share content with other users."
+        },
+        {
+          "title": "How to use Google Drive - Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/how-to-use-google-drive/",
+          "snippet": "Google Drive has become the go-to suite for those looking to work online and store documents in the cloud. Check out our comprehensive set of tips and tricks."
+        },
+        {
+          "title": "What is Google Drive? A Beginner&#x27;s Guide to Cloud Storage",
+          "url": "https://geekflare.com/cloud/what-is-google-drive/",
+          "snippet": "Learn about Google Drive , a cloud storage solution for securely storing, accessing, and sharing your files online. Explore how to secure, performance, its benefits and more."
+        },
+        {
+          "title": "What is Google Drive? | Definition from TechTarget",
+          "url": "https://www.techtarget.com/searchmobilecomputing/definition/Google-Drive",
+          "snippet": "Google Drive is a cloud storage service that lets users store and share files. Learn how Drive facilitates real-time collaboration through its integration with Google Workspace apps."
+        },
+        {
+          "title": "Google",
+          "url": "https://www.google.com/",
+          "snippet": "Search the world&#x27;s information, including webpages, images, videos and more. Google has many special features to help you find exactly what you&#x27;re looking for."
+        }
+      ],
+      "paa_questions": [],
+      "related_searches": [],
+      "confidence": "medium",
+      "source": "DuckDuckGo HTML SERP proxy, not Google SERP"
+    }
+  ],
+  "query_source": "config"
+}

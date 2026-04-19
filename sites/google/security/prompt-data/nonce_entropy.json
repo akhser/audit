@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-04-18T19:06:30.709993+00:00",
+  "samples": [
+    {
+      "sample": 1,
+      "nonce": "s6hhU_5Aguqdg4arUYzbZw",
+      "entropy_bits_per_char": 4.187
+    },
+    {
+      "sample": 2,
+      "nonce": "eKLUBRudF_mTYDn0uzp9ug",
+      "entropy_bits_per_char": 4.243
+    },
+    {
+      "sample": 3,
+      "nonce": "Kc-OBUsA4GNnCpdNVmPUmQ",
+      "entropy_bits_per_char": 4.187
+    },
+    {
+      "sample": 4,
+      "nonce": "-lqDaLTQEVKZJDQTL-P_Ag",
+      "entropy_bits_per_char": 4.005
+    },
+    {
+      "sample": 5,
+      "nonce": "oqqB5XuBIAuMWF-dHLBq6g",
+      "entropy_bits_per_char": 3.936
+    },
+    {
+      "sample": 6,
+      "nonce": "ZSNB9M7k-vWsRQKSSZAulw",
+      "entropy_bits_per_char": 4.152
+    },
+    {
+      "sample": 7,
+      "nonce": "Hbhe3Q-Eg9gWmFsA0uRn0w",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 8,
+      "nonce": "hwzqNHD1lM8gQTL-q6gpAQ",
+      "entropy_bits_per_char": 4.187
+    },
+    {
+      "sample": 9,
+      "nonce": "-57ix_5OlkIaFh3PyjOKMw",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 10,
+      "nonce": "Do_DeuTCMNKmxJFuxvCSzw",
+      "entropy_bits_per_char": 4.096
+    },
+    {
+      "sample": 11,
+      "nonce": "Ljv_uBh0vSG6UmEsJMLHxQ",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 12,
+      "nonce": "wwMSTFUiJrGKRwp0aaqd-Q",
+      "entropy_bits_per_char": 4.152
+    },
+    {
+      "sample": 13,
+      "nonce": "0Xq1e6KswA73I4gtN0cLgA",
+      "entropy_bits_per_char": 4.187
+    },
+    {
+      "sample": 14,
+      "nonce": "mWORFvXKZweEspTvJBCeDg",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 15,
+      "nonce": "GaiaP5AuVh0K3BEQjUIRIw",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 16,
+      "nonce": "yj4-sHsV5ehioL6QefrM1g",
+      "entropy_bits_per_char": 4.278
+    },
+    {
+      "sample": 17,
+      "nonce": "0eJVmeVyFbx6Ba86BxXsqg",
+      "entropy_bits_per_char": 4.005
+    },
+    {
+      "sample": 18,
+      "nonce": "HjxNKaC3MXNfF3Y-AsABXw",
+      "entropy_bits_per_char": 4.096
+    },
+    {
+      "sample": 19,
+      "nonce": "SNlWNsQCg0f6VuAmRYDp9w",
+      "entropy_bits_per_char": 4.369
+    },
+    {
+      "sample": 20,
+      "nonce": "_jwYwZl03DlT-Y5D6e_rhQ",
+      "entropy_bits_per_char": 4.005
+    }
+  ],
+  "samples_with_nonce": 20,
+  "avg_entropy_bits_per_char": 4.174
+}

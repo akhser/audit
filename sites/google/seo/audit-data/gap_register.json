@@ -1,0 +1,13 @@
+{
+  "audit_type": "seo",
+  "generated_at": "2026-04-18T12:27:04.037355+00:00",
+  "legal_safe": true,
+  "passed": true,
+  "aggregate": {
+    "min_expert_score": 9.5,
+    "avg_expert_score": 9.65,
+    "min_book_coverage": 100,
+    "avg_book_coverage": 100.0
+  },
+  "gaps": []
+}

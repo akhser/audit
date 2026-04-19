@@ -1,0 +1,28 @@
+{
+  "brand": {
+    "knowledge_panel": false,
+    "wikidata_entry": null,
+    "wikipedia_page": false,
+    "brand_serp_composition": [
+      "official_site",
+      "official_site",
+      "official_site",
+      "official_site",
+      "official_site",
+      "official_site",
+      "official_site",
+      "botanik-sklep.pl",
+      "allegro.pl",
+      "pl.revieweuro.com"
+    ],
+    "brand_serp_negative_results": [
+      "https://botanik-sklep.pl/",
+      "https://allegro.pl/uzytkownik/Botanic_com_pl/architektura-ogrodowa-szklarnie-82279",
+      "https://pl.revieweuro.com/podlaskie/botanic-1496202"
+    ],
+    "entity_disambiguation_needed": true,
+    "entity_confidence_level": "low",
+    "confidence_note": "Brand query returns multiple non-target Botanic entities; no accessible Wikidata entry found during collection."
+  },
+  "authors": []
+}

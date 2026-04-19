@@ -1,0 +1,73 @@
+{
+  "method": "passive-repeat-navigation",
+  "pre_visit_cookies": [
+    {
+      "name": "SOCS",
+      "value_sample": "CAAaBgiAk4vP",
+      "secure": true,
+      "httponly": false,
+      "partitioned": false,
+      "samesite": "lax",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": "Tue, 18-May-2027 12:21:41 GMT",
+      "raw": "SOCS=CAAaBgiAk4vPBg; expires=Tue, 18-May-2027 12:21:41 GMT; path=/; domain=.google.com; Secure; SameSite=lax"
+    },
+    {
+      "name": "AEC",
+      "value_sample": "AaJma5sZ0GZ0",
+      "secure": true,
+      "httponly": true,
+      "partitioned": false,
+      "samesite": "lax",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": "Thu, 15-Oct-2026 12:21:41 GMT",
+      "raw": "AEC=AaJma5sZ0GZ0ybrwlq0jj7HCMOMiko3xuAnl4OlZo4zeAm8uGgwYe2WNWA0; expires=Thu, 15-Oct-2026 12:21:41 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax"
+    },
+    {
+      "name": "__Secure-ENID",
+      "value_sample": "33.SE=BKJEqa",
+      "secure": true,
+      "httponly": true,
+      "partitioned": false,
+      "samesite": "lax",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": "Wed, 19-May-2027 04:39:59 GMT",
+      "raw": "__Secure-ENID=33.SE=BKJEqauw3KzmkWDxDHsZeQRyaZH7zC0KiPJx0C-Hijm3NXWf5X2X80qdOSPeklKD5QtBcVai6si3JFZbpkoaLMO2JnbOUKC5M-tiC4gJDLVWH82ZQDNAEy9jekuolqhXF59KXB16bCdPhLa3O4NkfOleBP5bMQDlWBVjoPP21LGkNeLDUwTmOXBy94gPIWeE_c2yudc8LRYDtE2-epSRpxZegu8iHz__vSc7Te4L26Da8IeDL89oWUtROTkE7VJgTbhfDXQ; expires=Wed, 19-May-2027 04:39:59 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax"
+    },
+    {
+      "name": "__Secure-BUCKET",
+      "value_sample": "CGQ",
+      "secure": true,
+      "httponly": true,
+      "partitioned": false,
+      "samesite": null,
+      "domain": ".google.com",
+      "path": "/",
+      "expires": "Thu, 15-Oct-2026 12:21:41 GMT",
+      "raw": "__Secure-BUCKET=CGQ; expires=Thu, 15-Oct-2026 12:21:41 GMT; path=/; domain=.google.com; Secure; HttpOnly"
+    }
+  ],
+  "post_repeat_visit_cookies": [
+    {
+      "name": "__Secure-ENID",
+      "value_sample": "33.SE=SMfg5l",
+      "secure": true,
+      "httponly": true,
+      "partitioned": false,
+      "samesite": "lax",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": "Wed, 19-May-2027 04:39:59 GMT",
+      "raw": "__Secure-ENID=33.SE=SMfg5lcTzwMCTs8zr0-xkszHnfAESPnKfanQAJxdGR3ZkEVaXYC06xoozjKSwht1dc-0dwAGhUbyHuoth4gF_Vv0d7T8R5Bm5-q3Eyo--R5ANMoxOBjJtq3LS6UiCB3Cp7MIvVr8S3ECb4FSINxh9DCU012wqH-5c72nNb7a2iqlLLCH_9nRVTt3u7pwaIsUdJSEC3lKO45wMlzK0v0NtQpX5COY1DNSHuJtIFUHja3w-nsGk6GGRQUEB50mY3eBl3Z_qzQ; expires=Wed, 19-May-2027 04:39:59 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=lax"
+    }
+  ],
+  "new_on_repeat_visit": [],
+  "still_present_on_repeat_visit": [
+    "__Secure-ENID"
+  ],
+  "consent_ui_interaction_performed": false,
+  "notes": "This is a passive two-snapshot probe. It does not click a consent banner and should not be interpreted as a full consent-compliance test."
+}

@@ -1,0 +1,123 @@
+{
+  "pii_inventory": [
+    {
+      "category": "browser cookies",
+      "examples": [
+        "SOCS",
+        "AEC",
+        "__Secure-ENID",
+        "__Secure-BUCKET"
+      ],
+      "purpose": "session continuity, preferences, abuse prevention, telemetry",
+      "misactor": "processor or external"
+    }
+  ],
+  "fips_checklist": [
+    {
+      "principle": "Openness",
+      "status": "pass",
+      "evidence": "Observed cookies/forms are documented."
+    },
+    {
+      "principle": "Purpose specification",
+      "status": "pass",
+      "evidence": "Each observed category is paired with a purpose field."
+    },
+    {
+      "principle": "Collection limitation",
+      "status": "partial",
+      "evidence": "Passive probe only; full minimization requires authenticated flows."
+    },
+    {
+      "principle": "Use limitation",
+      "status": "partial",
+      "evidence": "Use inferred from surface behavior, not internal policy."
+    },
+    {
+      "principle": "Security safeguards",
+      "status": "pass",
+      "evidence": "Cookie flags and TLS posture observed."
+    },
+    {
+      "principle": "Individual participation",
+      "status": "partial",
+      "evidence": "No DSR workflow verified from the target surface."
+    },
+    {
+      "principle": "Accountability",
+      "status": "partial",
+      "evidence": "Discovery/security contact surfaces inspected."
+    },
+    {
+      "principle": "Consent quality",
+      "status": "partial",
+      "evidence": "Only passive cookie snapshots were collected; no UI consent interaction."
+    }
+  ],
+  "data_lifecycle": [
+    {
+      "stage": "Collect",
+      "evidence": "HTML forms and Set-Cookie headers"
+    },
+    {
+      "stage": "Store",
+      "evidence": "Browser cookies and server identity metadata"
+    },
+    {
+      "stage": "Use",
+      "evidence": "Session continuity, identity, anti-abuse, telemetry"
+    },
+    {
+      "stage": "Share",
+      "evidence": "Report-To / potential auth origins where present"
+    },
+    {
+      "stage": "Retain",
+      "evidence": "Cookie expiries when exposed"
+    },
+    {
+      "stage": "Delete",
+      "evidence": "Not directly observable from passive probes"
+    }
+  ],
+  "pet_mapping": [
+    {
+      "threat": "Linkability",
+      "pet_candidates": [
+        "rotating identifiers",
+        "partitioned cookies"
+      ]
+    },
+    {
+      "threat": "Identifiability",
+      "pet_candidates": [
+        "pseudonymization",
+        "minimized field collection"
+      ]
+    },
+    {
+      "threat": "Disclosure",
+      "pet_candidates": [
+        "TLS 1.3",
+        "HttpOnly",
+        "Secure cookies"
+      ]
+    },
+    {
+      "threat": "Unawareness",
+      "pet_candidates": [
+        "clear consent UI",
+        "security.txt / transparency docs"
+      ]
+    },
+    {
+      "threat": "Non-compliance",
+      "pet_candidates": [
+        "purpose limitation",
+        "retention controls",
+        "privacy-by-default configuration"
+      ]
+    }
+  ],
+  "oauth_discovery_present": false
+}

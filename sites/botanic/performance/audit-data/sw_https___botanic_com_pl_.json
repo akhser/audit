@@ -1,0 +1,46 @@
+{
+  "supported": true,
+  "registrations": [
+    {
+      "scope": "https://botanic.com.pl/",
+      "scriptURL": "https://botanic.com.pl/libraries/scripts/sw.js",
+      "state": "activated",
+      "updateViaCache": "imports"
+    }
+  ],
+  "cacheKeys": [],
+  "cacheItemCounts": {},
+  "swScriptAnalysis": [
+    {
+      "scriptURL": "https://botanic.com.pl/libraries/scripts/sw.js",
+      "size": 4808,
+      "contentType": "application/javascript",
+      "cacheControl": "max-age=31536000",
+      "tokens": {
+        "workboxKeyword": false,
+        "WorkboxSW": false,
+        "precacheAndRoute": false,
+        "registerRoute": false,
+        "skipWaiting": true,
+        "clientsClaim": false,
+        "NetworkFirst": false,
+        "CacheFirst": false,
+        "StaleWhileRevalidate": false,
+        "wbManifest": false,
+        "selfGoogle": false
+      },
+      "importScripts": [],
+      "buildArtifacts": {
+        "precacheManifestEntries": 0
+      },
+      "preview": "const cacheName = 'v2';\n\ncaches.delete('v1');\n\nself.addEventListener('install', (ev) => {\n    self.skipWaiting();\n});\n\nself.addEventListener('fetch', (ev) => {\n    const url = ev.request.url;\n    const destination = ev.request.destination;\n\n    const isAdmin = [\n        url.indexOf('admin') < 0,\n        url.indexOf('console') < 0,\n        url.indexOf('libraries') < 0,\n        url.indexOf('aurora') < 0,\n        url.indexOf(self.location.origin) === 0\n    ];\n\n    if (isAdmin.indexOf(false) >= 0) {"
+    }
+  ],
+  "runtimeNamespace": {
+    "hasWorkbox": false,
+    "hasWB_MANIFEST": false,
+    "hasWB_DISABLE": false,
+    "wbKeys": []
+  },
+  "errors": []
+}

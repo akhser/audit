@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<!--[if lte IE 8]>     <html lang="pl" class="lt-ie8"> <![endif]-->
+<!--[if IE 9]>         <html lang="pl" class="lt-ie8 lt-ie9"> <![endif]-->
+<!--[if gt IE 9]><!-->
+<html data-pwa="1" lang="pl"> <!--<![endif]-->
+
+<head data-features="WyJwcm9kdWN0X2J1bmRsZXMiLCJzYWFzX2JpbGxpbmciLCJyZWRpcmVjdHNfY29uZmlnIiwicmVkaXJlY3RzX2RvbWFpbnMiLCJyZWRpcmVjdHNfb2JqZWN0cyIsInJlZGlyZWN0c19yb3V0ZXIiLCJyZWRpcmVjdHNfYXBpIiwiYWxsZWdyb19kb3dubG9hZF9vcmRlcnMiLCJhbGxlZ3JvX2ltcG9ydF9hdWN0aW9ucyIsImFsbGVncm9fYXV0b19pbXBvcnRfYXVjdGlvbnMiLCJhbGxlZ3JvX3VwZGF0ZV9hdWN0aW9ucyIsInB3YSIsImFsbGVncm9fc2VuZF9zaGlwcGluZ19udW1iZXIiLCJzZW9fZ2Z4Iiwic2hvd19wcmVtaXVtX2ZlYXR1cmVzIiwicmVjb21tZW5kYXRpb25zX3RyYWNraW5nIiwicmVjb21tZW5kYXRpb25zX3N0YXRzX2FuYWx5emVyIiwib2JqZWN0c19zdGF0c19hbmFseXplciIsInJlY29tbWVuZGF0aW9uc19tb2RlbF9maXQiLCJyZWNvbW1lbmRhdGlvbnNfYWRtaW4iLCJiZWxsX21lc3NhZ2VzIiwiaW5wb3N0X21hcCIsIm5icF9jdXJyZW5jaWVzIiwicGF5bWVudF9ncGF5IiwicGFjemtvbWF0eV9kaXNhYmxlIiwiYWxsZWdyb19kb3dubG9hZF9vcmRlcnNfc3VyY2hhcmdlcyIsImFsbGVncm9fb3JkZXJfYW5kX3RyYW5zYWN0aW9uX3VpZF9maWx0ZXJzIiwiYWxsZWdyb19kb3dubG9hZF9vcmRlcnNfYWRkaXRpb25hbF9zZXJ2aWNlcyIsImFsbGVncm9fdXBkYXRlX3F1YW50aXR5X211bHRpYWN0aW9uIiwiYWxsZWdyb191cGRhdGVfcHJpY2VfbXVsdGlhY3Rpb24iLCJ0d29fZmFjdG9yIiwidHdvX2ZhY3Rvcl9zbXMiLCJhbGxlZ3JvX3RlbXBsYXRlX2V4dGVuZGVkIiwicHJvZHVjdF9kdXBsaWNhdGVfbmV3X29wdGlvbnMiLCJ3ZWJwdXNoX2FkbWluIiwiZGVmYXVsdF9maWx0ZXJfcHJvZmlsZXMiLCJmaWxlX21hbmFnZW1lbnQiLCJpbnBvc3RfcHd3IiwidHJhZmZpY19hbmFseXplciIsInNlYXJjaF9hZG1pbiIsInNlYXJjaF9jbGllbnQiLCJzZWFyY2hfaW5kZXhlciIsImF1cm9yYV9yZWZhY3RvcmluZyIsImFsbGVncm9fc3RhdHVzX21hcCIsImd0dV9jb2RlIiwibmV3X2RhdGVwaWNrZXIiLCJ2YXRfZXUiLCJuZXdfYWxsZWdyb190ZW1wbGF0ZV9jcmVhdG9yIiwiYWxsZWdyb19hc3NpZ25fdGF4X3ZhbHVlX211bHRpYWN0aW9uIiwiYWxsZWdyb19hdWN0aW9uc190YXhfdmFsdWVfZmlsdGVycyIsImFsbGVncm9fY3JlYXRvcl90YXhfc2VsZWN0aW9uX2xpc3QiLCJhbGxlZ3JvX2RldGVjdF9hbGxlZ3JvX3Byb2R1Y3RfbXVsdGlhY3Rpb24iLCJhbGxlZ3JvX2Fzc2lnbl9hbGxlZ3JvX3Byb2R1Y3RfbXVsdGlhY3Rpb24iLCJhbGxlZ3JvX2F1Y3Rpb25zX2hhc19hbGxlZ3JvX3Byb2R1Y3RfZmlsdGVycyIsImFsbGVncm9fcHJvZHVjdHNfaGFzX2FsbGVncm9fcHJvZHVjdF9maWx0ZXJzIiwiY2xlYW5fdXBfbWFpbF9sb2dzIiwibmV3X29yZGVyX25vdGVzIiwibmV3X2dhbGxlcnkiLCJ0cmFmZmljX25ld19yZXBvcnRzIiwicGVyZm9ybWFuY2VfcmVwb3J0cyIsImN1c3RvbWVyX3ByaXZhY3kiLCJpbWdfc2l6ZV9lZGl0YWJsZSIsImRpZ2l0YWxfbGlua3MiLCJjb2xsZWN0aW9ucyIsImdmeF9tZXRhZGF0YSIsInByb2dyZXNzaXZlX2Rpc2NvdW50cyIsInN0b2NrMF9zeW5jIiwic3RvY2swIiwiZmFjZWJvb2tfYnVzaW5lc3NfZXh0ZW5zaW9uIiwiZmFjZWJvb2tfY2FwaSIsInJlY29tbWVuZGF0aW9uc19jb21wdXRlX3N1bXNfb3B0aW1pemF0aW9uIiwicmVjb21tZW5kYXRpb25zX3N1bXNfb3B0aW1pemF0aW9uIiwid2FyZWhvdXNlc19sb2dzIiwid2FyZWhvdXNlcyIsImdvb2dsZV9hbmFseXRpY3NfdjQiLCJwcm9kdWN0X2R1cGxpY2F0ZV9jb2xsZWN0aW9ucyIsInJlc3RhcGlfd2l0aG91dF9sb2NrcyIsImRpc2FibGVfY2xpZW50X3Nlc3Npb25fdWFfcmV2YWxpZGF0ZSIsImNvbmRpdGlvbl9vbl9wcm9tb2NvZGVzbGlzdCIsInBob25lX3ZhbGlkYXRpb24iLCJ1cmxfcmVwYWlyX3N0cmluZ19kaXNhYmxlIiwicHJvZHVjdHNfb3JkZXIiLCJhbGxlZ3JvX2VycGJveCIsIm1haW5fcGFnZV9jb2xsZWN0aW9uIiwicmVicmFuZGluZ19hcGlsbyIsInNob3Blcl9zaGlwbWVudHMiLCJjYW1wYWdpbnNfdGlrdG9rIiwicHJvbW90aW9uc19wcm9kdWN0c19tYW51YWxfb3JkZXIiLCJuZXdfcHJvZHVjdHNfbWFudWFsX29yZGVyIiwiZnJvbnRza2luX2NvbmZpZ3VyYXRvciIsInBheW1lbnRfYXBwbGVfcGF5IiwiYnlfZGF0ZV9hZGRfc29ydF90eXBlcyIsInBheW1lbnRfZmluYW5jaW5nX2JydXR0byIsImNyZWF0ZV9tYWlsX21lc3NhZ2VfaWQiLCJzaG9wZXJfY2FtcGFpZ25zX25ld19kYXRhX3NvdXJjZSIsInNob3Blcl9jYW1wYWlnbnNfcmVwb3J0cyIsIm1pZ3JhdGVfc2VhcmNoX3NldHRpbmdzX2Zyb21fc2tpbiIsInBheXBvX2Jhbm5lciIsImFsbGVncm9fcHJvbW9fb3B0aW9ucyIsImFsbGVncm9fcHJvZHVjdGl6YXRpb24iLCJjb250cm9sX2NhdGVnb3J5X3JlZmFjdG9yIiwiYWxsZWdyb19wcm9ncmVzc192YWxpZGF0aW9uX2Vycm9yIiwiYWxsZWdyb19sb2NrX3Byb2Nlc3MiLCJwcm9kdWN0X2NhcmRfYWRkaXRpb25hbF93YXJlaG91c2VzX3NoaXBwaW5nX3RpbWUiLCJjbGllbnRfZmlsdGVyX2NsZWFuX2FzY2lpIiwiYmFza2V0X2FkZHJlc3NfcGx1Z2lucyIsInBvY3p0YV9wb2xza2FfaW5zdXJhbmNlIiwic2hvcGVyX2NhbXBhaWduc19vcmRlcl9lbWFpbCIsInNoaXBtZW50X2NyZWF0ZV9pbnZlcnRfc2hvcGVyc2hpcG1lbnQiLCJwYXJjZWxzX2NyZWF0ZV9vcmRlcl9pZF9ub3RlcyIsImFwcHN0b3JlX2FwaWxvX211bHRpX2NoYW5uZWwiLCJwYWxsZXRfcGFja2FnZSIsInNoaXBtZW50X2NyZWF0ZV9pbnZlcnRfYXBhY3prYSIsInNoaXBtZW50X2NyZWF0ZV9pbnZlcnRfcGFjemtvbWF0eSIsInNwX2lucG9zdF9wb2ludF90b19kb29yIiwic2hpcG1lbnRfY3JlYXRlX2ludmVydF9hbGxlZ3JvIiwic2hpcG1lbnRfY3JlYXRlX2ludmVydF9pbnBvc3QiLCJncGF5X2NsZWFuX3Bob25lX251bWJlciIsImNvdW50X3Byb2R1Y3RzX2luX29wdGlvbl92YWx1ZXNfZmlsdGVyX2F0X29uY2UiLCJvcHRpbWl6ZWRfcGxhY2Vfb3JkZXJfdHJhbnNhY3Rpb24iLCJkaXNhYmxlX3ByaWNlX2ZpbHRlcl9yYW5nZXMiLCJjYW1wYWdpbnNfd3BhZHMiLCJwYXJjZWxzX3ByaW50X2RvY3VtZW50c19uZXdfZmlsZW5hbWUiLCJvbW5pYnVzX2JhY2tlbmQiLCJvbW5pYnVzX2JhY2tlbmRfdjIiLCJvbW5pYnVzX2Zyb250ZW5kIiwic2l0ZW1hcF9hZGRpdGlvbmFsX29wdGlvbnMiLCJwYXltZW50X25ld19zZXJ2aWNlX2V4aXN0cyIsImd0YWdfZW1pdF9ldmVudCIsInBheV9wYWxfZXhwcmVzc19jaGVja291dF9yZXBhaXIiLCJPbmxpbmVQYXltZW50X1BheVBvX0ludGVncmF0aW9uIiwicGF5bWVudF9uZXdfb25saW5lcGF5bWVudF9mb3JtX3VwZGF0ZSIsImNhY2hlX3RhZ3Nfb3B0aW1pemVyIiwic2Vzc2lvbl9zdGFydHNfaW5fcmVhZF9vbmx5X21vZGUiLCJzdG9ja19vcHRpbWl6YXRpb24iLCJwYXltZW50X2JtX3Bob3RvX3ZlcmlmaWNhdGlvbiIsInBheW1lbnRfcmVmdW5kX3Byb2Nlc3Nfam9iIiwib25saW5lcGF5bWVudF9kaXNhYmxlX2FjY291bnRfbnVtYmVyX3R5cGUiLCJhcHBzdG9yZV9yZXR1cm5zIiwicGF5bWVudF9leHRlbmRfc3luY3MiLCJyZXZlcnNlX3BheW1lbnRfbmFtZV9kaXNwbGF5IiwicmVwZWF0aW5nX3BheXBvX3RyYW5zYWN0aW9ucyIsInBheW1lbnRfbmV3X2Zvcm1fYmFja2VuZCIsImFwcHN0b3JlX2FwaWxvIiwiY2FtcGFnaW5zX21zYWRzIiwiaW1wb3J0X2dmeF9mcm9tX3VybF9tb3ZlX291dF9vZl90cmFuc2FjdGlvbiIsInN0b2NrX2Zyb250X2NhY2hlX2tleSIsInVwZGF0ZV9nYXRld2F5X2lkIiwib25saW5lcGF5bWVudF9waG9uZV92YWxpZCIsImFwcHN0b3JlX3Nob3Blcl9jb25uZWN0Iiwicm91dGVyX3VybF9hZGRfcXVlcnlfcGFyYW1zIiwiZm1jX3N0YXJ0aW5nX2NvdW50ZXJfdmFsdWUiLCJuZXdfY29sbGVjdGlvbl9sYXlvdXQiLCJsb3lhbHR5X21haWxfcGVyX3VzZXIiLCJvbmxpbmVwYXltZW50X3JlZnVuZHNfZGJfdHJhbnNhY3Rpb24iLCJmbWNfbG9jYWxfY291bnRlciIsInBheW1lbnRfbm9uX2FjY291bnRlZF9hY3Rpdml0eV9zZXR0aW5ncyIsImR5bmFtaWNfb3B0aW9uc19mb3JfbmV3X2FjY291bnRzIiwicGF5bWVudF9maW5hbmNpbmdfbmV3X2Rlc2NyaXB0aW9uIiwid2Zpcm1hX2FwaV9hdXRoIiwiZnJvbnRfYXBpX3JlZ2lzdGVyX2ZpeCIsIm9tbmlidXNfcHJpY2VzIiwiZG9tYWluX21hbmFnZXJfc3luY19kb21haW5zX3JlZmFjdG9yIiwiZ29vZ2xlX2FuYWx5dGljc192NF9jYW1wYWlnbiIsInNob3Blcl9jYW1wYWlnbnNfYnV5X2NhbXBhaWduIiwic2hvcGVyX2NhbXBhaWduc19nb29nbGVfZ21jX25ld19yZXF1ZXN0X2hhc2giLCJwcm9tb19jb2Rlc19kYl90aW1lX2VuYWJsZWQiLCJvbmxpbmVwYXltZW50X3ppcGNvZGVfdmFsaWQiLCJ3ZWJkYXYiLCJhcGlfb3JkZXJzX2NyZWF0ZV9jdXJyZW5jeV9yYXRlIiwia2xhcm5hX3BheW1lbnRzIiwibmV3X2ZpbHRlcnNfY29uZmlnIiwiZ3BheV9lc2NhcGVfbWVyY2hhbnRfZGF0YSIsInByb21vdGlvbl90aW1lIiwiZGlzYWJsZV9kb3RwYXkiLCJjb25maWdfZ29vZ2xlX3JlbWFya2V0aW5nIiwiYXBpX3NwZWNpYWxfc2NvcGVzIiwicGF5bWVudHNfYm1fdG9fYXV0b3BheSIsInBheW1lbnRfY3JlYXRlX3NpbmdsZV90cmFuc2FjdGlvbnMiLCJwYXJ0bmVyX2dvb2dsZV9hbmFseXRpY3NfdjQiLCJhcGlfb3JkZXJfb3JpZ2luX3NwZWNpYWxfc2NvcGUiLCJvcmRlcl9waWNrdXBfcG9pbnRfZGJfZGVkaWNhdGVkX3NhdmUiLCJvcmRlcnNfcHJvcGVydGllc19hbGxlZ3JvX3NtYXJ0IiwicGF5bWVudF9wMjRfcmVmZXJyYWxfbGluayIsIm9yZGVyX3BpY2t1cF9wb2ludF9kYl9kZWRpY2F0ZWRfcmVhZCIsInBheW1lbnRfZG9jdW1lbnRfbnVtYmVyIiwicHJvbW9jb2RlX3RpbWUiLCJrbGFybmFfZHluYW1pY19iYW5uZXIiLCJkaXNhYmxlX3Byb2Nlc3NfYmFza2V0X3F1ZXVlIiwiZmVhdHVyZV9mbGFnc19hY2siLCJwYXltZW50c19ibV90b19hdXRvcGF5X2xpbmtzIiwib3JkZXJfcGF5bWVudF9tYWlscyIsInN0b3JlZnJvbnRfdXBkYXRlIiwiYWxsZWdyb19pbnRlZ3JhdGlvbl9saW1pdGVkIiwic3RvcmVmcm9udF9za2luc3RvcmVfdXBkYXRlcyIsInNob3Blcl9jYW1wYWlnbnNfb3JkZXJfY3JlYXRlZCIsInNob3Blcl9jYW1wYWlnbnNfb3JkZXJfYXBpX3V0bSIsIm9yZGVyX3BpY2t1cF9wb2ludF9jb21wYXRpYmlsaXR5Iiwib3JkZXJfcGlja3VwX3BvaW50X2luX2NvcmUiLCJzcGVjaWFsX29mZmVyc19zdG9ja3NfdjAiLCJjdXN0b21lcl9wcml2YWN5X3YyIiwibWljcm9zb2Z0X2FkcyIsInNob3Blcl9jYW1wYWlnbnNfYXBwc3RvcmVfbGlua3MiLCJjb29raWVfc2V0dGluZ3NfbGluayIsInBheW1lbnRfb25saW5lcGF5bWVudF9hZGRfZnVuZHMiLCJ1c2Vfb2JqZWN0X3N0b3JhZ2VfZm9yX3RodW1icyIsInByb2R1Y3Rfb3B0aW9uX2NvbG9yX3N0cnVjdF9hZ2dyZWdhdGVfZGF0YSIsInNob3BlclAyNF9wYXltZW50cyIsInBheW1lbnRfa2xhcm5hX2Zsb2F0X3Byb2R1Y3RfcXVhbnRpdHkiLCJwYXltZW50X3BheXVfcGVuZGluZ190cmFuc2FjdGlvbnNfc3luY2hyb25pemF0aW9uIiwicGF5bWVudF9hcHBsZV9wYXlfaW5fc2V0dGluZ3MiLCJzZWFyY2hfYWRtaW5fZXhjZXJwdF9zdXBwb3J0IiwibmV3X2NhcmRzX3ZpZXciLCJzdmVfZWRpdG9ycy1icmVhZGNydW1icyIsImdhX2NhbXBhaWduX21vdmVfZnJvbV9wbHVnaW5zIiwibWFpbF9vdHAiLCJzdmVfZ3JpZC1sYWJlbHMtdjIiLCJwYXltZW50c19kZWZhdWx0X3BheXBvX3Byb3ZpZGVyIiwic2hvcGVyX2NhbXBhaWduc19tZW51X2dvb2dsZV9kaXNhYmxlZCIsInN0b3JlZnJvbnRfc29jaWFsX2xvZ2luIiwic3RvcmVmcm9udF9zb2NpYWxfbG9naW5fZ29vZ2xlIiwic3RvcmVmcm9udF9zb2NpYWxfbG9naW5fZmFjZWJvb2siLCJzaG9wZXJfY2FtcGFpZ25zX2dvb2dsZV9hcHAiLCJzdmVfbmV3LWNvbG9yLXBpY2tlciIsInN2ZV9pbWFnZS1lZGl0b3IiLCJzdG9yZWZyb250X2xhbmd1YWdlcyIsInN0b3JlZnJvbnQiLCJzdG9yZWZyb250X2JlbGxfbWVzc2FnZSIsInAyNF9wYXltZW50X2dwYXkiLCJwMjRfcGF5bWVudF9hcHBsZV9wYXkiLCJmaWx0ZXJzX3JlZmFjdG9yIiwiZmluYW5jaW5nX25ld19vZmZlciIsInJldHVybl9xdWFudGl0eV90b19zdG9ja19hZnRlcl9jYW5jZWxlZF9vcmRlciIsInNob3Blcl9jYW1wYWlnbnNfZGlzYWJsZV9zaG9wZXJfdHJhZmZpYyIsInNob3Blcl9jYW1wYWlnbnNfbWVudV9mYWNlYm9va19kaXNhYmxlZCIsInNob3Blcl9jYW1wYWlnbnNfZmFjZWJvb2tfYXBwIiwic2hvcGVyX2NhbXBhaWduc19tZW51X2NhbXBhaWduc19kaXNhYmxlZCIsInN2ZV9wcmVkZWZpbmVkLWNvbHVtbnMiLCJzdG9yZWZyb250X21hY3JvcyIsInN0b3JlZnJvbnRfbWFjcm9zX2FkZCIsInN0b3JlZnJvbnRfbWFjcm9zX2VkaXQiLCJpbWFnZV9lZGl0b3IiLCJzdG9yZWZyb250X21hY3Jvc19kZWxldGUiLCJsaW1pdF9wcm9kdWN0X2ltYWdlc19jb3VudF9hcGkiLCJpbnBvc3RfcGF5IiwicGF5bWVudF9ibGlrMCIsInBheW1lbnRfcDI0X2Rpc2NsYWltZXIiLCJza2luc3RvcmVfc2tpbl9jb3B5IiwiYXBwc3RvcmVfbGlua3NfbWFrZV9pbnRlcm5hbGx5Iiwic3ZlX2R1cGxpY2F0aW9ucyIsImZhY2Vib29rX2J1c2luZXNzX2V4dGVuc2lvbl9zaW1wbGVfZ2FtbWEiLCJibV9vdmVyd3JpdGVfYW1sX2RhdGEiLCJzcGVjaWFsX29mZmVyc19kZWZhdWx0X3N0b2NrX2ZpeF9nYW1tYSIsInNwZWNpYWxfb2ZmZXJzX3N0b2Nrc192MSIsInNwZWNpYWxfb2ZmZXJzX3BlcmNlbnRhZ2UiLCJpbnBvc3RfcGF5X2NvZCIsIm1ldGFmaWVsZHNfYmluZCIsInN2ZV9yZXBlYXRlciIsInN2ZV9zdHJ1Y3R1cmUtZHJhZ2FuZGRyb3AiLCJzdG9yZWZyb250X2Jhc2tldF9saXN0Iiwic3BlY2lhbF9vZmZlcnNfbWFudWFsX3Byb21vIiwic3RvcmVmcm9udF9qc19uZXciLCJzdG9yZWZyb250X2pzX25ld19zYXZlIiwic3ZlX2hvdC1rZXlzIiwic2hvcGlsb19uZXdfbWVudSIsInNob3BpbG9faGlkZV9vbGRfbWVudSIsInBlcmZvcm1hbmNlX2xvYWRfcmVwb3J0cyIsInRyYWZmaWNfbG9hZF9hZ2dyZWdhdG9yIiwibWV0YWZpZWxkc19jYW5fYXNzaWduX3RvX2FwcCIsImdwc3JfcHJvZHVjdF9pbmZvcm1hdGlvbiIsImdwc3JfcHJvZHVjdF9pbmZvcm1hdGlvbl94bWwiLCJzdG9yZWZyb250X2dwc3IiLCJzdG9yZWZyb250X2VuYWJsZV90dXJib19wcmVmZXRjaCIsInBheW1lbnRzX2F1dG9wYXlfdmFsaWRhdGVfZG9jdW1lbnRfbnVtYmVyIiwicGF5bWVudF9zaG9wZXJQMjRfYmVsbCIsInN0b3JlZnJvbnRfZnVsbF9yZWdpc3RyYXRpb24iLCJnYWxsZXJ5X2xpc3QiLCJzdG9yZWZyb250X2Jhc2tldF9oaWRlX2Nvc3RfcGVyX2NvdW50cnkiLCJwcm9kdWN0X29wdGlvbl9zZWxlY3Rfc3RydWN0X2FnZ3JlZ2F0ZV9kYXRhIiwidGFza19tYWlsX3NlbmRfYnlfbWFuYWdlciIsInBheW1lbnRfY3VzdG9tX25hbWVfbGltaXQiLCJzdG9yZWZyb250X21hY3Jvc19oaXN0b3J5X3NhdmUiLCJzdG9yZWZyb250X21hY3Jvc19oaXN0b3J5Iiwic3RvcmVmcm9udF9tYWNyb3NfY2FuX2FjY2Vzc19vcmlnaW5hbCIsInBheW1lbnRzX3AyNF9pbnN0YWxsbWVudHNfaHViIiwic3RvcmVmcm9udF9mdWxsX3JlZ2lzdHJhdGlvbl9mb3JjZSIsInBheW1lbnRzX3N0cmlwZSIsImV4dGVybmFsX2ludGVncmF0aW9uc19hcGlfdG9rZW5zX2dhbW1hIiwiYXBpX3Rva2Vuc19hZG1pbl9tYW5hZ2VfZ2FtbWEiLCJzb2FwX2FwaV9hdXRoZW50aWNhdGVfYnlfdG9rZW5fZ2FtbWEiLCJhdXRvX25icF91cGRhdGVzX2dhbW1hIiwieG1sX2NhbXBhaWduc19rb2pvdHkiLCJpbnBvc3RfcGF5X3YyX3Vuc2V0IiwicGF5bWVudHNfcGF5bWVudF9jaGFubmVsc19uYW1lIiwiaW5wb3N0X3BheV9yZWZ1bmRzIiwiaW5wb3N0X3BheV92MiIsInNwZl92YWxpZGF0aW9uX2dhbW1hIiwiaHR0cHNfcmVkaXJlY3RfMzA4IiwicGF5bWVudHNfcDI0X2luc3RhbGxtZW50c19odWJfMF9vZmZlciIsInN0b2NrX2FkZGl0aW9uYWxfY29kZXNfaXBhIiwiaW5wb3N0X3BheV9nYWxsZXJ5Iiwic2hvcGVyX3NoaXBtZW50c19waG9uZV9wcmVmaXhfa29qb3R5IiwicGF5bWVudHNfaW5wb3N0X3BheV9zYXZlZF9rZXkiLCJtZXRhZmllbGRzX2hpZGVfc2NvcGUiLCJleHRlcm5hbF9zeXN0ZW1fbm90aWZpY2F0aW9uIiwic3RvcmVmcm9udF9uZXdfc2NoZW1hX3ZhbGlkYXRpb24iLCJmaWxlX3JvdGF0ZV9rb2pvdHkiLCJhcHBzdG9yZV9hcHBsaWNhdGlvbl9yZWRpcmVjdCIsInN2ZV9jb2x1bW4tc3BsaXQiLCJkYl90YWJsZV9jb21wYXJlX251bWVyaWNfZGF0YV90eXBlcyIsInByb2R1Y3RfZWRpdF9kYXRlX2dhbW1hIiwiZmlsdGVyX29wdGlvbnNfYXZhaWxhYmlsaXR5IiwibmJwX3RhYmxlX2JfdXBkYXRlc19rb2pvdHkiLCJwcm9kdWN0X2ltYWdlX3djYWdfa29qb3R5IiwiaW5saW5lX2VkaXRfdGV4dGFyZWFfa29qb3R5IiwidHJpYWxfbWFpbF9zZW5kaW5nX2Jsb2NrZWRfa29qb3R5IiwicGF5bWVudF9zdHJpcGVfdmVyaWZpY2F0aW9ucyIsInN3aWZ0X3Byb2R1Y3RfZ2Z4X25vX2NoZWNrIiwiYmlnZGF0YV9pbmRleF9wcm9kdWN0cyIsImJpZ2RhdGFfaW5kZXhfcHJvZHVjdHNfdmFyaWFudHMiLCJiaWdkYXRhX2luZGV4X3BhcmNlbHMiLCJiaWdkYXRhX2luZGV4X29yZGVycyIsImJpZ2RhdGFfaW5kZXhfb3JkZXJzX3Byb2R1Y3RzIiwiYmlnZGF0YV9pbmRleF9vcmRlcnNfdHJhbnNhY3Rpb25zIiwic3RmX2RlZmF1bHRfc29ydF9maXgiLCJhcHBzdG9yZV9uZXdfdXJsX2dlbmVyYXRpb25faXBhIiwiZmlsdGVyX3Byb2R1Y3RfYXR0cmlidXRlc192YWx1ZXNfaXBhIiwiZ3Bzcl9wcm9kdWN0X2luZm9ybWF0aW9uX3Bvc3RfZGVwbG95IiwiY2FjaGVfdGh1bWJuYWlsc19rb2pvdHkiLCJ3ZWJob29rc19mb3JfZXh0ZXJuYWxfcGF5bWVudHNfaXBhIiwiaW5wb3N0X3BheV9kZWJ1ZyIsInN0b3JlZnJvbnRfY29weV9za2luX2luX2JhY2tncm91bmQiLCJzdG9yZWZyb250X2ZpbHRlcnNfY2hlY2tzdW0iLCJmaWx0ZXJfb3B0aW9uc19hdmFpbGFiaWxpdHlfZml4X25vbl9zdG9jayIsInBheW1lbnRfcGF5cGFsZWNfbmV3X2J1dHRvbiIsImFyaWFfbGl2ZV9yd2QiLCJzdG9yZWZyb250X21vZHVsZXNfY29udGV4dHMiLCJpbnBvc3RfbmV3X2dlb3dpZGdldF9rb2pvdHkiLCJtaW5pbXVtX2NhcnRfdmFsdWVfZm9yX3NoaXBtZW50c19taW5fY29zdCIsInN2ZV93ZXN0Iiwic3ZlX3pvb20iLCJzdmVfZHJhZy13aG9sZS1ncmlkLWVsZW1lbnQiLCJzdmVfZ3JpZC1lbGVtZW50cy1jbGljay1hbmQtZWRpdCIsImRldl9zdmVfbmV3LWZvcm1zLWdyaWQiLCJkZXZfc3RvcmVmcm9udF9yZW1vdmVfbWFjcm8iLCJwYXltZW50c19wMjRfdG9wX3VwX2JhbGFuY2UiLCJkZXZfYmFza2V0X2lkIiwiZGV2X2ZpbHRlcl9vcHRpb25zX3N0b2NrX2ZpeCIsImZpbHRlcnNfZGlzYWJsZV9mdXp6eV9zZWFyY2giLCJhcHBsaWNhdGlvbnNfc3NvX2xvZ2luIiwiY29yZV9jdXJyZW5jeV9tZW1vcnlfY2FjaGUiLCJjb3JlX2VudGl0eV9yb3dfY2FjaGUiLCJjb3JlX3NraXBfYWRtaW5fbG9nc19mb3JfdXNlcm9ubGluZSIsImRldl9zdmVfcHJldmlldy1tb2RlIiwiZGV2X3N2ZV9pbWFnZS1iYWNrZ3JvdW5kIiwiZGV2X2JhY2tncm91bmRfaW1hZ2UiLCJiaWdkYXRhX2luZGV4X3NlYXJjaF9oaXN0b3J5IiwiYmlnZGF0YV9pbmRleF9zZXNzaW9ucyIsImRldl9yZWZlcmVyX2hvc3RfYW5hbHl6ZXIiLCJtZXJjaGFudF90cmFja2luZyIsInBheW1lbnRzX2FwX3ZlcmlmaWNhdGlvbl90cmFuc2ZlciIsImRldl9zeXN0ZW1faWNvbnMiLCJkZXZfc3RvcmVmcm9udF9zaW1wbGVfYmFza2V0X2FkZHJlc3MiLCJkZXZfc3ZlX3dlc3QtYnktZGVmYXVsdCIsImRldl9wcm9tb2NvZGVfY2FzZV9pbnNlbnNpdGl2ZSIsImRldl93ZWJob29rc195ZWFybHlfaW5kZXhpbmdfZWxhc3RpYyIsInBheW1lbnRzX2lucG9zdF9wYXlfdHJhbnNhY3Rpb25zX3NldHRsZW1lbnQiLCJwYXltZW50X2JsaWtsIiwiZGV2X2ltYWdlc191cGxvYWRzX3RvX2NvbGxlY3Rpb25zX2FuZF9jYXRlZ29yaWVzIiwiZGV2X3Zpc3VhbF9zdWJjYXRlZ29yaWVzIiwiZGV2X2Rpc2NvdW50c19maXgiLCJkZXZfY3NzX2NsYXNzX29uX2Zvcm1fZXJyb3JzIiwiZGV2X2Jhc2tldF91c2VfZG9tYWluX2xvY2FsZSIsImRldl9za2luc3RvcmVfaW1hZ2VfdmFsaWRhdG9yIiwiZGV2X3N2ZV9uZXctZm9ybXMtbW9kdWxlcyIsImRldl9zdmVfbmV3LWZvcm1zLXNldHRpbmdzIiwiZGV2X3N2ZV9yZXNpemFibGUtc2lkZWJhciIsImRldl9zdmVfd2VzdC1vbmx5Iiwic2hvcGVyX3Nzb19pbnRlZ3JhdGlvbiIsInBheW1lbnRzX2ZpbmFuY2luZ19kaXNhYmxlX2VyYmVvIiwiZGV2X3BheW1lbnRfdmlzaWJpbGl0eV9hbW91bnRfaXBhIiwicGF5bWVudHNfZXh0ZXJuYWxfaWZyYW1lX2lwYSIsImRldl9zZWFyY2hfaGlzdG9yeV9pbmRleGluZ19lbGFzdGljIiwic3RvcmVmcm9udF9hZG1pbl9wcmV2aWV3X2luYWN0aXZlX3Byb2R1Y3RzIiwiZGV2X3JlY29tbWVuZGF0aW9uX25vZm9sbG93IiwiZGV2X3N0b3JlZnJvbnRfcGFuZWxfY3VycmVuY3kiLCJkZXZfZmlsdGVyX29wdGlvbnNfdG9fc3RvY2tfb25seSIsImRldl9ub3RfY2xlYW5fbWFwX3RyZWUiLCJkZXZfc3RmXzQ0NzciLCJkZXZfcGF5cGFsZWNfYnV0dG9uX3Zpc2liaWxpdHkiLCJzaG9wZXJfc3NvX3NlbmRfY2hlY2tvdXRfZGF0YSIsInN0b3JlZnJvbnRfc29jaWFsX2xvZ2luX3Nob3Blcl9zc28iLCJyd2Rfc29jaWFsX2xvZ2luX3Nob3Blcl9zc28iLCJzaG9wZXJfc3NvX3Byb3ZpZGVycyIsInNob3BfZGlzYWJsZV9vbmVfZGF5X2FmdGVyX2hvbGlkYXkiLCJkZXZfZnJvbnRhcGlfc3dpdGNoX3RyYW5zbGF0aW9ucyIsImJ1Z3RyYWNrZXJfZXMiLCJkZXZfc3ZlLXRvZ2dsZS1za2luLXRyZWUtZWxlbWVudHMiLCJkZXZfaW5wb3N0X3BheV9idXR0b25fdmlzaWJpbGl0eSIsImRldl9nYV91c2VyX2RhdGFfZml4IiwicGF5bWVudF9ncGF5X2RiX2NvbmZpZyIsInBheW1lbnRzX3N0cmlwZV9kZWxldGVfY29uZmlndXJhdGlvbiIsInNob3Blcl9jbGkiLCJwMjRfcGF5bWVudF9oaWRlX25vbmVfcGxuX3BheW1lbnRzIiwiZGV2X2dwc3JfY29udGFjdF9mb3JtX3VybCIsInN0b3JlZnJvbnRfcmVnaXN0cmF0aW9uIiwic3ZlLXd5c2l3eWdfZnJvYWxhIiwiZGV2X3N2ZV9kYXRlLXRpbWUtcGlja2VycyIsImlucG9zdF9pbnRlcm5hdGlvbmFsIiwiZGV2X3NlbGVjdF92YXJpYW50X3dpZHRoX2ZpeCIsImRldl9zdG9yZWZyb250X2Jhc2tldF9nYXVnZXMiLCJpbWFnZXNfY2FjaGVfbmFtZV9yZXZlcnNhbCIsImRldl9pbnRlcm5hdGlvbmFsX29yZGVyX2luZGljYXRvcnMiLCJwYXltZW50c19zdHJpcGVfcmVmdW5kc19mcm9tX3N0cmlwZSIsImRldl9uYXRpdmVfbGFuZ19kaXNwbGF5IiwiZGV2X25ld19sYW5ndWFnZV9jb3B5aW5nIiwiZGV2X2ludGVybmF0aW9uYWxfY3VzdG9tZXJfaW5kaWNhdG9ycyIsImRldl9zdmVfbW9kdWxlX3RyYW5zbGF0aW9ucyIsImRldl9zdmVfaG90LWVkZ2VzIiwicGF5bWVudHNfbXJhdHkiLCJkZXZfc3RvcmVmcm9udF9mb3JtX2hvbmV5cG90Iiwic2hvcGVyX2NhbXBhaWduc19mYWNlYm9va19mZWVkX2NhbXBhaWduX2lkIiwic2hvcGVyX2NhbXBhaWduc19vcmRlcl9maWx0ZXJfcmVmYWN0b3IiLCJhcHBsaWNhdGlvbl9wYXltZW50X3N1cHBvcnRlZGN1cnJlbmNpZXNfaXBhIiwiYXBwbGljYXRpb25fcGF5bWVudF9zdXBwb3J0ZWRjdXJyZW5jaWVzX3dpdGhfZGVmYXVsdF9pcGEiLCJkZXZfZml4X2ZiZV9iYXNrZXRfdmFsdWVfcndkIiwiZGV2X2ZpeF9mYmVfYmFza2V0X3ZhbHVlX3N0b3JlZnJvbnQiLCJkZXZfZml4X2ZiZV9wdXJjaGFzZV92YWx1ZV9yd2QiLCJkZXZfZGl2aXNpb25fYnlfemVyb19maXgiLCJkZXZfY2hhbmdlX2VzX21heF9oaXRzX3NpemVfdXBfdG9fMTAwMDAiLCJwYXltZW50c19maW5hbmNpbmciLCJwYXltZW50c19maW5hbmNpbmdfeW91bGVuZCIsInBheW1lbnRzX2ZpbmFuY2luZ19uZXN0X2Jpem5lc3QiLCJwYXltZW50c19maW5hbmNpbmdfYnJ1dHRvXzIiLCJwYXltZW50c19maW5hbmNpbmdfYnJ1dHRvIiwiZGV2X3ZpZGVvX2xhenlfbG9hZCIsIm1lbnVfbmF2aWdhdGlvbl9yd2QiLCJkZXZfZmlsdGVyc19zdWJjYXRlZ29yaWVzX3djYWciLCJkZXZfYnVuZGxlX3dpdGhfc2FtZV92YXJpYW50c19maXgiLCJkZXZfYnVuZGxlX3dpdGhfc2FtZV92YXJpYW50c18yX2ZpeCIsImRldl9zZWFyY2hfcG9wdXBfZml4ZXMiLCJkZXZfZGVmYXVsdF92YXJpYW50c19maXgiLCJkZXZfc3RvcmVmcm9udF9hYnNfZmlsdGVyIiwiZGV2X2ZhcV9qc29uX2xkIiwiZGV2X3N2ZV9kZWZhdWx0X3ZhbHVlX251bGwiLCJkZXZfc3RvcmVmcm9udF9tZW51X29wdGltaXphdGlvbiIsImRldl90YWdfbGFiZWxfcmVkZXNpZ24iLCJkZXZfZW1wdHlfZmlsdGVyc19maXgiLCJkZXZfZ3JpZF9tb2JpbGVfd3JhcCIsImRldl9saXN0X2Rlc2NyaXB0aW9uX3BhZ2luYXRpb24iLCJzd2lmdF9wcm9kdWN0X2dmeF93cml0ZSIsInN3aWZ0X3Byb2R1Y3RfZ2Z4X3JlYWQiLCJzd2lmdF9wcm9kdWN0X2dmeF9mc19kaXNhYmxlZCIsImFwcHN0b3JlX3ByaWNpbmdfcGFja2FnZXMiLCJwYXltZW50c19hdXRvcGF5X2dwYXlfdG9rZW4iLCJkZXZfZ2lmX3N3aWZ0X3Byb2R1Y3RfZml4IiwiZGV2X3Nob3Blcl9zc29fd3d3IiwiZGV2X3NvY2lhbF9wcm92aWRlcnNfdXNlcl9jYWNoZSIsImRldl9zd2FwX2Jhc2tldF9hbmFseXRpY3NfZXZlbnRzIiwiZGV2X3N0b3JlZnJvbnRfYmFza2V0X3dhcmlhbnRzX2ZpeCIsImRldl9pbmNvcnJlY3RfdmFyaWFudHNfZml4IiwiZGV2X2ZpeF93ZWJwX3RodW1ibmFpbHMiLCJkZXZfcmVzZW5kX2NvbmZpcm1fcmVnaXN0ZXJfZW1haWwiLCJwYXltZW50X3AyNF9uZXdfc2V0dGluZ3NfcGF5bWVudF9jaGFubmVsc192aWV3IiwiZGV2X2J1bmRsZV9zZWxlY3RfZml4IiwiZGV2X2Zvcm1fY29udGFpbmVyIiwiZGV2X3N2ZV9yZXBlYXRlcl9kcmFnX2FuZF9kcm9wIiwiZGV2X3N2ZV9yZXBlYXRlcl9lZGl0X2xhYmVsIiwicGF5bWVudHNfcDI0X3RvcF91cF9iYWxhbmNlX3Blcl9jdXJyZW5jeSIsImRldl9zdG9yZWZyb250X2RvbnRfcmVuZGVyX3doZW5fbm9fY29udGV4dCIsImRldl9zZWxlY3RfcGxhY2Vob2xkZXIiLCJkZXZfZ2VvbG9jIiwiZGV2X2dlb2xvY19jdXJyZW5jeV9wYXJhbV9maXgiXQ==" data-ajaxbasket-mode="2">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <title>Szklarnia ogrodowa z poliwęglanu – Poradnik, Zalety i Trendy 2026</title>
+    <meta name="keywords" content="sklep, blog" />
+    <meta name="description" content="Marzysz o własnych warzywach przez cały rok? Sprawdź, dlaczego szklarnia ogrodowa z poliwęglanu to najlepszy wybór. Zobacz zalety, montaż i modele 2026" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <link rel="home" href="/" />
+    <link rel="shortcut icon" href="/skins/user/rwd_shoper_15/images/favicon.png">
+    
+    <link rel="preconnect" href="https://wisecommerce.pl/">
+    <link rel="preload" as="script" href="https://wisecommerce.pl/cdn/theme/wse_fronthelp.js?sci=456" />
+    <link rel="preload" as="style" href="https://wisecommerce.pl/cdn/theme/wse_custom_1.1.css?sci=456" />
+    <link rel="preload" as="script" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js" />
+
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="preconnect" href="//fonts.gstatic.com">
+    <link rel="preload" as="font" type="font/woff" href="/skins/user/rwd_shoper_15/images/rwd-custom.woff?gptqpz" crossorigin>
+    <link rel="preload" as="font" type="font/woff" href="/skins/user/rwd_shoper_15/images/fontawesome-webfont.woff?v=4.0.3" crossorigin>
+    <style>
+    .preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #fff;
+        z-index: 9999999;
+    }
+    .preloader.loaded {
+            display: none;
+        }
+        
+    </style>
+    <script type="text/javascript" src="https://wisecommerce.pl/cdn/theme/wse_fronthelp.js?sci=456"></script>
+    
+
+    <link id="csslink" rel="stylesheet" type="text/css" href="/skins/user/rwd_shoper_15/cache/sfc/MTk6NDU2OjUuMjYuMjA.css" />
+
+    <link rel="stylesheet" type="text/css" href="https://wisecommerce.pl/cdn/theme/wse_custom_1.1.css?sci=456" /> 
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/> 
+    <link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">  
+
+    <script>
+        const wseLogged =  false    </script>
+    <script type="text/javascript" src="/assets/js/frontstore/main.89d7cab569477aba6499.min.js"></script>
+    <script type="text/javascript" src="/userdata/public/locales/pl_PL.js?sci=456"></script>
+        <script type="text/javascript" src="/skins/user/rwd_shoper_15/js/user.js?sci=" defer></script>
+        
+    <script type="text/javascript" src="https://wisecommerce.pl/cdn/theme/wse_custom_1.1.js?sci=456"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+            
+    <script type="text/javascript" src="/upload/js/custom.js" defer></script>
+
+            <link rel="canonical" href="https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62" />
+        
+    
+            <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "/#organization",
+          "name": "Botanic",
+          "url": "/",
+          "logo": "/skins/user/rwd_shoper_15/images/logo.svg",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+48-739-109-625",
+            "contactType": "customer service"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ul. Podlaska 17",
+            "addressLocality": "Białystok",
+            "postalCode": "15-552",
+            "addressCountry": "PL"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@botanicpolska2696"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "/#website",
+          "url": "/",
+          "name": "Botanic",
+          "publisher": {
+            "@id": "/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "/pl_PL/searchquery/{search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <script src="https://dcsaascdn.net/js/front-api-1.5.0.min.js" async></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5KCPK6FS');</script>
+<!-- End Google Tag Manager -->
+
+
+<meta name="google-site-verification" content="hOg4XownfdRjTyjWHg4W8AuIPftN1bUyK_dqb9Uc1u4" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16606992802"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-16606992802', {'allow_enhanced_conversions':true});
+</script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js"></script>
+<script>
+    var wseProductDetails =
+    {
+        id: '',
+        availability_can_buy: '',
+        shortdesc: ``
+    }
+</script>
+<script>
+    var wseProductList = [
+        
+    ];
+ </script>
+ 
+ <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css"/>
+ 
+ <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "l6549bdd93");
+</script>
+
+
+<meta name="google-site-verification" content="pj1Mlm6GBOD-7aYD1_2R4rbFUhsK3TaZehENMiAZ1-c" />
+<meta name="google-site-verification" content="7RkxfgP-uZP_46u_mcyJ7L09cNeo5l7LsJW2wSpy4aE" />
+<script type="text/javascript" src='https://forms.zoho.com/js/zf_gclid.js'></script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=104806250', 'ym');
+
+    ym(104806250, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/104806250" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<style>
+  img { loading: lazy !important; }
+</style>
+<style id="wce-app-popup-live">body.wce_content-blurr>.wrap{filter:grayscale(100%) blur(4px)}.wce_popup-tiles-wrap{position:fixed;display:grid;align-content:start;grid-gap:10px;grid-template-columns:1fr 30px;width:250px;overflow:auto;padding:10px;z-index:100000;transform:scale(0);opacity:0;transition:transform .3s ease-in-out,opacity .3s ease-in-out;scrollbar-width:thin;scrollbar-color:#282828 #ededed}.wce_popup-tiles-wrap.wce_visible{transform:scale(1);opacity:1}.wce_popup-tiles-wrap::-webkit-scrollbar{width:9px}.wce_popup-tiles-wrap::-webkit-scrollbar-track{background:#ededed;border-radius:8px}.wce_popup-tiles-wrap::-webkit-scrollbar-thumb{background-color:#282828;border-radius:5px;border:2px solid #ededed}.wce_popup-tiles-wrap .wce_popup-trigger{display:flex;align-items:center;padding:5px 15px;min-height:48px;border-radius:3px;border:1px solid;transform:scale(1);transition:transform .3s ease-in-out;will-change:transition;cursor:pointer;box-shadow:0 0 10px 0 rgba(0,0,0,.2);box-sizing:border-box;position:relative}.wce_popup-tiles-wrap .wce_popup-trigger:before{content:"";position:absolute;inset:0;border-radius:3px;z-index:-1}.wce_popup-tiles-wrap .wce_popup-trigger:hover{transform:scale(1.1)}.wce_popup-tiles-wrap .wce_popup-tiles-wrap-close{display:flex;position:-webkit-sticky;position:sticky;width:26px;height:26px;justify-content:center;align-items:center;font-size:19px;top:0;right:0;border-radius:50%;color:#fff;background:#282828;border:2px solid #282828;cursor:pointer;transition:background-color .3s ease-in-out,color .3s ease-in-out,border-color .3s ease-in-out;z-index:1;box-shadow:0 0 0 2px #fff;font-family:Verdana}.wce_popup-tiles-wrap .wce_popup-tiles-wrap-close:after{content:"\00D7"}.wce_popup-consolidator{position:fixed;z-index:100000;top:0;left:0;right:0;bottom:0;overflow:auto;display:flex;flex-wrap:wrap;justify-content:center;align-content:center}.wce_popup-consolidator.wce_overflow-hidden,.wce_popup-consolidator.wce_overflow-hidden .wce_overlay-popup{overflow:hidden}.wce_popup-consolidator-close,.wce_popup-consolidator-trigger{position:fixed;width:48px;height:48px;line-height:48px;text-align:center;cursor:pointer}.wce_popup-consolidator-trigger{z-index:100000}.wce_popup-consolidator-trigger:before{font-family:FontAwesome;content:"\f0a2";font-weight:400;font-style:normal;display:block;text-align:center;position:relative;width:48px;height:48px;line-height:48px;font-size:27px;transform-origin:50% 0;animation:wce_bellShake 3s linear;animation-timing-function:linear;-webkit-animation-iteration-count:infinite;animation-iteration-count:infinite}.wce_popup-consolidator-trigger span{box-sizing:border-box;border:solid rgba(255,255,255,.2);display:block;white-space:pre;padding:0 15px;font-size:16px;overflow:hidden;transition:all .2s ease-in-out;transform:scaleX(0);position:absolute;top:0;bottom:0}.wce_popup-consolidator-trigger:hover:before{animation:none}.wce_popup-consolidator-trigger.wce_has-label:hover span{transform:scaleX(1)}.wce_popup-consolidator-trigger.wce_none{display:none}.wce_popup-consolidator-trigger.wce_minimize-animation{-webkit-animation-name:wce_minimizeTrigger;animation-name:wce_minimizeTrigger;-webkit-animation-duration:1s;animation-duration:1s;-webkit-animation-timing-function:ease-in-out;animation-timing-function:ease-in-out; pointer-events: none;}.wce_popup-consolidator-trigger.wce_minimize-animation:before{animation:none}.wce_popup-consolidator-trigger.wce_no-animation:before{animation:none}.wce_popup-consolidator-close{z-index:100002;top:0;right:0;color:#fff;font-size:48px;opacity:.7;transition:font-size .2s linear,opacity .2s ease-in-out;font-family:monospace}.wce_popup-consolidator-close:hover{font-size:60px;color:#fff;opacity:1}.wce_popup-consolidator:before{content:"";display:block;position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(255,255,255,0);opacity:0;transform:opacity .3s ease-in-out,background-color .3s ease-in-out}.wce_popup-consolidator:not(.wce_popup-active):before{background:#000;opacity:.75}.wce_popup-consolidator .wce_none,.wce_popup-tiles-wrap.wce_none{display:none!important}.wce_overlay-popup{position:absolute;top:0;left:0;width:100%;height:100%;padding:15px;overflow:auto;box-sizing:border-box;display:flex;align-items:center;justify-content:center}.wce_overlay-popup:not([style*=none])~.wce_overlay-popup{background:0 0}.wce_overlay-popup[data-window-type=gateway]{z-index:100003}.wce_overlay-popup:before{content:"";display:block;position:absolute;top:0;left:0;width:100%;height:100%}.wce_popup-close-overlay{position:absolute;inset:0;z-index:1;cursor:pointer}.wce_popup{font-size:14px;max-width:100%;max-height:100%;-webkit-animation-duration:.75s;animation-duration:.75s;z-index:2}.wce_popup .wce_popup-head{position:relative}.wce_popup .wce_popup-head .wce_popup-head-text{border-bottom:1px solid #d8d8d8;padding:15px;display:block;font-size:1.5vw;line-height:1.3em;word-wrap:break-word}@media screen and (max-width:874px){.wce_popup .wce_popup-head .wce_popup-head-text{font-size:13px}}@media screen and (min-width:1200px){.wce_popup .wce_popup-head .wce_popup-head-text{font-size:18px}}.wce_popup .wce_popup-footer{border-top:1px solid #d8d8d8;padding:15px;position:relative;text-align:center;display:grid;grid-gap:10px}.wce_popup .wce_popup-footer .btn{padding:5px 15px;display:inline-flex!important;min-height:48px;min-width:70px;justify-content:center;align-items:center}.wce_popup .wce_popup-footer .btn{width:100%;box-sizing:border-box}@media screen and (min-width:768px){.wce_popup .wce_popup-footer{grid-template-columns:1fr 1fr}}@media screen and (max-width:768px){.wce_popup .wce_popup-footer .btn{order:2}.wce_popup .wce_popup-footer .wce_goto-basket{order:1}}.wce_popup .wce_popup-close:not(.btn):not(.wce_popup-basket-product){display:block;position:absolute;width:26px;height:26px;line-height:23px;text-align:center;font-size:19px;top:-15px;right:-15px;border-radius:50%;color:#fff;background:#282828;border:2px solid #282828;cursor:pointer;transition:all .3s ease-in-out;z-index:1;box-shadow:0 0 0 2px #fff;font-family:Verdana}.wce_popup .wce_popup-close:not(.btn):not(.wce_popup-basket-product):hover{background:#fff;color:#282828}.wce_popup .wce_popup-body{position:relative}.wce_popup .wce_popup-body-frame,.wce_popup .wce_popup-body-image{position:absolute;top:0;right:0;left:0;bottom:0;display:flex;align-items:center;justify-content:center}.wce_popup .wce_popup-body-image picture{height:100%;width:100%}.wce_popup .wce_popup-body-image picture img{height:100%;width:100%;object-fit:scale-down}.wce_popup .wce_popup-body-image img{max-height:100%}.wce_popup .wce_popup-body-frame{margin:15px 0}.wce_popup .wce_popup-body-frame>*{padding:0 15px;overflow:auto;box-sizing:border-box;max-height:100%;line-height:1}.wce_popup .wce_popup-body-frame .resetcss p{margin-top:0}.wce_popup .wce_popup-body-form{padding:15px;position:absolute;bottom:0;left:0;right:0;z-index:1}.wce_popup .wce_popup-body-form .wce_popup-from-lay{display:flex}.wce_popup .wce_popup-body-form input[type=text]{margin:0;padding:0 10px;height:40px;line-height:38px;border:1px solid #d8d8d8;width:100%;min-width:0}.wce_popup .wce_popup-body-form .btn{padding:0 10px;border:none;height:40px;line-height:1em;overflow:hidden;min-width:120px;font-size:14px}.wce_popup .wce_popup-body-form~.wce_popup-body-frame{bottom:70px;margin-bottom:0}.wce_popup .wce_popup-body-form .wce_popup-body-proportion{position:absolute;width:100%;bottom:0;left:0}.wce_popup .wce_popup-body-form .wce_sender-container{position:absolute;top:0;left:0;z-index:100;width:100%;height:100%;display:none}.wce_popup .wce_popup-body-form .wce_sender-container.wce_visible{display:block}.wce_popup .wce_popup-body-form.loader .wce_sender-container{display:none}.wce_popup .wce_popup-body-form.loader:before{background:rgba(255,255,255,.3);top:15px;left:15px;right:15px;bottom:15px}.wce_popup .wce_popup-body-form.loader:after{font-size:18px;width:18px;height:18px;line-height:18px;text-align:center;top:calc(50% - 9px);left:30px}.wce_popup fieldset{position:relative}.wce_popup form{margin:0}.wce_popup .wce_alert{position:absolute;bottom:100%;left:15px;background:#fff;padding:5px;line-height:1em;font-size:11px;border-radius:3px}.wce_popup .wce_alert>p{position:relative;z-index:1}.wce_popup .wce_alert:before{content:"";display:block;width:7px;height:7px;background:#fff;transform:rotate(45deg);transform-origin:0 0;position:absolute;top:calc(100% - 5px);left:1em}.wce_popup .wce_alert.wce_error{color:#e4401c;border:1px solid #e4401c}.wce_popup .wce_alert.wce_error:before{border-right:1px solid #e4401c;border-bottom:1px solid #e4401c}.wce_popup .wce_alert.wce_success{color:#2d6b02;border:1px solid #2d6b02}.wce_popup .wce_alert.wce_success:before{border-right:1px solid #2d6b02;border-bottom:1px solid #2d6b02}.wce_popup .wce_disclaimer{position:absolute;bottom:100%;left:0;z-index:-1;width:100%}.wce_popup .wce_disclaimer .wce_disclaimer-label{display:inline-block;padding:.3em 1em;background:#fff;border-radius:3px 3px 0 0;box-shadow:0 0 10px 0 rgba(0,0,0,.2);color:#000;font-size:11px;cursor:pointer;border:solid #d8d8d8;border-width:1px 1px 0;opacity:1;transition:opacity .3s ease-in-out;will-change:opacity}.wce_popup .wce_disclaimer .wce_disclaimer-content{position:absolute;bottom:0;background:#fff;color:#000;border:solid #d8d8d8;border-width:1px 1px 0;border-radius:3px 3px 0 0;box-shadow:0 0 10px 0 rgba(0,0,0,.2);padding:10px;box-sizing:border-box;width:100%;max-height:280px;overflow:auto;transform:scaleY(0);transform-origin:100% 100%;transition:transform .3s ease-in-out;will-change:transform;scrollbar-width:thin;scrollbar-color:#282828 #fff}.wce_popup .wce_disclaimer .wce_disclaimer-content::-webkit-scrollbar{width:9px}.wce_popup .wce_disclaimer .wce_disclaimer-content::-webkit-scrollbar-track{background:#fff;border-radius:8px}.wce_popup .wce_disclaimer .wce_disclaimer-content::-webkit-scrollbar-thumb{background-color:#282828;border-radius:5px;border:2px solid #fff}.wce_popup .wce_disclaimer .wce_disclaimer-content-head{font-size:11px;font-weight:700;display:block}.wce_popup .wce_disclaimer .resetcss{font-size:11px}.wce_popup .wce_disclaimer .resetcss a:not(:hover){text-decoration:underline}.wce_popup .wce_popup-body-form input[type=text]:focus~.wce_disclaimer .wce_disclaimer-label,.wce_popup form:hover .wce_disclaimer .wce_disclaimer-label{opacity:0}.wce_popup .wce_popup-body-form input[type=text]:focus~.wce_disclaimer .wce_disclaimer-content,.wce_popup form:hover .wce_disclaimer .wce_disclaimer-content{transform:scaleY(1)}.wce_popup-basket-content{width:100%}.wce_popup-basket-content .resetcss{margin-bottom:30px}.wce_popup-basket-content .wce_popup-basket-nav{position:absolute;top:calc(50% - 24px);width:48px;height:48px;display:flex;justify-content:center;align-items:center;background:#fffcc;font-size:1.5em;cursor:pointer}.wce_popup-basket-content .wce_popup-basket-nav.wce_disabled{cursor:default;opacity:0}.wce_popup-basket-content .wce_popup-basket-nav.wce_prev{left:0}.wce_popup-basket-content .wce_popup-basket-nav.wce_prev:before{content:"\003c"}.wce_popup-basket-content .wce_popup-basket-nav.wce_next{right:0}.wce_popup-basket-content .wce_popup-basket-nav.wce_next:before{content:"\003e"}.wce_popup-products-wrap{position:relative;overflow:hidden}.wce_popup-products{display:flex;overflow-x:auto;overflow-y:hidden;margin:0 -15px;position:relative;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,0) rgba(255,255,255,0);container-name:wce_popup-products;container-type:inline-size}.wce_popup-products.wce_loading:before{content:"";display:block;height:256px}.wce_popup-products.wce_loading:after{content:"";display:block;width:23px;height:23px;border:3px solid;border-color:#282828 #d8d8d8 #d8d8d8 #d8d8d8;border-radius:50%;position:absolute;top:calc(50% - 13px);left:calc(50% - 13px);opacity:.6;-webkit-animation:wce-popup-loader .8s infinite linear;animation:wce-popup-loader .8s infinite linear}.wce_popup-products::-webkit-scrollbar{width:0}.wce_popup-products::-webkit-scrollbar-track{background:rgba(255,255,255,0);border-radius:0}.wce_popup-products::-webkit-scrollbar-thumb{background-color:rgba(255,255,255,0);border-radius:0;border:none}.wce_popup-products .wce_popup-basket-product{flex:1 0 33.33%;max-width:33.33%;display:block;padding:0 15px;box-sizing:border-box}@container wce_popup-products (width < 481px){.wce_popup-products .wce_popup-basket-product{flex:1 0 50%;max-width:50%}}@container wce_popup-products (width < 361px){.wce_popup-products .wce_popup-basket-product{flex:1 0 100%;max-width:100%;text-align:center}}.wce_popup-products .wce_popup-basket-product+.wce_popup-basket-product{border-left:1px solid #d8d8d8}.wce_popup-products .wce_popup-basket-product .wce_row{display:block}@media screen and (min-width:481px){.wce_popup-products .wce_popup-basket-product .wce_img-wrap{height:0;padding:0 0 100%;position:relative}.wce_popup-products .wce_popup-basket-product .wce_img-wrap img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:scale-down;background:#fff}}@media screen and (max-width:480px){.wce_popup-products .wce_popup-basket-product .wce_img-wrap{height:100px}.wce_popup-products .wce_popup-basket-product .wce_img-wrap img{max-height:100%;max-width:100%;margin:0 auto;display:block}}.wce_popup-products .wce_popup-basket-product .wce_name-wrap{margin:10px 0;position:relative;height:1.1em;line-height:1.05em;font-size:13px;overflow:hidden}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_name-wrap-inner{display:block;position:absolute;top:0;left:0;right:0;background:#fffcc;height:1.1em}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_name{display:block;min-height:1.1em}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_name+.wce_subproduct{margin-top:10px}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_variant{font-size:.8em;display:block;margin-top:10px}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_subproduct{font-size:.8em;padding-left:1.5em;position:relative}.wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_subproduct:before{content:"\2022";position:absolute;left:.2em;font-size:2em;top:1px}.wce_popup-products .wce_popup-basket-product .wce_price{line-height:1.3em}.wce_popup-products .wce_popup-basket-product .wce_price .wce_separator{margin:0 .3em}.wce_popup-products .wce_popup-basket-product:hover .wce_name-wrap{overflow:visible}.wce_popup-products .wce_popup-basket-product:hover .wce_name-wrap .wce_name-wrap-inner{top:auto;bottom:0;height:auto}@-webkit-keyframes wce-popup-loader{0%{-webkit-transform:rotate(0)}100%{-webkit-transform:rotate(359deg)}}@keyframes wce-popup-loader{0%{transform:rotate(0)}100%{transform:rotate(359deg)}}.wce_popup.wce_display-in{-webkit-animation-name:wce_bounceIn;animation-name:wce_bounceIn}.wce_popup.wce_display-in-left{-webkit-animation-name:wce_bounceInLeft;animation-name:wce_bounceInLeft}.wce_popup.wce_display-in-right{-webkit-animation-name:wce_bounceInRight;animation-name:wce_bounceInRight}.wce_popup.wce_display-out{-webkit-animation-name:wce_bounceOut;animation-name:wce_bounceOut}.wce_popup.wce_display-out-left{-webkit-animation-name:wce_bounceOutLeft;animation-name:wce_bounceOutLeft}.wce_popup.wce_display-out-left-top{-webkit-animation-name:wce_bounceOutLeftTop;animation-name:wce_bounceOutLeftTop}.wce_popup.wce_display-out-left-bottom{-webkit-animation-name:wce_bounceOutLeftBottom;animation-name:wce_bounceOutLeftBottom}.wce_popup.wce_display-out-right{-webkit-animation-name:wce_bounceOutRight;animation-name:wce_bounceOutRight}.wce_popup.wce_display-out-right-top{-webkit-animation-name:wce_bounceOutRightTop;animation-name:wce_bounceOutRightTop}.wce_popup.wce_display-out-right-bottom{-webkit-animation-name:wce_bounceOutRightBottom;animation-name:wce_bounceOutRightBottom}body.mobile .wce_popup .wce_popup-body-form .btn{min-width:60px}body.mobile .wce_popup .wce_popup-body-form .btn:before{font-family:FontAwesome;font-weight:400;font-style:normal;content:"\f061"}body.mobile .wce_popup .wce_popup-body-form .btn span{display:none}@-webkit-keyframes wce_bounceIn{20%,40%,60%,80%,from,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}20%{-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}40%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}60%{opacity:1;-webkit-transform:scale3d(1.03,1.03,1.03);transform:scale3d(1.03,1.03,1.03)}80%{-webkit-transform:scale3d(.97,.97,.97);transform:scale3d(.97,.97,.97)}to{opacity:1;-webkit-transform:scale3d(1,1,1);transform:scale3d(1,1,1)}}@keyframes wce_bounceIn{20%,40%,60%,80%,from,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}20%{-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}40%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}60%{opacity:1;-webkit-transform:scale3d(1.03,1.03,1.03);transform:scale3d(1.03,1.03,1.03)}80%{-webkit-transform:scale3d(.97,.97,.97);transform:scale3d(.97,.97,.97)}to{opacity:1;-webkit-transform:scale3d(1,1,1);transform:scale3d(1,1,1)}}@-webkit-keyframes wce_bounceOut{20%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}50%,55%{opacity:1;-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}to{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}}@keyframes wce_bounceOut{20%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}50%,55%{opacity:1;-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}to{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}}@-webkit-keyframes wce_bounceOutLeft{20%{opacity:1;-webkit-transform:translate3d(20px,0,0);transform:translate3d(20px,0,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,0,0);transform:translate3d(-2000px,0,0)}}@keyframes wce_bounceOutLeft{20%{opacity:1;-webkit-transform:translate3d(20px,0,0);transform:translate3d(20px,0,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,0,0);transform:translate3d(-2000px,0,0)}}@-webkit-keyframes wce_bounceOutLeftTop{20%{opacity:1;-webkit-transform:translate3d(20px,20px,0);transform:translate3d(20px,20px,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,-2000px,0);transform:translate3d(-2000px,-2000px,0)}}@keyframes wce_bounceOutLeftTop{20%{opacity:1;-webkit-transform:translate3d(20px,-20px,0);transform:translate3d(20px,20px,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,-2000px,0);transform:translate3d(-2000px,-2000px,0)}}@-webkit-keyframes wce_bounceOutLeftBottom{20%{opacity:1;-webkit-transform:translate3d(20px,-20px,0);transform:translate3d(20px,-20px,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,2000px,0);transform:translate3d(-2000px,2000px,0)}}@keyframes wce_bounceOutLeftBottom{20%{opacity:1;-webkit-transform:translate3d(20px,-20px,0);transform:translate3d(20px,-20px,0)}to{opacity:0;-webkit-transform:translate3d(-2000px,2000px,0);transform:translate3d(-2000px,2000px,0)}}@-webkit-keyframes wce_bounceOutRight{20%{opacity:1;-webkit-transform:translate3d(-20px,0,0);transform:translate3d(-20px,0,0)}to{opacity:0;-webkit-transform:translate3d(2000px,0,0);transform:translate3d(2000px,0,0)}}@keyframes wce_bounceOutRight{20%{opacity:1;-webkit-transform:translate3d(-20px,0,0);transform:translate3d(-20px,0,0)}to{opacity:0;-webkit-transform:translate3d(2000px,0,0);transform:translate3d(2000px,0,0)}}@-webkit-keyframes wce_bounceOutRightTop{20%{opacity:1;-webkit-transform:translate3d(-20px,20px,0);transform:translate3d(-20px,20px,0)}to{opacity:0;-webkit-transform:translate3d(2000px,-2000px,0);transform:translate3d(2000px,-2000px,0)}}@keyframes wce_bounceOutRightTop{20%{opacity:1;-webkit-transform:translate3d(-20px,20px,0);transform:translate3d(-20px,20px,0)}to{opacity:0;-webkit-transform:translate3d(2000px,-2000px,0);transform:translate3d(2000px,-2000px,0)}}@-webkit-keyframes wce_bounceOutRightBottom{20%{opacity:1;-webkit-transform:translate3d(-20px,-20px,0);transform:translate3d(-20px,-20px,0)}to{opacity:0;-webkit-transform:translate3d(2000px,2000px,0);transform:translate3d(2000px,2000px,0)}}@keyframes wce_bounceOutRightBottom{20%{opacity:1;-webkit-transform:translate3d(-20px,-20px,0);transform:translate3d(-20px,-20px,0)}to{opacity:0;-webkit-transform:translate3d(2000px,2000px,0);transform:translate3d(2000px,2000px,0)}}@-webkit-keyframes wce_bellShake{6%{-webkit-transform:rotate3d(0,0,1,15deg);transform:rotate3d(0,0,1,15deg)}12%{-webkit-transform:rotate3d(0,0,1,-10deg);transform:rotate3d(0,0,1,-10deg)}18%{-webkit-transform:rotate3d(0,0,1,5deg);transform:rotate3d(0,0,1,5deg)}24%{-webkit-transform:rotate3d(0,0,1,-5deg);transform:rotate3d(0,0,1,-5deg)}30%{-webkit-transform:rotate3d(0,0,1,0deg);transform:rotate3d(0,0,1,0deg)}}@keyframes wce_bellShake{6%{-webkit-transform:rotate3d(0,0,1,15deg);transform:rotate3d(0,0,1,15deg)}12%{-webkit-transform:rotate3d(0,0,1,-10deg);transform:rotate3d(0,0,1,-10deg)}18%{-webkit-transform:rotate3d(0,0,1,5deg);transform:rotate3d(0,0,1,5deg)}24%{-webkit-transform:rotate3d(0,0,1,-5deg);transform:rotate3d(0,0,1,-5deg)}30%{-webkit-transform:rotate3d(0,0,1,0deg);transform:rotate3d(0,0,1,0deg)}}@-webkit-keyframes wce_minimizeTrigger{0%{-webkit-transform:scale(1);transform:scale(1)}14%{-webkit-transform:scale(1.5);transform:scale(1.5)}28%{-webkit-transform:scale(1);transform:scale(1)}42%{-webkit-transform:scale(1.5);transform:scale(1.5)}70%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes wce_minimizeTrigger{0%{-webkit-transform:scale(1);transform:scale(1)}14%{-webkit-transform:scale(1.5);transform:scale(1.5)}28%{-webkit-transform:scale(1);transform:scale(1)}42%{-webkit-transform:scale(1.5);transform:scale(1.5)}70%{-webkit-transform:scale(1);transform:scale(1)}}body.wce_popup-leave-contact{background:0 0}body.wce_popup-leave-contact>.wrap{display:none}body.wce_popup-leave-contact #box_contact{margin:0;height:100vh;display:grid;align-items:flex-end;position:fixed;bottom:0;left:0;right:0}body.wce_popup-leave-contact #box_contact:after,body.wce_popup-leave-contact #box_contact:before{display:none}body.wce_popup-leave-contact #box_contact .bottombuttons{margin:0;justify-content:space-between;align-items:flex-end}body.wce_popup-leave-contact #box_contact .bottombuttons:after,body.wce_popup-leave-contact #box_contact .bottombuttons:before{display:none}body.wce_popup-leave-contact #box_contact .bottombuttons .f-grid-12{width:100%}body.wce_popup-leave-contact #box_contact .bottombuttons .btn{padding:0 10px;border:none;height:40px;line-height:1em;overflow:hidden;min-width:120px;font-size:14px}body.wce_popup-leave-contact form{margin:0;padding:15px}body.wce_popup-leave-contact #ask-recaptcha,body.wce_popup-leave-contact .g-recaptcha{width:auto;max-width:none;margin:0 0 -6px;-webkit-transform:none;-moz-transform:none;-o-transform:none;-ms-transform:none;transform:none}body.wce_popup-leave-contact #ask-recaptcha>div,body.wce_popup-leave-contact .g-recaptcha>div{max-width:none!important;width:auto!important;height:auto!important}body.wce_popup-leave-contact .alert{position:absolute}body.wce_popup-leave-contact.mobile #box_contact .bottombuttons{flex-wrap:wrap;justify-content:flex-end}body.wce_popup-leave-contact.mobile #box_contact .bottombuttons .btn{min-width:60px}body.wce_popup-leave-contact.mobile #box_contact .bottombuttons .btn:before{font-family:FontAwesome;font-weight:400;font-style:normal;content:"\f061"}body.wce_popup-leave-contact.mobile #box_contact .bottombuttons .btn span{display:none}.wce_preview-lock-events{pointer-events:none}</style>    <style id="wce_popup-custom"> .wce_popup-consolidator-trigger { background-color: #EBEBEB !important; color: #454545 !important; left: 0; top: 10px; } .wce_popup-consolidator, .wce_popup-consolidator-close, .wce_popup-consolidator-close:hover{ color: #383838; } .wce_popup-consolidator:not(.wce_popup-active):before{ background-color: #FFFFFF; opacity: 0; } {*.wce_popup-tiles-wrap .wce_popup-tiles-head{ background: #FFFFFF; }*} .wce_popup-tiles-wrap{ top: 10px; margin-top: 48px; max-height: calc(90vh - 10px - 48px); left: 0; grid-template-columns: 1fr 30px; transform-origin:0 0; } .wce_popup-tiles-wrap .wce_popup-trigger{ color: #383838; transform-origin: 0 100%; grid-column-start: 1; } .wce_popup-tiles-wrap .wce_popup-trigger:before{ background: #FFFFFF; opacity: 0; } .wce_popup-tiles-wrap .wce_popup-tiles-wrap-close{ grid-column-start: 2; } {*.wce_popup-tiles-wrap .wce_popup-trigger:before{ border-color: #383838; }*} /*widget_ico*/ .wce_popup-consolidator-trigger span{ left: 100%; background-color: #EBEBEB; border-width: 0 0 0 1px; transform-origin: 0 50%; } @media screen and (max-width: 768px){ .wce_popup-consolidator-trigger, .wce_popup-tiles-wrap { display: none !important; } } .wce_popup .wce_popup-head{ background-color: #ffffff; color: #3B3B3B; } .wce_popup .wce_popup-head .wce_popup-head-text{ border-color:#3B3B3B33; } .wce_popup .wce_popup-body, .wce_popup .wce_popup-footer{ background: #FFFFFF; color: #000000; } .wce_popup .wce_popup-footer{ border-color: #00000033; } .wce_popup-active .wce_overlay-popup:before{ background-color: #FFFFFF; opacity: 0.6; } .wce_popup-products .wce_popup-basket-product{ color: #000000; } .wce_popup-products .wce_popup-basket-product .wce_name-wrap .wce_name-wrap-inner{ background: #FFFFFFcc; } .wce_popup-basket-content .wce_popup-basket-nav{ color: #000000; background: #FFFFFFcc; } .wce_popup-products .wce_popup-basket-product + .wce_popup-basket-product{ border-color: #00000033; } .wce_popup{ box-shadow: 0 0 10vw 0 rgba(0,0,0,0.4); } </style>
+<meta name="shoper_campaigns_analytics_measurment_id" content="G-3Q5ZV276CY"/>
+
+    
+</head><body id="shop_news62" class="shop_news"><script>window.customerPrivacy.onPlatformConsentGranted(() =>{window.Shop = window.Shop || {}; Shop.values = Shop.values || {}; Shop.values.partnerEE=true; Shop.values.partnerData="17762820311414386";(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','shopLayer','GTM-T68LWS');});</script>
+    
+
+    
+<div class="wrap rwd">
+    <header class="row">
+                                    <div class="login-bar row container">
+                    <ul class="links inline">
+                                                                                    <li class="register">
+                                    <a href="/pl/reg" title="Zarejestruj się" class="register">
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1" >
+                                        <span>Zarejestruj się</span>
+                                    </a>
+                                </li>
+                                                        <li class="login">
+                                <a href="/pl/login" title="Zaloguj się" class="login">
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" >
+                                    <span>Zaloguj się</span>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+                            
+        
+        <div class="logo-bar row container">
+            <a href="/" title="Strona główna" class="link-logo link-logo-img">
+                                    <img src="/skins/user/rwd_shoper_15/images/logo.svg" alt="Producent szklarni ogrodowych z poliwęglanu - Botanic">
+                            </a>
+
+            <div class="header-contact-box">
+				<a href="tel:+48 833 070 023" class="hcb-phone">
+					<svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none">
+						<path d="M9.70003 1.33331C11.0589 1.47649 12.3281 2.07918 13.2979 3.0417C14.2677 4.00422 14.88 5.26892 15.0334 6.62665M9.70003 3.99998C10.3557 4.12927 10.9574 4.45266 11.427 4.92819C11.8965 5.40371 12.2123 6.0094 12.3334 6.66665M15 11.28V13.28C15.0007 13.4657 14.9627 13.6495 14.8883 13.8196C14.8139 13.9897 14.7048 14.1424 14.568 14.268C14.4312 14.3935 14.2697 14.489 14.0938 14.5485C13.9179 14.608 13.7315 14.6301 13.5466 14.6134C11.4952 14.3905 9.52462 13.6895 7.79329 12.5667C6.18251 11.5432 4.81685 10.1775 3.79329 8.56671C2.66661 6.82751 1.96545 4.84737 1.74662 2.78671C1.72996 2.60236 1.75187 2.41655 1.81096 2.24113C1.87004 2.0657 1.965 1.9045 2.0898 1.76779C2.2146 1.63108 2.36649 1.52185 2.53582 1.44706C2.70514 1.37227 2.88818 1.33355 3.07329 1.33338H5.07329C5.39683 1.33019 5.71048 1.44476 5.9558 1.65573C6.20111 1.8667 6.36134 2.15968 6.40662 2.48004C6.49104 3.12009 6.64759 3.74853 6.87329 4.35338C6.96299 4.59199 6.9824 4.85132 6.92923 5.10063C6.87606 5.34994 6.75253 5.57879 6.57329 5.76004L5.72662 6.60671C6.67566 8.27574 8.05759 9.65767 9.72662 10.6067L10.5733 9.76004C10.7545 9.5808 10.9834 9.45728 11.2327 9.40411C11.482 9.35094 11.7413 9.37035 11.98 9.46004C12.5848 9.68574 13.2132 9.8423 13.8533 9.92671C14.1771 9.9724 14.4729 10.1355 14.6843 10.385C14.8957 10.6346 15.0081 10.9531 15 11.28Z" stroke="#237A33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+					</svg>
+					<span>+48 833 070 023</span>
+				</a>
+				<div class="hcb-open">
+					Pon. - Pt. 8:00 - 17:00<br>
+Sb. 9:00 - 13:00<br>
+				</div>
+			</div>
+
+                                                <div class="basket right empty-basket">
+                        <a href="/pl/basket" title="Koszyk" class="count">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1">
+                            <span class="countlabel">
+                                <span>Koszyk:</span>
+                                <b>
+                                                                            (pusty)
+                                                                    </b>
+                            </span>
+                        </a>
+                    </div>
+
+                    <div class="basket-contain">
+                        <div class="basket-products">
+                            <ul class="basket-product-list">
+                                                            </ul>
+                        </div>
+                        
+                        <div class="basket-summery">
+                            <a href="/pl/basket">Idź do koszyka</a>
+                            <span class="basket-price">
+                                <span class="price-total">
+                                    <span>suma:</span>
+                                    <strong class="price-products">0,00 zł</strong>
+                                </span>
+                                                            </span>
+                        </div>
+                    </div>
+                            
+                            <div class="search__container">
+                    
+<form data-product-view-type="" data-search-promotions-route="/pl/promotions/1/default/1/newsName/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/newsId/62" data-base-dir="" class="js__search search search-form" action="/pl/s" method="post">
+    <div class="none bottest"><!-- <input name="bottest1" value="1" /> --> <input name="bottest2" /></div>
+    <div class="search-input search__input-area r--l-flex r--l-flex-vcenter">
+        <div class="search__input-area-item">
+            <span class="js__search-clear-btn search__btn icon icon-close search__icon none" role="button" aria-label="clear search input"></span>
+            <img class="search__loader none" src="/libraries/images/loader.svg" alt="">
+        </div>
+        
+        <div class="search__input-area-item search__input-area-item_grow">
+            <input
+                maxlength="255"
+                class="search__input"
+                name="search"
+                type="search"
+                autocomplete="off"
+                placeholder="Szukaj"
+                aria-label="Szukaj w sklepie"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+            >
+        </div>
+
+        <div class="search__input-area-item">
+            <span class="js__search-close-btn icon icon-back" role="button" aria-label="close search"></span>
+            <button
+                type="button"
+                class="js__search-submit-btn search-btn search__input-area-item btn btn-red search__btn-search r--l-flex r--l-flex-vcenter r--l-flex-hcenter"
+                aria-label="Szukaj"
+            >
+                <span class="fa fa-search search__icon_size-l"></span>
+            </button>
+        </div>
+    </div>
+
+    <div class="search__content" role="listbox" aria-label="Search results"></div>
+    
+    <input type="hidden" class="js__search-settings" value="eyJTSE9XX1BIUkFTRV9TVUdHRVNUSU9OUyI6MSwiU0hPUlRFTl9OQU1FUyI6MSwiU0hPV19NT0JJTEVfQlROIjoxLCJESVNQTEFZX0ZPUk1BVCI6MSwiUkVTVUxUU19QRVJfUEFHRSI6MTIsIkNBVEVHT1JJRVNfRU5BQkxFRCI6MSwiUFJPRFVDRVJTX0VOQUJMRUQiOjEsIlBST0RVQ1RTX0VOQUJMRUQiOjEsIkZST05UX09SSUdJTkFMX1FVRVJZX1BIUkFTRSI6IjAiLCJQUk9EVUNUX0FVVE9DT01QTEVURV9CVVRUT05fVkVSU0lPTiI6MSwiU0hPV19QUk9EVUNUU19QUklDRSI6MSwiU0hPV19QUk9EVUNUU19TQ09SRSI6MSwiU0hPV19QUk9EVUNUU19BVkFJTEFCSUxJVFkiOjF9">
+</form>                </div>
+                    </div>
+    </header>
+
+    <div class="menu row">
+        <nav class="innermenu row container relative" aria-label="Menu">
+                            <ul class="menu-list large standard" role="menubar">
+                    <li class="home-link-menu-li">
+                        <h3>
+                            <a href="/" title="Strona główna">
+                                <img src="/libraries/images/1px.gif" alt="Strona główna" class="px1">
+                            </a>
+                        </h3>
+                    </li>
+
+                                                                        <li
+                                                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/pl/i/Opinie-klientow/24"
+                                        title="Opinie klientów"
+                                        id="headlink13"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                aria-label="Opinie klientów.  Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Opinie klientów</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                            </li>
+                                                                                                <li
+                                                                    class="parent"
+                                                                                                    id="hcategory_39"
+                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/wszystkie-szklarnie"
+                                        title="Szklarnie ogrodowe"
+                                        id="headlink9"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                    aria-haspopup="true"
+                                                                                            aria-expanded="false"
+                                                                                                                            aria-label="Szklarnie ogrodowe. Naciśnij strzałkę w dół, by rozwinąć. Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Szklarnie ogrodowe</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                                                <div class="submenu level1">
+                <ul class="level1" role="menu" aria-label="Szklarnie ogrodowe">
+                                            <li
+                            class="parent"
+                            id="hcategory_16"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/szklarnie"
+                                    title="Szklarnie z poliwęglanu"
+                                    id="headercategory16"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Szklarnie z poliwęglanu. Steruj strzałkami góra/dół, aby nawigować. Naciśnij strzałkę w lewo, aby zmienić menu.Naciśnij strzałkę w prawo, aby rozwinąć."
+                                                                            aria-haspopup="true"
+                                                                                    aria-expanded="false"
+                                                                                                            >
+                                    <span>Szklarnie z poliwęglanu</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                                                                        <div class="submenu level2">
+                <ul class="level2" role="menu" aria-label="Szklarnie z poliwęglanu">
+                                            <li
+                            class=""
+                            id="hcategory_47"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/szklarnie-rolnik"
+                                    title="Szklarnie Rolnik"
+                                    id="headercategory47"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Szklarnie Rolnik. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Szklarnie Rolnik</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_48"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/szklarnie-partner"
+                                    title="Szklarnie Partner"
+                                    id="headercategory48"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Szklarnie Partner. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Szklarnie Partner</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_46"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/duze-szklarnie-ogrodowe"
+                                    title="Duże szklarnie ogrodowe"
+                                    id="headercategory46"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Duże szklarnie ogrodowe. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Duże szklarnie ogrodowe</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_45"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/tunele-ogrodowe-z-poliweglanu"
+                                    title="Tunele ogrodowe z poliwęglanu"
+                                    id="headercategory45"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Tunele ogrodowe z poliwęglanu. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Tunele ogrodowe z poliwęglanu</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                    </ul>
+            </div>                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_21"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/akcesoria-do-szklarni"
+                                    title="Akcesoria do Szklarni"
+                                    id="headercategory21"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Akcesoria do Szklarni. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Akcesoria do Szklarni</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                    </ul>
+            </div>                                                            </li>
+                                                                                                <li
+                                                                                                    id="hcategory_20"
+                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/wiaty-samochodowe"
+                                        title="Wiaty samochodowe"
+                                        id="headlink8"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                aria-label="Wiaty samochodowe.  Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Wiaty samochodowe</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                            </li>
+                                                                                                <li
+                                                                                                    id="hcategory_44"
+                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/Kurniki"
+                                        title="Kurniki dla kur"
+                                        id="headlink16"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                aria-label="Kurniki dla kur.  Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Kurniki dla kur</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                            </li>
+                                                                                                                                            <li
+                                                                    class="parent"
+                                                                                                    id="hcategory_19"
+                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/grzadki-i-klomby"
+                                        title="Grządki i klomby"
+                                        id="headlink7"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                    aria-haspopup="true"
+                                                                                            aria-expanded="false"
+                                                                                                                            aria-label="Grządki i klomby. Naciśnij strzałkę w dół, by rozwinąć. Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Grządki i klomby</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                                                <div class="submenu level1">
+                <ul class="level1" role="menu" aria-label="Grządki i klomby">
+                                            <li
+                            class=""
+                            id="hcategory_29"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/grzadki-ogrodowe"
+                                    title="Grządki ogrodowe"
+                                    id="headercategory29"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Grządki ogrodowe. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Grządki ogrodowe</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_30"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/klomby-ogrodowe"
+                                    title="Klomby ogrodowe"
+                                    id="headercategory30"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Klomby ogrodowe. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Klomby ogrodowe</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                            <li
+                            class=""
+                            id="hcategory_31"
+                            role="none"
+                        >
+                            <h3 role="none">
+                                <a
+                                    href="/kompostowniki"
+                                    title="Kompostowniki"
+                                    id="headercategory31"
+                                    class="spanhover"
+                                    role="menuitem"
+                                    aria-label="Kompostowniki. Steruj strzałkami góra/dół, aby nawigować. Strzałki lewo/prawo zmieniają menu."
+                                                                    >
+                                    <span>Kompostowniki</span>
+                                    <img src="/libraries/images/1px.gif" alt="" class="px1" />
+                                </a>
+                            </h3>
+                            
+                                                    </li>
+                                    </ul>
+            </div>                                                            </li>
+                                                                                                <li
+                                                                                                role="none"
+                            >
+                                <h3 role="none">
+                                    <a
+                                                                                href="/pl/i/Zostan-Partnerem-B2B/35"
+                                        title="Zostań Partnerem B2B"
+                                        id="headlink17"
+                                        class="spanhover mainlevel"
+                                        role="menuitem"
+                                                                                aria-label="Zostań Partnerem B2B.  Strzałki lewo/prawo zmieniają menu."
+                                    >
+                                        <span>Zostań Partnerem B2B</span>
+                                        <img src="/libraries/images/1px.gif" alt="" class="px1">
+                                    </a>
+                                </h3>
+                                                            </li>
+                                                            </ul>
+            
+                            <ul class="menu-mobile rwd-show-medium rwd-hide-full">
+                    <li class="menu-mobile-li small-menu flex flex-4">
+                        <a href="/" title="Menu" aria-label="Menu" class="fa fa-align-justify">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1" role="presentation">
+                        </a>
+                    </li>
+                    <li class="menu-mobile-li small-search flex flex-4" id="activ-search">
+                        <a title="Szukaj" aria-label="Szukaj" class="fa fa-search">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1" role="presentation">
+                        </a>
+                    </li>
+                    <li class="menu-mobile-li small-panel flex flex-4" id="activ-panel">
+                        <a href="/pl/panel" title="Moje konto" aria-label="Moje konto" class="fa fa-user">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1" role="presentation">
+                        </a>
+                    </li>
+                    <li class="menu-mobile-li small-cart flex flex-4">
+                        <a href="/pl/basket" title="Koszyk" aria-label="Koszyk" class="icon icon-custom-cart" data-basket-count="0">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1" role="presentation">
+                        </a>
+                    </li>
+                </ul>
+                    </nav>
+    </div>
+    
+    <div class="breadcrumbs large tablet row">
+        <div class="innerbreadcrumbs row container">
+            <a href="/" title="Strona główna" rel="nofollow" class="breadcrumb-home left">
+                <img src="/libraries/images/1px.gif" alt="" class="px1">
+                <span>Strona główna:</span>
+            </a>
+
+            <ul class="path left inline">
+                
+                                    <li class="bred-1 ">
+                        <a href="/">                            <span class="raq">&raquo;</span>
+                            <span>Strona główna</span>
+                        </a>                    </li>
+                                    <li class="bred-2 ">
+                        <a href="/pl/blog">                            <span class="raq">&raquo;</span>
+                            <span>Blog</span>
+                        </a>                    </li>
+                                    <li class="bred-3 last">
+                                                    <span class="raq">&raquo;</span>
+                            <span>Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026</span>
+                                            </li>
+                            </ul>
+        </div>
+    </div>
+
+                
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Strona główna",
+          "item": "/"
+        }
+        
+                
+                                      ,{
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Strona główna",
+              "item": "/"
+            }
+                                                    ,{
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Blog",
+              "item": "/pl/blog"
+            }
+                                                    ,{
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026",
+              "item": "//pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62"
+            }
+                                    ]
+    }
+    </script>
+
+                    
+                        
+    
+            
+        
+                    
+        
+                    
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"Article",
+      "mainEntityOfPage":{
+        {"@type":"WebPage","@id":"https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62"}
+      ,
+      "headline":"Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026",
+      "description":"Marzysz o własnych warzywach przez cały rok? Sprawdź, dlaczego szklarnia ogrodowa z poliwęglanu to najlepszy wybór. Zobacz zalety, montaż i modele 2026",
+              "image":"https://botanic.com.pl/userdata/public/news/images/62.jpg",
+            "author":{
+        "@type":"Person",
+        "name":"Botanic"
+      },
+      "publisher":{
+        "@type":"Organization",
+        "name":"Botanic",
+        "logo":{
+          "@type":"ImageObject",
+          "url":"https://botanic.com.pl/skins/user/rwd_shoper_15/images/logo.svg"
+        }
+      },
+      "datePublished":"2026-00-11",
+      "dateModified":"2026-00-11"
+    }
+    </script>
+
+    <div class="main row">
+        <div class="innermain container">
+            <div class="s-row">
+                
+                <div class="centercol s-grid-12">
+                    
+
+                    <article class="box" id="box_article">
+                        <div class="row article-header">
+                            <img src="/libraries/images/1px.gif" alt="" class="px1">
+                            <span class="article-name">Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026</span>
+                                                    </div>
+
+                        <div class="row article-info">Dodano: <span class="article-date">11-02-2026</span> w kategorii: <span class="article-categories">-</span></div>
+
+                        <div class="resetcss row article-content">
+                                                            <img class="article-image" src="/userdata/public/news/images/62.jpg" alt="Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026">
+                                                        <p>Szklarnie zmieniły się przez ostatnie lata. Przestały być ciężkie, drogie i skomplikowane w montażu. <a href="/szklarnie">Szklarnia ogrodowa z poliwęglanu</a> daje możliwość uprawy warzyw, kwiatów i roślin egzotycznych przez cały rok, bez względu na kaprysy pogody. Jak wybrać odpowiednią konstrukcję i jakie korzyści otrzymasz w atrakcyjnej cenie — odpowiemy w poniższym artykule.</p>
+<h2>Dlaczego warto wybrać szklarnie z poliwęglanu?</h2>
+<p><img src="/userdata/public/assets//polycarbonate-panels-insulation-structure.webp" alt="Zbliżenie na komorową strukturę poliwęglanu i stalowy profil szklarni." width="1344" height="768" /></p>
+<p>Po pierwsze, jest to ochrona roślin i stabilna temperatura przez cały rok. Poliwęglan ma komory powietrza w środku, które działają jak termos — ciepło zostaje w szklarni dłużej. Nocą temperatura spada wolniej, co chroni rośliny wrażliwe na chłód. Poliwęglan nie pęka jak szkło, wytrzymuje grad i silny wiatr bez uszkodzeń. Jeśli dogrzewasz szklarnię zimą, rachunki za prąd będą niższe niż przy szklanej konstrukcji o tych samych wymiarach.</p>
+<p>Szklarnie ogrodowe z poliwęglanu wyprodukowane są z ocynkowanej stali, która nie rdzewieje i wytrzymuje obciążenie śniegiem. Nowoczesne modele są precyzyjnie wykonane — profile pasują dokładnie, połączenia są szczelne, a montaż nie sprawia problemów. Poliwęglanowe panele są lekkie, ale wytrzymałe. Możesz je montować bez obawy, że pękną przy pierwszym dotyku. </p>
+<h2>Co wyróżnia szklarnie z poliwęglanu?</h2>
+<p><img src="/userdata/public/assets//reenhouse-interior-diffused-light-vegetables.webp" alt="Wnętrze szklarni z poliwęglanu z uprawą pomidorów w rozproszonym świetle." width="1344" height="768" /></p>
+<p>Nowoczesny model z poliwęglanu daje roślinom równomierne światło bez ostrych refleksów, które mogłyby poparzyć liście. Dzięki właściwościom poliwęglanu rośliny dostają optymalne nasłonecznienie przez cały dzień. Jako efekt pomidory, papryka i ogórki rosną szybciej, a możesz też uprawiać rośliny egzotyczne, np. cytryny czy awokado.</p>
+<p>Dlaczego poliwęglan sprawdza się w szklarniach ogrodowych:</p>
+<ul>
+<li>wytrzymuje uderzenia i ekstremalne warunki atmosferyczne,</li>
+<li>komory powietrzne w panelach zapewniają dobrą izolację termiczną,</li>
+<li>światło rozprasza się równomiernie, rośliny nie dostają poparzeń,</li>
+<li>materiał jest lekki, montaż i transport nie sprawiają problemów,</li>
+<li>długa żywotność bez utraty przezroczystości,</li>
+<li>brak ostrych odłamków przy uszkodzeniu.</li>
+</ul>
+<p>Możesz wybrać model dopasowany do powierzchni ogrodu, rodzaju upraw i budżetu. Poliwęglan nie traci przezroczystości ani wytrzymałości przez lata użytkowania. Czyszczenie jest proste – wystarczy zmyć panele wodą z węża.</p>
+<h2>Jak wybrać szklarnię do swojego ogrodu?</h2>
+<p><img src="/userdata/public/assets//medium-size-greenhouse-layout-shelves.webp" alt="Średnia szklarnia ogrodowa z wyposażeniem, półkami i taczką." width="1344" height="768" /></p>
+<p>Wybór zależy od miejsca w ogrodzie i tego, co planujesz uprawiać. Mini szklarnie sprawdzają się na małych działkach i wystarczają do warzyw dla 2–3 osobowej rodziny. Średnie modele to dobry wybór dla większości ogrodów. Wejdziesz tam z wózkiem, zmieścisz grządki i regały. Duże modele to opcja dla zaawansowanych upraw lub małej produkcji. </p>
+<h3>Wentylacja vs ocieplenie – co sprawdzi się lepiej?</h3>
+<p><img src="/userdata/public/assets//greenhouse-roof-window-ventilation.webp" alt="Otwarte okno dachowe w szklarni zapewniające odpowiednią wentylację." width="1344" height="768" /></p>
+<p>Latem bez wentylacji rośliny się uduszą. Podstawowy model powinien mieć przynajmniej jedno okno i otwory boczne, które możesz regulować. Jeśli chcesz uprawiać przez zimę, pomyśl o ogrzewaniu. Ocieplenie ma sens tylko wtedy, gdy rzeczywiście będziesz korzystać ze szklarni zimą — na rośliny egzotyczne lub warzywa poza sezonem warto zainwestować w grubsze panele poliwęglanowe. W polskim klimacie dla większości upraw wystarczy szklarnia z wentylacją i standardowymi panelami.</p>
+<h2>Korzyści z użytkowania szklarni poliwęglanowej</h2>
+<p><img src="/userdata/public/assets//exotic-plants-lemon-tree-greenhouse.webp" alt="Drzewko cytrynowe i rośliny egzotyczne uprawiane w szklarni poliwęglanowej." width="1344" height="768" /></p>
+<p>W szklarni poliwęglanowej możesz uprawiać rośliny egzotyczne, które w Polsce nie przetrwają na zewnątrz — cytrusy, awokado, bananowce, orchidee. Warzywa rosną szybciej i dają większe plony. Pomidory, paprykę, ogórki zbierasz przez dłuższy sezon. Kwiaty kwitną obficiej i dłużej, możesz też produkować sadzonki na wiosnę i zaoszczędzić na zakupie gotowych roślin.</p>
+<div class="section-see-products-box">
+<h3>Zobacz nasze produkty:</h3>
+<div class="section-see-products">
+<div class="product">
+<div class="product-inner-wrap"><a class="prodimage f-row" title="Szklarnia Botanic Rolnik" href="/pl/p/Szklarnia-Botanic-Rolnik/90" rel="dofollow"> <span class="f-grid-12 img-wrap replace-img-list"> <img src="https://botanic.com.pl/userdata/public/gfx/1779/Botanic-Rolnik-premium-.webp" alt="Szklarnia Botanic Rolnik" width="300" height="200" /> </span> </a>
+<div class="product-bottom-wrap"><a class="prodname f-row" title="Szklarnia Botanic Rolnik" href="/pl/p/Szklarnia-Botanic-Rolnik/90"> <span class="productname">Szklarnia Botanic Rolnik</span> </a>
+<div class="product__basket"><a class="addtobasket btn btn-red"> Zobacz więcej </a></div>
+</div>
+</div>
+</div>
+<div class="product">
+<div class="product-inner-wrap"><a class="prodimage f-row" title="Szklarnia Botanic Rolnik 8M PRO" href="/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179" rel="dofollow"> <span class="f-grid-12 img-wrap replace-img-list"> <img src="https://botanic.com.pl/environment/cache/images/800_800_productGfx_1770/Farmer-premium-5.webp" alt="Szklarnia Botanic Rolnik 8M PRO" width="300" height="200" /> </span> </a>
+<div class="product-bottom-wrap"><a class="prodname f-row" title="Szklarnia Botanic Rolnik 8M PRO" href="/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179"> <span class="productname">Szklarnia Botanic Rolnik 8M PRO</span> </a>
+<div class="product__basket"><a class="addtobasket btn btn-red"> Zobacz więcej </a></div>
+</div>
+</div>
+</div>
+<div class="product">
+<div class="product-inner-wrap"><a class="prodimage f-row" title="Szklarnia Botanic Sławianka o profilu 40x20" href="/pl/p/Szklarnia-Botanic-Slawianka-o-profilu-40x20/105" rel="dofollow"> <span class="f-grid-12 img-wrap replace-img-list"> <img src="https://botanic.com.pl/userdata/public/gfx/1723/Szklarnia-Botanic-Slawianka-o-profilu-40x20.jpg" alt="Szklarnia Botanic Sławianka o profilu 40x20" width="300" height="200" /> </span> </a>
+<div class="product-bottom-wrap"><a class="prodname f-row" title="Szklarnia Botanic Sławianka o profilu 40x20" href="/pl/p/Szklarnia-Botanic-Slawianka-o-profilu-40x20/105"> <span class="productname">Szklarnia Botanic Sławianka o profilu 40x20</span> </a>
+<div class="product__basket"><a class="addtobasket btn btn-red"> Zobacz więcej </a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p>Dłuższy sezon upraw znaczy mniej wydatków. Zamiast kupować warzywa w sklepie, jesz własne pomidory od maja do października. Nie trzeba okrywać co roku roślin, budować prowizorycznych tuneli, martwić się o przymrozki. Szklarnia daje kontrolę nad warunkami i zapewnia spokojniejsze ogrodnictwo.</p>
+<h2>Zamów szklarnię poliwęglanową na botanic.com.pl</h2>
+<p><img src="/userdata/public/assets//premium-botanic-polycarbonate-greenhouse.webp" alt="Solidna szklarnia z poliwęglanu marki Botanic gotowa do uprawy roślin." width="1376" height="768" /></p>
+<p>Botanic to jeden z czołowych producentów szklarni z poliwęglanu w Europie. Firma przez 9 lat udowadnia, że jej produkty charakteryzują się wysoką jakością. Oferta obejmuje modele dla dużych gospodarstw rolnych i dla osób prywatnych, które chcą mieć trwałą szklarnię do domowego ogrodnictwa.</p>
+<p>Każdy nasz produkt jest wykonany z myślą o polskim klimacie — zróżnicowana pogoda wymaga konstrukcji, która wytrzyma deszcz, śnieg, wiatr i upały. Poliwęglan posłuży nawet 15 lat bez utraty właściwości. Szklarnie z poliwęglanu tworzą odpowiedni mikroklimat dla roślin dzięki specjalnej izolacji termicznej, która blokuje zimne powietrze z zewnątrz i chroni uprawy przed zamarzaniem i przegrzaniem. Maksymalne wykorzystanie światła słonecznego podnosi temperaturę w środku i przyspiesza rozwój roślin. Konstrukcja pozwala uprawiać nawet rośliny egzotyczne.</p>
+<p>Oferujemy zakup bezpośrednio od producenta z własnym transportem — gwarantujemy bezpieczną i terminową dostawę. Na konstrukcjie obowiązuje dwu lub pięcioletnia gwarancja. W zestawie znajdziesz wszystko do samodzielnego montażu plus przejrzystą instrukcję. Jeśli wolisz, możesz zamówić szklarnię z usługą montażu.</p>
+                        </div>
+
+                                                <div class="author-box">
+                            <div class="author-photo">
+                                <img src="/upload/blog/magdalena_galicz.webp" alt="Magdalena Galicz">
+                            </div>
+                            <div class="author-info">
+                                <div class="author-role">O autorze</div>
+                                <h2 class="author-name">Magdalena Galicz</h2>
+                                <section class="author-bio">
+                                    <p>
+                                        Zwolenniczka zdrowego stylu życia i ekologicznych rozwiązań.
+                                        Z pasją dzieli się swoją wiedzą na temat korzyści płynących z posiadania własnej szklarni oraz praktycznymi poradami na temat uprawy warzyw i ziół.
+                                        Wolny czas uwielbia spędzać blisko natury.
+                                    </p>
+                                </section>
+                            </div>
+                        </div>
+
+                    </article>
+
+                                            <ul class="article-tags">
+                                                            <li><a href="/pl/blog/tag/wyposazenie-ogrodu">#Wyposażenie ogrodu</a></li>
+                                                    </ul>
+                    
+                                        
+                    
+                </div>
+
+                            </div>
+        </div>
+    </div>
+
+<div class="bottom-footer row">
+	<div class="container">
+        <div class="box" id="box_articlelistsmall">
+    <div class="boxhead">
+        <span><img src="/libraries/images/1px.gif" alt="" class="px1">Aktualności</span>
+        <span class="readmore large"><a href="/pl/blog">Zobacz więcej<img src="/upload/icons/arrow-right-green.svg"></a></span>
+    </div>
+    <div class="wse_news" id="wse_news">
+        <div class="innerbox swiper-wrapper">
+                                    <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        11-02-2026
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/63.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Porownanie-mala-szklarnia-vs-duza-swiadomy-wybor-na-lata/63">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Porównanie: mała szklarnia vs duża – świadomy wybór na lata</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Wybór szklarni ogrodowej szybko przestaje być wyłącznie kwestią ceny. Już po pierwszym sezonie różnice między wersją kompaktową a większym obiektem stają się wyraźne podczas codziennych prac i układania planu nasadzeń. Niewielkie modele kuszą niższym kosztem startu, jednak przy regularnym użytkowaniu częściej sprawdza się rozwiązanie o większej pojemności i lepszej ergonomii.</p>
+<p>Poniższe porównanie opiera się na praktyce i typowych sytuacjach z ogrodu, nie tylko na parametrach technicznych.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Porownanie-mala-szklarnia-vs-duza-swiadomy-wybor-na-lata/63">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        11-02-2026
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/62.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Szklarnie zmieniły się przez ostatnie lata. Przestały być ciężkie, drogie i skomplikowane w montażu. Szklarnia ogrodowa z poliwęglanu daje możliwość uprawy warzyw, kwiatów i roślin egzotycznych przez cały rok, bez względu na kaprysy pogody. Jak wybrać odpowiednią konstrukcję i jakie korzyści otrzymasz w atrakcyjnej cenie — odpowiemy w poniższym artykule.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        28-07-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/61.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Jak-wybrac-idealny-domek-ogrodowy-i-narzedziowy-dla-siebie/61">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Jak wybrać idealny domek ogrodowy i narzędziowy dla siebie?</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Domek na działkę to dziś znacznie więcej niż miejsce na grabie i doniczki. Czy wiesz, że aż 78% działkowców w Polsce decyduje się na domek drewniany ogrodowy, by zyskać przestrzeń do relaksu, pracy i przechowywania? Dzięki szerokiej ofercie od prostych domków narzędziowych po gotowe domki drewniane każdy może znaleźć coś dla siebie. Ale jak wybrać ten jeden, idealny model? Na co zwrócić uwagę, by inwestycja nie tylko cieszyła oko, ale i służyła przez lata? W tym artykule przeprowadzimy Cię przez wszystkie etapy wyboru i montażu domku od pomiarów działki po konserwację drewna.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Jak-wybrac-idealny-domek-ogrodowy-i-narzedziowy-dla-siebie/61">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        22-06-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/60.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Jak-zalozyc-i-prowadzic-przydomowy-kompostownik-Kompletny-przewodnik-po-naturalnym-nawozeniu/60">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Jak założyć i prowadzić przydomowy kompostownik: Kompletny przewodnik po naturalnym nawożeniu</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Kompostowanie to proces, który pozwala na przetwarzanie organicznych odpadów w naturalny nawóz, niezwykle cenny dla zdrowia gleby i wzrostu roślin. Dzięki odpowiedniemu prowadzeniu kompostownika możemy uzyskać wartościowy kompost, który wzbogaci glebę w naszym ogrodzie, ograniczając jednocześnie ilość odpadów trafiających na wysypisko. Ten przewodnik dostarczy Ci kompleksowej wiedzy, abyś mógł rozpocząć swoją przygodę z kompostowaniem i cieszyć się bogactwem własnego, ekologicznego nawozu.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Jak-zalozyc-i-prowadzic-przydomowy-kompostownik-Kompletny-przewodnik-po-naturalnym-nawozeniu/60">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        21-05-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/59.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Jaka-roslina-uzyznia-glebe-w-szklarni-Naturalne-metody-na-zdrowa-i-zyzna-ziemie/59">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Jaka roślina użyźnia glebę w szklarni? Naturalne metody na zdrową i żyzną ziemię</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Czy zdarzyło Ci się kiedyś pomyśleć, że roślina może zrobić dla gleby więcej niż niejeden chemiczny nawóz? W szklarni, gdzie ziemia jest nieustannie eksploatowana, warto sięgnąć po sprawdzone, naturalne sposoby na regenerację podłoża. Zastanawiasz się, jaka roślina użyźnia glebę najlepiej i jak wykorzystać ją w praktyce? Ten tekst to prawdziwe kompendium o roślinach, które działają jak mali zieloni pomocnicy każdego ogrodnika – od fasoli po facelię. Poznasz też, jak krok po kroku przygotować ziemię w szklarni, jaka powinna mieć strukturę, a nawet jak głęboko ją przekopać (uwierz, 30 cm to często za mało!). Szukasz sposobów na użyźnienie ziemi bez chemii? Zapraszam do lektury – naturalne metody, które z czasem poprawią jakość Twoich plonów, czekają!</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Jaka-roslina-uzyznia-glebe-w-szklarni-Naturalne-metody-na-zdrowa-i-zyzna-ziemie/59">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        25-04-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/58.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Temperatura-w-szklarni-z-poliweglanu-klucz-do-zdrowych-plonow-przez-caly-rok/58">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Temperatura w szklarni z poliwęglanu – klucz do zdrowych plonów przez cały rok</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Czy temperatura w szklarni naprawdę ma aż takie znaczenie? Jeśli Twoja szklarnia jest wykonana z poliwęglanu – materiału uwielbianego przez ogrodników za doskonałą izolację i trwałość – odpowiedź brzmi: zdecydowanie tak. Precyzyjna regulacja temperatury w szklarni z poliwęglanu to jeden z najważniejszych czynników, który decyduje o tym, czy Twoje rośliny będą rosły jak na drożdżach, czy raczej powoli zmarnieją mimo starań. Nie chodzi tu jedynie o to, by zimą nie zmarzły, a latem się nie „ugotowały”. Stabilna i optymalna temperatura w szklarni wpływa bezpośrednio na fotosyntezę, kwitnienie, owocowanie i odporność roślin. Zbyt duże wahania temperatury mogą zniszczyć tygodnie Twojej pracy, a przecież nie po to inwestujemy czas, pieniądze i serce w przydomowe uprawy. W tym artykule pokażemy Ci, jak krok po kroku opanować temperaturę w szklarni z poliwęglanu – zarówno w letnich upałach, jak i podczas mroźnych, zimowych nocy. Przygotuj się na konkretną porcję wiedzy, praktycznych wskazówek i ogrodniczych sztuczek, które pomogą Ci zostać prawdziwym mistrzem mikroklimatu pod osłoną!</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Temperatura-w-szklarni-z-poliweglanu-klucz-do-zdrowych-plonow-przez-caly-rok/58">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        31-03-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/57.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Jak-wkomponowac-szklarnie-w-ogrod%2C-aby-stala-sie-ozdoba-przestrzeni/57">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Jak wkomponować szklarnię w ogród, aby stała się ozdobą przestrzeni?</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Szklarnia to nie tylko funkcjonalna konstrukcja, która wspomaga uprawy roślin, ale także wyjątkowy element, który może stać się ozdobą Twojego ogrodu. Odpowiednio dobrana, zaprojektowana i wkomponowana w przestrzeń, szklarnię z poliwęglanu można uznać za prawdziwą perłę w ogrodzie. Jak więc stworzyć miejsce, które nie tylko spełnia swoją rolę, ale także zachwyca estetyką? Pozwól, że pokażę Ci kilka inspirujących pomysłów na to, jak wkomponować szklarnię w ogród, aby stała się jego prawdziwą ozdobą.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Jak-wkomponowac-szklarnie-w-ogrod%2C-aby-stala-sie-ozdoba-przestrzeni/57">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        28-03-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/56.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Montaz-szklarni-z-poliweglanu-jak-zrobic-to-szybko-i-solidnie/56">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Montaż szklarni z poliwęglanu – jak zrobić to szybko i solidnie?</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Szklarnie z poliwęglanu to synonim trwałości i efektywności. Ale czy wiesz, że kluczem do ich pełnego potencjału jest profesjonalny montaż? Odkryj, jak uniknąć kosztownych pomyłek i zyskać pewność, że Twoja szklarnia posłuży Ci przez lata, zapewniając optymalne warunki dla Twoich upraw.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Montaz-szklarni-z-poliweglanu-jak-zrobic-to-szybko-i-solidnie/56">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        28-02-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/55.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Jak-oszczedzac-wode-w-szklarni-Inteligentne-nawadnianie-i-inne-triki/55">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Jak oszczędzać wodę w szklarni? Inteligentne nawadnianie i inne triki</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Oszczędzanie wody w szklarni to temat, który zyskuje na znaczeniu w dobie rosnących kosztów oraz coraz częstszych okresów suszy. Woda to jeden z kluczowych zasobów niezbędnych do prawidłowego wzrostu roślin, ale jej nadmierne zużycie może prowadzić do problemów takich jak rozwój chorób grzybowych, wypłukiwanie składników odżywczych z gleby oraz niepotrzebne straty finansowe. Jak zatem efektywnie zarządzać wodą w szklarni, by rośliny miały odpowiednie warunki do wzrostu, a jednocześnie minimalizować jej zużycie? Oto sprawdzone metody i inteligentne systemy nawadniania.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Jak-oszczedzac-wode-w-szklarni-Inteligentne-nawadnianie-i-inne-triki/55">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                        <article class="article-small row swiper-slide">
+                <div class="article-img-date">
+                    <div class="article-info">
+                        23-01-2025
+                                            </div>
+                                        <img class="article-image" loading="lazy" src="/userdata/public/news/images/54.jpg"
+                        alt="">
+                                    </div>
+                <div class="article-bottom">
+                    <h5 class="article_name row">
+                                                <a href="/pl/blog/Szklarnia-do-uprawy-roslin-tropikalnych-jak-stworzyc-egzotyczny-raj-w-twoim-ogrodzie/54">
+                            <img loading="lazy" src="/libraries/images/1px.gif" alt="" class="px1"><span
+                                class="article_name_span">Szklarnia do uprawy roślin tropikalnych – jak stworzyć egzotyczny raj w twoim ogrodzie</span>
+                        </a>
+                                            </h5>
+                                        <div class="resetcss"><p>Utrzymanie stałego mikroklimatu w szklarni wymaga zastosowania technologii, takich jak czujniki temperatury i wilgotności oraz systemy automatycznej regulacji. Regularne przeglądy instalacji oraz dostosowywanie parametrów do zmieniających się potrzeb roślin są kluczowe dla ich zdrowia.</p></div>
+                                                            <div class="row">
+                        <a class="readmore"
+                            href="/pl/blog/Szklarnia-do-uprawy-roslin-tropikalnych-jak-stworzyc-egzotyczny-raj-w-twoim-ogrodzie/54">Czytaj więcej <img
+                                src="/upload/icons/arrow-right-green.svg"></a>
+                    </div>
+                </div>
+                            </article>
+                    </div>
+    </div>
+    <div class="swiper-button-prev">
+        <img src="/upload/icons/arrow-left.svg" alt="">
+    </div>
+    <div class="swiper-button-next">
+        <img src="/upload/icons/arrow-right.svg" alt="">
+    </div>
+    <div class="swiper-pagination"></div>
+</div>
+                    <div class="box resetcss box_custom" id="box_custom48">
+                    
+                    
+                                            <div id="wse_trust" class="fullwidth">
+    <div class="container">
+        <h2 class="center">Warto nam zaufać</h2>
+		<script src="https://cdn.commoninja.com/sdk/latest/commonninja.js" defer></script>
+		<div class="commonninja_component pid-70cff9bf-7543-44ce-a947-c727a8ce3d91"></div>
+
+
+    </div>
+</div>
+                    
+                    
+                                        </div>
+    </div>
+</div><footer class="footer row">
+        <div class="innerfooter container row">
+            <ul class="overall">
+                                    <li class="overall flex flex-3" id="footgroup6">
+                        <ul>
+                            <li class="head hidden">Kategorie</li>
+                                                                                                <li>
+                                        <a href="https://www.botanic.com.pl/"  title="Szklarnie z poliwęglanu" id="footlink32">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Szklarnie z poliwęglanu
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/wiaty-samochodowe"  title="Wiaty samochodowe" id="footlink25">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Wiaty samochodowe
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/grzadki-i-klomby"  title="Grządki i klomby" id="footlink24">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Grządki i klomby
+                                        </a>
+                                    </li>
+                                                                                    </ul>
+                    </li>
+                                    <li class="overall flex flex-3" id="footgroup2">
+                        <ul>
+                            <li class="head hidden">Informacje</li>
+                                                                                                <li>
+                                        <a href="/o-nas"  title="O nas" id="footlink8">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            O nas
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/i/Jak-wybrac-szklarnie.-Poradnik/33"  title="Jak wybrać szklarnię. Poradnik" id="footlink36">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Jak wybrać szklarnię. Poradnik
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/i/Malowanie-konstrukcji/23"  title="Malowanie konstrukcji" id="footlink34">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Malowanie konstrukcji
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/i/Tasmy-i-profile/37"  title="Taśmy i profile" id="footlink38">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Taśmy i profile
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/formy-platnosci"  title="Formy płatności" id="footlink27">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Formy płatności
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/blog"  title="Blog" id="footlink16">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Blog
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/realizacje"  title="Realizacje" id="footlink17">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Realizacje
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/montaz-szklarni"  title="Montaż szklarni" id="footlink19">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Montaż szklarni
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/i/Nasi-Partnerzy/36"  title="Nasi Partnerzy" id="footlink37">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Nasi Partnerzy
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/mapa-strony"  title="Mapa strony" id="footlink26">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Mapa strony
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/contact"  title="Kontakt" id="footlink23">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Kontakt
+                                        </a>
+                                    </li>
+                                                                                    </ul>
+                    </li>
+                                    <li class="overall flex flex-3" id="footgroup1">
+                        <ul>
+                            <li class="head hidden">Pomoc</li>
+                                                                                                <li>
+                                        <a href="/pl/i/Zwroty-i-reklamacje/7"  title="Zwroty i reklamacje" id="footlink6">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Zwroty i reklamacje
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/pl/i/Program-afiliacyjny-Botanic/21"  title="Program afiliacyjny Botanic" id="footlink33">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Program afiliacyjny Botanic
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/faq"  title="FAQ" id="footlink1">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            FAQ
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/regulamin"  title="Regulamin sklepu" id="footlink30">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Regulamin sklepu
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/polityka-prywatnosci"  title="Polityka prywatności" id="footlink29">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Polityka prywatności
+                                        </a>
+                                    </li>
+                                                                                                                                <li>
+                                        <a href="/jak-kupic-na-raty"  title="Jak kupić na raty?" id="footlink7">
+                                            <img alt="" src="/libraries/images/1px.gif">
+                                            Jak kupić na raty?
+                                        </a>
+                                    </li>
+                                                                                    </ul>
+                    </li>
+                            </ul>
+        </div>
+
+            </footer>
+
+    <div class="up">
+        <a href="#" title="do góry" class="btn fa fa-2x fa-angle-up">
+            <img src="/libraries/images/1px.gif" alt="" class="px1" />
+            <span>do góry</span>
+        </a>
+    </div>
+</div><!-- and of wrap -->
+
+<div class="modal-overlay"></div><!-- overlay for modal lightbox-->
+
+    <div
+        id="aria-live-assertive"
+        role="log"
+        aria-live="assertive"
+        aria-atomic="true"
+        class="sr-only"
+        tabindex="-1"
+    ></div>
+
+
+
+
+    <div class="info-message info-message_hidden">
+        <strong class="info-message__text">Sklep jest w trybie podglądu</strong>
+    </div>
+    <div class="center">
+        <span id="turn-classic" class="btn rwd">
+    		Pokaż pełną wersję strony
+		</span>
+    </div>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5KCPK6FS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Dodaj async do zewnętrznych skryptów, które nie są krytyczne dla Shopera
+  const externalScripts = [
+    "zoho",         // formularze Zoho
+    "analytics",    // Google Analytics
+    "tagmanager"    // Google Tag Manager
+  ];
+
+  document.querySelectorAll('script[src]').forEach(script => {
+    const src = script.getAttribute('src') || "";
+    externalScripts.forEach(keyword => {
+      if (src.includes(keyword)) {
+        script.setAttribute('async', '');
+      }
+    });
+  });
+});
+</script>
+<a class="wce_popup-consolidator-trigger wce_none"><span></span></a><div class="wce_popup-consolidator" style="display: none; opacity: 0;"><a class="wce_popup-consolidator-close wce_none"><span>&times;</span></a>          </div>
+<script type="text/javascript" id="wcePopupAppJs">(function(){ try {fetch('https://popupapp.webcoders.eu/Box/App/javascript/lc/22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3/locale/'+window.Shop.lang.name+'/name/shop.js').then((response) => response.text()).then((text) => {let s = document.createElement('script');let node = document.createTextNode(text);s.appendChild(node);document.head.appendChild(s);});} catch(e){console.log('%c '+e, 'background: #222; color: #bada55');}})();</script>
+<script type="text/javascript">
+    var content_types = {
+        shop_index: 'Main page',
+        shop_product: 'Products | Product',
+        shop_product_list: 'Products | Category',
+        shop_categories_list: 'Products | Categories list',
+        shop_product_producer: 'Products | Vendor',
+        shop_product_promo: 'Products | Promotions',
+        shop_product_new: 'Products | New',
+        shop_product_day: 'Products | Products of the day',
+        shop_product_search: 'Products | Search results',
+        shop_product_loyaltylist: 'Products | Loyalty list',
+        shop_product_mailfriend: 'Products | Mail to friend',
+        shop_infopage: 'Info page',
+        shop_news: 'Blog | News',
+        shop_news_list: 'Blog | News list',
+        shop_news_category_list: 'Blog | Category',
+        shop_news_tag_list: 'Blog | Tag list',
+        shop_basket: 'Cart | Cart',
+        shop_basket_address: 'Cart | Address',
+        shop_basket_step2: 'Cart | Step 2',
+        shop_basket_step3: 'Cart | Step 3',
+        shop_basket_done: 'Cart | Done',
+        shop_basket_finished: 'Cart | Finished',
+        shop_login: 'User | Login',
+        shop_login_register: 'User | Register',
+        shop_login_passremind: 'User | Password reminder',
+        shop_panel: 'Panel | Main',
+        shop_panel_orders: 'Panel | Order list',
+        shop_panel_order: 'Panel | Order',
+        shop_panel_payment: 'Panel | Payment',
+        shop_panel_comments: 'Panel | Comments',
+        shop_panel_favourites: 'Panel | Favourites',
+        shop_panel_addresses: 'Panel | Addresses',
+        shop_panel_address: 'Panel | Address',
+        shop_panel_password: 'Panel | Password change',
+        shop_panel_edit: 'Panel | Edit profile',
+        shop_contact: 'Contact form',
+        shop_facebook_splash: 'Facebook splash',
+        shop_links_list: 'Links list',
+        shop_newsletter_unsign: 'Newsletter | Unsign'
+    };
+    document.addEventListener('DOMContentLoaded', function () {
+        var shoperCampaignsLayer = {};
+
+        var content_type = content_types[document.body.className.split(' ')[0]];
+
+        if (!!document.cookie.indexOf("admin_ip_verify")) {
+            var visitor_type = 'user';
+        } else {
+            var visitor_type = 'admin';
+        }
+
+        if (eval(atob(document.querySelector('head').getAttribute('data-features'))).includes('shoper_campaigns_google_app')) {
+            
+        }
+
+
+        if (eval(atob(document.querySelector('head').getAttribute('data-features'))).includes('shoper_campaigns_facebook_app')) {
+            
+        }
+
+        if (window.shopLayer && Object.keys(shoperCampaignsLayer).length > 0) {
+            shopLayer.push(Object.assign(
+                shoperCampaignsLayer,
+                {
+                    ads_installed: 'true',
+                    ads_contentType: content_type,
+                    ads_visitorType: visitor_type,
+                },
+            ));
+        }
+    });
+</script>
+<script src="https://shoper.comfino.pl/frontjs?id=550&m=1775045422" async></script>
+<script type="text/javascript">
+(async function () {
+    const path = new URL(document.URL).pathname;
+    const AUTO_SUBMITING_TIMEOUT = 5000;
+
+    if (!/\/basket\/done\/+/.test(path) && !/\/panel\/payment\/+/.test(path)) {
+        return;
+    }
+
+    // 1. Parse Data Safely
+    const scriptTag = document.getElementById('paymentForm');
+    let paymentData;
+    try {
+        paymentData = JSON.parse(scriptTag.text || scriptTag.textContent);
+    } catch (e) {
+        console.error("Failed to parse payment data JSON", e);
+        loader.hidden = true;
+        return;
+    }
+
+    if (paymentData) {
+        if (paymentData.applicationId != '7ee2cb8c4443490c4e8be719c2dacdc8') {
+            return;
+        }
+
+        // Configuration
+        const MAX_RETRIES = 30;
+        const RETRY_DELAY_MS = 1000;
+        // NOTE: Ensure this variable is parsed correctly by your template engine
+        const API_URL = "https://appstore-bridge.prod.shoper.cloud/api/front/v1/transaction-link";
+
+        // 2. DOM Element Creation & Setup
+        if (!scriptTag) return console.error("Payment script tag not found.");
+
+        const form = document.createElement('form');
+        const loader = document.createElement('span');
+        const button = document.createElement('button');
+
+        // Setup Loader
+        loader.classList.add('loader', 'loader__spinner');
+
+        // Setup Button
+        button.textContent = "Opłać";
+        button.classList.add('important', 'btn', 'btn-primary'); // Removed 'none' to rely on hidden attr
+        button.type = 'submit';
+        button.hidden = true;
+
+        // Inject into DOM
+        scriptTag.after(form);
+        form.appendChild(loader);
+        form.appendChild(button);
+
+        // 3. Utility: Delay function for polling
+        const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+        // 4. Polling Logic
+        const fetchPaymentLink = async () => {
+            const payload = {
+                shop: paymentData.shop,
+                transactionId: paymentData.transactionId,
+                time: paymentData.time,
+                hash: paymentData.hash,
+                paymentSuccessShopLink: paymentData.paymentSuccessShopLink,
+                paymentFailShopLink: paymentData.paymentFailShopLink
+            };
+
+            for (let attempt = 0; attempt < MAX_RETRIES; attempt++) {
+                try {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify(payload)
+                    });
+
+                    // Success Case (HTTP 200)
+                    if (response.ok) {
+                        const data = await response.json();
+                        form.action = data.transaction_url;
+
+                        // Switch UI state
+                        loader.hidden = true;
+                        loader.style.display = 'none'; // Ensure it's visually gone if CSS ignores hidden
+                        button.hidden = false;
+                        setTimeout(() => { 
+                            form.submit(); 
+                            button.disabled = true;
+                        }, AUTO_SUBMITING_TIMEOUT); // Delay before auto-submitting to allow users to see the button state change
+                        return; // Exit loop
+                    }
+
+                    // Retry Case (HTTP 404)
+                    if (response.status === 404) {
+                        if (attempt === MAX_RETRIES - 1) {
+                            console.error('Payment link not found after max retries.');
+                            // Optional: Show an error message to the user here
+                        } else {
+                            await wait(RETRY_DELAY_MS);
+                            continue; // Retry loop
+                        }
+                    } else {
+                        // Other HTTP Errors
+                        console.error(`API Error: \$ \$`);
+                        break;
+                    }
+                } catch (networkError) {
+                    console.error("Network request failed", networkError);
+                    break;
+                }
+            }
+        };
+        
+        // Start the process
+        await fetchPaymentLink();
+    }
+})();
+</script>
+<script type="text/javascript">
+            
+            window.Shop = window.Shop || {};
+            window.Shop.basket = window.Shop.basket || {};
+            window.Shop.values = window.Shop.values || {};
+        
+	    	    	    Shop.basket.basketProducts = '';
+		Shop.basket.categoryProducts = '';
+        Shop.values.currency = 'PLN';
+        Shop.values.decimalSep = ',';
+        Shop.values.thousandSep = '';
+        Shop.values.decimalPrecision = 2;
+        Shop.countryCode = 'PL';
+        Shop.pageType = 'shop_news';
+        Shop.pageId = 'shop_news62'.replace(/\D/g, '');
+        Shop.includeFacebookSDK = '';
+        Shop.displayCookieInfo = '1'
+        Shop.cookiesViewType = '2';
+        Shop.iziIsSandbox = '';
+                Shop.isSsoActive = '1';
+	</script>
+
+<template id="consents-modal">
+    <div class="consents">
+        <div class="consents__wrapper">
+            <div class="consents__modal">
+                <div class="consents__basic-view js__basic-view" role="dialog" aria-modal="true" aria-labelledby="customer_privacy_banner_header">
+                    <div class="consents__content">
+                        <p class="consents__heading" id="customer_privacy_banner_header">
+                            Dbamy o Twoją prywatność
+                        </p>
+
+                        <p>Pliki cookies i pokrewne im technologie umożliwiają poprawne działanie strony i pomagają nam dostosować ofertę do Twoich potrzeb. Możesz zaakceptować wykorzystanie przez nas wszystkich tych plików i przejść do sklepu lub dostosować użycie plików do swoich preferencji, wybierając opcję "Dostosuj zgody".</p>
+
+                                                    <p>
+                                <a class="consents__link" href="/polityka-prywatnosci-2">Więcej o plikach cookies przeczytasz w naszej Polityce prywatności.</a>
+                            </p>
+                                            </div>
+
+                    <div class="consents__buttons">
+                                                    <button type="button" class="btn js__accept-necessary">Zaakceptuj tylko niezbędne</button>
+                                                <button type="button" class="btn js__show-advanced-view">Dostosuj zgody</button>
+                        <button type="button" class="btn btn-red js__accept-all-consents">Zaakceptuj wszystkie</button>
+                    </div>
+                </div>
+
+                <div class="consents__advanced-view js__advanced-view none" role="dialog" aria-modal="true" aria-labelledby="customer_privacy_cookie_header">
+                    <div class="consents__advanced-content">
+                        <p class="consents__heading" id="customer_privacy_cookie_header">
+                            Ustawienia plików cookies
+                        </p>
+
+                        <p>W tym miejscu możesz określić swoje preferencje w zakresie wykorzystywania przez nas plików cookies.</p>
+                        <br>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="select_all" class="checkbox js__select-all-consents">
+                                    <label for="select_all"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="select_all"><strong>Zaznacz wszystko</strong></label>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="functionCategoryConsent" name="functionCategoryConsent" class="checkbox" checked disabled>
+                                    <label for="functionCategoryConsent"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="functionCategoryConsent"><strong>Niezbędne do działania strony</strong></label>
+                                </p>
+
+                                <p>
+                                    <p>Te pliki są niezbędne do działania naszej strony internetowej, dlatego też nie możesz ich wyłączyć.</p>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="functionalConsent" name="functionalConsent" class="checkbox js__consent">
+                                    <label for="functionalConsent"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="functionalConsent"><strong>Funkcjonalne</strong></label>
+                                </p>
+
+                                <p>
+                                    <p>Te pliki umożliwiają Ci korzystanie z pozostałych funkcji strony internetowej (innych niż niezbędne do jej działania). Ich włączenie da Ci dostęp do pełnej funkcjonalności strony.</p>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="analyticsConsent" name="analyticsConsent" class="checkbox js__consent">
+                                    <label for="analyticsConsent"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="analyticsConsent"><strong>Analityczne</strong></label>
+                                </p>
+
+                                <p>
+                                    <p>Te pliki pozwalają nam na dokonanie analiz dotyczących naszego sklepu internetowego, co może przyczynić się do jego lepszego funkcjonowania i dostosowania do potrzeb Użytkowników.</p>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="platformAnalyticsConsent" name="platformAnalyticsConsent" class="checkbox js__consent">
+                                    <label for="platformAnalyticsConsent"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="platformAnalyticsConsent"><strong>Analityczne dostawcy oprogramowania</strong></label>
+                                </p>
+
+                                <p>
+                                    Dane wykorzystywane przez dostawcę oprogramowania sklepu - Shoper S.A. Na ich podstawie dokonywane są analizy, związane z rozwojem oprogramowania, oraz mierzona jest skuteczność kampanii reklamowych. Nie są łączone z innymi informacjami, podawanymi podczas rejestracji i składania zamówienia. Więcej na ten temat przeczytasz w <a href="https://www.shoper.pl/static/dokumenty/polityka-prywatnosci-dla-osob-odwiedzajacych-sklepy-internetowe.pdf" target="_blank" rel="noopener" data-label="Otwieranie w nowej karcie" aria-label="Polityka plików cookies Shoper - otwiera się w nowej karcie">Polityce plików cookies Shoper</a>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="consents__consent">
+                            <div class="consents__consent-checkbox">
+                                <span class="checkbox-wrap">
+                                    <input type="checkbox" id="marketingConsent" name="marketingConsent" class="checkbox js__consent">
+                                    <label for="marketingConsent"></label>
+                                </span>
+                            </div>
+
+                            <div class="consents__consent-description">
+                                <p class="consents__text">
+                                    <label for="marketingConsent"><strong>Marketingowe</strong></label>
+                                </p>
+
+                                <p>
+                                    <p>Dzięki tym plikom możemy prowadzić działania marketingowe.</p>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="consents__advanced-buttons">
+                        <button type="button" class="btn js__show-basic-view">Anuluj</button>
+                        <button type="button" class="btn btn-red js__save-consents">Zapisz ustawienia</button>
+                    </div>
+                </diV>
+            </div>
+        </div>
+
+        <div class="consents__mask"></div>
+    </div>
+</template>
+    <script id="config-analytics" type="application/json">
+        {
+            "clientGoogleAnalyticsV4": {
+                "isActive": "1",
+                "trackingId": "G-59ZWDP9ZH4",
+                "isGtm": "0"
+                
+                                            ,
+                                "googleRemarketing": {
+                                    "isRemarketingActive": false,
+                                    "conversionId": "",
+                                    "conversionLabel": "",
+                                    "isConversionEnabled": false,
+                                    "isShoppingAdsEnabled": false,
+                                    "awMerchantId": "",
+                                    "awFeedCountry": "",
+                                    "awFeedLanguage": ""
+                                }
+                        
+                                    
+            },
+
+            "facebookBusinessExtension": {
+                "isActive": true,
+                "pixelId": "447975941356148"
+            }
+            
+                                    ,
+                        "campaignGoogleAnalyticsV4": {
+                            "isActive": false,
+                            "trackingId": "",
+                            "isGtm": "0"
+                        }
+                    
+                            
+        }
+    </script>
+<div id="shoper-foot">
+    <a href="https://www.shoper.pl/premium/" target="_blank" rel="noopener" title="Sklep internetowy Shoper Premium" class="popup" aria-label="Sklep Shoper Premium stworzony na platformie Shoper. Przejdź do strony shoper.pl - otwiera się w nowej karcie">Sklep internetowy Shoper Premium</a>
+</div></body>
+</html>

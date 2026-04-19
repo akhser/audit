@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://e-szklarnia.pl/",
+    "status": "failed",
+    "runtime_error": "Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)",
+    "score": null,
+    "lcp_ms": null,
+    "tbt_ms": null,
+    "cls": null,
+    "ttfb_ms": null,
+    "js_execution_time_ms": null,
+    "total_page_weight_bytes": null
+  },
+  {
+    "url": "https://polskaszklarnia.eu/",
+    "status": "ok",
+    "runtime_error": null,
+    "score": 0.59,
+    "lcp_ms": 17629.257319999993,
+    "tbt_ms": 52.99999999999818,
+    "cls": 0,
+    "ttfb_ms": 248,
+    "js_execution_time_ms": 995.0400000000118,
+    "total_page_weight_bytes": 3877780
+  }
+]

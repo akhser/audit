@@ -1,0 +1,36 @@
+{
+  "host": "www.google.com",
+  "port": 443,
+  "tls_version": "TLSv1.3",
+  "cipher": [
+    "TLS_AES_256_GCM_SHA384",
+    "TLSv1.3",
+    256
+  ],
+  "alpn": null,
+  "version_matrix": {
+    "tls1_3": true,
+    "tls1_2": true,
+    "tls1_1": true,
+    "tls1_0": true
+  },
+  "ocsp_status": null,
+  "issuer": {
+    "emailAddress": "certadmin@netskope.com",
+    "commonName": "ca.capital-com.goskope.com",
+    "organizationalUnitName": "760e7a70ae951e8aea3b3c369ac9a829",
+    "organizationName": "capital-com",
+    "stateOrProvinceName": "GB",
+    "countryName": "GB"
+  },
+  "subject": {
+    "commonName": "www.google.com"
+  },
+  "serial_number": "01718DD51DAD4DC899AD994A31F5C135",
+  "not_before": "Mar 17 13:32:20 2026 GMT",
+  "not_after": "Apr 16 13:32:20 2027 GMT",
+  "days_until_expiry": 363,
+  "subject_alt_names": [
+    "www.google.com"
+  ]
+}
