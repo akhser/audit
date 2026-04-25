@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Audit Pipeline — Dynamic Visualization</title>
+<title>Audit Pipeline v5 — Dynamic Visualization</title>
 <style>
   :root {
     --bg: #0b0f17;
@@ -29,7 +29,7 @@
   .controls button:hover { border-color:var(--accent); }
   .controls button.primary { background:var(--accent); color:#062019; border-color:transparent; font-weight:600; }
   .controls label { color:var(--muted); font-size:12px; display:flex; gap:6px; align-items:center; }
-  main { display:grid; grid-template-columns: 1fr 360px; gap:0; height:calc(100vh - 58px); }
+  main { display:grid; grid-template-columns: 1fr 380px; gap:0; height:calc(100vh - 58px); }
   #stage { position:relative; overflow:hidden; background:
     radial-gradient(1200px 600px at 20% 0%, #131d35 0%, transparent 60%),
     radial-gradient(1000px 500px at 90% 100%, #1a1330 0%, transparent 55%),
@@ -40,15 +40,21 @@
   aside h2 { margin:0 0 8px; font-size:13px; text-transform:uppercase; color:var(--muted); letter-spacing:.1em; font-weight:600; }
   .panel { background:#0e1524; border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
   .panel h3 { margin:0 0 6px; font-size:13px; color:var(--accent); }
-  .panel p { margin:0; color:var(--fg); font-size:12.5px; }
+  .panel p { margin:0 0 6px; color:var(--fg); font-size:12.5px; }
+  .panel p:last-child { margin-bottom:0; }
   .panel code { background:#1a2238; padding:2px 5px; border-radius:4px; font-size:11.5px; color:#cde1ff; }
   .legend { display:flex; flex-wrap:wrap; gap:10px; font-size:11.5px; color:var(--muted); }
   .legend span { display:inline-flex; align-items:center; gap:5px; }
   .legend i { width:10px; height:10px; border-radius:50%; display:inline-block; }
-  .log { font-family:"JetBrains Mono","SF Mono",Menlo,monospace; font-size:11.5px; background:#07101e; border:1px solid var(--line); border-radius:8px; padding:8px 10px; max-height:220px; overflow:auto; color:#b9cff3; }
+  .stat-grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .stat { background:#0a1322; border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:11.5px; }
+  .stat b { color:var(--accent); font-size:13px; display:block; }
+  .stat span { color:var(--muted); }
+  .log { font-family:"JetBrains Mono","SF Mono",Menlo,monospace; font-size:11.5px; background:#07101e; border:1px solid var(--line); border-radius:8px; padding:8px 10px; max-height:240px; overflow:auto; color:#b9cff3; }
   .log .t { color:#5eead4; }
   .log .w { color:#fbbf24; }
   .log .e { color:#f87171; }
+  .log .ok { color:#34d399; }
   .log .m { color:#8ea0bd; }
 
   /* Node visuals */
@@ -56,28 +62,28 @@
   .node-sub { font: 11px -apple-system,system-ui,sans-serif; fill:var(--muted); }
   .node-rect { fill:#101a2e; stroke:var(--line); stroke-width:1.2; rx:12; ry:12; transition:stroke .3s, fill .3s; }
   .node-rect.active { stroke:var(--accent); filter: drop-shadow(0 0 12px rgba(94,234,212,.35)); }
-  .node-rect.done { stroke:var(--ok); }
-  .node-rect.warn { stroke:var(--warn); }
+  .node-rect.done   { stroke:var(--ok); }
+  .node-rect.warn   { stroke:var(--warn); }
+  .node-rect.blkp   { stroke:var(--purple); stroke-dasharray:4 3; }
   .edge { stroke:var(--line); stroke-width:1.5; fill:none; }
   .edge.live { stroke:var(--accent); stroke-width:2; }
   .pulse { fill:var(--accent); }
   .glow { filter: drop-shadow(0 0 6px rgba(94,234,212,.7)); }
-  .badge { font: 600 10px -apple-system,system-ui,sans-serif; fill:#07101e; }
-  .badge-bg { fill:var(--accent); rx:6; ry:6; }
   .chip { fill:#1a2440; stroke:var(--line); rx:6; ry:6; }
   .chip-text { font: 10.5px -apple-system,system-ui,sans-serif; fill:#cde1ff; }
   .phase-title { font: 700 11px -apple-system,system-ui,sans-serif; fill:var(--purple); letter-spacing:.12em; }
+  .col-bg { fill:rgba(255,255,255,.012); rx:14; ry:14; }
   @keyframes dash { to { stroke-dashoffset: -32; } }
   .edge.live { stroke-dasharray: 6 4; animation: dash 0.9s linear infinite; }
-  @keyframes blink { 0%,100% { opacity:.25; } 50% { opacity:1; } }
+  @keyframes blink { 0%,100% { opacity:.35; } 50% { opacity:1; } }
   .node-rect.active { animation: blink 1.6s ease-in-out infinite; }
 </style>
 </head>
 <body>
 <header>
   <div>
-    <h1>Audit Pipeline — как работает проект</h1>
-    <div class="sub">prompt-driven аудит + runtime probe → evidence → report</div>
+    <h1>Audit Pipeline v5 — как работает проект</h1>
+    <div class="sub">scripts/run_audit.sh → 547-item universe → 4 домена · BLK-PASS дисциплина · gate_check</div>
   </div>
   <div class="controls">
     <label>Сайт
@@ -86,12 +92,26 @@
         <option value="google">google</option>
       </select>
     </label>
-    <label>Тип
-      <select id="audit">
-        <option value="performance">performance</option>
-        <option value="security">security</option>
-        <option value="seo">seo</option>
-        <option value="global">global-review</option>
+    <label>Mode
+      <select id="mode">
+        <option value="outside_observer">outside_observer</option>
+        <option value="outside_observer+§N">outside_observer+§N</option>
+        <option value="owner">owner</option>
+        <option value="owner+§N">owner+§N</option>
+      </select>
+    </label>
+    <label>Sources
+      <select id="sources">
+        <option value="open_internet_only">open_internet_only</option>
+        <option value="keyed">keyed</option>
+      </select>
+    </label>
+    <label>Throttle
+      <select id="throttle">
+        <option value="both" selected>both</option>
+        <option value="lh-mobile">lh-mobile</option>
+        <option value="lh-desktop">lh-desktop</option>
+        <option value="clean">clean</option>
       </select>
     </label>
     <label>Скорость
@@ -108,13 +128,23 @@
 </header>
 <main>
   <section id="stage">
-    <svg id="svg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid meet"></svg>
+    <svg id="svg" viewBox="0 0 1320 820" preserveAspectRatio="xMidYMid meet"></svg>
   </section>
   <aside>
     <h2>Текущий шаг</h2>
     <div class="panel" id="stepInfo">
-      <h3 id="stepTitle">Нажмите «Запустить»</h3>
-      <p id="stepDesc">Симуляция прохождения данных через фазы промпт-ориентированного аудита: от scope-fitness pre-check до финального отчёта с per-axis scoring.</p>
+      <h3 id="stepTitle">Готов</h3>
+      <p id="stepDesc">Симуляция v5 pipeline: mode_declaration → реальные пробы → BLK-PASS для недоступного → coverage_self.json по 547-item universe → gate_check → audit-report. Ceiling определяется по (mode × sources_posture).</p>
+    </div>
+
+    <h2>Конфигурация рана</h2>
+    <div class="panel">
+      <div class="stat-grid">
+        <div class="stat"><span>ceiling</span><b id="ceilVal">65%</b></div>
+        <div class="stat"><span>egress</span><b id="egressVal">clean</b></div>
+        <div class="stat"><span>universe</span><b>547</b></div>
+        <div class="stat"><span>schemas</span><b>24</b></div>
+      </div>
     </div>
 
     <h2>Легенда</h2>
@@ -122,22 +152,19 @@
       <div class="legend">
         <span><i style="background:#8ea0bd"></i>idle</span>
         <span><i style="background:#5eead4"></i>активно</span>
-        <span><i style="background:#34d399"></i>готово</span>
-        <span><i style="background:#fbbf24"></i>BLOCKED</span>
+        <span><i style="background:#34d399"></i>FULL/done</span>
+        <span><i style="background:#c084fc;border:1px dashed #c084fc"></i>BLK-PASS</span>
+        <span><i style="background:#fbbf24"></i>warn / MITM</span>
       </div>
     </div>
 
-    <h2>Артефакты</h2>
+    <h2>Артефакты v5</h2>
     <div class="panel">
-      <p>
-        <code>runners/runtime_browser_probe.js</code> — Playwright+Chromium, CWV v4, LoAF, longtasks, network waterfall, TLS securityDetails, fingerprinting hooks, coverage.
-      </p>
-    </div>
-    <div class="panel">
-      <p>
-        <code>sites/&lt;site&gt;/&lt;type&gt;/audit-data/</code> ← raw (curl/headers), lighthouse, runtime (probe_summary.json, network_*.json).<br/>
-        <code>…/audit-report/</code> ← финальный композитный отчёт.
-      </p>
+      <p><code>scripts/run_audit.sh</code> — драйвер шага 1: пишет mode_declaration → запускает probe → fetchers → BLK-PASS skeleton'ы → coverage_self.</p>
+      <p><code>runners/runtime_browser_probe_v5.js</code> — Playwright + CDP: throttle parity, CWV v4, LoAF, longtasks, network, TLS, fingerprinting hooks, a11y walks.</p>
+      <p><code>tools/</code>: <code>open_sources_fetchers.py</code> (PSI/OSV/Wayback/CC), <code>coverage_self_emit.py</code>, <code>emit_blk_pass.py</code>, <code>gate_check.py</code>, <code>seo_topical_cluster.py</code>.</p>
+      <p><code>universe/v5_universe.json</code> — 547 items: SEO=100, Performance=171, Security=150, Accessibility=126.</p>
+      <p><code>schemas/*.schema.json</code> — 24 JSON Schema (additionalProperties:false). <code>BLK-PASS</code> skeleton должен быть schema-valid.</p>
     </div>
 
     <h2>Лог выполнения</h2>
@@ -146,54 +173,150 @@
 </main>
 
 <script>
-/* ---------- Graph model ---------- */
+/* ---------- Graph model — v5 architecture ---------- */
+const COLS = [
+  { x:30,   text:"INPUTS"     },
+  { x:280,  text:"DRIVER · MODE"},
+  { x:540,  text:"PROBES · FETCHERS"},
+  { x:830,  text:"AUDIT-DATA"},
+  { x:1090, text:"GATE · REPORT"},
+];
+
 const nodes = [
-  { id:"prompt",   x:60,  y:60,  w:220, h:70,  title:"Prompt v7",          sub:"performance-audit-prompt-v7.md", phase:"DEFINE" },
-  { id:"criteria", x:60,  y:160, w:220, h:70,  title:"Global criteria",    sub:"global-review-criteria-v1.md",   phase:"DEFINE" },
-  { id:"add",      x:60,  y:260, w:220, h:70,  title:"Elite additions",    sub:"elite-additions-v2/v3.md",       phase:"DEFINE" },
+  // INPUTS — prompts + universe + schemas
+  { id:"prompts",   x:30,  y:60,  w:230, h:64, title:"prompts v6.5/v3.5/v7.5/v1.1", sub:"perf · sec · seo · a11y", phase:"INPUT" },
+  { id:"global",    x:30,  y:138, w:230, h:64, title:"global-review v1.5",          sub:"acceptance gate",         phase:"INPUT" },
+  { id:"additions", x:30,  y:216, w:230, h:64, title:"elite-additions v2..v5",      sub:"appendix rules",          phase:"INPUT" },
+  { id:"universe",  x:30,  y:294, w:230, h:64, title:"v5_universe.json",            sub:"547 items · 4 domains",   phase:"INPUT" },
+  { id:"schemas",   x:30,  y:372, w:230, h:64, title:"schemas/ ×24",                sub:"additionalProperties:false", phase:"INPUT" },
 
-  { id:"phase0",   x:340, y:40,  w:220, h:70,  title:"Phase 0",            sub:"scope-fitness pre-check",        phase:"DISCOVER" },
-  { id:"phase1",   x:340, y:140, w:220, h:70,  title:"Phase 1",            sub:"field data (PSI/CrUX/WPT)",      phase:"DISCOVER" },
-  { id:"phase2",   x:340, y:240, w:220, h:70,  title:"Phase 2",            sub:"lab — Lighthouse default",       phase:"DISCOVER" },
-  { id:"phase3",   x:340, y:340, w:220, h:70,  title:"Phase 3",            sub:"transport — curl/openssl",       phase:"DISCOVER" },
+  // DRIVER — run_audit.sh + mode declaration + egress
+  { id:"driver",    x:280, y:60,  w:240, h:74, title:"scripts/run_audit.sh",        sub:"--site --mode --sources --throttle", phase:"DRIVER" },
+  { id:"mode",      x:280, y:152, w:240, h:64, title:"mode_declaration.json",       sub:"FIRST · run_id · ceilings", phase:"DRIVER" },
+  { id:"egress",    x:280, y:234, w:240, h:64, title:"egress probe",                sub:"clean | mitm-detected",   phase:"DRIVER" },
+  { id:"reach",     x:280, y:316, w:240, h:64, title:"site reachability",           sub:"curl HEAD · refuse if 4",   phase:"DRIVER" },
+  { id:"ceiling",   x:280, y:398, w:240, h:64, title:"ceiling resolver",            sub:"65 / 72 / 80 / 86",        phase:"DRIVER" },
 
-  { id:"probe",    x:620, y:140, w:240, h:90,  title:"Runtime probe",      sub:"Playwright + Chromium + CDP",    phase:"EVIDENCE" },
-  { id:"raw",      x:620, y:260, w:240, h:70,  title:"raw/",               sub:"headers, DNS, TLS",              phase:"EVIDENCE" },
-  { id:"lh",       x:620, y:350, w:240, h:70,  title:"lighthouse/",        sub:"LHR json + trace",               phase:"EVIDENCE" },
-  { id:"rt",       x:620, y:440, w:240, h:70,  title:"runtime/",           sub:"probe_summary, network_*.json",  phase:"EVIDENCE" },
+  // PROBES + FETCHERS
+  { id:"runner",    x:540, y:60,  w:270, h:74, title:"runtime_browser_probe_v5",    sub:"Playwright · CDP · throttle parity", phase:"PROBE" },
+  { id:"fetchers",  x:540, y:152, w:270, h:74, title:"open_sources_fetchers.py",    sub:"PSI · OSV · WAF · Wayback · CC",  phase:"PROBE" },
+  { id:"topical",   x:540, y:244, w:270, h:64, title:"seo_topical_cluster.py",      sub:"sitemap → clusters",      phase:"PROBE" },
+  { id:"blkw",      x:540, y:326, w:270, h:64, title:"emit_blk_pass.py",            sub:"schema-valid skeleton",   phase:"PROBE" },
+  { id:"prose",     x:540, y:408, w:270, h:64, title:"prose probes (operator)",     sub:"big5 · qrg · sbom · art13", phase:"PROBE" },
 
-  { id:"field",    x:920, y:100, w:240, h:60,  title:"field_axis",         sub:"psi | crux | runtime_probe",     phase:"SCORE" },
-  { id:"lab",      x:920, y:180, w:240, h:60,  title:"lab_axis",           sub:"Lighthouse scored",              phase:"SCORE" },
-  { id:"trans",    x:920, y:260, w:240, h:60,  title:"transport_axis",     sub:"HSTS/COOP/COEP/H3",              phase:"SCORE" },
-  { id:"assets",   x:920, y:340, w:240, h:60,  title:"assets_axis",        sub:"coverage.js/css Unused%",        phase:"SCORE" },
+  // AUDIT-DATA — 4 domain folders + meta
+  { id:"perf",      x:830, y:60,  w:230, h:60, title:"audit-data/perf/",            sub:"field_cwv · runtime_throttled", phase:"DATA" },
+  { id:"seo",       x:830, y:130, w:230, h:60, title:"audit-data/seo/",             sub:"big5 · cannib · topical · QRG", phase:"DATA" },
+  { id:"sec",       x:830, y:200, w:230, h:60, title:"audit-data/security/",        sub:"sbom · cve · waf · consent", phase:"DATA" },
+  { id:"a11y",      x:830, y:270, w:230, h:60, title:"audit-data/a11y/",            sub:"keyboard · forms · target · contrast", phase:"DATA" },
+  { id:"opencache", x:830, y:340, w:230, h:60, title:"open_sources_cache/",         sub:"raw fetcher cache",       phase:"DATA" },
+  { id:"lhdir",     x:830, y:410, w:230, h:60, title:"lighthouse/",                 sub:"home_mobile · home_desktop", phase:"DATA" },
+  { id:"runtime",   x:830, y:480, w:230, h:60, title:"runtime/<page>/",             sub:"probe_summary · network · tls", phase:"DATA" },
 
-  { id:"composite",x:920, y:450, w:240, h:70,  title:"composite.json",     sub:"overall_0_100 · per-axis",       phase:"REPORT" },
-  { id:"expert",   x:920, y:540, w:240, h:70,  title:"expert_review.json", sub:"20 experts ≥ 9.0",               phase:"REPORT" },
-  { id:"report",   x:620, y:560, w:240, h:80,  title:"audit-report/",      sub:"final bundle",                   phase:"REPORT" },
+  // GATE + REPORT
+  { id:"covemit",   x:1090,y:60,  w:200, h:74, title:"coverage_self_emit.py",       sub:"map evidence → IDs",      phase:"GATE" },
+  { id:"covjson",   x:1090,y:152, w:200, h:64, title:"coverage_self.json",          sub:"FULL/PART/BLK_*/NONE",    phase:"GATE" },
+  { id:"gate",      x:1090,y:234, w:200, h:74, title:"gate_check.py",               sub:"--check-evidence-map",    phase:"GATE" },
+  { id:"composite", x:1090,y:326, w:200, h:64, title:"performance_composite.json",  sub:"per-axis SCORED/BLOCKED", phase:"GATE" },
+  { id:"index",     x:1090,y:408, w:200, h:64, title:"AUDIT_INDEX.md",              sub:"sites/<s>/v5/",           phase:"REPORT" },
+  { id:"report",    x:1090,y:486, w:200, h:74, title:"audit-report/",               sub:"final markdown bundle",   phase:"REPORT" },
 ];
+
+/* edges (logical data flow) */
 const edges = [
-  ["prompt","phase0"], ["prompt","phase1"], ["prompt","phase2"], ["prompt","phase3"],
-  ["criteria","phase0"], ["add","phase1"], ["add","phase2"],
-  ["phase0","probe"], ["phase1","probe"], ["phase2","lh"], ["phase3","raw"],
-  ["probe","rt"],
-  ["raw","trans"], ["lh","lab"], ["rt","field"], ["rt","assets"],
-  ["field","composite"], ["lab","composite"], ["trans","composite"], ["assets","composite"],
-  ["composite","expert"], ["composite","report"], ["expert","report"],
+  // inputs → driver
+  ["prompts","driver"], ["global","driver"], ["additions","driver"],
+  ["universe","driver"], ["schemas","driver"],
+  // driver internal sequence
+  ["driver","mode"], ["driver","egress"], ["driver","reach"], ["driver","ceiling"],
+  // driver → probes
+  ["mode","runner"], ["mode","fetchers"], ["reach","runner"],
+  ["driver","topical"], ["driver","blkw"], ["driver","prose"],
+  // probes → audit-data
+  ["runner","perf"], ["runner","a11y"], ["runner","runtime"], ["runner","lhdir"],
+  ["fetchers","perf"], ["fetchers","sec"], ["fetchers","seo"], ["fetchers","opencache"],
+  ["topical","seo"],
+  ["blkw","perf"], ["blkw","seo"], ["blkw","sec"], ["blkw","a11y"],
+  ["prose","seo"], ["prose","sec"],
+  // audit-data → coverage
+  ["perf","covemit"], ["seo","covemit"], ["sec","covemit"], ["a11y","covemit"],
+  ["universe","covemit"], ["mode","covemit"],
+  ["covemit","covjson"],
+  // gate
+  ["covjson","gate"], ["schemas","gate"], ["mode","gate"],
+  ["gate","composite"], ["composite","index"], ["index","report"],
+  ["gate","report"],
 ];
 
-/* Phase timeline: ordered sequence of activations (nodes + edges) */
+/* phased timeline */
 const timeline = [
-  { t:"DEFINE",   act:["prompt","criteria","add"],            edges:[], msg:"Загружены промпты и критерии (v7.3 + global + additions)" },
-  { t:"PHASE 0",  act:["phase0"],                             edges:[["prompt","phase0"],["criteria","phase0"]], msg:"Phase 0: PSI key presence, bot-gate probe, MITM egress detection" },
-  { t:"PHASE 1",  act:["phase1"],                             edges:[["prompt","phase1"],["add","phase1"]], msg:"Phase 1: PSI/CrUX → если BLOCKED, fallback на runtime_probe" },
-  { t:"PHASE 2",  act:["phase2"],                             edges:[["prompt","phase2"],["add","phase2"]], msg:"Phase 2: Lighthouse (DEFAULT preset, --preset=perf запрещён)" },
-  { t:"PHASE 3",  act:["phase3"],                             edges:[["prompt","phase3"]], msg:"Phase 3: curl + openssl s_client — headers, redirects, TLS" },
-  { t:"PROBE",    act:["probe"],                              edges:[["phase0","probe"],["phase1","probe"]], msg:"runners/runtime_browser_probe.js → Chromium headless, CDP attach" },
-  { t:"EVIDENCE", act:["raw","lh","rt"],                      edges:[["phase2","lh"],["phase3","raw"],["probe","rt"]], msg:"audit-data: raw/ + lighthouse/ + runtime/ заполнены" },
-  { t:"SCORE",    act:["field","lab","trans","assets"],       edges:[["rt","field"],["lh","lab"],["raw","trans"],["rt","assets"]], msg:"per-axis scoring: каждая ось DONE или BLOCKED" },
-  { t:"COMPOSITE",act:["composite"],                          edges:[["field","composite"],["lab","composite"],["trans","composite"],["assets","composite"]], msg:"composite.json: overall_0_100=null если любая ось BLOCKED" },
-  { t:"EXPERT",   act:["expert"],                             edges:[["composite","expert"]], msg:"expert_review: 20 экспертов × рубрика A.1 → все ≥ 9.0" },
-  { t:"REPORT",   act:["report"],                             edges:[["composite","report"],["expert","report"]], msg:"audit-report/ собран — pipeline завершён" },
+  { t:"INPUT",     act:["prompts","global","additions","universe","schemas"],
+    edges:[],
+    msg:"Загружены: 4 prompts (perf/sec/seo/a11y) + global criteria + additions + 547-item universe + 24 schemas." },
+
+  { t:"INVOKE",    act:["driver"],
+    edges:[["prompts","driver"],["global","driver"],["additions","driver"],["universe","driver"],["schemas","driver"]],
+    msg:"scripts/run_audit.sh запущен с флагами --site --mode --sources --throttle." },
+
+  { t:"MODE",      act:["mode"],
+    edges:[["driver","mode"]],
+    msg:"§Y: mode_declaration.json пишется ПЕРВЫМ. run_id = <site>-<UTC>-<nonce>. schema_version=v5.0." },
+
+  { t:"EGRESS",    act:["egress"],
+    edges:[["driver","egress"]],
+    msg:"egress probe: curl -vI https://www.google.com → issuer. GTS/DigiCert/LE → clean, иначе mitm-detected." },
+
+  { t:"REACH",     act:["reach"],
+    edges:[["driver","reach"]],
+    msg:"site reachability: curl HEAD <site>. Если fail → массовый BLK-PASS + exit 4 (refuse to probe dead target)." },
+
+  { t:"CEILING",   act:["ceiling"],
+    edges:[["driver","ceiling"]],
+    msg:"ceiling по (mode × sources_posture): outside=65, +§N=72, owner=80, owner+§N|keyed=86." },
+
+  { t:"PROBES",    act:["runner","fetchers","topical","blkw","prose"],
+    edges:[["mode","runner"],["mode","fetchers"],["reach","runner"],["driver","topical"],["driver","blkw"],["driver","prose"]],
+    msg:"Параллельно: Playwright runner v5 + open-sources fetchers + topical cluster + BLK-PASS writer + prose-probes operator-side." },
+
+  { t:"WRITE/RT",  act:["perf","a11y","runtime","lhdir"],
+    edges:[["runner","perf"],["runner","a11y"],["runner","runtime"],["runner","lhdir"]],
+    msg:"runner → perf/runtime_throttled.json, a11y/{keyboard_walk,form_walker,target_size_scan,contrast_runtime}.json, runtime/<page>/{probe_summary,network_*,tls_by_host}.json, lighthouse/home_*.json" },
+
+  { t:"WRITE/OS",  act:["perf","sec","seo","opencache"],
+    edges:[["fetchers","perf"],["fetchers","sec"],["fetchers","seo"],["fetchers","opencache"]],
+    msg:"fetchers → perf/field_cwv (PSI), security/waf_fingerprint, seo/wayback_history+cc_crawl_snapshot, кэш в open_sources_cache/." },
+
+  { t:"WRITE/SEO", act:["seo"],
+    edges:[["topical","seo"]],
+    msg:"seo_topical_cluster.py → seo/topical_coverage.json (sitemap → pages_cache → clusters)." },
+
+  { t:"BLK-PASS",  act:["perf","seo","sec","a11y"],
+    edges:[["blkw","perf"],["blkw","seo"],["blkw","sec"],["blkw","a11y"]],
+    msg:"§X: для каждого недоступного gate — schema-valid BLK-PASS skeleton с непустым reason. Silent absence = fail." },
+
+  { t:"PROSE",     act:["seo","sec"],
+    edges:[["prose","seo"],["prose","sec"]],
+    msg:"operator-driven prose probes: big5_table, qrg_ratings, writing_quality, schema_id_graph, sbom_probe, cve_exposure, art13_completeness." },
+
+  { t:"COVERAGE",  act:["covemit"],
+    edges:[["perf","covemit"],["seo","covemit"],["sec","covemit"],["a11y","covemit"],["universe","covemit"],["mode","covemit"]],
+    msg:"coverage_self_emit.py: маппинг evidence_path → 547 ID. Counts: FULL/PART/BLK_PASS/BLK_OWNER/BLK_MITM/NONE per домен." },
+
+  { t:"COV-JSON",  act:["covjson"],
+    edges:[["covemit","covjson"]],
+    msg:"coverage_self.json записан. weighted_pct per домен + weighted_overall_pct ≤ ceiling.absolute_this_posture." },
+
+  { t:"GATE",      act:["gate"],
+    edges:[["covjson","gate"],["schemas","gate"],["mode","gate"]],
+    msg:"gate_check.py --check-evidence-map: каждый schema валиден, BLK-PASS считается за pass, mode×ceiling consistency." },
+
+  { t:"COMPOSITE", act:["composite"],
+    edges:[["gate","composite"]],
+    msg:"performance_composite.json: field_axis | lab_axis | transport_axis | assets_axis — каждая SCORED или BLOCKED." },
+
+  { t:"REPORT",    act:["index","report"],
+    edges:[["composite","index"],["index","report"],["gate","report"]],
+    msg:"AUDIT_INDEX.md + audit-report/audit-report.md собраны. sites/<site>/v5/ — финальный bundle с logs/." },
 ];
 
 /* ---------- Render ---------- */
@@ -206,7 +329,6 @@ function el(tag, attrs={}, children=[]) {
   for (const c of children) e.appendChild(c);
   return e;
 }
-function nodeCenter(n) { return { x:n.x + n.w/2, y:n.y + n.h/2 }; }
 function edgePath(a, b) {
   const s = { x:a.x + a.w, y:a.y + a.h/2 };
   const t = { x:b.x,       y:b.y + b.h/2 };
@@ -214,35 +336,31 @@ function edgePath(a, b) {
   return `M ${s.x} ${s.y} C ${mx} ${s.y}, ${mx} ${t.y}, ${t.x} ${t.y}`;
 }
 
-/* Phase headers */
-const phaseHeaders = [
-  { x:60,  text:"DEFINE" },
-  { x:340, text:"DISCOVER" },
-  { x:620, text:"EVIDENCE" },
-  { x:920, text:"SCORE / REPORT" },
-];
-phaseHeaders.forEach(p => {
-  svg.appendChild(el("text", { x:p.x, y:28, class:"phase-title" }, [document.createTextNode(p.text)]));
+/* column backgrounds + headers */
+COLS.forEach((c, i) => {
+  const w = (i < COLS.length-1) ? (COLS[i+1].x - c.x - 10) : 240;
+  svg.appendChild(el("rect", { x:c.x-8, y:36, width:w+8, height:520, class:"col-bg" }));
+  svg.appendChild(el("text", { x:c.x, y:24, class:"phase-title" }, [document.createTextNode(c.text)]));
 });
 
-/* Edges */
+/* edges */
 const edgeEls = {};
 edges.forEach(([a,b]) => {
   const na = nodes.find(n=>n.id===a), nb = nodes.find(n=>n.id===b);
+  if (!na || !nb) return;
   const path = el("path", { d: edgePath(na,nb), class:"edge", id:`e-${a}-${b}` });
   svg.appendChild(path);
   edgeEls[`${a}->${b}`] = path;
 });
 
-/* Nodes */
+/* nodes */
 const nodeEls = {};
 nodes.forEach(n => {
   const g = el("g", { id:`n-${n.id}`, transform:`translate(${n.x},${n.y})` });
   const r = el("rect", { x:0, y:0, width:n.w, height:n.h, class:"node-rect" });
   const title = el("text", { x:14, y:26, class:"node-label" }, [document.createTextNode(n.title)]);
   const sub   = el("text", { x:14, y:46, class:"node-sub" },   [document.createTextNode(n.sub)]);
-  // chip with phase
-  const phaseW = n.phase.length * 6.2 + 12;
+  const phaseW = n.phase.length * 6.4 + 12;
   const chip = el("rect", { x:n.w - phaseW - 10, y:10, width:phaseW, height:16, class:"chip" });
   const chipT = el("text", { x:n.w - phaseW - 4, y:22, class:"chip-text" }, [document.createTextNode(n.phase)]);
   g.append(r, title, sub, chip, chipT);
@@ -250,7 +368,40 @@ nodes.forEach(n => {
   nodeEls[n.id] = { g, r };
 });
 
-/* Pulse dots travel along active edges */
+/* footer counts */
+const counters = el("g", { transform:"translate(30,600)" });
+counters.appendChild(el("text", { x:0, y:16, class:"phase-title" }, [document.createTextNode("UNIVERSE COUNTS")]));
+[
+  ["SEO",100,"#60a5fa"],
+  ["Performance",171,"#5eead4"],
+  ["Security",150,"#f472b6"],
+  ["Accessibility",126,"#c084fc"],
+  ["Σ",547,"#fbbf24"],
+].forEach(([name,N,color], idx) => {
+  const x = idx*230;
+  const w = name === "Σ" ? 160 : 220;
+  counters.appendChild(el("rect", { x, y:30, width:w, height:60, rx:10, ry:10, fill:"#0e1524", stroke:color, "stroke-width":1.2 }));
+  counters.appendChild(el("text", { x:x+14, y:54, class:"node-label", fill:color }, [document.createTextNode(name)]));
+  counters.appendChild(el("text", { x:x+14, y:78, class:"node-sub" }, [document.createTextNode(`N = ${N}`)]));
+});
+svg.appendChild(counters);
+
+const ceilingsBox = el("g", { transform:"translate(30,720)" });
+ceilingsBox.appendChild(el("text", { x:0, y:14, class:"phase-title" }, [document.createTextNode("CEILINGS · mode × sources")]));
+[
+  ["outside_observer / open",65],
+  ["+§N / open",72],
+  ["owner / open",80],
+  ["owner+§N / keyed",86],
+].forEach(([label,c], i) => {
+  const x = i*320;
+  ceilingsBox.appendChild(el("rect", { x, y:24, width:300, height:50, rx:10, ry:10, fill:"#0a1322", stroke:"#2a3550" }));
+  ceilingsBox.appendChild(el("text", { x:x+14, y:46, class:"node-label" }, [document.createTextNode(label)]));
+  ceilingsBox.appendChild(el("text", { x:x+14, y:64, class:"node-sub", fill:"#5eead4" }, [document.createTextNode(`ceiling = ${c}%`)]));
+});
+svg.appendChild(ceilingsBox);
+
+/* ---------- Pulses ---------- */
 function launchPulse(edgeKey, durationMs) {
   const path = edgeEls[edgeKey];
   if (!path) return;
@@ -267,6 +418,8 @@ function launchPulse(edgeKey, durationMs) {
 const logEl = document.getElementById("log");
 const stepTitle = document.getElementById("stepTitle");
 const stepDesc = document.getElementById("stepDesc");
+const ceilVal = document.getElementById("ceilVal");
+const egressVal = document.getElementById("egressVal");
 let cursor = 0;
 let playing = false;
 let timer = null;
@@ -280,58 +433,93 @@ function log(msg, cls="m") {
 }
 function clearLog() { logEl.innerHTML = ""; }
 function resetVisuals() {
-  Object.values(nodeEls).forEach(({ r }) => r.classList.remove("active","done","warn"));
+  Object.values(nodeEls).forEach(({ r }) => r.classList.remove("active","done","warn","blkp"));
   Object.values(edgeEls).forEach(p => p.classList.remove("live"));
 }
+
+function resolveCeiling() {
+  const m = document.getElementById("mode").value;
+  const s = document.getElementById("sources").value;
+  if (s === "keyed") return 86;
+  switch (`${m}-${s}`) {
+    case "outside_observer-open_internet_only":     return 65;
+    case "outside_observer+§N-open_internet_only":  return 72;
+    case "owner-open_internet_only":                return 80;
+    case "owner+§N-open_internet_only":             return 86;
+    default: return 65;
+  }
+}
+function refreshCfg() {
+  ceilVal.textContent = resolveCeiling() + "%";
+  const site = document.getElementById("site").value;
+  egressVal.textContent = site === "google" ? "mitm-detected?" : "clean";
+}
+
 function applyStep(i) {
   const s = timeline[i];
-  // keep prior activations as "done" if they're not in the current activation set
+  // mark prior as done
   timeline.slice(0, i).forEach(prev => {
     prev.act.forEach(id => {
       const r = nodeEls[id]?.r;
       if (!r) return;
       r.classList.remove("active");
-      r.classList.add("done");
+      if (!r.classList.contains("warn") && !r.classList.contains("blkp")) r.classList.add("done");
     });
   });
-  // stop previously live edges
+  // stop prior live edges
   Object.values(edgeEls).forEach(p => p.classList.remove("live"));
-  // activate this step's edges and nodes
+  // current step
   s.edges.forEach(([a,b]) => {
     const p = edgeEls[`${a}->${b}`];
     if (p) p.classList.add("live");
-    launchPulse(`${a}->${b}`, 900 / speed());
+    launchPulse(`${a}->${b}`, 950 / speed());
   });
   s.act.forEach(id => {
     const r = nodeEls[id]?.r;
     if (r) { r.classList.remove("done"); r.classList.add("active"); }
   });
-  // text
   stepTitle.textContent = `[${s.t}] шаг ${i+1}/${timeline.length}`;
   stepDesc.textContent = s.msg;
   log(`[${s.t}] ${s.msg}`, "t");
 
-  // simulate a BLOCKED edge case for 'google' site at PHASE 1 (PSI 429)
+  // scenario-driven warns
   const site = document.getElementById("site").value;
-  if (site === "google" && s.t === "PHASE 1") {
-    const r = nodeEls.phase1.r;
-    r.classList.remove("active"); r.classList.add("warn");
-    log("PHASE 1: anonymous PSI quota 0/day → field_axis: BLOCKED, fallback на runtime_probe", "w");
+  const mode = document.getElementById("mode").value;
+  const srcs = document.getElementById("sources").value;
+
+  if (s.t === "EGRESS" && site === "google") {
+    nodeEls.egress.r.classList.remove("active");
+    nodeEls.egress.r.classList.add("warn");
+    log("egress: суррогатный issuer → mitm-detected (например ca.*.goskope.com). Transport-findings будут [MITM-OBSCURED].", "w");
   }
-  if (site === "google" && s.t === "PHASE 3") {
-    log("PHASE 3: /sorry/index captcha — transport_axis помечен [MITM-OBSCURED]", "w");
+  if (s.t === "REACH" && site === "google" && mode === "outside_observer") {
+    log("reach: /sorry/index captcha — Lighthouse final URL невалиден, lab_axis помечен BLOCKED.", "w");
   }
-  if (s.t === "COMPOSITE" && site === "google") {
-    const r = nodeEls.composite.r;
-    r.classList.add("warn");
-    log("composite: overall_0_100 = null (одна из осей BLOCKED) — emit multi-axis instead", "w");
+  if (s.t === "WRITE/OS" && srcs === "open_internet_only") {
+    log("PSI anonymous quota = 0/day → field_cwv.json: BLK-PASS reason=psi_unavailable. Source ≠ field, fallback на runtime_probe attribution.", "w");
+  }
+  if (s.t === "BLK-PASS") {
+    nodeEls.perf.r.classList.add("blkp");
+    nodeEls.sec.r.classList.add("blkp");
+    log("emit_blk_pass: schema-valid skeletons (только required-поля, additionalProperties:false соблюдено).", "ok");
+  }
+  if (s.t === "COV-JSON") {
+    const c = resolveCeiling();
+    log(`coverage_self.json: weighted_overall_pct ≤ ${c}% (ceiling.absolute_this_posture). 547 IDs distributed across SEO/Perf/Sec/A11y.`, "ok");
+  }
+  if (s.t === "GATE") {
+    log("gate_check: PASS если каждый mandatory artifact либо FULL/PART, либо BLK-PASS с reason ≠ \"\".", "ok");
+  }
+  if (s.t === "REPORT") {
+    log("pipeline завершён → sites/<site>/v5/audit-report/audit-report.md", "ok");
   }
 }
+
 function speed() { return parseFloat(document.getElementById("speed").value) || 1; }
-function stepDelay() { return Math.round(1400 / speed()); }
+function stepDelay() { return Math.round(1500 / speed()); }
 
 function play() {
-  if (cursor >= timeline.length) { reset(); }
+  if (cursor >= timeline.length) reset();
   playing = true;
   document.getElementById("play").textContent = "⏸ Пауза";
   const tick = () => {
@@ -339,7 +527,6 @@ function play() {
     if (cursor >= timeline.length) {
       playing = false;
       document.getElementById("play").textContent = "▶ Запустить";
-      log("pipeline завершён", "t");
       return;
     }
     applyStep(cursor++);
@@ -357,32 +544,25 @@ function reset() {
   cursor = 0;
   resetVisuals();
   clearLog();
+  refreshCfg();
   stepTitle.textContent = "Готов";
-  stepDesc.textContent = "Нажмите «Запустить», чтобы прогнать pipeline от промптов к итоговому отчёту.";
-  log("reset", "m");
+  stepDesc.textContent = "Симуляция v5 pipeline. Выберите site/mode/sources/throttle и нажмите «Запустить».";
+  log(`config: site=${document.getElementById("site").value} mode=${document.getElementById("mode").value} sources=${document.getElementById("sources").value} throttle=${document.getElementById("throttle").value} → ceiling=${resolveCeiling()}%`, "m");
 }
 
-document.getElementById("play").addEventListener("click", () => {
-  if (playing) pause(); else play();
-});
+document.getElementById("play").addEventListener("click", () => playing ? pause() : play());
 document.getElementById("step").addEventListener("click", () => {
   pause();
   if (cursor >= timeline.length) reset();
   applyStep(cursor++);
 });
 document.getElementById("reset").addEventListener("click", reset);
-document.getElementById("site").addEventListener("change", () => {
-  reset();
-  const site = document.getElementById("site").value;
-  log(`target: ${site === "google" ? "google.com (демонстрирует BLOCKED-сценарии)" : "botanic.com.pl"}`, "m");
-});
-document.getElementById("audit").addEventListener("change", (e) => {
-  reset();
-  log(`audit type: ${e.target.value}`, "m");
+["site","mode","sources","throttle"].forEach(id => {
+  document.getElementById(id).addEventListener("change", reset);
 });
 
 reset();
-log("готов к запуску pipeline", "t");
+log("ready · v5 pipeline loaded · 547 universe items · 24 schemas", "t");
 </script>
 </body>
 </html>
