@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "minimization_audit.schema.json",
+  "title": "minimization_audit.json — Wuyts W4 data minimization audit",
+  "description": "Compares form_fields observed on public pages against the API surface actually exercised. Flags fields collected but never used (overcollection) and fields transmitted to third parties with no clear purpose.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "forms", "api_surface", "findings"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "form_id", "fields"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "form_id": { "type": "string" },
+          "action": { "type": ["string", "null"] },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "type"],
+              "properties": {
+                "name": { "type": "string" },
+                "type": { "type": "string" },
+                "required": { "type": "boolean" },
+                "autocomplete": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "api_surface": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["endpoint", "method"],
+        "properties": {
+          "endpoint": { "type": "string" },
+          "method": { "type": "string" },
+          "request_keys_seen": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_name", "verdict"],
+        "properties": {
+          "field_name": { "type": "string" },
+          "source_form": { "type": "string" },
+          "verdict": {
+            "type": "string",
+            "enum": ["used", "overcollected", "transmitted_to_3p", "purpose_unclear"]
+          },
+          "third_party_hosts": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

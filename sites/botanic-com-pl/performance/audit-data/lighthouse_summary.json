@@ -1,0 +1,14 @@
+{
+  "home_mobile": {
+    "performance": 0.52,
+    "accessibility": 0.94,
+    "best-practices": 0.65,
+    "seo": 0.92
+  },
+  "home_desktop": {
+    "performance": 0.72,
+    "accessibility": 0.94,
+    "best-practices": 0.69,
+    "seo": 0.92
+  }
+}

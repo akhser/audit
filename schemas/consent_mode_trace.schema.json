@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "consent_mode_trace.schema.json",
+  "title": "consent_mode_trace.json — Google Consent Mode v2 compliance trace",
+  "description": "Observes window.dataLayer push events captured pre- and post-consent. Verifies the default/update lifecycle for ad_storage, analytics_storage, ad_user_data, ad_personalization.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "pages"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "consent_events", "verdicts"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "consent_events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "t_ms"],
+              "properties": {
+                "type": { "type": "string", "enum": ["default", "update"] },
+                "t_ms": { "type": "number" },
+                "values": {
+                  "type": "object",
+                  "additionalProperties": { "type": "string", "enum": ["granted", "denied"] }
+                }
+              }
+            }
+          },
+          "verdicts": {
+            "type": "object",
+            "properties": {
+              "has_default_before_update": { "type": "boolean" },
+              "ad_storage_default": { "type": ["string", "null"], "enum": ["granted", "denied", null] },
+              "analytics_storage_default": { "type": ["string", "null"], "enum": ["granted", "denied", null] },
+              "ad_user_data_declared": { "type": "boolean" },
+              "ad_personalization_declared": { "type": "boolean" },
+              "ads_fired_before_update": { "type": "boolean" },
+              "analytics_fired_before_update": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

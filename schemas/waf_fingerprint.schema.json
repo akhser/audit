@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "waf_fingerprint.schema.json",
+  "title": "waf_fingerprint.json — passive WAF / CDN / DDoS posture inference",
+  "description": "Response-header pattern match via Wappalyzer-style OSS rules (cf-ray, x-akamai-*, x-amz-cf-id, x-served-by, via, x-cache). No active probing.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "providers"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "providers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "name", "confidence"],
+        "properties": {
+          "kind": { "type": "string", "enum": ["cdn", "waf", "ddos", "origin", "unknown"] },
+          "name": { "type": "string" },
+          "confidence": { "type": "string", "enum": ["low", "medium", "high"] },
+          "evidence_headers": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "waf_rule_bypass_risk_hints": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Derived hints only; not an exploitation test"
+    }
+  }
+}

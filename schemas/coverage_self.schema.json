@@ -1,0 +1,155 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "coverage_self.schema.json",
+  "title": "coverage_self.json — v5 per-run coverage declaration vs 547-item universe",
+  "description": "Emitted once per run by tools/coverage_self_emit.py. Every universe item gets a status + evidence_path. Per-domain weighted % computed as (FULL*1.0 + PART*0.5) / N.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "generated_at",
+    "site",
+    "mode",
+    "egress",
+    "sources_posture",
+    "universe_sha",
+    "domains",
+    "weighted_overall_pct"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "run_id": { "type": "string", "minLength": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "site": { "type": "string", "minLength": 1 },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "outside_observer",
+        "outside_observer+§N",
+        "owner",
+        "owner+§N"
+      ]
+    },
+    "egress": {
+      "type": "string",
+      "enum": ["clean", "mitm-detected", "unknown"]
+    },
+    "sources_posture": {
+      "type": "string",
+      "enum": ["open_internet_only", "open_plus_keys", "owner_inputs"]
+    },
+    "universe_sha": {
+      "type": "string",
+      "description": "SHA256 of the pinned 547-item universe baseline file"
+    },
+    "domains": {
+      "type": "object",
+      "required": ["seo", "performance", "security", "accessibility"],
+      "additionalProperties": false,
+      "properties": {
+        "seo": { "$ref": "#/definitions/domainCoverage" },
+        "performance": { "$ref": "#/definitions/domainCoverage" },
+        "security": { "$ref": "#/definitions/domainCoverage" },
+        "accessibility": { "$ref": "#/definitions/domainCoverage" }
+      }
+    },
+    "weighted_overall_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "(sum of per-domain weighted coverage) / total_N * 100"
+    }
+  },
+  "definitions": {
+    "domainCoverage": {
+      "type": "object",
+      "required": [
+        "universe_N",
+        "items",
+        "counts",
+        "weighted_pct",
+        "ceilings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "universe_N": { "type": "integer", "minimum": 1 },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/universeItem" }
+        },
+        "counts": {
+          "type": "object",
+          "required": [
+            "FULL",
+            "PART",
+            "BLK_PASS",
+            "BLK_OWNER",
+            "BLK_MITM",
+            "NONE"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "FULL": { "type": "integer", "minimum": 0 },
+            "PART": { "type": "integer", "minimum": 0 },
+            "BLK_PASS": { "type": "integer", "minimum": 0 },
+            "BLK_OWNER": { "type": "integer", "minimum": 0 },
+            "BLK_MITM": { "type": "integer", "minimum": 0 },
+            "NONE": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "weighted_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "ceilings": {
+          "type": "object",
+          "required": ["outside", "plus_N", "owner", "absolute_this_posture"],
+          "additionalProperties": false,
+          "properties": {
+            "outside": { "type": "number", "minimum": 0, "maximum": 100 },
+            "plus_N": { "type": "number", "minimum": 0, "maximum": 100 },
+            "owner": { "type": "number", "minimum": 0, "maximum": 100 },
+            "absolute_this_posture": { "type": "number", "minimum": 0, "maximum": 100 }
+          }
+        }
+      }
+    },
+    "universeItem": {
+      "type": "object",
+      "required": ["id", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(S|P|C|A)[0-9]+\\.[0-9]+$",
+          "description": "Universe item ID: S=SEO, P=Perf, C=Security, A=A11y, followed by category.item"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["FULL", "PART", "BLK-PASS", "BLK-OWNER", "BLK-MITM", "NONE"]
+        },
+        "evidence_path": {
+          "type": ["string", "null"],
+          "description": "Relative path (from audit-data/) to the artifact providing evidence, or null for BLK-*/NONE"
+        },
+        "reason": {
+          "type": ["string", "null"],
+          "description": "One-line explanation; required for BLK-*/NONE; optional otherwise"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "enum": ["BLK-PASS", "BLK-OWNER", "BLK-MITM", "NONE"] } } },
+          "then": { "required": ["reason"] }
+        },
+        {
+          "if": { "properties": { "status": { "enum": ["FULL", "PART"] } } },
+          "then": { "required": ["evidence_path"] }
+        }
+      ]
+    }
+  }
+}

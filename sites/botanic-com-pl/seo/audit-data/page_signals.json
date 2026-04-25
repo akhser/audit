@@ -1,0 +1,77 @@
+{
+  "version": "v3.3",
+  "url": "https://botanic.com.pl/",
+  "static": {
+    "title": "Szklarnie ogrodowe z poliwęglanu od producenta z montażem - Botanic",
+    "meta_description": "Oferujemy wysokiej jakości szklarnie ogrodowe z poliwęglanu od producenta Botanic. Zamów już dziś, aby cieszyć się odpornością na silny wiatr i UV!",
+    "canonical": "https://botanic.com.pl/",
+    "meta_robots": "",
+    "html_lang": "pl",
+    "hreflang_count": 0,
+    "h1_count_static": 0,
+    "script_total": 30,
+    "img_total": 148,
+    "img_with_alt": 131,
+    "jsonld_blocks": 3,
+    "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0",
+    "x_powered_by": "DCSaaS",
+    "platform_fingerprint": "IAI-Shop / DCSaaS (Polish e-commerce SaaS)"
+  },
+  "runtime_mobile": {
+    "h1_count": 0,
+    "scripts_total": 40,
+    "scripts_with_nonce": 0,
+    "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0",
+    "robots_meta": null,
+    "referrer_meta": null,
+    "description_meta": "Oferujemy wysokiej jakości szklarnie ogrodowe z poliwęglanu od producenta Botanic. Zamów już dziś, aby cieszyć się odpornością na silny wiatr i UV!",
+    "document_lang": "pl",
+    "cookie_jar_count": 13,
+    "consent_keywords": [
+      "cookie",
+      "akceptuję",
+      "zaakceptuj"
+    ]
+  },
+  "runtime_desktop_delta": {
+    "h1_count": 0,
+    "scripts_total": 40
+  },
+  "findings_tagged": [
+    {
+      "id": "SEO-01",
+      "severity": "HIGH",
+      "finding": "h1=0 on home (static AND runtime)",
+      "evidence": "page_signals.runtime_mobile.h1_count=0",
+      "fix": "Add a single semantic <h1> with primary keyword 'Szklarnie ogrodowe z poliwęglanu'"
+    },
+    {
+      "id": "SEO-02",
+      "severity": "MEDIUM",
+      "finding": "Lighthouse SEO 0.92 fails crawlable-anchors",
+      "evidence": "lighthouse_all_categories.json#home_mobile.seo",
+      "fix": "Replace onclick/JS navigation with real <a href> for internal nav"
+    },
+    {
+      "id": "SEO-03",
+      "severity": "LOW",
+      "finding": "27/148 images missing alt",
+      "evidence": "page_signals.static.img_total=148, img_with_alt=121",
+      "fix": "Add alt text to remaining 27 images (or alt=\"\" if decorative)"
+    },
+    {
+      "id": "SEO-04",
+      "severity": "INFO",
+      "finding": "Single-locale site (lang=pl), 0 hreflang — correct given PL-only market",
+      "evidence": "page_signals.static.hreflang_count=0",
+      "fix": "N/A — correct for a Polish-only seller; re-evaluate if expanding to EU markets"
+    },
+    {
+      "id": "SEO-05",
+      "severity": "LOW",
+      "finding": "No meta robots header or meta — relies on robots.txt only",
+      "evidence": "page_signals.runtime_mobile.robots_meta=null",
+      "fix": "Add explicit <meta name=\"robots\" content=\"index,follow\"> to key templates"
+    }
+  ]
+}

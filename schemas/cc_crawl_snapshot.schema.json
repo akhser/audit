@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "cc_crawl_snapshot.schema.json",
+  "title": "cc_crawl_snapshot.json — Common Crawl index snapshot for the audited origin",
+  "description": "Queries https://index.commoncrawl.org/{index}-index?url={domain}/* for one or more recent indexes. Partial public-data replacement for owner server logs.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "indexes_queried", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "indexes_queried": { "type": "array", "items": { "type": "string" } },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "status", "timestamp"],
+        "properties": {
+          "url": { "type": "string" },
+          "status": { "type": "integer" },
+          "timestamp": { "type": "string" },
+          "mime": { "type": ["string", "null"] },
+          "length": { "type": ["integer", "null"] },
+          "digest": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "aggregate": {
+      "type": "object",
+      "properties": {
+        "urls_seen": { "type": "integer", "minimum": 0 },
+        "status_distribution": {
+          "type": "object",
+          "additionalProperties": { "type": "integer" }
+        },
+        "crawl_depth_inferred": { "type": ["integer", "null"] }
+      }
+    }
+  }
+}

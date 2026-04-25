@@ -1,0 +1,132 @@
+{
+  "version": "v6.3",
+  "scan_date": "2026-04-21",
+  "third_party_hosts_home_mobile": [
+    "mc.yandex.com",
+    "wisecommerce.pl",
+    "region1.google-analytics.com",
+    "www.googletagmanager.com",
+    "pagead2.googlesyndication.com",
+    "cdnjs.cloudflare.com",
+    "cdn.jsdelivr.net",
+    "callback.ringostat.net",
+    "v.clarity.ms",
+    "mc.yandex.ru",
+    "maxst.icons8.com",
+    "dcsaascdn.net",
+    "fonts.gstatic.com",
+    "forms.zoho.com",
+    "scripts.clarity.ms",
+    "www.google.com",
+    "analytics.ringostat.net",
+    "popupapp.webcoders.eu",
+    "static.ringostat.net",
+    "script.ringostat.com",
+    "fonts.googleapis.com",
+    "www.clarity.ms",
+    "shoper.comfino.pl",
+    "unpkg.com"
+  ],
+  "third_party_hosts_product_mobile": [
+    "www.youtube.com",
+    "www.gstatic.com",
+    "googleads.g.doubleclick.net",
+    "www.google.com",
+    "wisecommerce.pl",
+    "cdn.commoninja.com",
+    "pagead2.googlesyndication.com",
+    "mc.yandex.com",
+    "widget.comfino.pl",
+    "region1.google-analytics.com",
+    "i.ytimg.com",
+    "www.googletagmanager.com",
+    "cdn.jsdelivr.net",
+    "jnn-pa.googleapis.com",
+    "cdnjs.cloudflare.com",
+    "callback.ringostat.net",
+    "website-assets.commoninja.com",
+    "mc.yandex.ru",
+    "maxst.icons8.com",
+    "fonts.gstatic.com",
+    "v.clarity.ms",
+    "dcsaascdn.net",
+    "static.doubleclick.net",
+    "forms.zoho.com",
+    "scripts.clarity.ms",
+    "api-ecommerce.comfino.pl",
+    "analytics.ringostat.net",
+    "popupapp.webcoders.eu",
+    "fonts.googleapis.com",
+    "static.ringostat.net",
+    "script.ringostat.com",
+    "www.clarity.ms",
+    "unpkg.com",
+    "shoper.comfino.pl"
+  ],
+  "fingerprinting_surface_runtime": {
+    "canvas_probe_calls": 2,
+    "webgl_probe_calls": 0,
+    "audio_probe_calls": 1,
+    "fonts_probe_calls": 0,
+    "rtc_probe_calls": 0
+  },
+  "pre_consent_cookies": {
+    "observed_count_on_landing": 13,
+    "consent_banner_keywords_detected": [
+      "cookie",
+      "akceptuję",
+      "zaakceptuj"
+    ],
+    "interpretation": "13 cookies set BEFORE user interacts with the consent banner. This is prima facie non-compliant with Polish implementation of ePrivacy/GDPR — non-strictly-necessary cookies may be set only after affirmative consent."
+  },
+  "linddun_mapping": {
+    "Linkability": {
+      "severity": "HIGH",
+      "evidence": "Yandex.Metrica + GA + Clarity + GoogleTagManager all set identifiers pre-consent; cross-session linkability trivial"
+    },
+    "Identifiability": {
+      "severity": "MEDIUM",
+      "evidence": "13 cookies pre-consent enable pseudonymous tracking; audioContext probe detected (1 call)"
+    },
+    "Non-repudiation": {
+      "severity": "LOW",
+      "evidence": "N/A for ecommerce frontend"
+    },
+    "Detectability": {
+      "severity": "MEDIUM",
+      "evidence": "Microsoft Clarity + 3 ad networks — session activity easily detectable by ad tech"
+    },
+    "Disclosure of information": {
+      "severity": "HIGH",
+      "evidence": "YouTube embed on product page enables cross-site tracking via YT cookies; googlesyndication + doubleclick on every product view"
+    },
+    "Unawareness": {
+      "severity": "HIGH",
+      "evidence": "Consent banner present but cookies set BEFORE click-through (observed 13 cookies on landing without any user action)"
+    },
+    "Non-compliance": {
+      "severity": "HIGH",
+      "evidence": "Likely ePrivacy non-compliance under Polish law given pre-consent cookie setting"
+    }
+  },
+  "findings": [
+    {
+      "id": "PRIV-01",
+      "severity": "HIGH",
+      "finding": "13 cookies on landing before consent",
+      "fix": "Gate non-essential cookies (GA/GTM/Yandex/Clarity/ads) behind affirmative consent"
+    },
+    {
+      "id": "PRIV-02",
+      "severity": "MEDIUM",
+      "finding": "33 third-party hosts on product page (YouTube, ad networks, analytics)",
+      "fix": "Use privacy-enhanced YouTube embed (youtube-nocookie.com) and lazy-load ads"
+    },
+    {
+      "id": "PRIV-03",
+      "severity": "MEDIUM",
+      "finding": "Yandex.Metrica active on Polish e-commerce — Russian data-residency implications under GDPR post-2022",
+      "fix": "Evaluate legal basis; consider removal or EU-hosted alternative"
+    }
+  ]
+}

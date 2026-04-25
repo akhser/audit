@@ -1,0 +1,1773 @@
+{
+  "run": 0,
+  "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+  "form_factor": "mobile",
+  "navErr": null,
+  "cwvTier": 2,
+  "cwv": {
+    "FCP": {
+      "value": 828,
+      "rating": "good",
+      "id": "v4-1776855225993-3431996483223"
+    },
+    "TTFB": {
+      "value": 531.1999999880791,
+      "rating": "good",
+      "id": "v4-1776855225993-4381101914344"
+    },
+    "LCP_fallback": {
+      "value": 1604,
+      "tagName": "P",
+      "url": "",
+      "id": "",
+      "className": "",
+      "size": 54912
+    },
+    "CLS_fallback": {
+      "value": 0.05331805275809054,
+      "n": 2
+    }
+  },
+  "runtime": {
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 533.1000000238419,
+        "duration": 253.5999999642372,
+        "blockingDuration": 142.712
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 869.9000000357628,
+        "duration": 728.2999999523163,
+        "blockingDuration": 669.712
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 2047.6000000238419,
+        "duration": 69.39999997615814,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 2263.600000023842,
+        "duration": 584.8000000119209,
+        "blockingDuration": 532.96
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 2884.300000011921,
+        "duration": 117.89999997615814,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3003,
+        "duration": 109.40000003576279,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3112.800000011921,
+        "duration": 70.80000001192093,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3184,
+        "duration": 99.60000002384186,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3283.900000035763,
+        "duration": 61.89999997615814,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3583.400000035763,
+        "duration": 53.799999952316284,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3673.199999988079,
+        "duration": 51.90000003576279,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3787.199999988079,
+        "duration": 51.10000002384186,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3863.199999988079,
+        "duration": 60.80000001192093,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3924.300000011921,
+        "duration": 61.30000001192093,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3986,
+        "duration": 52.69999998807907,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 4089.300000011921,
+        "duration": 52.89999997615814,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 5238.900000035763,
+        "duration": 100.19999998807907,
+        "blockingDuration": 27.604
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 5364,
+        "duration": 69.40000003576279,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 6048.600000023842,
+        "duration": 64.59999996423721,
+        "blockingDuration": 8.106
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 14871.600000023842,
+        "duration": 257.19999998807907,
+        "blockingDuration": 0
+      }
+    ],
+    "longtasks": [
+      {
+        "startTime": 533.1000000238419,
+        "duration": 192
+      },
+      {
+        "startTime": 874,
+        "duration": 717
+      },
+      {
+        "startTime": 2264.699999988079,
+        "duration": 561
+      },
+      {
+        "startTime": 5275.800000011921,
+        "duration": 64
+      },
+      {
+        "startTime": 6054.600000023842,
+        "duration": 57
+      },
+      {
+        "startTime": 14871.600000023842,
+        "duration": 256
+      }
+    ],
+    "lcpCandidates": [
+      {
+        "ts": 1674.199999988079,
+        "startTime": 1604,
+        "renderTime": 1604,
+        "loadTime": 0,
+        "size": 54912,
+        "url": "",
+        "tagName": "P",
+        "id": "",
+        "className": ""
+      },
+      {
+        "ts": 1614.9000000357628,
+        "startTime": 828,
+        "renderTime": 828,
+        "loadTime": 824.3000000119209,
+        "size": 3584,
+        "url": "https://botanic.com.pl/skins/user/rwd_shoper_15/images/logo.svg",
+        "tagName": "IMG",
+        "id": "",
+        "className": ""
+      }
+    ],
+    "clsEntries": [
+      {
+        "value": 0.05239375656201424,
+        "startTime": 1598.199999988079,
+        "sources": [
+          {
+            "node": "DIV"
+          }
+        ]
+      },
+      {
+        "value": 0.0009242961960762969,
+        "startTime": 2261.199999988079,
+        "sources": [
+          {
+            "node": "DIV"
+          },
+          {
+            "node": "SPAN"
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "domContentLoaded": 1591.300000011921,
+      "loadEventEnd": 6111.800000011921,
+      "transferSize": 44935
+    },
+    "cookieJarCount": 15,
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0",
+      "description": "Kup Szklarnia Botanic Rolnik - 4M PRO od Botanic — lidera w produkcji Szklarnie z poliwęglanu. Gwarancja wysokiej jakości, trwałości i nowoczesnego designu. Zamów już dziś i ciesz się najlepszymi rozwiązaniami w Polsce!",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "pl",
+    "scriptsTotal": 53,
+    "scriptsWithNonce": 0,
+    "h1Count": 1,
+    "linksTotal": 158,
+    "headingOutline": [
+      {
+        "level": "H3",
+        "text": ""
+      },
+      {
+        "level": "H3",
+        "text": "Opinie klientów"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie z poliwęglanu"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie Rolnik"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie Partner"
+      },
+      {
+        "level": "H3",
+        "text": "Duże szklarnie ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Tunele ogrodowe z poliwęglanu"
+      },
+      {
+        "level": "H3",
+        "text": "Akcesoria do Szklarni"
+      },
+      {
+        "level": "H3",
+        "text": "Montaż szklarni"
+      },
+      {
+        "level": "H3",
+        "text": "Wiaty samochodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Kurniki dla kur"
+      },
+      {
+        "level": "H3",
+        "text": "Grządki i klomby"
+      },
+      {
+        "level": "H3",
+        "text": "Grządki ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Klomby ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Kompostowniki"
+      },
+      {
+        "level": "H3",
+        "text": "Zostań Partnerem B2B"
+      },
+      {
+        "level": "H1",
+        "text": "Szklarnia Botanic Rolnik - 4M PRO"
+      },
+      {
+        "level": "H3",
+        "text": "Opis"
+      },
+      {
+        "level": "H5",
+        "text": "Pliki do pobrania:"
+      },
+      {
+        "level": "H2",
+        "text": "FAQ"
+      },
+      {
+        "level": "H3",
+        "text": "Montaż"
+      },
+      {
+        "level": "H3",
+        "text": "Dostawa"
+      },
+      {
+        "level": "H3",
+        "text": "Dane techniczne"
+      },
+      {
+        "level": "H3",
+        "text": "Akcesoria"
+      },
+      {
+        "level": "H4",
+        "text": "Odkryj dodatkowe akcesoria dostępne w naszym sklepie:"
+      },
+      {
+        "level": "H3",
+        "text": "Zalety"
+      },
+      {
+        "level": "H4",
+        "text": "Botanic to solidna konstrukcja:"
+      },
+      {
+        "level": "H3",
+        "text": "Malowanie"
+      },
+      {
+        "level": "H4",
+        "text": "Dodatkowo u nas jest opcja malowania:"
+      },
+      {
+        "level": "H3",
+        "text": "Poliwęglan"
+      },
+      {
+        "level": "H4",
+        "text": "Odkryj zalety poliwęglanu :"
+      },
+      {
+        "level": "H3",
+        "text": "Dane techniczne"
+      },
+      {
+        "level": "H3",
+        "text": "Dostawa\n                \n                \n                    \n\n                    \n                        Cena nie za"
+      },
+      {
+        "level": "H3",
+        "text": "Produkty powiązane"
+      },
+      {
+        "level": "H3",
+        "text": "Automatyczny otwieracz okna do szklarni „Univent\""
+      },
+      {
+        "level": "H3",
+        "text": "Dodatkowy lufcik do szklarni"
+      },
+      {
+        "level": "H3",
+        "text": "Taśma paroprzepuszczalna 25mm/33m do poliwęglanów komorowych"
+      },
+      {
+        "level": "H3",
+        "text": "Zestaw do podwiązywania roślin"
+      },
+      {
+        "level": "H3",
+        "text": "Profil zamykający (U-Profil ) 2,1m"
+      },
+      {
+        "level": "H3",
+        "text": "Grządki - wysokość 20cm"
+      },
+      {
+        "level": "H3",
+        "text": "Zestaw do nawadniania roślin (160 roślin)"
+      },
+      {
+        "level": "H3",
+        "text": "Fundament ocynkowany"
+      },
+      {
+        "level": "H3",
+        "text": "Opinie o produkcie (1)"
+      },
+      {
+        "level": "H5",
+        "text": "Z. i A."
+      },
+      {
+        "level": "H3",
+        "text": "Masz pytania? Zadzwoń lub napisz!"
+      },
+      {
+        "level": "H2",
+        "text": "Warto nam zaufać"
+      },
+      {
+        "level": "H3",
+        "text": "Obserwuj nas"
+      },
+      {
+        "level": "H3",
+        "text": "Zawartość koszyka"
+      }
+    ],
+    "landmarks": [
+      {
+        "sel": "main",
+        "count": 1
+      },
+      {
+        "sel": "nav",
+        "count": 3
+      },
+      {
+        "sel": "header",
+        "count": 1
+      },
+      {
+        "sel": "footer",
+        "count": 1
+      },
+      {
+        "sel": "aside",
+        "count": 0
+      },
+      {
+        "sel": "form",
+        "count": 19
+      },
+      {
+        "sel": "[role=\"main\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"navigation\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"banner\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"contentinfo\"]",
+        "count": 0
+      }
+    ],
+    "consentBannerHeuristic": [
+      "cookie",
+      "zaakceptuj"
+    ]
+  },
+  "coverage": {
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 97.25323188017748
+  },
+  "network": {
+    "requestCount": 929,
+    "responseCount": 854,
+    "hostStats": {
+      "botanic.com.pl": {
+        "count": 238,
+        "bytes": 68748
+      },
+      "cdnjs.cloudflare.com": {
+        "count": 7,
+        "bytes": 1588
+      },
+      "fonts.googleapis.com": {
+        "count": 6,
+        "bytes": 782
+      },
+      "cdn.jsdelivr.net": {
+        "count": 13,
+        "bytes": 1143
+      },
+      "maxst.icons8.com": {
+        "count": 3,
+        "bytes": 927
+      },
+      "wisecommerce.pl": {
+        "count": 23,
+        "bytes": 5574
+      },
+      "forms.zoho.com": {
+        "count": 2,
+        "bytes": 555
+      },
+      "dcsaascdn.net": {
+        "count": 2,
+        "bytes": 702
+      },
+      "fonts.gstatic.com": {
+        "count": 42,
+        "bytes": 851
+      },
+      "popupapp.webcoders.eu": {
+        "count": 2,
+        "bytes": 394
+      },
+      "cdn.commoninja.com": {
+        "count": 6,
+        "bytes": 7448
+      },
+      "www.youtube.com": {
+        "count": 239,
+        "bytes": 112493
+      },
+      "shoper.comfino.pl": {
+        "count": 2,
+        "bytes": 492
+      },
+      "www.clarity.ms": {
+        "count": 2,
+        "bytes": 544
+      },
+      "www.googletagmanager.com": {
+        "count": 15,
+        "bytes": 6061
+      },
+      "mc.yandex.ru": {
+        "count": 2,
+        "bytes": 981
+      },
+      "www.google.com": {
+        "count": 39,
+        "bytes": 10503
+      },
+      "scripts.clarity.ms": {
+        "count": 2,
+        "bytes": 555
+      },
+      "bat.bing.com": {
+        "count": 3,
+        "bytes": 2022
+      },
+      "widget.comfino.pl": {
+        "count": 14,
+        "bytes": 7604
+      },
+      "mc.yandex.com": {
+        "count": 8,
+        "bytes": 5739
+      },
+      "pagead2.googlesyndication.com": {
+        "count": 17,
+        "bytes": 8534
+      },
+      "script.ringostat.com": {
+        "count": 2,
+        "bytes": 534
+      },
+      "api-ecommerce.comfino.pl": {
+        "count": 2,
+        "bytes": 1074
+      },
+      "region1.google-analytics.com": {
+        "count": 8,
+        "bytes": 6184
+      },
+      "l.clarity.ms": {
+        "count": 9,
+        "bytes": 2502
+      },
+      "analytics.ringostat.net": {
+        "count": 3,
+        "bytes": 643
+      },
+      "callback.ringostat.net": {
+        "count": 4,
+        "bytes": 2820
+      },
+      "static.doubleclick.net": {
+        "count": 26,
+        "bytes": 668
+      },
+      "googleads.g.doubleclick.net": {
+        "count": 18,
+        "bytes": 12816
+      },
+      "static.ringostat.net": {
+        "count": 2,
+        "bytes": 366
+      },
+      "i.ytimg.com": {
+        "count": 32,
+        "bytes": 5971
+      },
+      "jnn-pa.googleapis.com": {
+        "count": 39,
+        "bytes": 2353
+      },
+      "www.gstatic.com": {
+        "count": 18,
+        "bytes": 135381
+      },
+      "website-assets.commoninja.com": {
+        "count": 2,
+        "bytes": 1296
+      },
+      "bat.bing.net": {
+        "count": 1,
+        "bytes": 507
+      },
+      "unpkg.com": {
+        "count": 1,
+        "bytes": 254
+      }
+    }
+  },
+  "cookiesAll": [
+    {
+      "name": "_GRECAPTCHA",
+      "domain": "www.google.com",
+      "expires": 1792407223.913391,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 100
+    },
+    {
+      "name": "gclid",
+      "domain": "botanic.com.pl",
+      "expires": 1777460018,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 14
+    },
+    {
+      "name": "utm_source",
+      "domain": "botanic.com.pl",
+      "expires": 1777460018,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 24
+    },
+    {
+      "name": "utm_medium",
+      "domain": "botanic.com.pl",
+      "expires": 1777460018,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 18
+    },
+    {
+      "name": "YSC",
+      "domain": ".youtube.com",
+      "expires": -1,
+      "session": true,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 14
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "domain": ".youtube.com",
+      "expires": 1792407221.609473,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 29
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "domain": ".youtube.com",
+      "expires": 1792407221.609495,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 84
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.ru",
+      "expires": 1811415176.707814,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ym_uid",
+      "domain": ".botanic.com.pl",
+      "expires": 1808391178,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 26
+    },
+    {
+      "name": "_ym_d",
+      "domain": ".botanic.com.pl",
+      "expires": 1808391178,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 15
+    },
+    {
+      "name": "__Secure-YNID",
+      "domain": ".youtube.com",
+      "expires": 1792407174.417243,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 361
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "domain": ".youtube.com",
+      "expires": 1792407178.417297,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 64
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.com",
+      "expires": 1811415179,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ym_visorc",
+      "domain": ".botanic.com.pl",
+      "expires": 1776857020,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 11
+    },
+    {
+      "name": "_ym_isad",
+      "domain": ".botanic.com.pl",
+      "expires": 1776927181,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 9
+    },
+    {
+      "name": "_uetsid",
+      "domain": ".botanic.com.pl",
+      "expires": 1776941581,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 39
+    },
+    {
+      "name": "_uetvid",
+      "domain": ".botanic.com.pl",
+      "expires": 1810551181,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 39
+    },
+    {
+      "name": "rngstHash",
+      "domain": "botanic.com.pl",
+      "expires": 1811415220.965052,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 74
+    },
+    {
+      "name": "rngst",
+      "domain": "botanic.com.pl",
+      "expires": 1811415181.574283,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 70
+    },
+    {
+      "name": "rngst1",
+      "domain": "botanic.com.pl",
+      "expires": 1776855520,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 85
+    },
+    {
+      "name": "rngst2",
+      "domain": "botanic.com.pl",
+      "expires": 1808391182,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 264
+    },
+    {
+      "name": "rngst_callback",
+      "domain": "botanic.com.pl",
+      "expires": 1776856982,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 589
+    },
+    {
+      "name": "MUID",
+      "domain": ".bing.com",
+      "expires": 1810551190.980248,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 36
+    },
+    {
+      "name": "_gcl_au",
+      "domain": ".botanic.com.pl",
+      "expires": 1784631218,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 32
+    }
+  ],
+  "cookieSetHeaders": [],
+  "securityDetailsByHost": {
+    "botanic.com.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "botanic.com.pl",
+      "sanList": [
+        "botanic.com.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259117,
+      "validTo": 1808387117,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "cdnjs.cloudflare.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "cdnjs.cloudflare.com",
+      "sanList": [
+        "cdnjs.cloudflare.com",
+        "*.cdnjs.cloudflare.com"
+      ],
+      "issuer": "WE1",
+      "validFrom": 1773448729,
+      "validTo": 1781228325,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "fonts.googleapis.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "upload.video.google.com",
+      "sanList": [
+        "upload.video.google.com",
+        "*.clients.google.com",
+        "*.docs.google.com",
+        "*.drive.google.com",
+        "*.gdata.youtube.com",
+        "*.googleapis.com",
+        "*.photos.google.com",
+        "*.youtube-3rd-party.com",
+        "upload.google.com",
+        "*.upload.google.com",
+        "upload.youtube.com",
+        "*.upload.youtube.com",
+        "uploads.stage.gdata.youtube.com",
+        "bg-call-donation.goog",
+        "bg-call-donation-alpha.goog",
+        "bg-call-donation-canary.goog",
+        "bg-call-donation-dev.goog"
+      ],
+      "issuer": "WR2",
+      "validFrom": 1774859808,
+      "validTo": 1782117407,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "cdn.jsdelivr.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "jsdelivr.net",
+      "sanList": [
+        "jsdelivr.net",
+        "*.jsdelivr.net"
+      ],
+      "issuer": "GlobalSign Atlas R3 DV TLS CA 2025 Q2",
+      "validFrom": 1748879032,
+      "validTo": 1783179831,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "maxst.icons8.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "maxst.icons8.com",
+      "sanList": [
+        "maxst.icons8.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "wisecommerce.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "wisecommerce.pl",
+      "sanList": [
+        "wisecommerce.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "forms.zoho.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "forms.zoho.com",
+      "sanList": [
+        "forms.zoho.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "dcsaascdn.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "dcsaascdn.net",
+      "sanList": [
+        "dcsaascdn.net",
+        "*.dcsaascdn.net"
+      ],
+      "issuer": "WE1",
+      "validFrom": 1772932153,
+      "validTo": 1780711750,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "fonts.gstatic.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.gstatic.com",
+      "sanList": [
+        "*.gstatic.com",
+        "gstatic.com",
+        "*.metric.gstatic.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1774859814,
+      "validTo": 1782117413,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "popupapp.webcoders.eu": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "popupapp.webcoders.eu",
+      "sanList": [
+        "popupapp.webcoders.eu"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774098642,
+      "validTo": 1808226642,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "cdn.commoninja.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "cdn.commoninja.com",
+      "sanList": [
+        "cdn.commoninja.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774263173,
+      "validTo": 1808391173,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.youtube.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.youtube.com",
+      "sanList": [
+        "*.youtube.com",
+        "youtube.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089217,
+      "validTo": 1808217217,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "shoper.comfino.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "shoper.comfino.pl",
+      "sanList": [
+        "shoper.comfino.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774099565,
+      "validTo": 1808227565,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.clarity.ms",
+      "sanList": [
+        "www.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089222,
+      "validTo": 1808217222,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.googletagmanager.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.googletagmanager.com",
+      "sanList": [
+        "www.googletagmanager.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089218,
+      "validTo": 1808217218,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.ru": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.ru",
+      "sanList": [
+        "mc.yandex.ru"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774101113,
+      "validTo": 1808229113,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.google.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.google.com",
+      "sanList": [
+        "www.google.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089214,
+      "validTo": 1808217214,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "scripts.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "scripts.clarity.ms",
+      "sanList": [
+        "scripts.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089221,
+      "validTo": 1808217221,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "bat.bing.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.bing.com",
+      "sanList": [
+        "*.bing.com",
+        "bing.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089219,
+      "validTo": 1808217219,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "widget.comfino.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "widget.comfino.pl",
+      "sanList": [
+        "widget.comfino.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774214720,
+      "validTo": 1808342720,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "pagead2.googlesyndication.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "pagead2.googlesyndication.com",
+      "sanList": [
+        "pagead2.googlesyndication.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089226,
+      "validTo": 1808217226,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.com",
+      "sanList": [
+        "mc.yandex.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774099057,
+      "validTo": 1808227057,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "script.ringostat.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.ringostat.com",
+      "sanList": [
+        "*.ringostat.com",
+        "ringostat.com"
+      ],
+      "issuer": "Sectigo Public Server Authentication CA DV R36",
+      "validFrom": 1759104000,
+      "validTo": 1792108799,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "api-ecommerce.comfino.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "api-ecommerce.comfino.pl",
+      "sanList": [
+        "api-ecommerce.comfino.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774214722,
+      "validTo": 1808342722,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "region1.google-analytics.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "region1.google-analytics.com",
+      "sanList": [
+        "region1.google-analytics.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089226,
+      "validTo": 1808217226,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "l.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "l.clarity.ms",
+      "sanList": [
+        "l.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089225,
+      "validTo": 1808217225,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "analytics.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "analytics.ringostat.net",
+      "sanList": [
+        "analytics.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259123,
+      "validTo": 1808387123,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "callback.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "callback.ringostat.net",
+      "sanList": [
+        "callback.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259123,
+      "validTo": 1808387123,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "static.doubleclick.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "static.doubleclick.net",
+      "sanList": [
+        "static.doubleclick.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774090008,
+      "validTo": 1808218008,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "static.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "static.ringostat.net",
+      "sanList": [
+        "static.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259125,
+      "validTo": 1808387125,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "i.ytimg.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "i.ytimg.com",
+      "sanList": [
+        "i.ytimg.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089229,
+      "validTo": 1808217229,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "jnn-pa.googleapis.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "upload.video.google.com",
+      "sanList": [
+        "upload.video.google.com",
+        "*.clients.google.com",
+        "*.docs.google.com",
+        "*.drive.google.com",
+        "*.gdata.youtube.com",
+        "*.googleapis.com",
+        "*.photos.google.com",
+        "*.youtube-3rd-party.com",
+        "upload.google.com",
+        "*.upload.google.com",
+        "upload.youtube.com",
+        "*.upload.youtube.com",
+        "uploads.stage.gdata.youtube.com",
+        "bg-call-donation.goog",
+        "bg-call-donation-alpha.goog",
+        "bg-call-donation-canary.goog",
+        "bg-call-donation-dev.goog"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1774859814,
+      "validTo": 1782117413,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.gstatic.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.gstatic.com",
+      "sanList": [
+        "*.gstatic.com",
+        "gstatic.com",
+        "*.metric.gstatic.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1774859814,
+      "validTo": 1782117413,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "website-assets.commoninja.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "website-assets.commoninja.com",
+      "sanList": [
+        "website-assets.commoninja.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774263189,
+      "validTo": 1808391189,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "bat.bing.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "bat.bing.net",
+      "sanList": [
+        "bat.bing.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774090285,
+      "validTo": 1808218285,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    }
+  },
+  "axe": {
+    "axeVersion": "4.10.2",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport?application=axeAPI",
+        "nodes": 1,
+        "selectors": [
+          "meta[name=\"viewport\"]"
+        ],
+        "tags": [
+          "cat.sensory-and-visual-cues",
+          "wcag2aa",
+          "wcag144",
+          "EN-301-549",
+          "EN-9.1.4.4",
+          "ACT"
+        ]
+      }
+    ],
+    "incompleteCount": 2,
+    "passCount": 26,
+    "counts": {
+      "critical": 1
+    }
+  },
+  "consoleMsgs": [
+    {
+      "type": "log",
+      "text": "nie jest active menu"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "{count: 8, pages: 1, page: 1, list: Array(8)}"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "%c%s color: inherit Yandex.Metrika counter is initialized"
+    },
+    {
+      "type": "warning",
+      "text": "Comfino widget: Wrong widget type: standard, using default: with-modal"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x1340907f400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x1340907fa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x13409078200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x1340907e800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "log",
+      "text": "nie jest active menu"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "log",
+      "text": "h.fn.init"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "log",
+      "text": "{count: 8, pages: 1, page: 1, list: Array(8)}"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "log",
+      "text": "false"
+    },
+    {
+      "type": "warning",
+      "text": "Comfino widget: Wrong widget type: standard, using default: with-modal"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    }
+  ],
+  "totalMs": 62239
+}

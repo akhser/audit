@@ -1,0 +1,107 @@
+{
+  "version": "v6.3",
+  "source": "Mozilla Observatory v2 API — MITM-independent egress by construction",
+  "scan_date": "2026-04-21",
+  "grades": {
+    "botanic.com.pl": {
+      "grade": "F",
+      "score": 0,
+      "tests_failed": 4,
+      "tests_passed": 6,
+      "scan_id": 92891836,
+      "failing_tests": [
+        "content-security-policy",
+        "strict-transport-security",
+        "subresource-integrity",
+        "x-frame-options"
+      ],
+      "passing_tests": [
+        "cross-origin-resource-sharing",
+        "redirection",
+        "x-content-type-options"
+      ],
+      "not_applicable_tests": [
+        "cookies",
+        "cross-origin-resource-policy",
+        "referrer-policy"
+      ]
+    },
+    "gardenia.pl": {
+      "grade": "D-",
+      "score": 25,
+      "tests_failed": 5,
+      "tests_passed": 5,
+      "scan_id": 92891840,
+      "failing_tests": [
+        "content-security-policy",
+        "redirection",
+        "strict-transport-security",
+        "subresource-integrity",
+        "x-content-type-options"
+      ],
+      "passing_tests": [
+        "cross-origin-resource-sharing",
+        "x-frame-options"
+      ],
+      "not_applicable_tests": [
+        "cookies",
+        "cross-origin-resource-policy",
+        "referrer-policy"
+      ]
+    },
+    "garden-point.pl": {
+      "grade": "F",
+      "score": 0,
+      "tests_failed": 6,
+      "tests_passed": 4,
+      "scan_id": 92891845,
+      "failing_tests": [
+        "content-security-policy",
+        "cookies",
+        "redirection",
+        "strict-transport-security",
+        "x-content-type-options",
+        "x-frame-options"
+      ],
+      "passing_tests": [
+        "cross-origin-resource-sharing",
+        "referrer-policy"
+      ],
+      "not_applicable_tests": [
+        "cross-origin-resource-policy",
+        "subresource-integrity"
+      ]
+    },
+    "leroymerlin.pl": {
+      "grade": "D+",
+      "score": 40,
+      "tests_failed": 5,
+      "tests_passed": 5,
+      "scan_id": 92891854,
+      "failing_tests": [
+        "content-security-policy",
+        "redirection",
+        "subresource-integrity",
+        "x-content-type-options",
+        "x-frame-options"
+      ],
+      "passing_tests": [
+        "cookies",
+        "cross-origin-resource-sharing",
+        "strict-transport-security"
+      ],
+      "not_applicable_tests": [
+        "cross-origin-resource-policy",
+        "referrer-policy"
+      ]
+    }
+  },
+  "peer_ranking_low_to_high": [
+    "botanic.com.pl (0, F)",
+    "garden-point.pl (0, F)",
+    "gardenia.pl (25, D-)",
+    "leroymerlin.pl (40, D+)"
+  ],
+  "headline_finding": "Botanic.com.pl F (0) is tied with garden-point.pl F (0) as the LOWEST-scored of the 4-peer Polish garden-retail set. Gardenia.pl D- (25) and leroymerlin.pl D+ (40) are only marginally better — THE ENTIRE SEGMENT is below C grade. Botanic's specific failures: CSP not implemented, HSTS set to 60 seconds (header effectively ornamental — needs ≥15,768,000 = 6 months), no X-Frame-Options, no Subresource Integrity on external scripts. The 6 passing tests are: X-Content-Type-Options nosniff, redirection chain HTTPS-same-host, CORS restrictive (no * on credentialed resources), the three N/A buckets (cookies/referrer-policy/CORP).",
+  "interpretation": "Polish e-commerce SaaS platforms (DCSaaS/IAI-Shop here) ship with a deliberately minimal security-header baseline. Botanic inherits that baseline and does not override it. Even the national leader leroymerlin.pl scores only D+, so the segment norm is low — but 'peers are weak' is not an exculpation since Mozilla Observatory graded 6M+ sites worldwide with B or A+. This is defense-in-depth debt."
+}

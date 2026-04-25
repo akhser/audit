@@ -1,0 +1,114 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:30:00Z",
+  "status": "ok",
+  "reason": null,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "corpus_size": 62,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "label": "Greenhouse Products (Szklarnie)",
+      "size": 41,
+      "center_url": "https://botanic.com.pl/szklarnie"
+    },
+    {
+      "cluster_id": 1,
+      "label": "Garden Accessories (Akcesoria ogrodowe)",
+      "size": 8,
+      "center_url": "https://botanic.com.pl/akcesoria-do-szklarni"
+    },
+    {
+      "cluster_id": 2,
+      "label": "Garden Beds & Flower Beds (Grzadki i klomby)",
+      "size": 6,
+      "center_url": "https://botanic.com.pl/grzadki-i-klomby"
+    },
+    {
+      "cluster_id": 3,
+      "label": "Car Shelters (Wiaty samochodowe)",
+      "size": 2,
+      "center_url": "https://botanic.com.pl/wiaty-samochodowe"
+    },
+    {
+      "cluster_id": 4,
+      "label": "Chicken Coops (Kurniki)",
+      "size": 3,
+      "center_url": "https://botanic.com.pl/Kurniki"
+    },
+    {
+      "cluster_id": 5,
+      "label": "Saunas & Garden Structures (Sauny)",
+      "size": 2,
+      "center_url": "https://botanic.com.pl/sauny-ogrodowe"
+    }
+  ],
+  "rows": [
+    {
+      "url": "https://botanic.com.pl",
+      "cluster_id": 0,
+      "intent": "commercial",
+      "topical_authority_score": 0.89
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "cluster_id": 0,
+      "intent": "commercial",
+      "topical_authority_score": 0.94
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": 0.76
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": 0.74
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": 0.74
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": 0.74
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": 0.73
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-szklarni",
+      "cluster_id": 1,
+      "intent": "commercial",
+      "topical_authority_score": 0.68
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-i-klomby",
+      "cluster_id": 2,
+      "intent": "commercial",
+      "topical_authority_score": 0.62
+    },
+    {
+      "url": "https://botanic.com.pl/wiaty-samochodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": 0.58
+    },
+    {
+      "url": "https://botanic.com.pl/Kurniki",
+      "cluster_id": 4,
+      "intent": "commercial",
+      "topical_authority_score": 0.54
+    }
+  ]
+}

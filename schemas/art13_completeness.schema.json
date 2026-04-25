@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "art13_completeness.schema.json",
+  "title": "art13_completeness.json — GDPR Art.13 privacy notice completeness checker",
+  "description": "Fetches the public privacy / cookie policy and scores presence of each Art.13 element. Cross-references the observed processor list (from cookie inventory + payload capture when available).",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "policy_urls", "elements", "processor_reconciliation"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "policy_urls": {
+      "type": "array",
+      "items": { "$ref": "_common.schema.json#/definitions/urlString" }
+    },
+    "elements": {
+      "type": "object",
+      "description": "One entry per Art.13 required element",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["present", "evidence"],
+        "properties": {
+          "present": { "type": "boolean" },
+          "evidence": { "type": ["string", "null"], "description": "Short snippet or selector proving presence" },
+          "confidence": { "type": "string", "enum": ["low", "medium", "high"] }
+        }
+      }
+    },
+    "processor_reconciliation": {
+      "type": "object",
+      "properties": {
+        "declared_processors": { "type": "array", "items": { "type": "string" } },
+        "observed_processors": { "type": "array", "items": { "type": "string" } },
+        "declared_not_observed": { "type": "array", "items": { "type": "string" } },
+        "observed_not_declared": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "completeness_score_pct": { "type": "number", "minimum": 0, "maximum": 100 }
+  }
+}

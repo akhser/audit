@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "mode_declaration.schema.json",
+  "title": "mode_declaration.json — per-run posture header emitted once per audit",
+  "description": "First artifact written by the runner. Report frontmatter must mirror this object. gate_check.py cross-checks coverage_self.json against it.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "site",
+    "run_id",
+    "mode",
+    "egress",
+    "sources_posture",
+    "ceilings"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "site": { "type": "string" },
+    "run_id": { "type": "string" },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "outside_observer",
+        "outside_observer+§N",
+        "owner",
+        "owner+§N"
+      ]
+    },
+    "egress": { "type": "string", "enum": ["clean", "mitm-detected", "unknown"] },
+    "sources_posture": {
+      "type": "string",
+      "enum": ["open_internet_only", "open_plus_keys", "owner_inputs"]
+    },
+    "ceilings": {
+      "type": "object",
+      "required": ["outside", "plus_N", "owner", "absolute_this_posture"],
+      "properties": {
+        "outside": { "type": "number" },
+        "plus_N": { "type": "number" },
+        "owner": { "type": "number" },
+        "absolute_this_posture": { "type": "number" }
+      }
+    },
+    "prompts_version": {
+      "type": "object",
+      "properties": {
+        "performance": { "type": "string" },
+        "seo": { "type": "string" },
+        "security": { "type": "string" },
+        "accessibility": { "type": "string" },
+        "elite_additions": { "type": "string" },
+        "global_review_criteria": { "type": "string" }
+      }
+    }
+  }
+}

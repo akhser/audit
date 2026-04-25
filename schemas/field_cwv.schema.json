@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "field_cwv.schema.json",
+  "title": "field_cwv.json — Field Core Web Vitals via PSI-unkeyed CrUX block",
+  "description": "Sourced from PageSpeed Insights public endpoint (no API key). Emits loadingExperience + originLoadingExperience percentiles. When quota exhausted or site has insufficient field traffic, status=BLK-OWNER with explicit reason.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "source", "url"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "source": { "const": "psi_unkeyed" },
+    "reason": { "type": ["string", "null"] },
+    "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+    "strategy": { "type": "string", "enum": ["mobile", "desktop"] },
+    "loadingExperience": { "$ref": "#/definitions/experienceBlock" },
+    "originLoadingExperience": { "$ref": "#/definitions/experienceBlock" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["FULL", "PART"] } } },
+      "then": { "required": ["loadingExperience"] }
+    }
+  ],
+  "definitions": {
+    "experienceBlock": {
+      "type": "object",
+      "required": ["overall_category", "metrics"],
+      "additionalProperties": false,
+      "properties": {
+        "overall_category": { "type": "string", "enum": ["FAST", "AVERAGE", "SLOW", "NONE"] },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "LARGEST_CONTENTFUL_PAINT_MS": { "$ref": "#/definitions/metric" },
+            "INTERACTION_TO_NEXT_PAINT": { "$ref": "#/definitions/metric" },
+            "CUMULATIVE_LAYOUT_SHIFT_SCORE": { "$ref": "#/definitions/metric" },
+            "FIRST_CONTENTFUL_PAINT_MS": { "$ref": "#/definitions/metric" },
+            "EXPERIMENTAL_TIME_TO_FIRST_BYTE": { "$ref": "#/definitions/metric" }
+          }
+        }
+      }
+    },
+    "metric": {
+      "type": "object",
+      "required": ["percentile", "category"],
+      "additionalProperties": false,
+      "properties": {
+        "percentile": { "type": "number" },
+        "category": { "type": "string", "enum": ["FAST", "AVERAGE", "SLOW", "NONE"] },
+        "distributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["min", "proportion"],
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": ["number", "null"] },
+              "proportion": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

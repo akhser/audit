@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "topical_coverage.schema.json",
+  "title": "topical_coverage.json — per-URL cluster + intent + topical-authority signal",
+  "description": "Local OSS sentence-transformers embeddings against a corpus derived from sitemap.xml; HDBSCAN or k-means clustering; per-URL intent classification via rule+embedding heuristic. Gate G5 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "model", "clusters", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "model": {
+      "type": "string",
+      "description": "Name of the sentence-transformers model used, e.g. sentence-transformers/all-MiniLM-L6-v2"
+    },
+    "corpus_size": { "type": "integer", "minimum": 0 },
+    "clusters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["cluster_id", "label", "size"],
+        "properties": {
+          "cluster_id": { "type": "integer" },
+          "label": { "type": "string" },
+          "size": { "type": "integer", "minimum": 0 },
+          "center_url": { "$ref": "_common.schema.json#/definitions/urlString" }
+        }
+      }
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "cluster_id", "intent"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "cluster_id": { "type": "integer" },
+          "intent": {
+            "type": "string",
+            "enum": ["informational", "navigational", "commercial", "transactional", "mixed", "unknown"]
+          },
+          "topical_authority_score": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+        }
+      }
+    }
+  }
+}

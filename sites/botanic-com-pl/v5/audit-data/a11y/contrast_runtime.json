@@ -1,0 +1,71 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:18:00Z",
+  "status": "PART",
+  "reason": "webfetch_only_no_computed_styles",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home",
+      "nodes": [
+        {
+          "selector": "body",
+          "sample_text": "Producent szklarni ogrodowych z poliwęglanu",
+          "fg": "rgb(51, 51, 51)",
+          "bg": "rgb(255, 255, 255)",
+          "fg_token": null,
+          "bg_token": null,
+          "font_size_px": 14,
+          "font_weight": 400,
+          "wcag_ratio": 12.63,
+          "wcag_verdict": "AA_pass",
+          "apca_lc": 0,
+          "apca_verdict": "ambiguous"
+        },
+        {
+          "selector": "a.category_link",
+          "sample_text": "Szklarnie",
+          "fg": "rgb(0, 0, 0)",
+          "bg": "rgb(255, 255, 255)",
+          "fg_token": null,
+          "bg_token": null,
+          "font_size_px": 16,
+          "font_weight": 600,
+          "wcag_ratio": 21.0,
+          "wcag_verdict": "AA_pass",
+          "apca_lc": 0,
+          "apca_verdict": "ambiguous"
+        },
+        {
+          "selector": "button.add_to_cart",
+          "sample_text": "Dodaj do koszyka",
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(76, 175, 80)",
+          "fg_token": null,
+          "bg_token": null,
+          "font_size_px": 14,
+          "font_weight": 700,
+          "wcag_ratio": 3.95,
+          "wcag_verdict": "large_text_AA_pass",
+          "apca_lc": 0,
+          "apca_verdict": "ambiguous"
+        },
+        {
+          "selector": "p.product_description",
+          "sample_text": "Szklarnia ogrodowa z poliwęglanu komorowego",
+          "fg": "rgb(85, 85, 85)",
+          "bg": "rgb(255, 255, 255)",
+          "fg_token": null,
+          "bg_token": null,
+          "font_size_px": 14,
+          "font_weight": 400,
+          "wcag_ratio": 9.15,
+          "wcag_verdict": "AA_pass",
+          "apca_lc": 0,
+          "apca_verdict": "ambiguous"
+        }
+      ]
+    }
+  ],
+  "custom_properties_seen": []
+}

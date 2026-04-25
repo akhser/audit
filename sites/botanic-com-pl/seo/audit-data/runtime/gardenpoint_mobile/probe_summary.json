@@ -1,0 +1,99 @@
+{
+  "url": "https://garden-point.pl/",
+  "form_factor": "mobile",
+  "navErr": null,
+  "finalUrl": "https://garden-point.pl/",
+  "timingsMs": {
+    "totalSinceGoto": 7556
+  },
+  "cwv": {
+    "FCP": {
+      "value": 412,
+      "id": "v4-1776770176781-4298402341010",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 220.60000002384186,
+      "id": "v4-1776770176781-5642437201369",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 221.60000002384186,
+        "duration": 185.39999997615814,
+        "blockingDuration": 0,
+        "renderStart": 400.5,
+        "styleAndLayoutStart": 400.5,
+        "scripts": []
+      }
+    ],
+    "longtasks": [],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 5087,
+      "encodedBodySize": 4787,
+      "decodedBodySize": 4787,
+      "domContentLoaded": 407.60000002384186,
+      "loadEventEnd": 897.8000000119209
+    },
+    "cookieJarCount": 1,
+    "cookiePreview": "locale=en_US",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": null,
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "",
+    "scriptsTotal": 1,
+    "scriptsWithNonce": 0,
+    "h1Count": 0,
+    "linksTotal": 13,
+    "consentBannerHeuristic": []
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 15711,
+      "files": 2
+    },
+    "css": {
+      "total": 7688,
+      "used": 661,
+      "files": 3
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 91.40218522372528
+  },
+  "network": {
+    "requestCount": 12,
+    "responseCount": 8,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": []
+}

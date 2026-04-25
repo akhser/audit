@@ -1,0 +1,23 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T16:16:47Z",
+  "status": "ok",
+  "reason": null,
+  "providers": [
+    {
+      "kind": "origin",
+      "name": "DCSaaS",
+      "confidence": "high",
+      "evidence_headers": [
+        "Server: DCSaaS/httpd",
+        "X-Powered-By: DCSaaS",
+        "X-Cache-Namespace: 21626"
+      ]
+    }
+  ],
+  "waf_rule_bypass_risk_hints": [
+    "DCSaaS hosting platform detected but no explicit WAF/DDoS protection layer identified in response headers",
+    "No Cloudflare, Akamai, AWS WAF, Imperva, or Sucuri signatures found",
+    "Consider evaluating application-layer rate limiting and input validation separately"
+  ]
+}

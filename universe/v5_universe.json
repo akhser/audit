@@ -1,0 +1,147 @@
+{
+  "schema_version": "v5.0",
+  "description": "Pinned 547-item canonical audit universe used by tools/coverage_self_emit.py to compute weighted coverage per run. IDs follow the convention S[cat].[idx] for SEO, P[cat].[idx] for Performance, C[cat].[idx] for Security, A[cat].[idx] for Accessibility. Totals: SEO=100, Performance=171, Security=150, Accessibility=126.",
+  "built_from": [
+    "coverage-analysis/seo_universe_vs_v4.md",
+    "coverage-analysis/performance_universe_vs_v4.md",
+    "coverage-analysis/security_universe_vs_v4.md",
+    "coverage-analysis/accessibility_universe_vs_v4.md"
+  ],
+  "detection_rules_file": "universe/detection_rules.json",
+  "domains": {
+    "seo": {
+      "universe_N": 100,
+      "categories": [
+        { "cat": 1, "name": "Crawlability & indexation", "N": 8 },
+        { "cat": 2, "name": "On-page technical", "N": 8 },
+        { "cat": 3, "name": "Structured data", "N": 7 },
+        { "cat": 4, "name": "E-E-A-T / trust", "N": 8 },
+        { "cat": 5, "name": "Content quality & depth", "N": 8 },
+        { "cat": 6, "name": "International / hreflang", "N": 6 },
+        { "cat": 7, "name": "Mobile & PageExp", "N": 5 },
+        { "cat": 8, "name": "CWV & PageExp signals", "N": 7 },
+        { "cat": 9, "name": "JS SEO & rendering", "N": 6 },
+        { "cat": 10, "name": "Crawl budget & log analysis", "N": 6 },
+        { "cat": 11, "name": "Image / video", "N": 6 },
+        { "cat": 12, "name": "Local SEO", "N": 5 },
+        { "cat": 13, "name": "GSC / analytics integration", "N": 6 },
+        { "cat": 14, "name": "Link profile", "N": 8 },
+        { "cat": 15, "name": "Algorithm sensitivity", "N": 6 }
+      ],
+      "sample_items": [
+        { "id": "S1.1", "title": "robots.txt reachable + 200 OK", "canon": "Google Search Central", "expected_evidence": "seo/on_page_observations.json" },
+        { "id": "S2.1", "title": "<title> present, len 30-60, unique per page", "canon": "Enge Art of SEO", "expected_evidence": "seo/big5_table.json" },
+        { "id": "S3.1", "title": "JSON-LD @type present on every crawled URL", "canon": "Google Search Central", "expected_evidence": "seo/schema_id_graph.json" },
+        { "id": "S4.1", "title": "Author byline with bio + credentials on YMYL", "canon": "Lily Ray QRG", "expected_evidence": "seo/qrg_ratings.json" },
+        { "id": "S5.1", "title": "Big-5 content coverage per URL", "canon": "Enge, Critchlow", "expected_evidence": "seo/big5_table.json" },
+        { "id": "S5.2", "title": "Cannibalization detection", "canon": "Martin Splitt, Ahrefs", "expected_evidence": "seo/cannibalization.json" },
+        { "id": "S5.3", "title": "Writing quality (readability, passive, repetition)", "canon": "Handley", "expected_evidence": "seo/writing_quality.json" },
+        { "id": "S5.4", "title": "Topical coverage / cluster membership per URL", "canon": "King, Botify", "expected_evidence": "seo/topical_coverage.json" },
+        { "id": "S8.1", "title": "Field LCP p75 by template", "canon": "CWV docs", "expected_evidence": "perf/field_cwv.json" },
+        { "id": "S10.1", "title": "Log-file crawl budget audit", "canon": "OnCrawl, Botify", "expected_evidence": "seo/cc_crawl_snapshot.json", "owner_only": true }
+      ]
+    },
+    "performance": {
+      "universe_N": 171,
+      "categories": [
+        { "cat": 1, "name": "CWV lab measurement", "N": 12 },
+        { "cat": 2, "name": "CWV field (CrUX / RUM)", "N": 9 },
+        { "cat": 3, "name": "LCP element & delivery", "N": 10 },
+        { "cat": 4, "name": "INP & interaction latency", "N": 8 },
+        { "cat": 5, "name": "CLS sources", "N": 7 },
+        { "cat": 6, "name": "Network / HTTP / TLS", "N": 14 },
+        { "cat": 7, "name": "Images & media", "N": 10 },
+        { "cat": 8, "name": "Fonts", "N": 7 },
+        { "cat": 9, "name": "Scripts / bundles / splitting", "N": 11 },
+        { "cat": 10, "name": "CSS delivery / critical", "N": 8 },
+        { "cat": 11, "name": "Caching & CDN", "N": 10 },
+        { "cat": 12, "name": "Third parties", "N": 10 },
+        { "cat": 13, "name": "Service worker & offline", "N": 8 },
+        { "cat": 14, "name": "bfcache / restoration", "N": 6 },
+        { "cat": 15, "name": "HTTP/2 / HTTP/3 / Early Hints", "N": 9 },
+        { "cat": 16, "name": "Scheduler / LoAF / Priority Hints", "N": 10 },
+        { "cat": 17, "name": "Backend / API / Server-Timing", "N": 12 },
+        { "cat": 18, "name": "Advanced / islands / streaming", "N": 10 }
+      ],
+      "sample_items": [
+        { "id": "P1.1", "title": "Lighthouse perf n>=3 with p75 + variance", "canon": "§L", "expected_evidence": "perf/lighthouse_variance.json" },
+        { "id": "P2.1", "title": "Field LCP p75 from CrUX / PSI", "canon": "CWV", "expected_evidence": "perf/field_cwv.json" },
+        { "id": "P3.1", "title": "LCP element selector + boundingClientRect", "canon": "Walton, web.dev", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P4.1", "title": "INP interaction trigger populated", "canon": "Walton", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P5.1", "title": "CLS source selector + boundingClientRect", "canon": "web.dev", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P13.1", "title": "Service worker scope + update-found", "canon": "Archibald", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P14.1", "title": "bfcache eligibility probe", "canon": "Archibald", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P15.1", "title": "Early Hints 103 emitted", "canon": "RFC 8297", "expected_evidence": "perf/runtime_throttled.json" },
+        { "id": "P17.1", "title": "Server-Timing decomposition", "canon": "Grigorik HPBN", "expected_evidence": "perf/runtime_throttled.json" }
+      ]
+    },
+    "security": {
+      "universe_N": 150,
+      "categories": [
+        { "cat": 1, "name": "ASVS V1 Architecture / TM", "N": 8 },
+        { "cat": 2, "name": "Authentication", "N": 8 },
+        { "cat": 3, "name": "Session management", "N": 6 },
+        { "cat": 4, "name": "Access control", "N": 6 },
+        { "cat": 5, "name": "Input validation / injection", "N": 8 },
+        { "cat": 6, "name": "Cryptography", "N": 8 },
+        { "cat": 7, "name": "Logging / monitoring", "N": 6 },
+        { "cat": 8, "name": "Data protection", "N": 5 },
+        { "cat": 9, "name": "Communications / TLS", "N": 10 },
+        { "cat": 10, "name": "Malicious code", "N": 4 },
+        { "cat": 11, "name": "Business logic", "N": 5 },
+        { "cat": 12, "name": "Files / resources", "N": 4 },
+        { "cat": 13, "name": "API security", "N": 8 },
+        { "cat": 14, "name": "Configuration hardening", "N": 6 },
+        { "cat": 15, "name": "Security headers", "N": 10 },
+        { "cat": 16, "name": "Supply chain", "N": 8 },
+        { "cat": 17, "name": "XSS / CSRF / DOM", "N": 8 },
+        { "cat": 18, "name": "Privacy / GDPR", "N": 12 },
+        { "cat": 19, "name": "Assessment techniques", "N": 10 },
+        { "cat": 20, "name": "Vulnerability mgmt + infrastructure", "N": 10 }
+      ],
+      "sample_items": [
+        { "id": "C15.1", "title": "HSTS max-age>=6mo + includeSubDomains + preload", "canon": "Helme", "expected_evidence": "security/headers.json" },
+        { "id": "C15.2", "title": "CSP strict-dynamic + nonce", "canon": "Janc/Braun", "expected_evidence": "security/csp_analyze.json" },
+        { "id": "C16.1", "title": "SBOM served (/sbom.json or /.well-known/sbom)", "canon": "Crossley", "expected_evidence": "security/sbom_probe.json" },
+        { "id": "C16.8", "title": "Dep CVE scan via OSV.dev", "canon": "Crossley", "expected_evidence": "security/cve_exposure.json" },
+        { "id": "C14.7", "title": "/.env / /.git / /backup.sql probes (owner scope-auth required; removed from default pipeline 2026-04-24)", "canon": "WSTG", "expected_evidence": "security/_owner_scope_config_leak.json", "owner_only": true },
+        { "id": "C13.8", "title": "GraphQL depth/cost limits + introspection (owner scope-auth required; removed from default pipeline 2026-04-24)", "canon": "API4:2023", "expected_evidence": "security/_owner_scope_graphql_introspection.json", "owner_only": true },
+        { "id": "C18.2", "title": "Consent-mode v2 default/update lifecycle", "canon": "GDPR + Google Consent Mode", "expected_evidence": "security/consent_mode_trace.json" },
+        { "id": "C18.4", "title": "Privacy notice Art.13 completeness", "canon": "GDPR Art.13", "expected_evidence": "security/art13_completeness.json" },
+        { "id": "C18.14", "title": "Data minimization (Wuyts W4)", "canon": "Wuyts", "expected_evidence": "security/minimization_audit.json" },
+        { "id": "C20.11", "title": "WAF / CDN fingerprint", "canon": "CIS v8", "expected_evidence": "security/waf_fingerprint.json" }
+      ]
+    },
+    "accessibility": {
+      "universe_N": 126,
+      "categories": [
+        { "cat": 1, "name": "WCAG 2.2 P1 Perceivable", "N": 14 },
+        { "cat": 2, "name": "WCAG 2.2 P2 Operable", "N": 18 },
+        { "cat": 3, "name": "WCAG 2.2 P3 Understandable", "N": 14 },
+        { "cat": 4, "name": "WCAG 2.2 P4 Robust", "N": 9 },
+        { "cat": 5, "name": "AAA selection", "N": 8 },
+        { "cat": 6, "name": "WAI-ARIA 1.3 use & misuse", "N": 10 },
+        { "cat": 7, "name": "APG 55 patterns", "N": 10 },
+        { "cat": 8, "name": "Focus management", "N": 8 },
+        { "cat": 9, "name": "Keyboard & input modes", "N": 9 },
+        { "cat": 10, "name": "Contrast & color", "N": 6 },
+        { "cat": 11, "name": "Motion & animation", "N": 5 },
+        { "cat": 12, "name": "Touch targets & pointer", "N": 5 },
+        { "cat": 13, "name": "Forms", "N": 6 },
+        { "cat": 14, "name": "COGA", "N": 4 }
+      ],
+      "sample_items": [
+        { "id": "A2.1", "title": "SC 2.1.1 All functionality keyboard-operable", "canon": "WCAG 2.2", "expected_evidence": "a11y/keyboard_walk.json" },
+        { "id": "A2.4", "title": "SC 2.4.7 Focus Visible", "canon": "WCAG 2.2", "expected_evidence": "a11y/keyboard_walk.json" },
+        { "id": "A2.11", "title": "SC 2.4.11 Focus Not Obscured (Minimum)", "canon": "WCAG 2.2 new", "expected_evidence": "a11y/keyboard_walk.json" },
+        { "id": "A10.1", "title": "SC 1.4.3 Contrast (Minimum) AA", "canon": "WCAG 2.2", "expected_evidence": "a11y/contrast_runtime.json" },
+        { "id": "A12.1", "title": "SC 2.5.8 Target Size (Minimum) 24x24", "canon": "WCAG 2.2 new", "expected_evidence": "a11y/target_size_scan.json" },
+        { "id": "A13.1", "title": "SC 1.3.1 Info+Relationships on forms", "canon": "WCAG 2.2", "expected_evidence": "a11y/form_walker.json" },
+        { "id": "A13.2", "title": "SC 1.3.5 Identify Input Purpose (autocomplete)", "canon": "WCAG 2.2", "expected_evidence": "a11y/form_walker.json" },
+        { "id": "A13.3", "title": "SC 3.3.1 Error Identification", "canon": "WCAG 2.2", "expected_evidence": "a11y/form_walker.json" },
+        { "id": "A11.1", "title": "prefers-reduced-motion respected", "canon": "WCAG 2.2 SC 2.3.3", "expected_evidence": "a11y/motion_probe.json" }
+      ]
+    }
+  },
+  "note": "sample_items is a representative slice. The full 547-item enumeration lives in detection_rules.json (see universe/detection_rules.json) which maps every item ID to a concrete detection rule evaluated by coverage_self_emit.py."
+}

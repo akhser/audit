@@ -1,0 +1,666 @@
+{
+  "home_mobile": {
+    "n_runs": 3,
+    "perf_score": {
+      "n": 3,
+      "min": 0.3,
+      "p50": 0.43,
+      "p75": 0.51,
+      "p95": 0.51,
+      "max": 0.51,
+      "sigma": 0.11
+    },
+    "a11y_score": {
+      "n": 3,
+      "min": 0.94,
+      "p50": 0.94,
+      "p75": 0.94,
+      "p95": 0.94,
+      "max": 0.94,
+      "sigma": 0.0
+    },
+    "bp_score": {
+      "n": 3,
+      "min": 0.65,
+      "p50": 0.65,
+      "p75": 0.65,
+      "p95": 0.65,
+      "max": 0.65,
+      "sigma": 0.0
+    },
+    "seo_score": {
+      "n": 3,
+      "min": 0.92,
+      "p50": 0.92,
+      "p75": 0.92,
+      "p95": 0.92,
+      "max": 0.92,
+      "sigma": 0.0
+    },
+    "lcp_ms": {
+      "n": 3,
+      "min": 9680.432500000003,
+      "p50": 9762.0123,
+      "p75": 12679.544300000001,
+      "p95": 12679.544300000001,
+      "max": 12679.544300000001,
+      "sigma": 1708.47
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.001844,
+      "p50": 0.002071,
+      "p75": 0.45329400000000003,
+      "p95": 0.45329400000000003,
+      "max": 0.45329400000000003,
+      "sigma": 0.26
+    },
+    "tbt_ms": {
+      "n": 3,
+      "min": 299,
+      "p50": 343.5,
+      "p75": 493.54475887113585,
+      "p95": 493.54475887113585,
+      "max": 493.54475887113585,
+      "sigma": 101.93
+    },
+    "fcp_ms": {
+      "n": 3,
+      "min": 5234.744200000001,
+      "p50": 5281.734,
+      "p75": 6114.9767999999995,
+      "p95": 6114.9767999999995,
+      "max": 6114.9767999999995,
+      "sigma": 495.2
+    },
+    "failing_audits_top": {
+      "first-contentful-paint": [
+        {
+          "cat": "performance",
+          "score": 0.07,
+          "title": "First Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.08,
+          "title": "First Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.03,
+          "title": "First Contentful Paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Largest Contentful Paint"
+        }
+      ],
+      "total-blocking-time": [
+        {
+          "cat": "performance",
+          "score": 0.74,
+          "title": "Total Blocking Time"
+        },
+        {
+          "cat": "performance",
+          "score": 0.79,
+          "title": "Total Blocking Time"
+        },
+        {
+          "cat": "performance",
+          "score": 0.59,
+          "title": "Total Blocking Time"
+        }
+      ],
+      "speed-index": [
+        {
+          "cat": "performance",
+          "score": 0.16,
+          "title": "Speed Index"
+        },
+        {
+          "cat": "performance",
+          "score": 0.14,
+          "title": "Speed Index"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Speed Index"
+        }
+      ],
+      "cache-insight": [
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        }
+      ],
+      "font-display-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        }
+      ],
+      "image-delivery-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Improve image delivery"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Improve image delivery"
+        }
+      ],
+      "lcp-breakdown-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        }
+      ],
+      "lcp-discovery-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP request discovery"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP request discovery"
+        }
+      ],
+      "legacy-javascript-insight": [
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        }
+      ],
+      "modern-http-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        }
+      ],
+      "network-dependency-tree-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        }
+      ],
+      "render-blocking-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        }
+      ],
+      "interactive": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Time to Interactive"
+        },
+        {
+          "cat": "performance",
+          "score": 0.01,
+          "title": "Time to Interactive"
+        },
+        {
+          "cat": "performance",
+          "score": 0.01,
+          "title": "Time to Interactive"
+        }
+      ],
+      "max-potential-fid": [
+        {
+          "cat": "performance",
+          "score": 0.71,
+          "title": "Max Potential First Input Delay"
+        },
+        {
+          "cat": "performance",
+          "score": 0.78,
+          "title": "Max Potential First Input Delay"
+        },
+        {
+          "cat": "performance",
+          "score": 0.73,
+          "title": "Max Potential First Input Delay"
+        }
+      ]
+    }
+  },
+  "home_desktop": {
+    "n_runs": 3,
+    "perf_score": {
+      "n": 3,
+      "min": 0.34,
+      "p50": 0.37,
+      "p75": 0.46,
+      "p95": 0.46,
+      "max": 0.46,
+      "sigma": 0.06
+    },
+    "a11y_score": {
+      "n": 3,
+      "min": 0.94,
+      "p50": 0.94,
+      "p75": 0.94,
+      "p95": 0.94,
+      "max": 0.94,
+      "sigma": 0.0
+    },
+    "bp_score": {
+      "n": 3,
+      "min": 0.69,
+      "p50": 0.73,
+      "p75": 0.73,
+      "p95": 0.73,
+      "max": 0.73,
+      "sigma": 0.02
+    },
+    "seo_score": {
+      "n": 3,
+      "min": 0.92,
+      "p50": 0.92,
+      "p75": 0.92,
+      "p95": 0.92,
+      "max": 0.92,
+      "sigma": 0.0
+    },
+    "lcp_ms": {
+      "n": 3,
+      "min": 4027.6990000000005,
+      "p50": 4063.9752999999987,
+      "p75": 6474.811867500002,
+      "p95": 6474.811867500002,
+      "max": 6474.811867500002,
+      "sigma": 1402.49
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.28294100000000005,
+      "p50": 0.578246,
+      "p75": 0.590209,
+      "p95": 0.590209,
+      "max": 0.590209,
+      "sigma": 0.17
+    },
+    "tbt_ms": {
+      "n": 3,
+      "min": 0,
+      "p50": 0,
+      "p75": 3.5,
+      "p95": 3.5,
+      "max": 3.5,
+      "sigma": 2.02
+    },
+    "fcp_ms": {
+      "n": 3,
+      "min": 2453.0570999999995,
+      "p50": 3544.6369999999997,
+      "p75": 3659.5666000000006,
+      "p95": 3659.5666000000006,
+      "max": 3659.5666000000006,
+      "sigma": 665.89
+    },
+    "failing_audits_top": {
+      "first-contentful-paint": [
+        {
+          "cat": "performance",
+          "score": 0.02,
+          "title": "First Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.02,
+          "title": "First Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.15,
+          "title": "First Contentful Paint"
+        }
+      ],
+      "largest-contentful-paint": [
+        {
+          "cat": "performance",
+          "score": 0.16,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.03,
+          "title": "Largest Contentful Paint"
+        },
+        {
+          "cat": "performance",
+          "score": 0.16,
+          "title": "Largest Contentful Paint"
+        }
+      ],
+      "cumulative-layout-shift": [
+        {
+          "cat": "performance",
+          "score": 0.11,
+          "title": "Cumulative Layout Shift"
+        },
+        {
+          "cat": "performance",
+          "score": 0.12,
+          "title": "Cumulative Layout Shift"
+        },
+        {
+          "cat": "performance",
+          "score": 0.43,
+          "title": "Cumulative Layout Shift"
+        }
+      ],
+      "speed-index": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Speed Index"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Speed Index"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Speed Index"
+        }
+      ],
+      "cache-insight": [
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Use efficient cache lifetimes"
+        }
+      ],
+      "cls-culprits-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Layout shift culprits"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Layout shift culprits"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Layout shift culprits"
+        }
+      ],
+      "document-latency-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Document request latency"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Document request latency"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Document request latency"
+        }
+      ],
+      "font-display-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Font display"
+        }
+      ],
+      "image-delivery-insight": [
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Improve image delivery"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Improve image delivery"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Improve image delivery"
+        }
+      ],
+      "lcp-breakdown-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "LCP breakdown"
+        }
+      ],
+      "legacy-javascript-insight": [
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        },
+        {
+          "cat": "performance",
+          "score": 0.5,
+          "title": "Legacy JavaScript"
+        }
+      ],
+      "modern-http-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Modern HTTP"
+        }
+      ],
+      "network-dependency-tree-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Network dependency tree"
+        }
+      ],
+      "render-blocking-insight": [
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        },
+        {
+          "cat": "performance",
+          "score": 0,
+          "title": "Render blocking requests"
+        }
+      ],
+      "interactive": [
+        {
+          "cat": "performance",
+          "score": 0.08,
+          "title": "Time to Interactive"
+        },
+        {
+          "cat": "performance",
+          "score": 0.21,
+          "title": "Time to Interactive"
+        },
+        {
+          "cat": "performance",
+          "score": 0.58,
+          "title": "Time to Interactive"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:30:00Z",
+  "status": "ok",
+  "reason": null,
+  "method": "title_embedding_cosine",
+  "threshold": 0.85,
+  "candidates": [
+    {
+      "signature": "Szklarnia Botanic Rolnik (greenhouse variants)",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179"
+      ],
+      "similarity": 0.92,
+      "severity": "medium"
+    },
+    {
+      "signature": "Szklarnia Botanic Partner (greenhouse variants)",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-2.75M/192"
+      ],
+      "similarity": 0.95,
+      "severity": "low"
+    },
+    {
+      "signature": "Wiata samochodowa (car shelter variants)",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Wiata-samochodowa/86",
+        "https://botanic.com.pl/pl/p/Wiata-samochodowa-5%2C5m/117"
+      ],
+      "similarity": 0.89,
+      "severity": "low"
+    },
+    {
+      "signature": "Klomb Piramida (pyramid flower bed variants)",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78",
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-prostokatna/76",
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa-trzypoziomowa-MINI/81"
+      ],
+      "similarity": 0.87,
+      "severity": "medium"
+    },
+    {
+      "signature": "Kurnik z Wybiegiem (chicken coop variants)",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Folwark-15-kur/185",
+        "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Gosciniec/189",
+        "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Gosciniec-12m/190"
+      ],
+      "similarity": 0.94,
+      "severity": "high"
+    }
+  ]
+}

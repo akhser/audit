@@ -1,0 +1,77 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:15:00Z",
+  "status": "PART",
+  "reason": "webfetch_only_no_runtime_probe",
+  "templates": [
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "a[href='/pol_m_Zarejestruj-sie-11.html']",
+          "role": "link",
+          "accessible_name": "Zarejestruj się",
+          "bounding_rect": null,
+          "focus_visible": null,
+          "focus_obscured": null
+        },
+        {
+          "index": 1,
+          "selector": "a[href='/pol_m_Zaloguj-sie-9.html']",
+          "role": "link",
+          "accessible_name": "Zaloguj się",
+          "bounding_rect": null,
+          "focus_visible": null,
+          "focus_obscured": null
+        },
+        {
+          "index": 2,
+          "selector": "a.cart_btn",
+          "role": "link",
+          "accessible_name": "Koszyk",
+          "bounding_rect": null,
+          "focus_visible": null,
+          "focus_obscured": null
+        },
+        {
+          "index": 3,
+          "selector": "input[name='search']",
+          "role": "searchbox",
+          "accessible_name": null,
+          "bounding_rect": null,
+          "focus_visible": null,
+          "focus_obscured": null
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content link found on homepage",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "review",
+          "detail": "Unable to verify focus indicators without runtime probe",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "review",
+          "detail": "Focus obscured check requires runtime measurement",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "review",
+          "detail": "Focus trap detection requires runtime keyboard simulation",
+          "selector": null
+        }
+      ]
+    }
+  ]
+}

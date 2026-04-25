@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "qrg_ratings.schema.json",
+  "title": "qrg_ratings.json — Google QRG Page Quality (PQ) + Needs Met (NM) rendered per-URL",
+  "description": "Applies the Google Quality Rater Guidelines rubric: PQ (Lowest / Low / Medium / High / Highest) and NM (Fails / Slightly / Moderately / Highly / Fully). Rendered by the model using the observable page content. Gate G3 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "qrg_version", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "qrg_version": { "type": "string", "description": "Date of the QRG revision used (e.g. 2024-03-05)" },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "pq_rating", "pq_reasons", "nm_rating", "nm_reasons"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "assumed_query": { "type": ["string", "null"] },
+          "pq_rating": { "type": "string", "enum": ["Lowest", "Low", "Medium", "High", "Highest"] },
+          "pq_reasons": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "nm_rating": { "type": "string", "enum": ["FailsToMeet", "SlightlyMeets", "ModeratelyMeets", "HighlyMeets", "FullyMeets"] },
+          "nm_reasons": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "ymyl_flag": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

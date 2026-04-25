@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "_common.schema.json",
+  "title": "Shared v5 artifact fragments",
+  "description": "Common type fragments referenced by other v5 artifact schemas via $ref.",
+  "type": "object",
+  "definitions": {
+    "status": {
+      "type": "string",
+      "enum": ["FULL", "PART", "BLK-PASS", "BLK-OWNER", "BLK-MITM", "NONE"]
+    },
+    "artifactHeader": {
+      "type": "object",
+      "required": ["schema_version", "generated_at", "status"],
+      "properties": {
+        "schema_version": { "type": "string", "pattern": "^v5\\.[0-9]+$" },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "status": { "$ref": "#/definitions/status" },
+        "reason": { "type": ["string", "null"] },
+        "source": {
+          "type": "string",
+          "description": "Short tag identifying the producer (probe, fetcher, heuristic, manual)"
+        }
+      }
+    },
+    "urlString": {
+      "type": "string",
+      "format": "uri"
+    },
+    "template": {
+      "type": "string",
+      "enum": [
+        "home_mobile",
+        "home_desktop",
+        "category_mobile",
+        "category_desktop",
+        "filtered_category_mobile",
+        "filtered_category_desktop",
+        "product_mobile",
+        "product_desktop",
+        "cart_mobile",
+        "cart_desktop",
+        "other"
+      ]
+    },
+    "percentile": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    }
+  }
+}

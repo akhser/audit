@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "keyboard_walk.schema.json",
+  "title": "keyboard_walk.json — scripted keyboard traversal on every template",
+  "description": "Playwright tabs through every focusable element, records focus order, detects focus traps, validates skip-links, checks 2.1.1 / 2.1.2 / 2.4.3 / 2.4.7 / 2.4.11 / 2.4.12.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "templates"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "template", "tab_order", "findings"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "tab_order": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["index", "selector"],
+              "properties": {
+                "index": { "type": "integer", "minimum": 0 },
+                "selector": { "type": "string" },
+                "role": { "type": ["string", "null"] },
+                "accessible_name": { "type": ["string", "null"] },
+                "bounding_rect": {
+                  "type": ["object", "null"],
+                  "description": "null allowed when runtime measurement was unavailable (status ∈ {PART, BLK-PASS, BLK-OWNER})",
+                  "properties": {
+                    "x": { "type": "number" }, "y": { "type": "number" },
+                    "w": { "type": "number" }, "h": { "type": "number" }
+                  }
+                },
+                "focus_visible": { "type": ["boolean", "null"], "description": "null when runtime probe unavailable" },
+                "focus_obscured": { "type": ["boolean", "null"], "description": "null when runtime probe unavailable" }
+              }
+            }
+          },
+          "skip_links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["text", "target_found"],
+              "properties": {
+                "text": { "type": "string" },
+                "href": { "type": ["string", "null"] },
+                "target_found": { "type": "boolean" },
+                "visible_on_focus": { "type": "boolean" }
+              }
+            }
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["wcag_sc", "verdict"],
+              "properties": {
+                "wcag_sc": { "type": "string", "description": "e.g. 2.1.1, 2.4.7, 2.4.11" },
+                "verdict": { "type": "string", "enum": ["pass", "fail", "review"] },
+                "detail": { "type": "string" },
+                "selector": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

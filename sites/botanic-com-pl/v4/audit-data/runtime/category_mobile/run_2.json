@@ -1,0 +1,1138 @@
+{
+  "run": 1,
+  "url": "https://botanic.com.pl/szklarnie",
+  "form_factor": "mobile",
+  "navErr": null,
+  "cwvTier": 2,
+  "cwv": {
+    "FCP": {
+      "value": 456,
+      "rating": "good",
+      "id": "v4-1776855007441-5681611018979"
+    },
+    "TTFB": {
+      "value": 270.5999999642372,
+      "rating": "good",
+      "id": "v4-1776855007441-5576539325021"
+    },
+    "LCP_fallback": {
+      "value": 512,
+      "tagName": "P",
+      "url": "",
+      "id": "",
+      "className": "",
+      "size": 61072
+    },
+    "CLS_fallback": {
+      "value": 0.8581138736873092,
+      "n": 3
+    }
+  },
+  "runtime": {
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 271.39999997615814,
+        "duration": 143.69999998807907,
+        "blockingDuration": 0
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 452.39999997615814,
+        "duration": 56.30000001192093,
+        "blockingDuration": 2.757
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 538.0999999642372,
+        "duration": 467.80000001192093,
+        "blockingDuration": 412.014
+      }
+    ],
+    "longtasks": [
+      {
+        "startTime": 541.0999999642372,
+        "duration": 459
+      }
+    ],
+    "lcpCandidates": [
+      {
+        "ts": 537.7999999523163,
+        "startTime": 512,
+        "renderTime": 512,
+        "loadTime": 0,
+        "size": 61072,
+        "url": "",
+        "tagName": "P",
+        "id": "",
+        "className": ""
+      },
+      {
+        "ts": 509.7999999523163,
+        "startTime": 456,
+        "renderTime": 456,
+        "loadTime": 450.5999999642372,
+        "size": 3584,
+        "url": "https://botanic.com.pl/skins/user/rwd_shoper_15/images/logo.svg",
+        "tagName": "IMG",
+        "id": "",
+        "className": ""
+      }
+    ],
+    "clsEntries": [
+      {
+        "value": 0.7709381455826954,
+        "startTime": 1005.7999999523163,
+        "sources": [
+          {
+            "node": "DIV"
+          },
+          {
+            "node": "DIV"
+          }
+        ]
+      },
+      {
+        "value": 0.0009242961960762969,
+        "startTime": 1144.5999999642372,
+        "sources": [
+          {
+            "node": "DIV"
+          },
+          {
+            "node": "SPAN"
+          }
+        ]
+      },
+      {
+        "value": 0.08625143190853754,
+        "startTime": 1237.7999999523163,
+        "sources": [
+          {
+            "node": "DIV"
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "domContentLoaded": 999.8999999761581,
+      "loadEventEnd": 1303.5,
+      "transferSize": 35713
+    },
+    "cookieJarCount": 13,
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0",
+      "description": "Kup szklarnie poliwęglanowe w Polsce – trwałe, ciepłe i piękne. Botanic oferuje modele 3x4, modele ogrodowe i markizy poliwęglanowe w konkurencyjnych cenach. Zapoznaj się z naszą ofertą i uprawiaj własne rośliny!",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "pl",
+    "scriptsTotal": 45,
+    "scriptsWithNonce": 0,
+    "h1Count": 1,
+    "linksTotal": 149,
+    "headingOutline": [
+      {
+        "level": "H3",
+        "text": ""
+      },
+      {
+        "level": "H3",
+        "text": "Opinie klientów"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie z poliwęglanu"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie Rolnik"
+      },
+      {
+        "level": "H3",
+        "text": "Szklarnie Partner"
+      },
+      {
+        "level": "H3",
+        "text": "Duże szklarnie ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Tunele ogrodowe z poliwęglanu"
+      },
+      {
+        "level": "H3",
+        "text": "Akcesoria do Szklarni"
+      },
+      {
+        "level": "H3",
+        "text": "Montaż szklarni"
+      },
+      {
+        "level": "H3",
+        "text": "Wiaty samochodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Kurniki dla kur"
+      },
+      {
+        "level": "H3",
+        "text": "Grządki i klomby"
+      },
+      {
+        "level": "H3",
+        "text": "Grządki ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Klomby ogrodowe"
+      },
+      {
+        "level": "H3",
+        "text": "Kompostowniki"
+      },
+      {
+        "level": "H3",
+        "text": "Zostań Partnerem B2B"
+      },
+      {
+        "level": "H1",
+        "text": "Szklarnie z poliwęglanu"
+      },
+      {
+        "level": "H2",
+        "text": "Szklarnie z poliwęglanu: trwałość i efektywność w Twoim ogrodzie"
+      },
+      {
+        "level": "H2",
+        "text": "Dlaczego warto wybrać szklarnie z poliwęglanu?"
+      },
+      {
+        "level": "H3",
+        "text": "Jak poliwęglan zmienia uprawę roślin w ogrodzie?"
+      },
+      {
+        "level": "H2",
+        "text": "Zalety szklarni ogrodowych z poliwęglanu"
+      },
+      {
+        "level": "H3",
+        "text": "Energooszczędność dzięki doskonałej izolacji cieplnej"
+      },
+      {
+        "level": "H3",
+        "text": "Lekkość konstrukcji i łatwość montażu w ogrodzie"
+      },
+      {
+        "level": "H2",
+        "text": "Rodzaje szklarń ogrodowych z poliwęglanu dostępne na botanic.com.pl"
+      },
+      {
+        "level": "H2",
+        "text": "Co wyróżnia szklarnie na botanic.com.pl?"
+      },
+      {
+        "level": "H2",
+        "text": "Kup szklarnię z poliwęglanu i zacznij uprawę już teraz!"
+      },
+      {
+        "level": "H2",
+        "text": "FAQ"
+      },
+      {
+        "level": "H3",
+        "text": "Obserwuj nas"
+      },
+      {
+        "level": "H3",
+        "text": "Zawartość koszyka"
+      }
+    ],
+    "landmarks": [
+      {
+        "sel": "main",
+        "count": 0
+      },
+      {
+        "sel": "nav",
+        "count": 1
+      },
+      {
+        "sel": "header",
+        "count": 1
+      },
+      {
+        "sel": "footer",
+        "count": 1
+      },
+      {
+        "sel": "aside",
+        "count": 0
+      },
+      {
+        "sel": "form",
+        "count": 12
+      },
+      {
+        "sel": "[role=\"main\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"navigation\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"banner\"]",
+        "count": 0
+      },
+      {
+        "sel": "[role=\"contentinfo\"]",
+        "count": 0
+      }
+    ],
+    "consentBannerHeuristic": [
+      "cookie",
+      "zaakceptuj"
+    ]
+  },
+  "coverage": {
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 88.8339350673367
+  },
+  "network": {
+    "requestCount": 226,
+    "responseCount": 218,
+    "hostStats": {
+      "botanic.com.pl": {
+        "count": 98,
+        "bytes": 29459
+      },
+      "cdnjs.cloudflare.com": {
+        "count": 7,
+        "bytes": 1586
+      },
+      "cdn.jsdelivr.net": {
+        "count": 8,
+        "bytes": 725
+      },
+      "fonts.googleapis.com": {
+        "count": 3,
+        "bytes": 638
+      },
+      "maxst.icons8.com": {
+        "count": 3,
+        "bytes": 927
+      },
+      "wisecommerce.pl": {
+        "count": 20,
+        "bytes": 5160
+      },
+      "forms.zoho.com": {
+        "count": 2,
+        "bytes": 555
+      },
+      "": {
+        "count": 2,
+        "bytes": 0
+      },
+      "dcsaascdn.net": {
+        "count": 2,
+        "bytes": 694
+      },
+      "fonts.gstatic.com": {
+        "count": 4,
+        "bytes": 633
+      },
+      "popupapp.webcoders.eu": {
+        "count": 2,
+        "bytes": 394
+      },
+      "www.clarity.ms": {
+        "count": 2,
+        "bytes": 544
+      },
+      "shoper.comfino.pl": {
+        "count": 2,
+        "bytes": 492
+      },
+      "mc.yandex.ru": {
+        "count": 2,
+        "bytes": 981
+      },
+      "scripts.clarity.ms": {
+        "count": 2,
+        "bytes": 555
+      },
+      "www.googletagmanager.com": {
+        "count": 11,
+        "bytes": 3324
+      },
+      "mc.yandex.com": {
+        "count": 6,
+        "bytes": 4453
+      },
+      "region1.google-analytics.com": {
+        "count": 10,
+        "bytes": 7240
+      },
+      "pagead2.googlesyndication.com": {
+        "count": 11,
+        "bytes": 5522
+      },
+      "bat.bing.com": {
+        "count": 2,
+        "bytes": 1287
+      },
+      "script.ringostat.com": {
+        "count": 2,
+        "bytes": 534
+      },
+      "analytics.ringostat.net": {
+        "count": 3,
+        "bytes": 643
+      },
+      "callback.ringostat.net": {
+        "count": 4,
+        "bytes": 2828
+      },
+      "bat.bing.net": {
+        "count": 2,
+        "bytes": 1014
+      },
+      "l.clarity.ms": {
+        "count": 4,
+        "bytes": 1112
+      },
+      "static.ringostat.net": {
+        "count": 2,
+        "bytes": 366
+      },
+      "www.google.com": {
+        "count": 1,
+        "bytes": 502
+      },
+      "unpkg.com": {
+        "count": 1,
+        "bytes": 254
+      }
+    }
+  },
+  "cookiesAll": [
+    {
+      "name": "gclid",
+      "domain": "botanic.com.pl",
+      "expires": 1777459804,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 14
+    },
+    {
+      "name": "utm_source",
+      "domain": "botanic.com.pl",
+      "expires": 1777459804,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 24
+    },
+    {
+      "name": "utm_medium",
+      "domain": "botanic.com.pl",
+      "expires": 1777459804,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 18
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.ru",
+      "expires": 1811414961.221835,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ym_uid",
+      "domain": ".botanic.com.pl",
+      "expires": 1808390962,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 26
+    },
+    {
+      "name": "_ym_d",
+      "domain": ".botanic.com.pl",
+      "expires": 1808390962,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 15
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.com",
+      "expires": 1811414962,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ym_isad",
+      "domain": ".botanic.com.pl",
+      "expires": 1776926962,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 9
+    },
+    {
+      "name": "rngstHash",
+      "domain": "botanic.com.pl",
+      "expires": 1811415005.533172,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 74
+    },
+    {
+      "name": "rngst",
+      "domain": "botanic.com.pl",
+      "expires": 1811414963.138917,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 70
+    },
+    {
+      "name": "_ym_visorc",
+      "domain": ".botanic.com.pl",
+      "expires": 1776856807,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 11
+    },
+    {
+      "name": "rngst1",
+      "domain": "botanic.com.pl",
+      "expires": 1776855305,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 85
+    },
+    {
+      "name": "rngst2",
+      "domain": "botanic.com.pl",
+      "expires": 1808390963,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 264
+    },
+    {
+      "name": "rngst_callback",
+      "domain": "botanic.com.pl",
+      "expires": 1776856763,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 589
+    },
+    {
+      "name": "_gcl_au",
+      "domain": ".botanic.com.pl",
+      "expires": 1784631004,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 31
+    }
+  ],
+  "cookieSetHeaders": [],
+  "securityDetailsByHost": {
+    "botanic.com.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "botanic.com.pl",
+      "sanList": [
+        "botanic.com.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259117,
+      "validTo": 1808387117,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "cdnjs.cloudflare.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "cdnjs.cloudflare.com",
+      "sanList": [
+        "cdnjs.cloudflare.com",
+        "*.cdnjs.cloudflare.com"
+      ],
+      "issuer": "WE1",
+      "validFrom": 1773448729,
+      "validTo": 1781228325,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "cdn.jsdelivr.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "jsdelivr.net",
+      "sanList": [
+        "jsdelivr.net",
+        "*.jsdelivr.net"
+      ],
+      "issuer": "GlobalSign Atlas R3 DV TLS CA 2025 Q2",
+      "validFrom": 1748879032,
+      "validTo": 1783179831,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "fonts.googleapis.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "upload.video.google.com",
+      "sanList": [
+        "upload.video.google.com",
+        "*.clients.google.com",
+        "*.docs.google.com",
+        "*.drive.google.com",
+        "*.gdata.youtube.com",
+        "*.googleapis.com",
+        "*.photos.google.com",
+        "*.youtube-3rd-party.com",
+        "upload.google.com",
+        "*.upload.google.com",
+        "upload.youtube.com",
+        "*.upload.youtube.com",
+        "uploads.stage.gdata.youtube.com",
+        "bg-call-donation.goog",
+        "bg-call-donation-alpha.goog",
+        "bg-call-donation-canary.goog",
+        "bg-call-donation-dev.goog"
+      ],
+      "issuer": "WR2",
+      "validFrom": 1774859808,
+      "validTo": 1782117407,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "maxst.icons8.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "maxst.icons8.com",
+      "sanList": [
+        "maxst.icons8.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "wisecommerce.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "wisecommerce.pl",
+      "sanList": [
+        "wisecommerce.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "forms.zoho.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "forms.zoho.com",
+      "sanList": [
+        "forms.zoho.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259118,
+      "validTo": 1808387118,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "dcsaascdn.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "dcsaascdn.net",
+      "sanList": [
+        "dcsaascdn.net",
+        "*.dcsaascdn.net"
+      ],
+      "issuer": "WE1",
+      "validFrom": 1772932153,
+      "validTo": 1780711750,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "fonts.gstatic.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.gstatic.com",
+      "sanList": [
+        "*.gstatic.com",
+        "gstatic.com",
+        "*.metric.gstatic.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1774859814,
+      "validTo": 1782117413,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "popupapp.webcoders.eu": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "popupapp.webcoders.eu",
+      "sanList": [
+        "popupapp.webcoders.eu"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774098642,
+      "validTo": 1808226642,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.clarity.ms",
+      "sanList": [
+        "www.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089222,
+      "validTo": 1808217222,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "shoper.comfino.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "shoper.comfino.pl",
+      "sanList": [
+        "shoper.comfino.pl"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774099565,
+      "validTo": 1808227565,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.ru": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.ru",
+      "sanList": [
+        "mc.yandex.ru"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774101113,
+      "validTo": 1808229113,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "scripts.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "scripts.clarity.ms",
+      "sanList": [
+        "scripts.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089221,
+      "validTo": 1808217221,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.googletagmanager.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.googletagmanager.com",
+      "sanList": [
+        "www.googletagmanager.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089218,
+      "validTo": 1808217218,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.com",
+      "sanList": [
+        "mc.yandex.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774099057,
+      "validTo": 1808227057,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "region1.google-analytics.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "region1.google-analytics.com",
+      "sanList": [
+        "region1.google-analytics.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089226,
+      "validTo": 1808217226,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "pagead2.googlesyndication.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "pagead2.googlesyndication.com",
+      "sanList": [
+        "pagead2.googlesyndication.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089226,
+      "validTo": 1808217226,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "bat.bing.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.bing.com",
+      "sanList": [
+        "*.bing.com",
+        "bing.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089219,
+      "validTo": 1808217219,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "script.ringostat.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.ringostat.com",
+      "sanList": [
+        "*.ringostat.com",
+        "ringostat.com"
+      ],
+      "issuer": "Sectigo Public Server Authentication CA DV R36",
+      "validFrom": 1759104000,
+      "validTo": 1792108799,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "analytics.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "analytics.ringostat.net",
+      "sanList": [
+        "analytics.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259123,
+      "validTo": 1808387123,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "callback.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "callback.ringostat.net",
+      "sanList": [
+        "callback.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259123,
+      "validTo": 1808387123,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "bat.bing.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "bat.bing.net",
+      "sanList": [
+        "bat.bing.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774090285,
+      "validTo": 1808218285,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "l.clarity.ms": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "l.clarity.ms",
+      "sanList": [
+        "l.clarity.ms"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089225,
+      "validTo": 1808217225,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "static.ringostat.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "static.ringostat.net",
+      "sanList": [
+        "static.ringostat.net"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774259125,
+      "validTo": 1808387125,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.google.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "www.google.com",
+      "sanList": [
+        "www.google.com"
+      ],
+      "issuer": "ca.capital-com.goskope.com",
+      "validFrom": 1774089214,
+      "validTo": 1808217214,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    }
+  },
+  "axe": {
+    "axeVersion": "4.10.2",
+    "violations": [
+      {
+        "id": "meta-viewport",
+        "impact": "critical",
+        "help": "Zooming and scaling must not be disabled",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport?application=axeAPI",
+        "nodes": 1,
+        "selectors": [
+          "meta[name=\"viewport\"]"
+        ],
+        "tags": [
+          "cat.sensory-and-visual-cues",
+          "wcag2aa",
+          "wcag144",
+          "EN-301-549",
+          "EN-9.1.4.4",
+          "ACT"
+        ]
+      }
+    ],
+    "incompleteCount": 2,
+    "passCount": 27,
+    "counts": {
+      "critical": 1
+    }
+  },
+  "consoleMsgs": [
+    {
+      "type": "log",
+      "text": "nie jest active menu"
+    },
+    {
+      "type": "log",
+      "text": "{category_id: 16, root: false, sort_type: 99, translation: Object, parent_id: 39}"
+    },
+    {
+      "type": "log",
+      "text": "null"
+    },
+    {
+      "type": "log",
+      "text": "/szklarnie"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "log",
+      "text": "%c%s color: inherit Yandex.Metrika counter is initialized"
+    },
+    {
+      "type": "log",
+      "text": "nie jest active menu"
+    },
+    {
+      "type": "log",
+      "text": "{category_id: 16, root: false, sort_type: 99, translation: Object, parent_id: 39}"
+    },
+    {
+      "type": "log",
+      "text": "null"
+    },
+    {
+      "type": "log",
+      "text": "/szklarnie"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "totalMs": 54835
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "sbom_probe.schema.json",
+  "title": "sbom_probe.json — passive SBOM discovery + dependency inventory",
+  "description": "Probes well-known SBOM paths (/sbom.json, /.well-known/sbom, /.well-known/cyclonedx.json) and publicly-served package metadata. Falls back to runtime asset fingerprint via Retire.js rules. No owner access.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "probes", "dependencies"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "probes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "http_status"],
+        "properties": {
+          "path": { "type": "string" },
+          "http_status": { "type": ["integer", "null"] },
+          "content_type": { "type": ["string", "null"] },
+          "format": { "type": "string", "enum": ["cyclonedx", "spdx", "unknown", "not_sbom"] },
+          "size_bytes": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "description": "Union of parsed SBOM + runtime-fingerprinted packages",
+      "items": {
+        "type": "object",
+        "required": ["ecosystem", "name", "source"],
+        "properties": {
+          "ecosystem": { "type": "string", "enum": ["npm", "pypi", "maven", "rubygems", "composer", "golang", "cargo", "nuget", "unknown"] },
+          "name": { "type": "string" },
+          "version": { "type": ["string", "null"] },
+          "source": { "type": "string", "enum": ["sbom_served", "package_json_served", "retire_js_fingerprint", "url_pattern"] },
+          "purl": { "type": ["string", "null"], "description": "Package URL per the purl spec" }
+        }
+      }
+    }
+  }
+}

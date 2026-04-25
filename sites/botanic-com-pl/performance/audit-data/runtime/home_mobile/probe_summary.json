@@ -1,0 +1,248 @@
+{
+  "url": "https://botanic.com.pl/",
+  "form_factor": "mobile",
+  "navErr": "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://botanic.com.pl/\", waiting until \"networkidle\"\n",
+  "finalUrl": "https://botanic.com.pl/",
+  "timingsMs": {
+    "totalSinceGoto": 51324
+  },
+  "cwv": {
+    "FCP": {
+      "value": 848,
+      "id": "v4-1776770175325-9998118623688",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 113.19999998807907,
+      "id": "v4-1776770175325-4332656156745",
+      "entries": 1,
+      "rating": "good",
+      "attribution": null
+    }
+  },
+  "runtime": {
+    "fp": {
+      "canvas": [
+        {
+          "method": "getContext",
+          "ts": 524.8000000119209
+        },
+        {
+          "method": "getContext",
+          "ts": 525.6999999880791
+        }
+      ],
+      "webgl": [],
+      "audio": [
+        {
+          "available": true
+        }
+      ],
+      "fonts": [],
+      "rtc": [],
+      "plugins": []
+    },
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 116.5,
+        "duration": 487.19999998807907,
+        "blockingDuration": 42.71,
+        "renderStart": 603.5,
+        "styleAndLayoutStart": 603.6000000238419,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 92,
+            "invoker": "https://botanic.com.pl/assets/js/frontstore/main.f3f4358163387d570ace.min.js",
+            "sourceURL": "https://botanic.com.pl/assets/js/frontstore/main.f3f4358163387d570ace.min.js",
+            "forcedStyleAndLayoutDuration": 15
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 771.8999999761581,
+        "duration": 68.70000004768372,
+        "blockingDuration": 18.729,
+        "renderStart": 779.1000000238419,
+        "styleAndLayoutStart": 779.1000000238419,
+        "scripts": []
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 842.6999999880791,
+        "duration": 183.9000000357628,
+        "blockingDuration": 121.817,
+        "renderStart": 1019.6999999880791,
+        "styleAndLayoutStart": 1019.6999999880791,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 143,
+            "invoker": "#document.onDOMContentLoaded",
+            "sourceURL": "https://botanic.com.pl/assets/js/frontstore/main.f3f4358163387d570ace.min.js",
+            "forcedStyleAndLayoutDuration": 91
+          },
+          {
+            "name": "script",
+            "duration": 18,
+            "invoker": "#document.onDOMContentLoaded",
+            "sourceURL": "https://botanic.com.pl/",
+            "forcedStyleAndLayoutDuration": 9
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1182.5,
+        "duration": 99.30000001192093,
+        "blockingDuration": 46.919,
+        "renderStart": 1258.6000000238419,
+        "styleAndLayoutStart": 1258.6000000238419,
+        "scripts": [
+          {
+            "name": "script",
+            "duration": 73,
+            "invoker": "IdleRequestCallback",
+            "sourceURL": "https://botanic.com.pl/skins/user/rwd_shoper_15/js/user.js?sci=",
+            "forcedStyleAndLayoutDuration": 69
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1894.3999999761581,
+        "duration": 53.40000003576279,
+        "blockingDuration": 3.272,
+        "renderStart": 1947.699999988079,
+        "styleAndLayoutStart": 1947.800000011921,
+        "scripts": []
+      }
+    ],
+    "longtasks": [
+      {
+        "startTime": 500.39999997615814,
+        "duration": 92,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      },
+      {
+        "startTime": 779,
+        "duration": 63,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      },
+      {
+        "startTime": 852.6000000238419,
+        "duration": 164,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      },
+      {
+        "startTime": 1182.5,
+        "duration": 73,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      },
+      {
+        "startTime": 1894.3999999761581,
+        "duration": 53,
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerSrc": ""
+          }
+        ]
+      }
+    ],
+    "perf": {
+      "navigationType": "navigate",
+      "transferSize": 37294,
+      "encodedBodySize": 36994,
+      "decodedBodySize": 221566,
+      "domContentLoaded": 1015.1999999880791,
+      "loadEventEnd": 1896.199999988079
+    },
+    "cookieJarCount": 13,
+    "cookiePreview": "gclid=undefined; utm_source=botanic.com.pl; utm_medium=referral; _gcl_au=1.1.1624069128.1776770129; _ym_uid=1776770130442172843; _ym_d=1776770130; rngstHash=%7B%22hash%22%3A%229e356d287a9a9cf2b946ea34",
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0",
+      "description": "Oferujemy wysokiej jakości szklarnie ogrodowe z poliwęglanu od producenta Botanic. Zamów już dziś, aby cieszyć się odpornością na silny wiatr i UV!",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "pl",
+    "scriptsTotal": 40,
+    "scriptsWithNonce": 0,
+    "h1Count": 0,
+    "linksTotal": 125,
+    "consentBannerHeuristic": [
+      "cookie",
+      "akceptuję",
+      "zaakceptuj"
+    ]
+  },
+  "coverage": {
+    "js": {
+      "total": 0,
+      "used": 12291325,
+      "files": 35
+    },
+    "css": {
+      "total": 803985,
+      "used": 78178,
+      "files": 12
+    },
+    "jsUnusedPercent": null,
+    "cssUnusedPercent": 90.27618674477758
+  },
+  "network": {
+    "requestCount": 114,
+    "responseCount": 111,
+    "hostStats": {}
+  },
+  "securityDetailsByHost": {},
+  "consoleMsgs": [
+    {
+      "type": "log",
+      "text": "nie jest active menu"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "log",
+      "text": "%c%s color: inherit Yandex.Metrika counter is initialized"
+    }
+  ]
+}

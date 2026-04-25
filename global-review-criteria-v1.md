@@ -1,5 +1,19 @@
 # Global Review Criteria v1 — Cross-Audit Acceptance Gate
 
+> **v1.4 (2026-04-21, post-strict-30-expert review of botanic.com.pl v3 run):**
+> Additionally extended by `./elite-additions-v4.md` Sections K, L, M, N, O, P,
+> Q, R, S, T, U. §8.3 integrated-gate table adds an **Accessibility** row
+> (driven by new `./accessibility-audit-prompt-v1.md`). §A.5 PASS now additionally
+> requires: multi-run variance with p75 (§L); CWV capture-tier recorded (§M);
+> DFD-based threat model (§O); data-lifecycle LINDDUN severity (§P); E-E-A-T
+> audit on ecommerce targets (§Q); template-coverage per target-type (§R);
+> inline diagrams (§S); per-finding `effort_h` + `owner_team` (§T). Passive-only
+> security runs cap Ormandy/Zalewski at ≤ 7.5 by construction unless active
+> testing is authorized (§N). Every `expert_review.json` MUST carry both
+> `panel_gate_20` and `panel_strict_30`; a run with strict-panel median < 8.0
+> cannot claim `elite-grade: true`. All §§ remain binding as modified by v1.2
+> AND v1.3 AND v1.4.
+>
 > **v1.3 (2026-04-19, post v2 peer-grade demonstration):** Additionally extended
 > by `./elite-additions-v3.md` Sections G, H, I, J. Section G makes the
 > Playwright runtime browser probe (`./runners/runtime_browser_probe.js`)

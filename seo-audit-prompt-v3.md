@@ -1,5 +1,22 @@
 # SEO Audit System v3 — Multi-Phase Executable Prompt
 
+> **Changelog v3.4 (2026-04-21, post-strict-30-expert review):** Additionally
+> extended by `./elite-additions-v4.md` Sections Q, R, S, T. On `ecommerce_*`
+> targets an **E-E-A-T audit** (§Q) is mandatory: author bios, trust signals,
+> Product + AggregateRating schema, manufacturer credentials, physical address,
+> return policy, YMYL-gradient classification, competitor E-E-A-T matrix across
+> ≥ 3 peers — absence of §Q artifacts caps `lily_ray` expert score at ≤ 7.0.
+> Target-type template coverage (§R) replaces "home + 1 product" with the
+> minimum set: home · category · **filtered-category (≥2 filters)** · product ·
+> cart · search · checkout-up-to-payment · login · 404 · blog-or-info. The
+> filtered-listing canonicalization check (IAI-Shop / Shopify / Magento
+> facet-URL trap) is a required finding when faceted URLs are self-canonical +
+> indexable (`SEO-FACET-DUP`). Every audit-report.md MUST embed peer-comparison
+> chart + heading-outline visualization (§S). Every finding MUST carry
+> `effort_h`, `risk_rollback`, `owner_team`, `blocked_by` (§T). Rich Results
+> Test validation per JSON-LD `@type` is required; silent `NOT_TESTED` is
+> forbidden.
+>
 > **Changelog v3.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
 > Additionally extended by `./elite-additions-v3.md` Sections G, I, J. Phase 1
 > MUST consume runtime probe output (`audit-data/runtime/<slug>_<ff>/probe_summary.json`)

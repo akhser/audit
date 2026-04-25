@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "writing_quality.schema.json",
+  "title": "writing_quality.json — per-page readability, originality hints, and style signals",
+  "description": "Flesch-Kincaid / LIX / SMOG via OSS (textstat), passive-voice ratio, sentence length distribution, stop-word ratio, repeated-phrase signal. Gate G4 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "word_count", "readability"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "lang": { "type": "string", "description": "BCP-47 language tag detected" },
+          "word_count": { "type": "integer", "minimum": 0 },
+          "sentence_count": { "type": "integer", "minimum": 0 },
+          "readability": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "flesch_kincaid_grade": { "type": ["number", "null"] },
+              "smog_index": { "type": ["number", "null"] },
+              "lix": { "type": ["number", "null"] },
+              "gunning_fog": { "type": ["number", "null"] }
+            }
+          },
+          "passive_voice_pct": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+          "avg_sentence_length": { "type": ["number", "null"] },
+          "repeated_phrase_signal": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+          "score": { "type": ["number", "null"], "minimum": 0, "maximum": 100, "description": "Composite score rolled up from the above" }
+        }
+      }
+    }
+  }
+}

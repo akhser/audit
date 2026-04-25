@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "target_size_scan.schema.json",
+  "title": "target_size_scan.json — WCAG 2.2 SC 2.5.8 Target Size (Minimum) scan",
+  "description": "Measures DOM-rect of every interactive element; flags targets smaller than 24\u00d724 CSS px unless an exception applies (inline in sentence, user-agent default, essential).",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "templates"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "template", "targets"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["selector", "w", "h", "verdict"],
+              "properties": {
+                "selector": { "type": "string" },
+                "w": { "type": ["number", "null"], "description": "null allowed when status ∈ {PART, BLK-PASS, BLK-OWNER} and runtime measurement was unavailable" },
+                "h": { "type": ["number", "null"], "description": "null allowed when status ∈ {PART, BLK-PASS, BLK-OWNER} and runtime measurement was unavailable" },
+                "min_side": { "type": ["number", "null"] },
+                "spacing_px": { "type": ["number", "null"] },
+                "exception": { "type": "string", "enum": ["none", "inline_in_sentence", "user_agent", "essential", "equivalent"] },
+                "verdict": { "type": "string", "enum": ["pass", "fail", "review"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

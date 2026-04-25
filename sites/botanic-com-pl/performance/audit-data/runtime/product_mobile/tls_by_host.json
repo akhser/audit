@@ -1,0 +1,233 @@
+{
+  "botanic.com.pl": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808305911
+  },
+  "cdnjs.cloudflare.com": {
+    "issuer": "WE1",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "sctCount": [],
+    "validTo": 1781228325
+  },
+  "cdn.jsdelivr.net": {
+    "issuer": "Sectigo RSA Domain Validation Secure Server CA",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "sctCount": [],
+    "validTo": 1777939199
+  },
+  "wisecommerce.pl": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306128
+  },
+  "maxst.icons8.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306128
+  },
+  "fonts.googleapis.com": {
+    "issuer": "WR2",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1782117407
+  },
+  "forms.zoho.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306128
+  },
+  "fonts.gstatic.com": {
+    "issuer": "WE2",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "sctCount": [],
+    "validTo": 1782117413
+  },
+  "dcsaascdn.net": {
+    "issuer": "WE1",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_128_GCM",
+    "sctCount": [],
+    "validTo": 1780711750
+  },
+  "popupapp.webcoders.eu": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306129
+  },
+  "cdn.commoninja.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306163
+  },
+  "www.youtube.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807882891
+  },
+  "shoper.comfino.pl": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306129
+  },
+  "www.clarity.ms": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807886438
+  },
+  "www.googletagmanager.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807882432
+  },
+  "www.google.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807882340
+  },
+  "scripts.clarity.ms": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807887564
+  },
+  "region1.google-analytics.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807882346
+  },
+  "widget.comfino.pl": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306164
+  },
+  "pagead2.googlesyndication.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807885686
+  },
+  "script.ringostat.com": {
+    "issuer": "Sectigo Public Server Authentication CA DV R36",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1792108799
+  },
+  "mc.yandex.ru": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807887163
+  },
+  "www.gstatic.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807882380
+  },
+  "static.doubleclick.net": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807885439
+  },
+  "i.ytimg.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807884174
+  },
+  "api-ecommerce.comfino.pl": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306166
+  },
+  "analytics.ringostat.net": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306129
+  },
+  "callback.ringostat.net": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306129
+  },
+  "static.ringostat.net": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306130
+  },
+  "v.clarity.ms": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807887564
+  },
+  "mc.yandex.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1807887164
+  },
+  "website-assets.commoninja.com": {
+    "issuer": "ca.capital-com.goskope.com",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1808306167
+  },
+  "jnn-pa.googleapis.com": {
+    "issuer": "WR2",
+    "protocol": "TLS 1.3",
+    "cipher": "AES_256_GCM",
+    "sctCount": [],
+    "validTo": 1782117407
+  }
+}

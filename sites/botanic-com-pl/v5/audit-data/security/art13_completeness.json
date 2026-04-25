@@ -1,0 +1,101 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T16:16:50Z",
+  "status": "ok",
+  "reason": null,
+  "policy_urls": [
+    "https://botanic.com.pl/polityka-prywatnosci"
+  ],
+  "elements": {
+    "controller_identity": {
+      "present": true,
+      "evidence": "BOTANIC S.C. z siedzibą pod adresem: ul. Usługowa 33, 15-521 Zaścianki (Białystok), NIP: 9662185546, botanic.agro@gmail.com",
+      "confidence": "high"
+    },
+    "dpo_identity": {
+      "present": false,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "purposes_of_processing": {
+      "present": true,
+      "evidence": "order fulfillment, account management, customer contact, complaint handling, opinion collection, accounting/tax, newsletter subscription, sales analytics, marketing activities",
+      "confidence": "high"
+    },
+    "legal_basis_per_purpose": {
+      "present": true,
+      "evidence": "art. 6 ust. 1 lit. b) RODO (contract), art. 6 ust. 1 lit. c) (legal obligation), art. 6 ust. 1 lit. a) (consent), prawnie uzasadniony interes (legitimate interest)",
+      "confidence": "high"
+    },
+    "legitimate_interests": {
+      "present": true,
+      "evidence": "nasz prawnie uzasadniony interes do zapewnienia komunikacji z osobami, które przesyłają nam zapytanie",
+      "confidence": "medium"
+    },
+    "recipients_processors": {
+      "present": true,
+      "evidence": "firma dostarczająca oprogramowanie do prowadzenia Sklepu, firmie księgowej, hostingodawcy, courier firms, payment intermediaries, Google, Facebook/Meta, LinkedIn",
+      "confidence": "medium"
+    },
+    "cross_border_transfer": {
+      "present": true,
+      "evidence": "dane osobowe mogą być przekazywane do państw trzecich, niebędących członkami Unii Europejskiej. Odpowiedni stopień ochrony zapewnia Data Privacy Framework",
+      "confidence": "medium"
+    },
+    "retention_periods": {
+      "present": true,
+      "evidence": "Twoje dane związane ze złożeniem w Sklepie zamówienia przetwarzamy tak długo, jak jest to konieczne do wykonania zamówienia, a także według przepisów księgowo-podatkowych",
+      "confidence": "medium"
+    },
+    "data_subject_rights": {
+      "present": true,
+      "evidence": "żądania dostępu do danych, sprostowania, usunięcia, cofnięcia zgody, wniesienia sprzeciwu, ograniczenia przetwarzania",
+      "confidence": "high"
+    },
+    "complaint_right": {
+      "present": true,
+      "evidence": "wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych",
+      "confidence": "high"
+    },
+    "source_of_personal_data": {
+      "present": false,
+      "evidence": null,
+      "confidence": "high"
+    }
+  },
+  "processor_reconciliation": {
+    "declared_processors": [
+      "Google",
+      "Facebook",
+      "Meta",
+      "LinkedIn",
+      "firma dostarczająca oprogramowanie",
+      "firmie księgowej",
+      "hostingodawcy",
+      "payment intermediaries",
+      "courier firms"
+    ],
+    "observed_processors": [
+      "Google Tag Manager",
+      "Google Analytics",
+      "Yandex.Metrica",
+      "Microsoft Clarity",
+      "Ringostat",
+      "Zoho Forms",
+      "Shoper/Comfino",
+      "Wisecommerce"
+    ],
+    "declared_not_observed": [
+      "LinkedIn",
+      "Facebook"
+    ],
+    "observed_not_declared": [
+      "Yandex.Metrica",
+      "Microsoft Clarity",
+      "Ringostat",
+      "Zoho Forms",
+      "Wisecommerce"
+    ]
+  },
+  "completeness_score_pct": 82
+}

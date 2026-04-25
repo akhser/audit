@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Date: Tue, 21 Apr 2026 11:12:01 GMT
+Content-Type: text/html; charset="utf-8"
+Connection: keep-alive
+Keep-Alive: timeout=20
+Strict-Transport-Security: max-age=60; includeSubdomains
+X-Cache-Namespace: 21401
+X-XSS-Protection: 1; mode=block
+X-Powered-By: DCSaaS
+Server: DCSaaS/httpd
+X-Content-Type-Options: nosniff
+Transfer-Encoding: chunked
+

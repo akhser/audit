@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "wayback_history.schema.json",
+  "title": "wayback_history.json — Wayback CDX crawl history per URL",
+  "description": "Via http://web.archive.org/cdx/search/cdx for the audited origin; used for soft-404 detection, content-drift, orphan-inference.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "source", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "source": { "const": "web.archive.org" },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "timestamps"],
+        "properties": {
+          "url": { "type": "string" },
+          "timestamps": { "type": "array", "items": { "type": "string" } },
+          "first_seen": { "type": ["string", "null"] },
+          "last_seen": { "type": ["string", "null"] },
+          "snapshots_count": { "type": "integer", "minimum": 0 },
+          "status_codes_seen": { "type": "array", "items": { "type": "integer" } },
+          "mime_types_seen": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

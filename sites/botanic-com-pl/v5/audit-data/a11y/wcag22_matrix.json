@@ -1,0 +1,193 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:20:00Z",
+  "status": "PART",
+  "reason": "partial_coverage_webfetch_only",
+  "url": "https://botanic.com.pl",
+  "success_criteria": [
+    {
+      "sc": "1.1.1",
+      "name": "Non-text Content",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "Product images lack descriptive alt text; placeholder gifs detected",
+      "evidence_path": "keyboard_walk.json + WebFetch analysis"
+    },
+    {
+      "sc": "1.3.1",
+      "name": "Info and Relationships",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "Form inputs lack proper label associations",
+      "evidence_path": "form_walker.json"
+    },
+    {
+      "sc": "1.3.5",
+      "name": "Identify Input Purpose",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "Missing autocomplete attributes on email and personal data inputs",
+      "evidence_path": "form_walker.json"
+    },
+    {
+      "sc": "1.4.3",
+      "name": "Contrast (Minimum)",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime computed style measurement; APCA probe unavailable",
+      "evidence_path": "contrast_runtime.json (PART status)"
+    },
+    {
+      "sc": "2.1.1",
+      "name": "Keyboard",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime keyboard simulation",
+      "evidence_path": "keyboard_walk.json (PART status)"
+    },
+    {
+      "sc": "2.1.2",
+      "name": "No Keyboard Trap",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime focus traversal test",
+      "evidence_path": "keyboard_walk.json"
+    },
+    {
+      "sc": "2.4.1",
+      "name": "Bypass Blocks",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "No skip-to-content link detected",
+      "evidence_path": "keyboard_walk.json"
+    },
+    {
+      "sc": "2.4.2",
+      "name": "Page Titled",
+      "level": "A",
+      "status": "PASS",
+      "cause": "Title element present",
+      "evidence_path": "WebFetch analysis"
+    },
+    {
+      "sc": "2.4.3",
+      "name": "Focus Order",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime tab-order measurement",
+      "evidence_path": "keyboard_walk.json (PART status)"
+    },
+    {
+      "sc": "2.4.4",
+      "name": "Link Purpose (In Context)",
+      "level": "A",
+      "status": "PASS",
+      "cause": "Navigation links have descriptive text",
+      "evidence_path": "WebFetch analysis"
+    },
+    {
+      "sc": "2.4.6",
+      "name": "Headings and Labels",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "No H1 on homepage; form labels missing",
+      "evidence_path": "WebFetch analysis + form_walker.json"
+    },
+    {
+      "sc": "2.4.7",
+      "name": "Focus Visible",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime focus indicator observation",
+      "evidence_path": "keyboard_walk.json"
+    },
+    {
+      "sc": "2.4.11",
+      "name": "Focus Not Obscured (Minimum)",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime z-index and overlap measurement",
+      "evidence_path": "keyboard_walk.json"
+    },
+    {
+      "sc": "2.5.8",
+      "name": "Target Size (Minimum)",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime bounding rect measurement",
+      "evidence_path": "target_size_scan.json (PART status)"
+    },
+    {
+      "sc": "3.1.1",
+      "name": "Language of Page",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "html element lacks lang attribute",
+      "evidence_path": "WebFetch analysis"
+    },
+    {
+      "sc": "3.2.1",
+      "name": "On Focus",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime context-change detection",
+      "evidence_path": null
+    },
+    {
+      "sc": "3.2.2",
+      "name": "On Input",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime input change simulation",
+      "evidence_path": null
+    },
+    {
+      "sc": "3.3.1",
+      "name": "Error Identification",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires form submission and error triggering",
+      "evidence_path": "form_walker.json"
+    },
+    {
+      "sc": "3.3.2",
+      "name": "Labels or Instructions",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "Form inputs rely on placeholder text only",
+      "evidence_path": "form_walker.json"
+    },
+    {
+      "sc": "4.1.1",
+      "name": "Parsing",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires HTML validator",
+      "evidence_path": null
+    },
+    {
+      "sc": "4.1.2",
+      "name": "Name, Role, Value",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires ARIA state inspection at runtime",
+      "evidence_path": "form_walker.json"
+    },
+    {
+      "sc": "4.1.3",
+      "name": "Status Messages",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires runtime observation of dynamic updates",
+      "evidence_path": null
+    }
+  ],
+  "summary": {
+    "total": 22,
+    "pass": 2,
+    "fail": 6,
+    "not_tested": 14,
+    "not_applicable": 0,
+    "pass_rate": 0.09
+  }
+}

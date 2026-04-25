@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "cannibalization.schema.json",
+  "title": "cannibalization.json — SEO cannibalization candidates (query or slot)",
+  "description": "Per-query or per-slot multi-URL candidates. Without GSC, infers from title/H1/meta overlap using OSS embeddings (sentence-transformers). Gate G2 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "method", "candidates"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "method": {
+      "type": "string",
+      "enum": ["title_embedding_cosine", "h1_embedding_cosine", "title_jaccard", "gsc_query_overlap"]
+    },
+    "threshold": { "type": "number", "minimum": 0, "maximum": 1 },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["signature", "urls", "similarity"],
+        "additionalProperties": false,
+        "properties": {
+          "signature": { "type": "string", "description": "Query phrase or representative signature for the cluster" },
+          "urls": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "$ref": "_common.schema.json#/definitions/urlString" }
+          },
+          "similarity": { "type": "number", "minimum": 0, "maximum": 1 },
+          "severity": { "type": "string", "enum": ["low", "medium", "high"] }
+        }
+      }
+    }
+  }
+}

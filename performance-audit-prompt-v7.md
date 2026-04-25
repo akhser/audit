@@ -1,5 +1,22 @@
 # Performance Audit System v7 — Multi-Phase Executable Prompt
 
+> **Changelog v7.4 (2026-04-21, post-strict-30-expert review):** Additionally
+> extended by `./elite-additions-v4.md` Sections L, M, R, S, T. **Multi-run
+> variance is now mandatory (§L):** Lighthouse n=5 per URL×form-factor reporting
+> p75; Playwright runtime probe n=3 reporting median+IQR; WebPageTest n=3 when
+> reachable. Every metric emits `{value,p50,p75,p95,n,sigma_pct}` — point
+> estimates are forbidden. Variance σ/median > 20% triggers `high_variance=true`
+> auto-rerun. **CWV capture fallback ladder (§M)** is mandatory: networkidle →
+> load+10s-idle → DCL+25s → buffered PerformanceObserver → LCP-candidate
+> polling. `probe_summary.cwv_capture_tier` records which tier succeeded;
+> `null` LCP/CLS/INP is acceptable ONLY after all 5 tiers fail, and that is
+> itself a P0 finding (`PERF-NETIDLE-UNREACHABLE`). LCP-element identification
+> (tagName, src/text, boundingRect, initiatorType) is required before any
+> preload / fetchpriority recommendation may be emitted — unbacked priority
+> recommendations are forbidden. Template coverage per §R. WPT filmstrip +
+> SpeedIndex-from-video required when reachable (Meenan-grade). Waterfall
+> diagram (§S) inline in audit-report.md. Per-finding `effort_h` (§T).
+>
 > **Changelog v7.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
 > Additionally extended by `./elite-additions-v3.md` Sections G, I, J. The
 > `field_axis` MAY be filled from the runtime probe's web-vitals v4

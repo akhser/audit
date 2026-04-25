@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "form_walker.schema.json",
+  "title": "form_walker.json — per-form accessibility and field-wiring audit",
+  "description": "Iterates every <form> on every template; per field validates 1.3.1 label assoc, 1.3.5 autocomplete, 3.3.1/3.3.3 error-message wiring, 4.1.2 ARIA required/invalid states.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "forms"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "template", "form_index", "fields", "findings"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "form_index": { "type": "integer", "minimum": 0 },
+          "form_selector": { "type": "string" },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["selector", "type"],
+              "properties": {
+                "selector": { "type": "string" },
+                "type": { "type": "string" },
+                "name": { "type": ["string", "null"] },
+                "has_label": { "type": "boolean" },
+                "label_assoc_method": { "type": "string", "enum": ["for_id", "wraps", "aria_label", "aria_labelledby", "none"] },
+                "required": { "type": "boolean" },
+                "aria_required": { "type": ["boolean", "null"] },
+                "aria_invalid": { "type": ["boolean", "null"] },
+                "autocomplete": { "type": ["string", "null"] },
+                "described_by_selector": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["wcag_sc", "verdict"],
+              "properties": {
+                "wcag_sc": { "type": "string" },
+                "verdict": { "type": "string", "enum": ["pass", "fail", "review"] },
+                "detail": { "type": "string" },
+                "selector": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

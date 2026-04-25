@@ -1,0 +1,12 @@
+{
+  "version": "v7.3",
+  "scan_date": "2026-04-21",
+  "target": "https://botanic.com.pl/",
+  "run_mode": "outside_observer",
+  "psi_key_present": false,
+  "crux_key_present": false,
+  "wpt_api_key_present": false,
+  "bot_gate_detected": false,
+  "mitm_egress_detected": true,
+  "scope_fit": "PASS"
+}

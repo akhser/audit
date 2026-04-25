@@ -1,0 +1,47 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:30:00Z",
+  "status": "ok",
+  "reason": null,
+  "blocks": [
+    {
+      "url": "https://botanic.com.pl",
+      "types": ["Organization", "WebSite", "BreadcrumbList"],
+      "ids": ["/"],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "types": ["Organization", "WebSite", "BreadcrumbList"],
+      "ids": ["/"],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "types": ["Organization", "WebSite", "BreadcrumbList", "Product"],
+      "ids": ["/", "/pl/p/Szklarnia-Botanic-Rolnik/90"],
+      "graph_count": 4,
+      "parse_errors": []
+    }
+  ],
+  "id_consistency": [
+    {
+      "id": "/",
+      "verdict": "consistent",
+      "urls": [
+        "https://botanic.com.pl",
+        "https://botanic.com.pl/szklarnie",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90"
+      ]
+    },
+    {
+      "id": "/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "verdict": "consistent",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "botanic.com.pl": {
+    "count": 56,
+    "bytes": 23279,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": true
+  },
+  "cdn.jsdelivr.net": {
+    "count": 3,
+    "bytes": 1407,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "cdnjs.cloudflare.com": {
+    "count": 3,
+    "bytes": 1597,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "maxst.icons8.com": {
+    "count": 1,
+    "bytes": 927,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "wisecommerce.pl": {
+    "count": 5,
+    "bytes": 3120,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "fonts.googleapis.com": {
+    "count": 1,
+    "bytes": 446,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "forms.zoho.com": {
+    "count": 1,
+    "bytes": 558,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "fonts.gstatic.com": {
+    "count": 2,
+    "bytes": 633,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "dcsaascdn.net": {
+    "count": 1,
+    "bytes": 697,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "popupapp.webcoders.eu": {
+    "count": 1,
+    "bytes": 394,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "shoper.comfino.pl": {
+    "count": 1,
+    "bytes": 246,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.clarity.ms": {
+    "count": 1,
+    "bytes": 272,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.googletagmanager.com": {
+    "count": 5,
+    "bytes": 2749,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "scripts.clarity.ms": {
+    "count": 1,
+    "bytes": 555,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "mc.yandex.ru": {
+    "count": 2,
+    "bytes": 1571,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.google.com": {
+    "count": 1,
+    "bytes": 502,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "region1.google-analytics.com": {
+    "count": 4,
+    "bytes": 3092,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "script.ringostat.com": {
+    "count": 1,
+    "bytes": 327,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "pagead2.googlesyndication.com": {
+    "count": 5,
+    "bytes": 2510,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "analytics.ringostat.net": {
+    "count": 2,
+    "bytes": 432,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "mc.yandex.com": {
+    "count": 5,
+    "bytes": 3812,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "v.clarity.ms": {
+    "count": 5,
+    "bytes": 1390,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "callback.ringostat.net": {
+    "count": 2,
+    "bytes": 1397,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "static.ringostat.net": {
+    "count": 1,
+    "bytes": 366,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "unpkg.com": {
+    "count": 1,
+    "bytes": 251,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  }
+}

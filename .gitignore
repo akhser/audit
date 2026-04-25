@@ -1,5 +1,84 @@
+# --- IDE / OS ---
 .idea/
+.vscode/
 .DS_Store
-node_modules/
+*.swp
+*.swo
+*~
+
+# --- Python ---
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# --- Node / Playwright ---
+node_modules/
+.npm/
+.yarn/
+.pnp.*
+playwright-report/
+playwright/.cache/
+.next/
+
+# --- Secrets / env ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Process artifacts ---
+*.log
+*.pid
+nohup.out
+.lh-output/
+
+# --- macOS / system diagnostics that may appear in the tree ---
+*.diag
+*.ips
+*.crash
+
+# --- Legacy per-domain tooling layout (v3 era) ---
+# Каждый домен раньше держал свою копию node_modules/playwright под .tools/.
+# v4+ перешли на единый runners/ — старая раскладка больше не должна
+# попадать в индекс ни под каким соусом.
+**/.tools/
+
+# --- Audit-run regenerable caches (NOT evidence — пишутся каждый run) ---
+# 24h TTL HTTP-кэш для OSV.dev / PSI / Mozilla Observatory / Wayback / crt.sh.
+# Гигабайты JSON; полностью восстанавливается следующим раном.
+sites/*/*/audit-data/open_sources_cache/
+sites/*/audit-data/open_sources_cache/
+
+# --- Audit-run logs (regenerable) ---
+# Каждый раз перезаписываются, в evidence-pyramid не входят.
+sites/*/*/logs/
+sites/*/logs/
+
+# --- Stale launch stubs ---
+# Бывает, analyze.py создаёт пустой site-folder по мисфайру (host vs slug);
+# real run пишет в нормализованный slug. Эти стабы — мусор.
+sites/*.com/
+sites/*.com.pl/
+sites/*.io/
+sites/*.org/
+sites/*.net/
+
+# --- Generated/intermediate Lighthouse output ---
+# Финальные cwv-сводки уже агрегированы в audit-data/perf/lab_cwv.json и
+# lighthouse_variance.json — оригинальные report.html/.json по 1 МБ каждый
+# не нужны в репозитории.
+sites/*/*/audit-data/lighthouse/*.html
+sites/*/*/audit-data/lighthouse/*.report.json
+
+# --- Run scratch ---
+*.tmp
+*.bak
+*.orig

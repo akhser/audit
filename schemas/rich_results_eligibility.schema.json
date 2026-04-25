@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "rich_results_eligibility.schema.json",
+  "title": "rich_results_eligibility.json — per-URL Rich Results + schema.org validator round-trip",
+  "description": "For every audited URL, calls the public RRT endpoint (search.google.com/test/rich-results) and validator.schema.org and records eligibility + feature-level errors/warnings. No API key required.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "rrt", "schema_org"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "rrt": {
+            "type": "object",
+            "required": ["fetch_status"],
+            "properties": {
+              "fetch_status": { "type": "string", "enum": ["ok", "blocked_by_robots", "network_error", "timeout", "parse_error"] },
+              "features_eligible": { "type": "array", "items": { "type": "string" } },
+              "features_ineligible": { "type": "array", "items": { "type": "string" } },
+              "errors": { "type": "array", "items": { "type": "string" } },
+              "warnings": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "schema_org": {
+            "type": "object",
+            "required": ["fetch_status"],
+            "properties": {
+              "fetch_status": { "type": "string", "enum": ["ok", "network_error", "parse_error"] },
+              "errors": { "type": "array", "items": { "type": "string" } },
+              "warnings": { "type": "array", "items": { "type": "string" } },
+              "types_validated": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

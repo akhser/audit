@@ -1,0 +1,282 @@
+{
+  "botanic.com.pl": {
+    "count": 119,
+    "bytes": 56578,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": true
+  },
+  "cdnjs.cloudflare.com": {
+    "count": 3,
+    "bytes": 1601,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "cdn.jsdelivr.net": {
+    "count": 5,
+    "bytes": 2070,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "wisecommerce.pl": {
+    "count": 10,
+    "bytes": 5574,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "maxst.icons8.com": {
+    "count": 1,
+    "bytes": 927,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "fonts.googleapis.com": {
+    "count": 2,
+    "bytes": 391,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "forms.zoho.com": {
+    "count": 1,
+    "bytes": 558,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "fonts.gstatic.com": {
+    "count": 20,
+    "bytes": 852,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "dcsaascdn.net": {
+    "count": 1,
+    "bytes": 696,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "popupapp.webcoders.eu": {
+    "count": 1,
+    "bytes": 394,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "cdn.commoninja.com": {
+    "count": 3,
+    "bytes": 5449,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.youtube.com": {
+    "count": 104,
+    "bytes": 58719,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "shoper.comfino.pl": {
+    "count": 1,
+    "bytes": 246,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.clarity.ms": {
+    "count": 1,
+    "bytes": 272,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.googletagmanager.com": {
+    "count": 5,
+    "bytes": 2749,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.google.com": {
+    "count": 20,
+    "bytes": 6155,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "scripts.clarity.ms": {
+    "count": 1,
+    "bytes": 555,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "region1.google-analytics.com": {
+    "count": 4,
+    "bytes": 3092,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "widget.comfino.pl": {
+    "count": 7,
+    "bytes": 3816,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "pagead2.googlesyndication.com": {
+    "count": 8,
+    "bytes": 4016,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "script.ringostat.com": {
+    "count": 1,
+    "bytes": 327,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "mc.yandex.ru": {
+    "count": 1,
+    "bytes": 981,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "www.gstatic.com": {
+    "count": 9,
+    "bytes": 48156,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "static.doubleclick.net": {
+    "count": 13,
+    "bytes": 668,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "googleads.g.doubleclick.net": {
+    "count": 13,
+    "bytes": 9256,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "i.ytimg.com": {
+    "count": 17,
+    "bytes": 2791,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "api-ecommerce.comfino.pl": {
+    "count": 1,
+    "bytes": 537,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "analytics.ringostat.net": {
+    "count": 2,
+    "bytes": 432,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "callback.ringostat.net": {
+    "count": 2,
+    "bytes": 1397,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "static.ringostat.net": {
+    "count": 1,
+    "bytes": 366,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "v.clarity.ms": {
+    "count": 3,
+    "bytes": 834,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "mc.yandex.com": {
+    "count": 5,
+    "bytes": 3859,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "website-assets.commoninja.com": {
+    "count": 1,
+    "bytes": 1296,
+    "protocols": [
+      "http/1.1"
+    ],
+    "first_party": false
+  },
+  "jnn-pa.googleapis.com": {
+    "count": 26,
+    "bytes": 1716,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  },
+  "unpkg.com": {
+    "count": 1,
+    "bytes": 252,
+    "protocols": [
+      "h2"
+    ],
+    "first_party": false
+  }
+}

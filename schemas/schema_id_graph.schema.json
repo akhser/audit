@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "schema_id_graph.schema.json",
+  "title": "schema_id_graph.json — cross-page JSON-LD @id graph coherence",
+  "description": "For every JSON-LD block observed, records @type, @id, @graph linkage, and cross-page @id match consistency. Gate G6 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "blocks", "id_consistency"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "types", "ids"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "types": { "type": "array", "items": { "type": "string" } },
+          "ids": { "type": "array", "items": { "type": "string" } },
+          "graph_count": { "type": "integer", "minimum": 0 },
+          "parse_errors": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "id_consistency": {
+      "type": "array",
+      "description": "Cross-page linkage: same @id appearing on multiple URLs or orphaned references",
+      "items": {
+        "type": "object",
+        "required": ["id", "verdict"],
+        "properties": {
+          "id": { "type": "string" },
+          "verdict": {
+            "type": "string",
+            "enum": ["consistent", "duplicated_across_pages", "orphan_reference", "mismatched_type"]
+          },
+          "urls": { "type": "array", "items": { "$ref": "_common.schema.json#/definitions/urlString" } }
+        }
+      }
+    }
+  }
+}

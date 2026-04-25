@@ -1,0 +1,1183 @@
+{
+  "version": "v4 \u00a7P",
+  "per_template": {
+    "cart_mobile": {
+      "cookies_pre_consent_count": 14,
+      "cookies_by_lifetime": {
+        "persistent_short": 7,
+        "persistent_long": 7
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_isad",
+        "_ym_visorc"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777460165,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777460165,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777460165,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811415365.55171,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391365,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391365,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 15
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811415366.276802,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811415366.27714,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811415366.361601,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776927366,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 9
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776857166,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 11
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776855666,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808391366,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776857166,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        }
+      ]
+    },
+    "category_mobile": {
+      "cookies_pre_consent_count": 15,
+      "cookies_by_lifetime": {
+        "persistent_short": 7,
+        "persistent_long": 7,
+        "persistent_medium": 1
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_isad",
+        "_ym_visorc"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777459749,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777459749,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777459749,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811414906.156246,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".botanic.com.pl",
+          "expires": 1784630906,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 32
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390906,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390906,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 15
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811414950.703178,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811414907.145596,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811414906.182585,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776926907,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 9
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776856750,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 11
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776855250,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808390907,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776856708,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        }
+      ]
+    },
+    "filtered_category_mobile": {
+      "cookies_pre_consent_count": 15,
+      "cookies_by_lifetime": {
+        "persistent_short": 7,
+        "persistent_long": 7,
+        "persistent_medium": 1
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_isad",
+        "_ym_visorc"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777459890,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777459890,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777459890,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811415090.31628,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".botanic.com.pl",
+          "expires": 1784631091,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 32
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391092,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391092,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 15
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811415092.235255,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811415092.235551,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811415092.722091,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776855392,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808391092,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776927092,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 9
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776856892,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 11
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776856892,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        }
+      ]
+    },
+    "home_desktop": {
+      "cookies_pre_consent_count": 30,
+      "cookies_by_lifetime": {
+        "persistent_short": 13,
+        "persistent_long": 15,
+        "session": 1,
+        "persistent_medium": 1
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_isad",
+        "_ym_visorc"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777459426,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777459426,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777459426,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811414583.816625,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 166
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390584,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390584,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 15
+        },
+        {
+          "name": "yabs-sid",
+          "domain": "mc.yandex.com",
+          "expires": -1,
+          "session": true,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 27
+        },
+        {
+          "name": "i",
+          "domain": ".yandex.com",
+          "expires": 1811414587.180162,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 93
+        },
+        {
+          "name": "yandexuid",
+          "domain": ".yandex.com",
+          "expires": 1811414587.180294,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 28
+        },
+        {
+          "name": "yuidss",
+          "domain": ".yandex.com",
+          "expires": 1808390586,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 25
+        },
+        {
+          "name": "ymex",
+          "domain": ".yandex.com",
+          "expires": 1808390586,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 58
+        },
+        {
+          "name": "receive-cookie-deprecation",
+          "domain": ".yandex.com",
+          "expires": 1808390626,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 27
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776926587,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 9
+        },
+        {
+          "name": "sync_cookie_csrf",
+          "domain": ".mc.yandex.com",
+          "expires": 1776855187,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 30
+        },
+        {
+          "name": "sync_cookie_csrf",
+          "domain": ".mc.yandex.ru",
+          "expires": 1776855188,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 30
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811414626.46131,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811414588.42951,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "sync_cookie_csrf_secondary",
+          "domain": ".mc.yandex.com",
+          "expires": 1776855188,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 40
+        },
+        {
+          "name": "sync_cookie_csrf_secondary",
+          "domain": ".mc.yandex.ru",
+          "expires": 1776855188,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 39
+        },
+        {
+          "name": "sync_cookie_ok",
+          "domain": ".mc.yandex.com",
+          "expires": 1776940988,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 20
+        },
+        {
+          "name": "sync_cookie_ok_secondary",
+          "domain": ".mc.yandex.com",
+          "expires": 1776940988,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 30
+        },
+        {
+          "name": "yandexuid",
+          "domain": ".yandex.ru",
+          "expires": 1811414589.026197,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 28
+        },
+        {
+          "name": "yuidss",
+          "domain": ".yandex.ru",
+          "expires": 1811414589.026239,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 25
+        },
+        {
+          "name": "i",
+          "domain": ".yandex.ru",
+          "expires": 1811414589.02625,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 93
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776854926,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808390588,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776856426,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 11
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776856389,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".botanic.com.pl",
+          "expires": 1784630626,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 31
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811414626,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 330
+        }
+      ]
+    },
+    "home_mobile": {
+      "cookies_pre_consent_count": 15,
+      "cookies_by_lifetime": {
+        "persistent_short": 7,
+        "persistent_long": 7,
+        "persistent_medium": 1
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_isad",
+        "_ym_visorc"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777459128,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777459128,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777459128,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811414286.525871,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".botanic.com.pl",
+          "expires": 1784630286,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 32
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390287,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808390287,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 15
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811414289.838209,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776926289,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 9
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811414328.584023,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811414290.04328,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776856128,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 11
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776854628,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808390291,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776856091,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        }
+      ]
+    },
+    "product_mobile": {
+      "cookies_pre_consent_count": 24,
+      "cookies_by_lifetime": {
+        "persistent_medium": 6,
+        "persistent_short": 8,
+        "session": 1,
+        "persistent_long": 9
+      },
+      "tracking_cookies_by_name": [
+        "_ym_uid",
+        "_ym_d",
+        "_ym_visorc",
+        "_ym_isad"
+      ],
+      "tracking_cookies_count": 4,
+      "set_cookie_headers_observed_n": 0,
+      "consent_banner_present": true,
+      "cookies_full": [
+        {
+          "name": "_GRECAPTCHA",
+          "domain": "www.google.com",
+          "expires": 1792407223.913391,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 100
+        },
+        {
+          "name": "gclid",
+          "domain": "botanic.com.pl",
+          "expires": 1777460018,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 14
+        },
+        {
+          "name": "utm_source",
+          "domain": "botanic.com.pl",
+          "expires": 1777460018,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 24
+        },
+        {
+          "name": "utm_medium",
+          "domain": "botanic.com.pl",
+          "expires": 1777460018,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 18
+        },
+        {
+          "name": "YSC",
+          "domain": ".youtube.com",
+          "expires": -1,
+          "session": true,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 14
+        },
+        {
+          "name": "VISITOR_INFO1_LIVE",
+          "domain": ".youtube.com",
+          "expires": 1792407221.609473,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 29
+        },
+        {
+          "name": "VISITOR_PRIVACY_METADATA",
+          "domain": ".youtube.com",
+          "expires": 1792407221.609495,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 84
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.ru",
+          "expires": 1811415176.707814,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_uid",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391178,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 26
+        },
+        {
+          "name": "_ym_d",
+          "domain": ".botanic.com.pl",
+          "expires": 1808391178,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 15
+        },
+        {
+          "name": "__Secure-YNID",
+          "domain": ".youtube.com",
+          "expires": 1792407174.417243,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 361
+        },
+        {
+          "name": "__Secure-ROLLOUT_TOKEN",
+          "domain": ".youtube.com",
+          "expires": 1792407178.417297,
+          "session": false,
+          "httpOnly": true,
+          "secure": true,
+          "sameSite": "None",
+          "size": 64
+        },
+        {
+          "name": "bh",
+          "domain": ".yandex.com",
+          "expires": 1811415179,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 174
+        },
+        {
+          "name": "_ym_visorc",
+          "domain": ".botanic.com.pl",
+          "expires": 1776857020,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 11
+        },
+        {
+          "name": "_ym_isad",
+          "domain": ".botanic.com.pl",
+          "expires": 1776927181,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 9
+        },
+        {
+          "name": "_uetsid",
+          "domain": ".botanic.com.pl",
+          "expires": 1776941581,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 39
+        },
+        {
+          "name": "_uetvid",
+          "domain": ".botanic.com.pl",
+          "expires": 1810551181,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 39
+        },
+        {
+          "name": "rngstHash",
+          "domain": "botanic.com.pl",
+          "expires": 1811415220.965052,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 74
+        },
+        {
+          "name": "rngst",
+          "domain": "botanic.com.pl",
+          "expires": 1811415181.574283,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 70
+        },
+        {
+          "name": "rngst1",
+          "domain": "botanic.com.pl",
+          "expires": 1776855520,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 85
+        },
+        {
+          "name": "rngst2",
+          "domain": "botanic.com.pl",
+          "expires": 1808391182,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 264
+        },
+        {
+          "name": "rngst_callback",
+          "domain": "botanic.com.pl",
+          "expires": 1776856982,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 589
+        },
+        {
+          "name": "MUID",
+          "domain": ".bing.com",
+          "expires": 1810551190.980248,
+          "session": false,
+          "httpOnly": false,
+          "secure": true,
+          "sameSite": "None",
+          "size": 36
+        },
+        {
+          "name": "_gcl_au",
+          "domain": ".botanic.com.pl",
+          "expires": 1784631218,
+          "session": false,
+          "httpOnly": false,
+          "secure": false,
+          "size": 32
+        }
+      ]
+    }
+  },
+  "headline": {
+    "representative_pre_consent_cookie_count_home_mobile": 15,
+    "desktop_pre_consent_cookie_count": 30,
+    "product_pre_consent_cookie_count": 24,
+    "cart_pre_consent_cookie_count": 14,
+    "v3_reported_pre_consent": 13,
+    "v4_max_observed_any_template": 30
+  }
+}

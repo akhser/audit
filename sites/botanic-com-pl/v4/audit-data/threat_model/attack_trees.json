@@ -1,0 +1,99 @@
+{
+  "version": "v2.0 (\u00a7O top-5)",
+  "trees": [
+    {
+      "root": "DOM-XSS -> session hijack",
+      "branches": [
+        {
+          "node": "inject script via missing CSP",
+          "preconditions": [
+            "no CSP",
+            "input reflection in product review or search"
+          ],
+          "likelihood": "medium",
+          "impact": "HIGH"
+        },
+        {
+          "node": "inject via compromised cdnjs script (no SRI)",
+          "preconditions": [
+            "supply-chain compromise",
+            "SRI absent"
+          ],
+          "likelihood": "low",
+          "impact": "CRITICAL"
+        },
+        {
+          "node": "inject via iframe breakout (no XFO)",
+          "preconditions": [
+            "clickjack on authenticated session"
+          ],
+          "likelihood": "low",
+          "impact": "HIGH"
+        }
+      ]
+    },
+    {
+      "root": "GDPR violation -> UODO fine",
+      "branches": [
+        {
+          "node": "13-30 pre-consent cookies",
+          "preconditions": [
+            "no consent-mode",
+            "banner post-facto"
+          ],
+          "likelihood": "DEMONSTRATED",
+          "impact": "HIGH (\u20ac\u20ac fine)"
+        },
+        {
+          "node": "Yandex.Metrica cross-border (RU) no SCC",
+          "preconditions": [
+            "Yandex loaded",
+            "no disclosure in cookie policy"
+          ],
+          "likelihood": "DEMONSTRATED",
+          "impact": "CRITICAL"
+        }
+      ]
+    },
+    {
+      "root": "Clickjacking of add-to-cart or checkout",
+      "branches": [
+        {
+          "node": "frame origin site",
+          "preconditions": [
+            "no X-Frame-Options / no frame-ancestors CSP"
+          ],
+          "likelihood": "medium",
+          "impact": "HIGH"
+        }
+      ]
+    },
+    {
+      "root": "Credential stuffing on login",
+      "branches": [
+        {
+          "node": "no rate-limit visible",
+          "preconditions": [
+            "exposed login form",
+            "passive observation only"
+          ],
+          "likelihood": "UNKNOWN (passive-only audit)",
+          "impact": "HIGH"
+        }
+      ]
+    },
+    {
+      "root": "Cookie-hijack via XSS -> checkout tampering",
+      "branches": [
+        {
+          "node": "HttpOnly unverified on session cookie",
+          "preconditions": [
+            "DOM XSS + non-HttpOnly session cookie"
+          ],
+          "likelihood": "unknown",
+          "impact": "CRITICAL"
+        }
+      ]
+    }
+  ]
+}

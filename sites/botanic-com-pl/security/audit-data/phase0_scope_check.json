@@ -1,0 +1,15 @@
+{
+  "version": "v6.3",
+  "scan_date": "2026-04-21",
+  "target": "https://botanic.com.pl/",
+  "run_mode": "outside_observer",
+  "owner_access": false,
+  "bot_gate_detected": false,
+  "mitm_egress_detected": true,
+  "scope_fit": "PASS",
+  "peers": [
+    "gardenia.pl",
+    "garden-point.pl",
+    "leroymerlin.pl"
+  ]
+}

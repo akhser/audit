@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "big5_table.schema.json",
+  "title": "big5_table.json — SEO Big-5 content coverage per page",
+  "description": "For every audited URL, renders the 5 core content criteria (title, H1, meta description, canonical, primary intent signal). Gate G1 in SEO v3.5.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "rows"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "template",
+          "title",
+          "title_len",
+          "h1",
+          "meta_description",
+          "meta_description_len",
+          "canonical",
+          "primary_intent"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "title": { "type": ["string", "null"] },
+          "title_len": { "type": "integer", "minimum": 0 },
+          "title_verdict": { "type": "string", "enum": ["good", "short", "long", "missing", "duplicate"] },
+          "h1": { "type": ["string", "null"] },
+          "h1_count": { "type": "integer", "minimum": 0 },
+          "h1_verdict": { "type": "string", "enum": ["good", "missing", "multiple", "empty"] },
+          "meta_description": { "type": ["string", "null"] },
+          "meta_description_len": { "type": "integer", "minimum": 0 },
+          "meta_verdict": { "type": "string", "enum": ["good", "short", "long", "missing", "duplicate"] },
+          "canonical": { "type": ["string", "null"] },
+          "canonical_self_referential": { "type": "boolean" },
+          "canonical_verdict": { "type": "string", "enum": ["self", "cross", "missing", "multiple"] },
+          "primary_intent": {
+            "type": "string",
+            "enum": ["informational", "navigational", "commercial", "transactional", "unknown"]
+          }
+        }
+      }
+    }
+  }
+}

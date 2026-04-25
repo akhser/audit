@@ -1,0 +1,41 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-04-24T18:22:00Z",
+  "status": "FAIL",
+  "reason": "multiple_wcag_aa_failures",
+  "verdict": "FAIL",
+  "gate_criteria": {
+    "axe_serious_critical": {
+      "threshold": 0,
+      "actual": null,
+      "pass": null,
+      "note": "axe-core unavailable without browser runtime"
+    },
+    "wcag22_aa_pass_rate": {
+      "threshold": 0.90,
+      "actual": 0.09,
+      "pass": false
+    },
+    "body_copy_contrast_failures": {
+      "threshold": 0,
+      "actual": null,
+      "pass": null,
+      "note": "contrast measurement unavailable without computed styles"
+    },
+    "nielsen_heuristics_min": {
+      "threshold": 3.0,
+      "actual": null,
+      "pass": null,
+      "note": "manual scoring required"
+    }
+  },
+  "critical_blockers": [
+    "No H1 heading on homepage (1.3.1)",
+    "Missing main landmark (1.3.1)",
+    "No skip-to-content link (2.4.1)",
+    "Form inputs lack labels (1.3.1, 3.3.2)",
+    "Missing lang attribute on html element (3.1.1)",
+    "Missing autocomplete on personal data inputs (1.3.5)"
+  ],
+  "coverage_note": "Limited to ~30% automated coverage under outside_observer + open_internet_only posture; browser runtime probes unavailable"
+}

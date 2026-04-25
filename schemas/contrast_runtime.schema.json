@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "contrast_runtime.schema.json",
+  "title": "contrast_runtime.json — runtime APCA + WCAG contrast per text node",
+  "description": "For every text node on every audited template, computes both WCAG 2.x contrast ratio and APCA Lc. Harvests CSS custom properties to infer the design token used (best-effort, without an owner-provided manifest).",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "status", "pages", "custom_properties_seen"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "v5.0" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "status": { "$ref": "_common.schema.json#/definitions/status" },
+    "reason": { "type": ["string", "null"] },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "template", "nodes"],
+        "properties": {
+          "url": { "$ref": "_common.schema.json#/definitions/urlString" },
+          "template": { "$ref": "_common.schema.json#/definitions/template" },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["selector", "fg", "bg", "wcag_ratio"],
+              "properties": {
+                "selector": { "type": "string" },
+                "sample_text": { "type": "string" },
+                "fg": { "type": "string", "description": "Computed foreground color (rgb or hex)" },
+                "bg": { "type": "string", "description": "Effective background color" },
+                "fg_token": { "type": ["string", "null"], "description": "CSS custom-property name if traced" },
+                "bg_token": { "type": ["string", "null"] },
+                "font_size_px": { "type": "number" },
+                "font_weight": { "type": "integer" },
+                "wcag_ratio": { "type": "number" },
+                "wcag_verdict": { "type": "string", "enum": ["AA_pass", "AA_fail", "AAA_pass", "AAA_fail", "large_text_AA_pass"] },
+                "apca_lc": { "type": "number" },
+                "apca_verdict": { "type": "string", "enum": ["pass", "fail", "ambiguous"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "custom_properties_seen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "value"],
+        "properties": {
+          "name": { "type": "string" },
+          "value": { "type": "string" },
+          "usage_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

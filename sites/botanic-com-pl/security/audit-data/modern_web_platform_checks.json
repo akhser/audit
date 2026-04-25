@@ -1,0 +1,15 @@
+{
+  "version": "v6.3",
+  "source": "runtime probe (home_mobile) + DOM inspection",
+  "trusted_types": {
+    "browser_support": true,
+    "policy_declared": "unknown \u2014 CSP absent so no require-trusted-types-for directive can exist"
+  },
+  "cross_origin_isolated": false,
+  "shared_array_buffer": false,
+  "coop_coep_corp": "ABSENT (see headers_analysis SEC-HDR-06)",
+  "chips_partitioned_cookies": "not inspected \u2014 no owner access",
+  "origin_trials": "none observed in meta or headers",
+  "document_policy": "absent",
+  "script_nonce_coverage": "0 of 40 scripts carry nonce (runtime probe scriptsWithNonce=0, scriptsTotal=40)"
+}

@@ -1,0 +1,61 @@
+{
+  "version": "v2.0 (\u00a7P harm-severity)",
+  "categories": [
+    {
+      "id": "L",
+      "name": "Linkability",
+      "severity": "HIGH",
+      "probability": 4,
+      "impact": 4,
+      "harm_tree": "Yandex ID + GA _ga + Clarity _clck -> cross-tool linking of browsing sessions"
+    },
+    {
+      "id": "I",
+      "name": "Identifiability",
+      "severity": "HIGH",
+      "probability": 4,
+      "impact": 4,
+      "harm_tree": "Fingerprint surface (canvas/webgl/fonts) + IP + UA -> device-level ID even without cookies"
+    },
+    {
+      "id": "N",
+      "name": "Non-repudiation",
+      "severity": "MEDIUM",
+      "probability": 3,
+      "impact": 3,
+      "harm_tree": "User cannot deny a cart/checkout action; logs + third-party receipts"
+    },
+    {
+      "id": "D",
+      "name": "Detectability",
+      "severity": "MEDIUM",
+      "probability": 4,
+      "impact": 2,
+      "harm_tree": "Visitor existence detectable by third-parties via pixel"
+    },
+    {
+      "id": "DIS",
+      "name": "Disclosure",
+      "severity": "HIGH",
+      "probability": 5,
+      "impact": 4,
+      "harm_tree": "Full Referer URL + cart contents sent to ~30 cookies on desktop landing"
+    },
+    {
+      "id": "U",
+      "name": "Unawareness",
+      "severity": "CRITICAL",
+      "probability": 5,
+      "impact": 5,
+      "harm_tree": "30 cookies set BEFORE consent banner. User cannot be aware of data collection they have not consented to. Cookie policy does not list Yandex.Metrica."
+    },
+    {
+      "id": "NC",
+      "name": "Non-compliance",
+      "severity": "CRITICAL",
+      "probability": 5,
+      "impact": 5,
+      "harm_tree": "GDPR Art.6 (lawful basis) + Art.7 (consent) + Art.13 (disclosure) + Art.44 (cross-border) + ePrivacy cookie rule \u2014 multiple concurrent violations, each UODO-actionable"
+    }
+  ]
+}

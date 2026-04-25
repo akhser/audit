@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Audit Pipeline — Dynamic Visualization</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --bg2: #111826;
+    --fg: #e6edf7;
+    --muted: #8ea0bd;
+    --accent: #5eead4;
+    --warn: #fbbf24;
+    --danger: #f87171;
+    --ok: #34d399;
+    --blue: #60a5fa;
+    --purple: #c084fc;
+    --pink: #f472b6;
+    --line: #2a3550;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; height:100%; background:var(--bg); color:var(--fg); font:14px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  header { display:flex; gap:16px; align-items:center; justify-content:space-between; padding:14px 20px; background:linear-gradient(180deg,#131b2d,var(--bg)); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+  header h1 { margin:0; font-size:16px; font-weight:600; letter-spacing:.2px; }
+  header .sub { color:var(--muted); font-size:12px; }
+  .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .controls button, .controls select { background:var(--bg2); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; cursor:pointer; }
+  .controls button:hover { border-color:var(--accent); }
+  .controls button.primary { background:var(--accent); color:#062019; border-color:transparent; font-weight:600; }
+  .controls label { color:var(--muted); font-size:12px; display:flex; gap:6px; align-items:center; }
+  main { display:grid; grid-template-columns: 1fr 360px; gap:0; height:calc(100vh - 58px); }
+  #stage { position:relative; overflow:hidden; background:
+    radial-gradient(1200px 600px at 20% 0%, #131d35 0%, transparent 60%),
+    radial-gradient(1000px 500px at 90% 100%, #1a1330 0%, transparent 55%),
+    var(--bg);
+  }
+  svg { width:100%; height:100%; display:block; }
+  aside { background:var(--bg2); border-left:1px solid var(--line); padding:16px; overflow:auto; }
+  aside h2 { margin:0 0 8px; font-size:13px; text-transform:uppercase; color:var(--muted); letter-spacing:.1em; font-weight:600; }
+  .panel { background:#0e1524; border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px; }
+  .panel h3 { margin:0 0 6px; font-size:13px; color:var(--accent); }
+  .panel p { margin:0; color:var(--fg); font-size:12.5px; }
+  .panel code { background:#1a2238; padding:2px 5px; border-radius:4px; font-size:11.5px; color:#cde1ff; }
+  .legend { display:flex; flex-wrap:wrap; gap:10px; font-size:11.5px; color:var(--muted); }
+  .legend span { display:inline-flex; align-items:center; gap:5px; }
+  .legend i { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .log { font-family:"JetBrains Mono","SF Mono",Menlo,monospace; font-size:11.5px; background:#07101e; border:1px solid var(--line); border-radius:8px; padding:8px 10px; max-height:220px; overflow:auto; color:#b9cff3; }
+  .log .t { color:#5eead4; }
+  .log .w { color:#fbbf24; }
+  .log .e { color:#f87171; }
+  .log .m { color:#8ea0bd; }
+
+  /* Node visuals */
+  .node-label { font: 600 12.5px -apple-system,system-ui,sans-serif; fill:var(--fg); }
+  .node-sub { font: 11px -apple-system,system-ui,sans-serif; fill:var(--muted); }
+  .node-rect { fill:#101a2e; stroke:var(--line); stroke-width:1.2; rx:12; ry:12; transition:stroke .3s, fill .3s; }
+  .node-rect.active { stroke:var(--accent); filter: drop-shadow(0 0 12px rgba(94,234,212,.35)); }
+  .node-rect.done { stroke:var(--ok); }
+  .node-rect.warn { stroke:var(--warn); }
+  .edge { stroke:var(--line); stroke-width:1.5; fill:none; }
+  .edge.live { stroke:var(--accent); stroke-width:2; }
+  .pulse { fill:var(--accent); }
+  .glow { filter: drop-shadow(0 0 6px rgba(94,234,212,.7)); }
+  .badge { font: 600 10px -apple-system,system-ui,sans-serif; fill:#07101e; }
+  .badge-bg { fill:var(--accent); rx:6; ry:6; }
+  .chip { fill:#1a2440; stroke:var(--line); rx:6; ry:6; }
+  .chip-text { font: 10.5px -apple-system,system-ui,sans-serif; fill:#cde1ff; }
+  .phase-title { font: 700 11px -apple-system,system-ui,sans-serif; fill:var(--purple); letter-spacing:.12em; }
+  @keyframes dash { to { stroke-dashoffset: -32; } }
+  .edge.live { stroke-dasharray: 6 4; animation: dash 0.9s linear infinite; }
+  @keyframes blink { 0%,100% { opacity:.25; } 50% { opacity:1; } }
+  .node-rect.active { animation: blink 1.6s ease-in-out infinite; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Audit Pipeline — как работает проект</h1>
+    <div class="sub">prompt-driven аудит + runtime probe → evidence → report</div>
+  </div>
+  <div class="controls">
+    <label>Сайт
+      <select id="site">
+        <option value="botanic">botanic-com-pl</option>
+        <option value="google">google</option>
+      </select>
+    </label>
+    <label>Тип
+      <select id="audit">
+        <option value="performance">performance</option>
+        <option value="security">security</option>
+        <option value="seo">seo</option>
+        <option value="global">global-review</option>
+      </select>
+    </label>
+    <label>Скорость
+      <select id="speed">
+        <option value="1">1×</option>
+        <option value="2" selected>2×</option>
+        <option value="4">4×</option>
+      </select>
+    </label>
+    <button id="play" class="primary">▶ Запустить</button>
+    <button id="step">Шаг</button>
+    <button id="reset">Сброс</button>
+  </div>
+</header>
+<main>
+  <section id="stage">
+    <svg id="svg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid meet"></svg>
+  </section>
+  <aside>
+    <h2>Текущий шаг</h2>
+    <div class="panel" id="stepInfo">
+      <h3 id="stepTitle">Нажмите «Запустить»</h3>
+      <p id="stepDesc">Симуляция прохождения данных через фазы промпт-ориентированного аудита: от scope-fitness pre-check до финального отчёта с per-axis scoring.</p>
+    </div>
+
+    <h2>Легенда</h2>
+    <div class="panel">
+      <div class="legend">
+        <span><i style="background:#8ea0bd"></i>idle</span>
+        <span><i style="background:#5eead4"></i>активно</span>
+        <span><i style="background:#34d399"></i>готово</span>
+        <span><i style="background:#fbbf24"></i>BLOCKED</span>
+      </div>
+    </div>
+
+    <h2>Артефакты</h2>
+    <div class="panel">
+      <p>
+        <code>runners/runtime_browser_probe.js</code> — Playwright+Chromium, CWV v4, LoAF, longtasks, network waterfall, TLS securityDetails, fingerprinting hooks, coverage.
+      </p>
+    </div>
+    <div class="panel">
+      <p>
+        <code>sites/&lt;site&gt;/&lt;type&gt;/audit-data/</code> ← raw (curl/headers), lighthouse, runtime (probe_summary.json, network_*.json).<br/>
+        <code>…/audit-report/</code> ← финальный композитный отчёт.
+      </p>
+    </div>
+
+    <h2>Лог выполнения</h2>
+    <div class="log" id="log"></div>
+  </aside>
+</main>
+
+<script>
+/* ---------- Graph model ---------- */
+const nodes = [
+  { id:"prompt",   x:60,  y:60,  w:220, h:70,  title:"Prompt v7",          sub:"performance-audit-prompt-v7.md", phase:"DEFINE" },
+  { id:"criteria", x:60,  y:160, w:220, h:70,  title:"Global criteria",    sub:"global-review-criteria-v1.md",   phase:"DEFINE" },
+  { id:"add",      x:60,  y:260, w:220, h:70,  title:"Elite additions",    sub:"elite-additions-v2/v3.md",       phase:"DEFINE" },
+
+  { id:"phase0",   x:340, y:40,  w:220, h:70,  title:"Phase 0",            sub:"scope-fitness pre-check",        phase:"DISCOVER" },
+  { id:"phase1",   x:340, y:140, w:220, h:70,  title:"Phase 1",            sub:"field data (PSI/CrUX/WPT)",      phase:"DISCOVER" },
+  { id:"phase2",   x:340, y:240, w:220, h:70,  title:"Phase 2",            sub:"lab — Lighthouse default",       phase:"DISCOVER" },
+  { id:"phase3",   x:340, y:340, w:220, h:70,  title:"Phase 3",            sub:"transport — curl/openssl",       phase:"DISCOVER" },
+
+  { id:"probe",    x:620, y:140, w:240, h:90,  title:"Runtime probe",      sub:"Playwright + Chromium + CDP",    phase:"EVIDENCE" },
+  { id:"raw",      x:620, y:260, w:240, h:70,  title:"raw/",               sub:"headers, DNS, TLS",              phase:"EVIDENCE" },
+  { id:"lh",       x:620, y:350, w:240, h:70,  title:"lighthouse/",        sub:"LHR json + trace",               phase:"EVIDENCE" },
+  { id:"rt",       x:620, y:440, w:240, h:70,  title:"runtime/",           sub:"probe_summary, network_*.json",  phase:"EVIDENCE" },
+
+  { id:"field",    x:920, y:100, w:240, h:60,  title:"field_axis",         sub:"psi | crux | runtime_probe",     phase:"SCORE" },
+  { id:"lab",      x:920, y:180, w:240, h:60,  title:"lab_axis",           sub:"Lighthouse scored",              phase:"SCORE" },
+  { id:"trans",    x:920, y:260, w:240, h:60,  title:"transport_axis",     sub:"HSTS/COOP/COEP/H3",              phase:"SCORE" },
+  { id:"assets",   x:920, y:340, w:240, h:60,  title:"assets_axis",        sub:"coverage.js/css Unused%",        phase:"SCORE" },
+
+  { id:"composite",x:920, y:450, w:240, h:70,  title:"composite.json",     sub:"overall_0_100 · per-axis",       phase:"REPORT" },
+  { id:"expert",   x:920, y:540, w:240, h:70,  title:"expert_review.json", sub:"20 experts ≥ 9.0",               phase:"REPORT" },
+  { id:"report",   x:620, y:560, w:240, h:80,  title:"audit-report/",      sub:"final bundle",                   phase:"REPORT" },
+];
+const edges = [
+  ["prompt","phase0"], ["prompt","phase1"], ["prompt","phase2"], ["prompt","phase3"],
+  ["criteria","phase0"], ["add","phase1"], ["add","phase2"],
+  ["phase0","probe"], ["phase1","probe"], ["phase2","lh"], ["phase3","raw"],
+  ["probe","rt"],
+  ["raw","trans"], ["lh","lab"], ["rt","field"], ["rt","assets"],
+  ["field","composite"], ["lab","composite"], ["trans","composite"], ["assets","composite"],
+  ["composite","expert"], ["composite","report"], ["expert","report"],
+];
+
+/* Phase timeline: ordered sequence of activations (nodes + edges) */
+const timeline = [
+  { t:"DEFINE",   act:["prompt","criteria","add"],            edges:[], msg:"Загружены промпты и критерии (v7.3 + global + additions)" },
+  { t:"PHASE 0",  act:["phase0"],                             edges:[["prompt","phase0"],["criteria","phase0"]], msg:"Phase 0: PSI key presence, bot-gate probe, MITM egress detection" },
+  { t:"PHASE 1",  act:["phase1"],                             edges:[["prompt","phase1"],["add","phase1"]], msg:"Phase 1: PSI/CrUX → если BLOCKED, fallback на runtime_probe" },
+  { t:"PHASE 2",  act:["phase2"],                             edges:[["prompt","phase2"],["add","phase2"]], msg:"Phase 2: Lighthouse (DEFAULT preset, --preset=perf запрещён)" },
+  { t:"PHASE 3",  act:["phase3"],                             edges:[["prompt","phase3"]], msg:"Phase 3: curl + openssl s_client — headers, redirects, TLS" },
+  { t:"PROBE",    act:["probe"],                              edges:[["phase0","probe"],["phase1","probe"]], msg:"runners/runtime_browser_probe.js → Chromium headless, CDP attach" },
+  { t:"EVIDENCE", act:["raw","lh","rt"],                      edges:[["phase2","lh"],["phase3","raw"],["probe","rt"]], msg:"audit-data: raw/ + lighthouse/ + runtime/ заполнены" },
+  { t:"SCORE",    act:["field","lab","trans","assets"],       edges:[["rt","field"],["lh","lab"],["raw","trans"],["rt","assets"]], msg:"per-axis scoring: каждая ось DONE или BLOCKED" },
+  { t:"COMPOSITE",act:["composite"],                          edges:[["field","composite"],["lab","composite"],["trans","composite"],["assets","composite"]], msg:"composite.json: overall_0_100=null если любая ось BLOCKED" },
+  { t:"EXPERT",   act:["expert"],                             edges:[["composite","expert"]], msg:"expert_review: 20 экспертов × рубрика A.1 → все ≥ 9.0" },
+  { t:"REPORT",   act:["report"],                             edges:[["composite","report"],["expert","report"]], msg:"audit-report/ собран — pipeline завершён" },
+];
+
+/* ---------- Render ---------- */
+const svg = document.getElementById("svg");
+const NS = "http://www.w3.org/2000/svg";
+
+function el(tag, attrs={}, children=[]) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  for (const c of children) e.appendChild(c);
+  return e;
+}
+function nodeCenter(n) { return { x:n.x + n.w/2, y:n.y + n.h/2 }; }
+function edgePath(a, b) {
+  const s = { x:a.x + a.w, y:a.y + a.h/2 };
+  const t = { x:b.x,       y:b.y + b.h/2 };
+  const mx = (s.x + t.x) / 2;
+  return `M ${s.x} ${s.y} C ${mx} ${s.y}, ${mx} ${t.y}, ${t.x} ${t.y}`;
+}
+
+/* Phase headers */
+const phaseHeaders = [
+  { x:60,  text:"DEFINE" },
+  { x:340, text:"DISCOVER" },
+  { x:620, text:"EVIDENCE" },
+  { x:920, text:"SCORE / REPORT" },
+];
+phaseHeaders.forEach(p => {
+  svg.appendChild(el("text", { x:p.x, y:28, class:"phase-title" }, [document.createTextNode(p.text)]));
+});
+
+/* Edges */
+const edgeEls = {};
+edges.forEach(([a,b]) => {
+  const na = nodes.find(n=>n.id===a), nb = nodes.find(n=>n.id===b);
+  const path = el("path", { d: edgePath(na,nb), class:"edge", id:`e-${a}-${b}` });
+  svg.appendChild(path);
+  edgeEls[`${a}->${b}`] = path;
+});
+
+/* Nodes */
+const nodeEls = {};
+nodes.forEach(n => {
+  const g = el("g", { id:`n-${n.id}`, transform:`translate(${n.x},${n.y})` });
+  const r = el("rect", { x:0, y:0, width:n.w, height:n.h, class:"node-rect" });
+  const title = el("text", { x:14, y:26, class:"node-label" }, [document.createTextNode(n.title)]);
+  const sub   = el("text", { x:14, y:46, class:"node-sub" },   [document.createTextNode(n.sub)]);
+  // chip with phase
+  const phaseW = n.phase.length * 6.2 + 12;
+  const chip = el("rect", { x:n.w - phaseW - 10, y:10, width:phaseW, height:16, class:"chip" });
+  const chipT = el("text", { x:n.w - phaseW - 4, y:22, class:"chip-text" }, [document.createTextNode(n.phase)]);
+  g.append(r, title, sub, chip, chipT);
+  svg.appendChild(g);
+  nodeEls[n.id] = { g, r };
+});
+
+/* Pulse dots travel along active edges */
+function launchPulse(edgeKey, durationMs) {
+  const path = edgeEls[edgeKey];
+  if (!path) return;
+  const circle = el("circle", { r:4, class:"pulse glow" });
+  svg.appendChild(circle);
+  const anim = el("animateMotion", { dur:`${durationMs}ms`, repeatCount:"1", fill:"freeze" });
+  anim.setAttribute("path", path.getAttribute("d"));
+  circle.appendChild(anim);
+  anim.beginElement();
+  setTimeout(() => circle.remove(), durationMs + 50);
+}
+
+/* ---------- Simulation ---------- */
+const logEl = document.getElementById("log");
+const stepTitle = document.getElementById("stepTitle");
+const stepDesc = document.getElementById("stepDesc");
+let cursor = 0;
+let playing = false;
+let timer = null;
+
+function log(msg, cls="m") {
+  const line = document.createElement("div");
+  const ts = new Date().toLocaleTimeString("ru-RU", { hour12:false });
+  line.innerHTML = `<span class="t">${ts}</span> <span class="${cls}">${msg}</span>`;
+  logEl.appendChild(line);
+  logEl.scrollTop = logEl.scrollHeight;
+}
+function clearLog() { logEl.innerHTML = ""; }
+function resetVisuals() {
+  Object.values(nodeEls).forEach(({ r }) => r.classList.remove("active","done","warn"));
+  Object.values(edgeEls).forEach(p => p.classList.remove("live"));
+}
+function applyStep(i) {
+  const s = timeline[i];
+  // keep prior activations as "done" if they're not in the current activation set
+  timeline.slice(0, i).forEach(prev => {
+    prev.act.forEach(id => {
+      const r = nodeEls[id]?.r;
+      if (!r) return;
+      r.classList.remove("active");
+      r.classList.add("done");
+    });
+  });
+  // stop previously live edges
+  Object.values(edgeEls).forEach(p => p.classList.remove("live"));
+  // activate this step's edges and nodes
+  s.edges.forEach(([a,b]) => {
+    const p = edgeEls[`${a}->${b}`];
+    if (p) p.classList.add("live");
+    launchPulse(`${a}->${b}`, 900 / speed());
+  });
+  s.act.forEach(id => {
+    const r = nodeEls[id]?.r;
+    if (r) { r.classList.remove("done"); r.classList.add("active"); }
+  });
+  // text
+  stepTitle.textContent = `[${s.t}] шаг ${i+1}/${timeline.length}`;
+  stepDesc.textContent = s.msg;
+  log(`[${s.t}] ${s.msg}`, "t");
+
+  // simulate a BLOCKED edge case for 'google' site at PHASE 1 (PSI 429)
+  const site = document.getElementById("site").value;
+  if (site === "google" && s.t === "PHASE 1") {
+    const r = nodeEls.phase1.r;
+    r.classList.remove("active"); r.classList.add("warn");
+    log("PHASE 1: anonymous PSI quota 0/day → field_axis: BLOCKED, fallback на runtime_probe", "w");
+  }
+  if (site === "google" && s.t === "PHASE 3") {
+    log("PHASE 3: /sorry/index captcha — transport_axis помечен [MITM-OBSCURED]", "w");
+  }
+  if (s.t === "COMPOSITE" && site === "google") {
+    const r = nodeEls.composite.r;
+    r.classList.add("warn");
+    log("composite: overall_0_100 = null (одна из осей BLOCKED) — emit multi-axis instead", "w");
+  }
+}
+function speed() { return parseFloat(document.getElementById("speed").value) || 1; }
+function stepDelay() { return Math.round(1400 / speed()); }
+
+function play() {
+  if (cursor >= timeline.length) { reset(); }
+  playing = true;
+  document.getElementById("play").textContent = "⏸ Пауза";
+  const tick = () => {
+    if (!playing) return;
+    if (cursor >= timeline.length) {
+      playing = false;
+      document.getElementById("play").textContent = "▶ Запустить";
+      log("pipeline завершён", "t");
+      return;
+    }
+    applyStep(cursor++);
+    timer = setTimeout(tick, stepDelay());
+  };
+  tick();
+}
+function pause() {
+  playing = false;
+  clearTimeout(timer);
+  document.getElementById("play").textContent = "▶ Запустить";
+}
+function reset() {
+  pause();
+  cursor = 0;
+  resetVisuals();
+  clearLog();
+  stepTitle.textContent = "Готов";
+  stepDesc.textContent = "Нажмите «Запустить», чтобы прогнать pipeline от промптов к итоговому отчёту.";
+  log("reset", "m");
+}
+
+document.getElementById("play").addEventListener("click", () => {
+  if (playing) pause(); else play();
+});
+document.getElementById("step").addEventListener("click", () => {
+  pause();
+  if (cursor >= timeline.length) reset();
+  applyStep(cursor++);
+});
+document.getElementById("reset").addEventListener("click", reset);
+document.getElementById("site").addEventListener("change", () => {
+  reset();
+  const site = document.getElementById("site").value;
+  log(`target: ${site === "google" ? "google.com (демонстрирует BLOCKED-сценарии)" : "botanic.com.pl"}`, "m");
+});
+document.getElementById("audit").addEventListener("change", (e) => {
+  reset();
+  log(`audit type: ${e.target.value}`, "m");
+});
+
+reset();
+log("готов к запуску pipeline", "t");
+</script>
+</body>
+</html>

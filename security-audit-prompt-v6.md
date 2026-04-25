@@ -1,5 +1,26 @@
 # Security Audit System v6 — Amendment to v5
 
+> **Changelog v6.4 (2026-04-21, post-strict-30-expert review):** Additionally
+> extended by `./elite-additions-v4.md` Sections N, O, P, S, T. **Threat model
+> is DFD-based (§O), not a STRIDE checklist.** Required artifacts:
+> `dfd.mermaid`, `trust_boundaries.json`, `asset_inventory.json`,
+> `stride_per_element.json`, `attack_trees.json` (top-5), `mitigations.json`
+> with residual-risk scoring. A flat `stride_model.json` alone is now REJECTED
+> (caps `adam_shostack` expert ≤ 7.0). **Active security testing (§N)** is
+> opt-in behind `run_mode=owner_access` or explicit `--allow-active-testing`
+> with scope authorization; when NOT authorized the audit runs passive-only and
+> MUST declare this up-front — caps `tavis_ormandy` / `michal_zalewski` ≤ 7.5
+> by construction. When authorized, the minimum active suite is:
+> `zap_baseline.json`, `input_fuzz.json`, `endpoint_enum.json`,
+> `auth_flow_trace.json`, `payload_capture.json` (Schrems II-grade). SBOM +
+> CVE scan (`sbom.json`, `cve_exposure.json`) mandatory regardless of mode.
+> **Privacy data-lifecycle (§P)** replaces v6.2's flat `linddun_mapping.json`:
+> per-cookie/storage-key `{first_set_at, max_age_s, purpose_declared vs
+> observed, deletion_path_tested, dsr_mechanism, cross_border_destination}`.
+> LINDDUN 7 categories get harm-tree severity (probability × impact) —
+> `linddun_severity.json` replaces `linddun_mapping.json`. DFD + cookie-timeline
+> diagrams (§S) inline in report. Per-finding `effort_h` + `owner_team` (§T).
+>
 > **Changelog v6.3 (2026-04-19, post v2 runtime+peer-grade demonstration):**
 > Additionally extended by `./elite-additions-v3.md` Sections G, H, J. CDP-based
 > MITM detection is now authoritative: if
