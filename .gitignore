@@ -2,9 +2,16 @@
 .idea/
 .vscode/
 .DS_Store
+Thumbs.db
+desktop.ini
 *.swp
 *.swo
 *~
+
+# --- Local machine shims ---
+# Machine-specific wrappers (e.g. .pyshim/python3 -> /c/Python314/python.exe);
+# never valid on another checkout.
+.pyshim/
 
 # --- Python ---
 __pycache__/
