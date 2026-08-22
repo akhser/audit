@@ -1,0 +1,3315 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "web.archive.org",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "timestamps": [
+        "20200613074742",
+        "20200805193849",
+        "20201024004034",
+        "20210122095933",
+        "20210305195538",
+        "20210411220536",
+        "20210508104600",
+        "20210731185740",
+        "20211024094421",
+        "20211128054700",
+        "20211223195945",
+        "20220519122741",
+        "20220629040129",
+        "20220801034350",
+        "20220814190453",
+        "20230223124039",
+        "20230308044958",
+        "20231209121801",
+        "20240222200654",
+        "20240224050144",
+        "20240228230703",
+        "20240228230704",
+        "20240326091751",
+        "20240422073459",
+        "20240521231845",
+        "20240610092700",
+        "20240621175041",
+        "20240712152656",
+        "20240810082350",
+        "20240823090731",
+        "20240823090732",
+        "20240823090732",
+        "20240915140446",
+        "20241208154832",
+        "20250106153437",
+        "20250115161533",
+        "20250215072938",
+        "20250226190219",
+        "20250317115644",
+        "20250417215246",
+        "20250515090051",
+        "20250621015642",
+        "20250621180928",
+        "20250704083455",
+        "20250809160705",
+        "20250810080527",
+        "20251014031455",
+        "20251116235556",
+        "20251208221833",
+        "20251217025424",
+        "20260114073151",
+        "20260115182935",
+        "20260211094943",
+        "20260311073411",
+        "20260330140418",
+        "20260414185156",
+        "20260415164859",
+        "20260611085311"
+      ],
+      "first_seen": "20200613074742",
+      "last_seen": "20260611085311",
+      "snapshots_count": 58,
+      "status_codes_seen": [
+        200,
+        403
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "http://www.botanic.com.pl:80/",
+      "timestamps": [
+        "20190112000042",
+        "20190212023209",
+        "20190315045259",
+        "20190415022305",
+        "20190515215119",
+        "20190615223447",
+        "20190717023500",
+        "20190818181656",
+        "20190918162136",
+        "20191018190719",
+        "20191118013322",
+        "20191218084315",
+        "20200117134121",
+        "20200216184140"
+      ],
+      "first_seen": "20190112000042",
+      "last_seen": "20200216184140",
+      "snapshots_count": 14,
+      "status_codes_seen": [
+        200,
+        301,
+        307
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/contact",
+      "timestamps": [
+        "20240224073709",
+        "20240422075244",
+        "20240610092722",
+        "20240915142545",
+        "20241208160642",
+        "20250317121810",
+        "20250621195003",
+        "20250703222836",
+        "20250810080612",
+        "20251117011113",
+        "20251217025607",
+        "20260114073746",
+        "20260414190912"
+      ],
+      "first_seen": "20240224073709",
+      "last_seen": "20260414190912",
+      "snapshots_count": 13,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://botanic.com.pl:80/",
+      "timestamps": [
+        "20190102230808",
+        "20190204070459",
+        "20190307175627",
+        "20190407121820",
+        "20190508152402",
+        "20190609014058",
+        "20190715142605",
+        "20190815171238",
+        "20190917025255",
+        "20191116024106",
+        "20200115132227"
+      ],
+      "first_seen": "20190102230808",
+      "last_seen": "20200115132227",
+      "snapshots_count": 11,
+      "status_codes_seen": [
+        200,
+        301,
+        307
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/domki-ogrodowe",
+      "timestamps": [
+        "20240224060644",
+        "20240422074457",
+        "20240610092715",
+        "20240712155448",
+        "20250115162913",
+        "20250307184838",
+        "20250417220510",
+        "20250719090400",
+        "20251014043952",
+        "20260115184328",
+        "20260511092226"
+      ],
+      "first_seen": "20240224060644",
+      "last_seen": "20260511092226",
+      "snapshots_count": 11,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-szklarni",
+      "timestamps": [
+        "20240224053358",
+        "20240422080812",
+        "20240610092709",
+        "20240915144224",
+        "20250115165505",
+        "20250227171550",
+        "20250515104753",
+        "20250907062403",
+        "20260115190627",
+        "20260414192703"
+      ],
+      "first_seen": "20240224053358",
+      "last_seen": "20260414192703",
+      "snapshots_count": 10,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-ogrodowe",
+      "timestamps": [
+        "20240422074750",
+        "20240610092714",
+        "20240810081732",
+        "20250225085355",
+        "20250317121238",
+        "20250621020809",
+        "20251014044246",
+        "20260115184605",
+        "20260414190504"
+      ],
+      "first_seen": "20240422074750",
+      "last_seen": "20260414190504",
+      "snapshots_count": 9,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/altany-ogrodowe",
+      "timestamps": [
+        "20240422080334",
+        "20240610092707",
+        "20240810083016",
+        "20250115164844",
+        "20250313004628",
+        "20250317122843",
+        "20250719091813",
+        "20251014045908",
+        "20260115190055"
+      ],
+      "first_seen": "20240422080334",
+      "last_seen": "20260115190055",
+      "snapshots_count": 9,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://botanic.com.pl/",
+      "timestamps": [
+        "20211127161805",
+        "20220801034349",
+        "20230214010152",
+        "20230215214138",
+        "20230405160431",
+        "20240823090731",
+        "20260122220045"
+      ],
+      "first_seen": "20211127161805",
+      "last_seen": "20260122220045",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        301,
+        307,
+        308
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-sauny",
+      "timestamps": [
+        "20240222213124",
+        "20240224053537",
+        "20240422075524",
+        "20240610092713",
+        "20250115163959",
+        "20250515103522",
+        "20251014045336"
+      ],
+      "first_seen": "20240222213124",
+      "last_seen": "20251014045336",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://www.botanic.com.pl/",
+      "timestamps": [
+        "20230213224542",
+        "20230215201155",
+        "20231031140844",
+        "20240823090731",
+        "20250810080658"
+      ],
+      "first_seen": "20230213224542",
+      "last_seen": "20250810080658",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/ai-plugin.json",
+      "timestamps": [
+        "20250621185225",
+        "20250703221853",
+        "20250810080625",
+        "20251217025459",
+        "20260114073633"
+      ],
+      "first_seen": "20250621185225",
+      "last_seen": "20260114073633",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/assetlinks.json",
+      "timestamps": [
+        "20250621185042",
+        "20250703224404",
+        "20250810080628",
+        "20251217025651",
+        "20260114073821"
+      ],
+      "first_seen": "20250621185042",
+      "last_seen": "20260114073821",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/dnt-policy.txt",
+      "timestamps": [
+        "20250621185023",
+        "20250703225017",
+        "20250810080616",
+        "20251217025521",
+        "20260114073841"
+      ],
+      "first_seen": "20250621185023",
+      "last_seen": "20260114073841",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/gpc.json",
+      "timestamps": [
+        "20250622180459",
+        "20250704003942",
+        "20250810080634",
+        "20251217025506",
+        "20260114073756"
+      ],
+      "first_seen": "20250622180459",
+      "last_seen": "20260114073756",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/nodeinfo",
+      "timestamps": [
+        "20250621184703",
+        "20250704014626",
+        "20250810080635",
+        "20251217025608",
+        "20260114073925"
+      ],
+      "first_seen": "20250621184703",
+      "last_seen": "20260114073925",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/openid-configuration",
+      "timestamps": [
+        "20250621192548",
+        "20250707010126",
+        "20250810080620",
+        "20251217025608",
+        "20260114073655"
+      ],
+      "first_seen": "20250621192548",
+      "last_seen": "20260114073655",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/security.txt",
+      "timestamps": [
+        "20250703215646",
+        "20250703233905",
+        "20250810080629",
+        "20251217025607",
+        "20260114073811"
+      ],
+      "first_seen": "20250703215646",
+      "last_seen": "20260114073811",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/.well-known/trust.txt",
+      "timestamps": [
+        "20250621193902",
+        "20250703222509",
+        "20250810080634",
+        "20251217025514",
+        "20260114073733"
+      ],
+      "first_seen": "20250621193902",
+      "last_seen": "20260114073733",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/ads.txt",
+      "timestamps": [
+        "20250621192311",
+        "20250703222623",
+        "20250810080621",
+        "20251217025657",
+        "20260114073757"
+      ],
+      "first_seen": "20250621192311",
+      "last_seen": "20260114073757",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/app-ads.txt",
+      "timestamps": [
+        "20250621181651",
+        "20250703225542",
+        "20250810080618",
+        "20251217025514",
+        "20260114073801"
+      ],
+      "first_seen": "20250621181651",
+      "last_seen": "20260114073801",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/atom.xml",
+      "timestamps": [
+        "20250621182532",
+        "20250703221115",
+        "20250810080653",
+        "20251217025645",
+        "20260114073629"
+      ],
+      "first_seen": "20250621182532",
+      "last_seen": "20260114073629",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/domki-i-altany",
+      "timestamps": [
+        "20240422061427",
+        "20240610092711",
+        "20240621162400",
+        "20250215060817",
+        "20250621005805"
+      ],
+      "first_seen": "20240422061427",
+      "last_seen": "20250621005805",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/",
+      "timestamps": [
+        "20220127025443",
+        "20220519123740",
+        "20220814191445",
+        "20230223124058"
+      ],
+      "first_seen": "20220127025443",
+      "last_seen": "20230223124058",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/10,czym-nasze-szklarnie-roznia-sie-od-konkurencji",
+      "timestamps": [
+        "20210305192937",
+        "20210623235719",
+        "20210623235719",
+        "20210922234249"
+      ],
+      "first_seen": "20210305192937",
+      "last_seen": "20210922234249",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/13,jak-zapewnic-odpowiednia-wentylacje-w-szklarni",
+      "timestamps": [
+        "20210623225810",
+        "20210623225810",
+        "20210922224303",
+        "20220814174623"
+      ],
+      "first_seen": "20210623225810",
+      "last_seen": "20220814174623",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/16,farmer-idealna-szklarnia-dla-gospodarstwa-rolnego",
+      "timestamps": [
+        "20210731172615",
+        "20210922224109",
+        "20211128044026",
+        "20220519105947"
+      ],
+      "first_seen": "20210731172615",
+      "last_seen": "20220519105947",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/9,agrosfera-mini-mala-szklarnia-dla-poczatkujacych",
+      "timestamps": [
+        "20210305201109",
+        "20210624003834",
+        "20210624003834",
+        "20210923002409"
+      ],
+      "first_seen": "20210305201109",
+      "last_seen": "20210923002409",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/images/logo.dcf5efeb.png",
+      "timestamps": [
+        "20200718113202",
+        "20220415045410",
+        "20220801034353",
+        "20230223124040"
+      ],
+      "first_seen": "20200718113202",
+      "last_seen": "20230223124040",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/images/logo.eae07c80.svg",
+      "timestamps": [
+        "20200730162822",
+        "20220619201327",
+        "20220801034353",
+        "20230223124043"
+      ],
+      "first_seen": "20200730162822",
+      "last_seen": "20230223124043",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1208/Domek-ogrodowy-Jaskier-2.jpg",
+      "timestamps": [
+        "20240404221243",
+        "20240610092717",
+        "20250107051127",
+        "20251217025659"
+      ],
+      "first_seen": "20240404221243",
+      "last_seen": "20251217025659",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://www.botanic.com.pl/",
+      "timestamps": [
+        "20240610092702",
+        "20240823090731",
+        "20250810080521"
+      ],
+      "first_seen": "20240610092702",
+      "last_seen": "20250810080521",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/11,jakie-warzywa-sadzic-obok-siebie-poradnik",
+      "timestamps": [
+        "20210623230253",
+        "20210623230253",
+        "20210922224532"
+      ],
+      "first_seen": "20210623230253",
+      "last_seen": "20210922224532",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/12,jaka-szklarnia-sprawdzi-sie-do-uprawy-wysokich-warzyw",
+      "timestamps": [
+        "20210623235439",
+        "20210623235439",
+        "20210731182915"
+      ],
+      "first_seen": "20210623235439",
+      "last_seen": "20210731182915",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/14,jak-ulatwic-sobie-prace-w-szklarni-najwazniejsze-akcesoria",
+      "timestamps": [
+        "20210623230018",
+        "20210623230018",
+        "20210731172819"
+      ],
+      "first_seen": "20210623230018",
+      "last_seen": "20210731172819",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/15,opoznione-terminy-dostaw",
+      "timestamps": [
+        "20210624005818",
+        "20210624005818",
+        "20210731193552"
+      ],
+      "first_seen": "20210624005818",
+      "last_seen": "20210731193552",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/17,rozkladana-hustawka-ogrodowa-do-zadan-specjalnych",
+      "timestamps": [
+        "20210923003731",
+        "20211128061110",
+        "20220519125924"
+      ],
+      "first_seen": "20210923003731",
+      "last_seen": "20220519125924",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/18,bestsellery-botanic-czyli-jaka-szklarnie-wybrac-na-jesien",
+      "timestamps": [
+        "20210923003952",
+        "20211128061306",
+        "20220519130159"
+      ],
+      "first_seen": "20210923003952",
+      "last_seen": "20220519130159",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/19,dlaczego-warto-zdecydowac-sie-na-poliweglan-actual-bio",
+      "timestamps": [
+        "20211024081848",
+        "20220127013827",
+        "20220629025128"
+      ],
+      "first_seen": "20211024081848",
+      "last_seen": "20220629025128",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/4,jesien-idealna-pora-na-zakup-szklarni",
+      "timestamps": [
+        "20200926081955",
+        "20201130164742",
+        "20210305191652"
+      ],
+      "first_seen": "20200926081955",
+      "last_seen": "20210305191652",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/5,dlaczego-warto-postawic-szklarnie-zima",
+      "timestamps": [
+        "20210122102519",
+        "20210624004442",
+        "20210624004442"
+      ],
+      "first_seen": "20210122102519",
+      "last_seen": "20210624004442",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/7,dlaczego-warto-miec-kompostownik-w-ogrodzie",
+      "timestamps": [
+        "20210122101123",
+        "20210624003247",
+        "20210624003247"
+      ],
+      "first_seen": "20210122101123",
+      "last_seen": "20210624003247",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/8,jaki-fundament-pod-szklarnie-wybrac",
+      "timestamps": [
+        "20210122085406",
+        "20210623232501",
+        "20210623232501"
+      ],
+      "first_seen": "20210122085406",
+      "last_seen": "20210623232501",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/runtime.5fea2a0585b96d18924d.js",
+      "timestamps": [
+        "20220311215544",
+        "20220801034354",
+        "20230223124041"
+      ],
+      "first_seen": "20220311215544",
+      "last_seen": "20230223124041",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/domki-i-altany/2",
+      "timestamps": [
+        "20240422062410",
+        "20240610092713",
+        "20250621011007"
+      ],
+      "first_seen": "20240422062410",
+      "last_seen": "20250621011007",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/duze-szklarnie-ogrodowe",
+      "timestamps": [
+        "20251208230602",
+        "20260211095133",
+        "20260511091325"
+      ],
+      "first_seen": "20251208230602",
+      "last_seen": "20260511091325",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/20,tulipan-anty-storm-najlepsza-szklarnia-z-poliweglanu-na-rynku",
+      "timestamps": [
+        "20211128044730",
+        "20220519111020"
+      ],
+      "first_seen": "20211128044730",
+      "last_seen": "20220519111020",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/21,ostatnia-szansa-na-zakup-szklarni-z-poliweglanu-w-obecnych-cenach",
+      "timestamps": [
+        "20211128051729",
+        "20220519115040"
+      ],
+      "first_seen": "20211128051729",
+      "last_seen": "20220519115040",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/24,przydatne-akcesoria-dla-dzialkowcow-co-warto-kupic",
+      "timestamps": [
+        "20220519121016",
+        "20220814184945"
+      ],
+      "first_seen": "20220519121016",
+      "last_seen": "20220814184945",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/25,jeszcze-wiekszy-wybor-nowe-szklarnie-w-ofercie-botanic",
+      "timestamps": [
+        "20220519111710",
+        "20220814180018"
+      ],
+      "first_seen": "20220519111710",
+      "last_seen": "20220814180018",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/26,szklarnia-domek-komfort-dla-ciebie-i-twoich-roslin",
+      "timestamps": [
+        "20220519123859",
+        "20220814191729"
+      ],
+      "first_seen": "20220519123859",
+      "last_seen": "20220814191729",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/27,letnie-inspiracje-ogrodowe-z-botanic-com-pl",
+      "timestamps": [
+        "20220519111401",
+        "20220814175734"
+      ],
+      "first_seen": "20220519111401",
+      "last_seen": "20220814175734",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/css/common.dcddbd76425bc16e8289.css",
+      "timestamps": [
+        "20220801034355",
+        "20230223124040"
+      ],
+      "first_seen": "20220801034355",
+      "last_seen": "20230223124040",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Jcons.50694d74.ttf",
+      "timestamps": [
+        "20200822015105",
+        "20230223124042"
+      ],
+      "first_seen": "20200822015105",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Bold.65b03339.woff2",
+      "timestamps": [
+        "20200827111318",
+        "20230223124042"
+      ],
+      "first_seen": "20200827111318",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Bold.e75737e8.ttf",
+      "timestamps": [
+        "20200822150012",
+        "20220920195046"
+      ],
+      "first_seen": "20200822150012",
+      "last_seen": "20220920195046",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Regular.fba7191a.woff2",
+      "timestamps": [
+        "20200822150010",
+        "20230223124042"
+      ],
+      "first_seen": "20200822150010",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-SemiBold.4885f007.woff",
+      "timestamps": [
+        "20200828111423",
+        "20220920195156"
+      ],
+      "first_seen": "20200828111423",
+      "last_seen": "20220920195156",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-SemiBold.998bfdc3.woff2",
+      "timestamps": [
+        "20200810211658",
+        "20230223124042"
+      ],
+      "first_seen": "20200810211658",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/common.c9284674c6e94a5fd32f.js",
+      "timestamps": [
+        "20220801034354",
+        "20230223124041"
+      ],
+      "first_seen": "20220801034354",
+      "last_seen": "20230223124041",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/vendors~film-slider~main-page-module~product.852bd438c29ffe5e6682.js",
+      "timestamps": [
+        "20210607203411",
+        "20230223124042"
+      ],
+      "first_seen": "20210607203411",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/cart/count-items",
+      "timestamps": [
+        "20210607203348",
+        "20230223124042"
+      ],
+      "first_seen": "20210607203348",
+      "last_seen": "20230223124042",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/json"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/console/integration/execute/name/GoogleSitemap",
+      "timestamps": [
+        "20251217025831",
+        "20260114074003"
+      ],
+      "first_seen": "20251217025831",
+      "last_seen": "20260114074003",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/force-download"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/domki-ogrodowe/2",
+      "timestamps": [
+        "20240224063057",
+        "20240610092717"
+      ],
+      "first_seen": "20240224063057",
+      "last_seen": "20240610092717",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1045/Szklarnia-Botanic-Rolnik---3M-PRO.jpg",
+      "timestamps": [
+        "20240401200949",
+        "20240610092712"
+      ],
+      "first_seen": "20240401200949",
+      "last_seen": "20240610092712",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1126/Zegar-sterownik-wielofunkcyjny-LCD.webp",
+      "timestamps": [
+        "20240610092729",
+        "20250621183020"
+      ],
+      "first_seen": "20240610092729",
+      "last_seen": "20250621183020",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1137/Zestaw-do-nawadniania-roslin-50m2.jpg",
+      "timestamps": [
+        "20240610092743",
+        "20250224105038"
+      ],
+      "first_seen": "20240610092743",
+      "last_seen": "20250224105038",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1195/Zestaw-5-elementowy-do-sauny.jpg",
+      "timestamps": [
+        "20240610092735",
+        "20240610092754"
+      ],
+      "first_seen": "20240610092735",
+      "last_seen": "20240610092754",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1202/Wiata-samochodowa-5%2C5m.jpg",
+      "timestamps": [
+        "20240404215857",
+        "20240610092716"
+      ],
+      "first_seen": "20240404215857",
+      "last_seen": "20240610092716",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1222/Drewniany-domek-ogrodowy-Powojnik-2.jpg",
+      "timestamps": [
+        "20240610092731",
+        "20240610092749"
+      ],
+      "first_seen": "20240610092731",
+      "last_seen": "20240610092749",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1224/Zestaw-do-podwiazywania-roslin.jpg",
+      "timestamps": [
+        "20240610092742",
+        "20250224105039"
+      ],
+      "first_seen": "20240610092742",
+      "last_seen": "20250224105039",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1225/Zegar-sterownik-2.jpg",
+      "timestamps": [
+        "20240610092742",
+        "20250621183539"
+      ],
+      "first_seen": "20240610092742",
+      "last_seen": "20250621183539",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1229/Kompostownik.jpg",
+      "timestamps": [
+        "20240610092730",
+        "20250621190110"
+      ],
+      "first_seen": "20240610092730",
+      "last_seen": "20250621190110",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1232/Fundament-ocynkowany-Garden.jpg",
+      "timestamps": [
+        "20240610092720",
+        "20250105195905"
+      ],
+      "first_seen": "20240610092720",
+      "last_seen": "20250105195905",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1234/Szklarnia-Botanic-Farmer-5M.jpg",
+      "timestamps": [
+        "20240610092716",
+        "20250101145706"
+      ],
+      "first_seen": "20240610092716",
+      "last_seen": "20250101145706",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1235/Szklarnia-Botanic-Luks-Krab-1.jpg",
+      "timestamps": [
+        "20240401222622",
+        "20240610092718"
+      ],
+      "first_seen": "20240401222622",
+      "last_seen": "20240610092718",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1238/Szklarnia-Botanic-Premium-Rozkladana.jpg",
+      "timestamps": [
+        "20240610092731",
+        "20250105131143"
+      ],
+      "first_seen": "20240610092731",
+      "last_seen": "20250105131143",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1241/Szklarnia-Botanic-Przestrzen.jpg",
+      "timestamps": [
+        "20240610092719",
+        "20250108184616"
+      ],
+      "first_seen": "20240610092719",
+      "last_seen": "20250108184616",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1246/Szklarnia-Botanic-Tulipan-Antystorm.jpg",
+      "timestamps": [
+        "20240610092731",
+        "20250109173239"
+      ],
+      "first_seen": "20240610092731",
+      "last_seen": "20250109173239",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1251/Szklarnia-Botanic-Rolnik--4M-PRO-1.jpg",
+      "timestamps": [
+        "20240401222622",
+        "20240610092711"
+      ],
+      "first_seen": "20240401222622",
+      "last_seen": "20240610092711",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1254/Szklarnia-Botanic-Typu-Chlebak.jpg",
+      "timestamps": [
+        "20240610092713",
+        "20250109104245"
+      ],
+      "first_seen": "20240610092713",
+      "last_seen": "20250109104245",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "timestamps": [
+        "20240616125630"
+      ],
+      "first_seen": "20240616125630",
+      "last_seen": "20240616125630",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/1",
+      "timestamps": [
+        "20250621193920"
+      ],
+      "first_seen": "20250621193920",
+      "last_seen": "20250621193920",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/1/1s",
+      "timestamps": [
+        "20250621205142"
+      ],
+      "first_seen": "20250621205142",
+      "last_seen": "20250621205142",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/__s/consents_granted/all",
+      "timestamps": [
+        "20260415132309"
+      ],
+      "first_seen": "20260415132309",
+      "last_seen": "20260415132309",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/1,szklarnie-botanic-a-warunki-pogodowe-1",
+      "timestamps": [
+        "20220519124345"
+      ],
+      "first_seen": "20220519124345",
+      "last_seen": "20220519124345",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/22,promocja-na-szklarnie-tulipan-antystorm-dlaczego-warto-wybrac-szklarnie-z-otwieranym-dachem-i-bokami",
+      "timestamps": [
+        "20220127025229"
+      ],
+      "first_seen": "20220127025229",
+      "last_seen": "20220127025229",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/23,male-szklarnie-z-poliweglanu-jakie-maja-zastosowanie",
+      "timestamps": [
+        "20220519130000"
+      ],
+      "first_seen": "20220519130000",
+      "last_seen": "20220519130000",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/28,czego-brakuje-na-twojej-dzialce",
+      "timestamps": [
+        "20220629024420"
+      ],
+      "first_seen": "20220629024420",
+      "last_seen": "20220629024420",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/29,luks-krab-lider-wytrzymalosci",
+      "timestamps": [
+        "20220814193652"
+      ],
+      "first_seen": "20220814193652",
+      "last_seen": "20220814193652",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/3,najlepszy-moment-na-postawienie-szklarni-3",
+      "timestamps": [
+        "20220519121956"
+      ],
+      "first_seen": "20220519121956",
+      "last_seen": "20220519121956",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/33,jak-dbac-o-szklarnie-po-sezonie",
+      "timestamps": [
+        "20230223124058"
+      ],
+      "first_seen": "20230223124058",
+      "last_seen": "20230223124058",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/34,dlaczego-warto-kupic-szklarnie-ogrodowa-zima",
+      "timestamps": [
+        "20230223124058"
+      ],
+      "first_seen": "20230223124058",
+      "last_seen": "20230223124058",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/35,nowosc-szklarnia-botanic-rolnik-4m-pro",
+      "timestamps": [
+        "20230223124058"
+      ],
+      "first_seen": "20230223124058",
+      "last_seen": "20230223124058",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/36,szklarnia-proste-sciany-ultramocna-konstrukcja",
+      "timestamps": [
+        "20230223124058"
+      ],
+      "first_seen": "20230223124058",
+      "last_seen": "20230223124058",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/aktualnosci/6,jak-zwiekszyc-urodzaj-w-szklarni-o-160-wlasciwosci-poliweglanu-actual-bio-6",
+      "timestamps": [
+        "20210122101347"
+      ],
+      "first_seen": "20210122101347",
+      "last_seen": "20210122101347",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.0d9d477a39f9b3f4edbd.min.js",
+      "timestamps": [
+        "20260114073838"
+      ],
+      "first_seen": "20260114073838",
+      "last_seen": "20260114073838",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.19f7c207662698acd358.min.js",
+      "timestamps": [
+        "20251217033706"
+      ],
+      "first_seen": "20251217033706",
+      "last_seen": "20251217033706",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.4ea30479deb1ad11d598.min.js",
+      "timestamps": [
+        "20250810080647"
+      ],
+      "first_seen": "20250810080647",
+      "last_seen": "20250810080647",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.6b28ea13c4efa45caf6c.min.js",
+      "timestamps": [
+        "20240603131141"
+      ],
+      "first_seen": "20240603131141",
+      "last_seen": "20240603131141",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.70d3944bb63f0c8d3ff7.min.js",
+      "timestamps": [
+        "20250106001046"
+      ],
+      "first_seen": "20250106001046",
+      "last_seen": "20250106001046",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.89d7cab569477aba6499.min.js",
+      "timestamps": [
+        "20260415132758"
+      ],
+      "first_seen": "20260415132758",
+      "last_seen": "20260415132758",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.8ba0c7e8586fda67d4c8.min.js",
+      "timestamps": [
+        "20260611085319"
+      ],
+      "first_seen": "20260611085319",
+      "last_seen": "20260611085319",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.8cb8d4ed26199c1cdb1f.min.js",
+      "timestamps": [
+        "20250621173441"
+      ],
+      "first_seen": "20250621173441",
+      "last_seen": "20250621173441",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.953e2cdce4a8d4ca3065.min.js",
+      "timestamps": [
+        "20250224105036"
+      ],
+      "first_seen": "20250224105036",
+      "last_seen": "20250224105036",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.969c864915e7e528d1a8.min.js",
+      "timestamps": [
+        "20240402101902"
+      ],
+      "first_seen": "20240402101902",
+      "last_seen": "20240402101902",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.9bc6bcbcce490416a8ee.min.js",
+      "timestamps": [
+        "20260415133605"
+      ],
+      "first_seen": "20260415133605",
+      "last_seen": "20260415133605",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.9db66de91ad725e2b0f8.min.js",
+      "timestamps": [
+        "20240610092701"
+      ],
+      "first_seen": "20240610092701",
+      "last_seen": "20240610092701",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.e01de0baa713f5949928.min.js",
+      "timestamps": [
+        "20250703223248"
+      ],
+      "first_seen": "20250703223248",
+      "last_seen": "20250703223248",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/assets/js/frontstore/main.e2e38857fabc0c88eb20.min.js",
+      "timestamps": [
+        "20251017105808"
+      ],
+      "first_seen": "20251017105808",
+      "last_seen": "20251017105808",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/css/common.1190b8f951bb5b3a3fda.css",
+      "timestamps": [
+        "20220311215546"
+      ],
+      "first_seen": "20220311215546",
+      "last_seen": "20220311215546",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/css/common.6da281d7c2b36a9ad702.css",
+      "timestamps": [
+        "20200709021952"
+      ],
+      "first_seen": "20200709021952",
+      "last_seen": "20200709021952",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/css/common.b053b32b6341effb4f33.css",
+      "timestamps": [
+        "20210607203200"
+      ],
+      "first_seen": "20210607203200",
+      "last_seen": "20210607203200",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Jcons.0f621b69.woff",
+      "timestamps": [
+        "20200826193846"
+      ],
+      "first_seen": "20200826193846",
+      "last_seen": "20200826193846",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Jcons.f3a2a315.eot",
+      "timestamps": [
+        "20200827111320"
+      ],
+      "first_seen": "20200827111320",
+      "last_seen": "20200827111320",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Bold.8d7b292e.woff",
+      "timestamps": [
+        "20200906015724"
+      ],
+      "first_seen": "20200906015724",
+      "last_seen": "20200906015724",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Bold.ea867779.eot",
+      "timestamps": [
+        "20200906015722"
+      ],
+      "first_seen": "20200906015722",
+      "last_seen": "20200906015722",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Light.3dff1dea.woff",
+      "timestamps": [
+        "20200807043115"
+      ],
+      "first_seen": "20200807043115",
+      "last_seen": "20200807043115",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Light.426b0d62.ttf",
+      "timestamps": [
+        "20200813054159"
+      ],
+      "first_seen": "20200813054159",
+      "last_seen": "20200813054159",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Light.8cfa3ac3.eot",
+      "timestamps": [
+        "20200902212045"
+      ],
+      "first_seen": "20200902212045",
+      "last_seen": "20200902212045",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Light.a5fad2f2.woff2",
+      "timestamps": [
+        "20200906015726"
+      ],
+      "first_seen": "20200906015726",
+      "last_seen": "20200906015726",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Regular.5e28ab15.ttf",
+      "timestamps": [
+        "20200730012844"
+      ],
+      "first_seen": "20200730012844",
+      "last_seen": "20200730012844",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Regular.d91b0981.eot",
+      "timestamps": [
+        "20200830085039"
+      ],
+      "first_seen": "20200830085039",
+      "last_seen": "20200830085039",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-Regular.fc788dd1.woff",
+      "timestamps": [
+        "20200813054157"
+      ],
+      "first_seen": "20200813054157",
+      "last_seen": "20200813054157",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-SemiBold.108dfb58.ttf",
+      "timestamps": [
+        "20200830154117"
+      ],
+      "first_seen": "20200830154117",
+      "last_seen": "20200830154117",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/fonts/Muli-SemiBold.eb77f53e.eot",
+      "timestamps": [
+        "20200820025126"
+      ],
+      "first_seen": "20200820025126",
+      "last_seen": "20200820025126",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/images/Jcons.7707f2d2.svg",
+      "timestamps": [
+        "20200914073644"
+      ],
+      "first_seen": "20200914073644",
+      "last_seen": "20200914073644",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/common.10ac572df6a869699e62.js",
+      "timestamps": [
+        "20200707135658"
+      ],
+      "first_seen": "20200707135658",
+      "last_seen": "20200707135658",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/common.8b5161094034f546dc02.js",
+      "timestamps": [
+        "20220419092930"
+      ],
+      "first_seen": "20220419092930",
+      "last_seen": "20220419092930",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/main-page-module.906d39e7b5d3662b6cbf.js",
+      "timestamps": [
+        "20230223124043"
+      ],
+      "first_seen": "20230223124043",
+      "last_seen": "20230223124043",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/product.3328aef325246e90d060.js",
+      "timestamps": [
+        "20210607203354"
+      ],
+      "first_seen": "20210607203354",
+      "last_seen": "20210607203354",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/build/js/runtime.f7fe68ef0c8cc4f2dbc8.js",
+      "timestamps": [
+        "20200715170545"
+      ],
+      "first_seen": "20200715170545",
+      "last_seen": "20200715170545",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/cart/step1",
+      "timestamps": [
+        "20230223124058"
+      ],
+      "first_seen": "20230223124058",
+      "last_seen": "20230223124058",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images",
+      "timestamps": [
+        "20250623044724"
+      ],
+      "first_seen": "20250623044724",
+      "last_seen": "20250623044724",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/120_120_productGfx_2186/02-04-Pryamostennaya-3M-0,63.webp",
+      "timestamps": [
+        "20260513203926"
+      ],
+      "first_seen": "20260513203926",
+      "last_seen": "20260513203926",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/120_120_productGfx_2193/%D0%9F%D1%80%D1%8F%D0%BC%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D0%BD%D1%8F-3%D0%9C-%D1%81-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D1%82%D0%BE%D1%80%D0%B5%D1%86.webp",
+      "timestamps": [
+        "20260513204002"
+      ],
+      "first_seen": "20260513204002",
+      "last_seen": "20260513204002",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/120_120_productGfx_2194/%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80-3%D0%9C-%D0%A4%D1%80%D0%BE%D0%BD%D1%82.webp",
+      "timestamps": [
+        "20260513204003"
+      ],
+      "first_seen": "20260513204003",
+      "last_seen": "20260513204003",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/150_150_productGfx_1137/Zestaw-do-nawadniania-roslin-50m2.webp?overlay=1",
+      "timestamps": [
+        "20260513204003"
+      ],
+      "first_seen": "20260513204003",
+      "last_seen": "20260513204003",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/150_150_productGfx_1224/Zestaw-do-podwiazywania-roslin.webp?overlay=1",
+      "timestamps": [
+        "20260513204003"
+      ],
+      "first_seen": "20260513204003",
+      "last_seen": "20260513204003",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/webp"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1020/Szklarnia-Botanic-Proste-Sciany.jpg",
+      "timestamps": [
+        "20240610092714"
+      ],
+      "first_seen": "20240610092714",
+      "last_seen": "20240610092714",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1059/Szklarnia-Botanic-Strzalka.jpg",
+      "timestamps": [
+        "20240610092723"
+      ],
+      "first_seen": "20240610092723",
+      "last_seen": "20240610092723",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1133/Zestaw-do-nawadniania-roslin-160-roslin.jpg",
+      "timestamps": [
+        "20240610092728"
+      ],
+      "first_seen": "20240610092728",
+      "last_seen": "20240610092728",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1144/Lawka-dodatkowa-do-sauny.jpg",
+      "timestamps": [
+        "20240610092709"
+      ],
+      "first_seen": "20240610092709",
+      "last_seen": "20240610092709",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1156/sauna-1515WO.jpg",
+      "timestamps": [
+        "20240610092709"
+      ],
+      "first_seen": "20240610092709",
+      "last_seen": "20240610092709",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1157/sauna2520EW0.jpg",
+      "timestamps": [
+        "20240610092703"
+      ],
+      "first_seen": "20240610092703",
+      "last_seen": "20240610092703",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1158/Sauna-Finska-1815EW1.jpg",
+      "timestamps": [
+        "20240610092703"
+      ],
+      "first_seen": "20240610092703",
+      "last_seen": "20240610092703",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1159/Sauna-Finska-2015EW1.jpg",
+      "timestamps": [
+        "20240610092710"
+      ],
+      "first_seen": "20240610092710",
+      "last_seen": "20240610092710",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1160/Sauna-Finska-1825TW2.jpg",
+      "timestamps": [
+        "20240610092704"
+      ],
+      "first_seen": "20240610092704",
+      "last_seen": "20240610092704",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1161/Sauna-Finska-2015W1.jpg",
+      "timestamps": [
+        "20240610092704"
+      ],
+      "first_seen": "20240610092704",
+      "last_seen": "20240610092704",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1162/Sauna-Finska-2015W0.jpg",
+      "timestamps": [
+        "20240610092711"
+      ],
+      "first_seen": "20240610092711",
+      "last_seen": "20240610092711",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1163/Sauna-Finska-1820TW2.jpg",
+      "timestamps": [
+        "20240610092705"
+      ],
+      "first_seen": "20240610092705",
+      "last_seen": "20240610092705",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1164/Sauna-Finska-2018EW1.jpg",
+      "timestamps": [
+        "20240610092710"
+      ],
+      "first_seen": "20240610092710",
+      "last_seen": "20240610092710",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1165/Sauna-Finska-2018W0.jpg",
+      "timestamps": [
+        "20240610092706"
+      ],
+      "first_seen": "20240610092706",
+      "last_seen": "20240610092706",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1166/Sauna-Finska-2018W1.jpg",
+      "timestamps": [
+        "20240610092712"
+      ],
+      "first_seen": "20240610092712",
+      "last_seen": "20240610092712",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1167/Sauna-Finska-2018W2.jpg",
+      "timestamps": [
+        "20240610092706"
+      ],
+      "first_seen": "20240610092706",
+      "last_seen": "20240610092706",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1168/Sauna-Finska-2020EW1.jpg",
+      "timestamps": [
+        "20240610092707"
+      ],
+      "first_seen": "20240610092707",
+      "last_seen": "20240610092707",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1169/Sauna-Finska-2020EW2.jpg",
+      "timestamps": [
+        "20240610092708"
+      ],
+      "first_seen": "20240610092708",
+      "last_seen": "20240610092708",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1170/Sauna-Finska-2020RW2.jpg",
+      "timestamps": [
+        "20240610092707"
+      ],
+      "first_seen": "20240610092707",
+      "last_seen": "20240610092707",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1171/Sauna-Finska-2520EW1.jpg",
+      "timestamps": [
+        "20240610092705"
+      ],
+      "first_seen": "20240610092705",
+      "last_seen": "20240610092705",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1172/Sauna-Finska-2020W2.jpg",
+      "timestamps": [
+        "20240610092709"
+      ],
+      "first_seen": "20240610092709",
+      "last_seen": "20240610092709",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1173/Sauna-Finska-2020W1.jpg",
+      "timestamps": [
+        "20240610092708"
+      ],
+      "first_seen": "20240610092708",
+      "last_seen": "20240610092708",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1174/Sauna-Finska-2520RW2.jpg",
+      "timestamps": [
+        "20240610092756"
+      ],
+      "first_seen": "20240610092756",
+      "last_seen": "20240610092756",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1175/Sauna-Finska-2520W0.jpg",
+      "timestamps": [
+        "20240610092756"
+      ],
+      "first_seen": "20240610092756",
+      "last_seen": "20240610092756",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1176/Sauna-Finska-2520W1.jpg",
+      "timestamps": [
+        "20240610092742"
+      ],
+      "first_seen": "20240610092742",
+      "last_seen": "20240610092742",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1179/Sauna-ogrodowa-Musta-1.jpg",
+      "timestamps": [
+        "20240610092735"
+      ],
+      "first_seen": "20240610092735",
+      "last_seen": "20240610092735",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1182/sauna-finska-2520W2.jpg",
+      "timestamps": [
+        "20240610092742"
+      ],
+      "first_seen": "20240610092742",
+      "last_seen": "20240610092742",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1184/Sauna-Finska-2525W0.jpg",
+      "timestamps": [
+        "20240610092733"
+      ],
+      "first_seen": "20240610092733",
+      "last_seen": "20240610092733",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1185/Sauna-Finska-2525W1.jpg",
+      "timestamps": [
+        "20240610092740"
+      ],
+      "first_seen": "20240610092740",
+      "last_seen": "20240610092740",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1186/Sauna-na-podczerwien-IR-1.jpg",
+      "timestamps": [
+        "20240610092732"
+      ],
+      "first_seen": "20240610092732",
+      "last_seen": "20240610092732",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1188/Sauna-na-podczerwien-IR-1E-1.jpg",
+      "timestamps": [
+        "20240610092731"
+      ],
+      "first_seen": "20240610092731",
+      "last_seen": "20240610092731",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1189/Sauna-na-podczerwien-IR-2.jpg",
+      "timestamps": [
+        "20240610092741"
+      ],
+      "first_seen": "20240610092741",
+      "last_seen": "20240610092741",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1190/Sauna-ogrodowa-Prymulka-z-witryna-1.jpg",
+      "timestamps": [
+        "20240610092721"
+      ],
+      "first_seen": "20240610092721",
+      "last_seen": "20240610092721",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1191/Sauna-ogrodowa-Stokrotka-1.jpg",
+      "timestamps": [
+        "20240610092717"
+      ],
+      "first_seen": "20240610092717",
+      "last_seen": "20240610092717",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1192/Zaglowek-profilowany.jpg",
+      "timestamps": [
+        "20240610092737"
+      ],
+      "first_seen": "20240610092737",
+      "last_seen": "20240610092737",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1194/Zaglowek-prosty.png",
+      "timestamps": [
+        "20240610092753"
+      ],
+      "first_seen": "20240610092753",
+      "last_seen": "20240610092753",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1196/Zestaw-oparc-do-Sauny-1-1.jpg",
+      "timestamps": [
+        "20240610092736"
+      ],
+      "first_seen": "20240610092736",
+      "last_seen": "20240610092736",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1197/Sauna-ogrodowa-Azalia-1.png",
+      "timestamps": [
+        "20240610092736"
+      ],
+      "first_seen": "20240610092736",
+      "last_seen": "20240610092736",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1198/Altana-Ogrodowa-ASTRA-1.jpg",
+      "timestamps": [
+        "20240610092722"
+      ],
+      "first_seen": "20240610092722",
+      "last_seen": "20240610092722",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1199/Altana-Ogrodowa-PIWONIA-1.jpg",
+      "timestamps": [
+        "20240610092738"
+      ],
+      "first_seen": "20240610092738",
+      "last_seen": "20240610092738",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1200/Altana-ogrodowa-Orchidea-1.jpg",
+      "timestamps": [
+        "20240610092737"
+      ],
+      "first_seen": "20240610092737",
+      "last_seen": "20240610092737",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1201/Wiata-samochodowa.jpg",
+      "timestamps": [
+        "20240610092728"
+      ],
+      "first_seen": "20240610092728",
+      "last_seen": "20240610092728",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1203/Domek-Blawatek.jpg",
+      "timestamps": [
+        "20240610092744"
+      ],
+      "first_seen": "20240610092744",
+      "last_seen": "20240610092744",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1204/Domek-dzialkowy-Zawilec-2.jpg",
+      "timestamps": [
+        "20240610092730"
+      ],
+      "first_seen": "20240610092730",
+      "last_seen": "20240610092730",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1205/Domek-handlowy-Irys.jpg",
+      "timestamps": [
+        "20240610092723"
+      ],
+      "first_seen": "20240610092723",
+      "last_seen": "20240610092723",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1206/Domek-ogrodowy-Aster.jpg",
+      "timestamps": [
+        "20240610092750"
+      ],
+      "first_seen": "20240610092750",
+      "last_seen": "20240610092750",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1207/Domek-ogrodowy-drewniany-Zlocien.jpg",
+      "timestamps": [
+        "20240610092734"
+      ],
+      "first_seen": "20240610092734",
+      "last_seen": "20240610092734",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1209/Domek-ogrodowy-Narcyz-2.jpg",
+      "timestamps": [
+        "20240610092732"
+      ],
+      "first_seen": "20240610092732",
+      "last_seen": "20240610092732",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1210/Drewniany-domek-narzedziowy-Zimowit.jpg",
+      "timestamps": [
+        "20240610092722"
+      ],
+      "first_seen": "20240610092722",
+      "last_seen": "20240610092722",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1213/Schowek-na-rowery-Szczawik-2.jpg",
+      "timestamps": [
+        "20240610092745"
+      ],
+      "first_seen": "20240610092745",
+      "last_seen": "20240610092745",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1215/Nowoczesny-domek-ogrodowy-Malwa.jpg",
+      "timestamps": [
+        "20240610092746"
+      ],
+      "first_seen": "20240610092746",
+      "last_seen": "20240610092746",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1216/Nowoczesny-domek-ogrodowy-Lawenda-2.jpg",
+      "timestamps": [
+        "20240610092743"
+      ],
+      "first_seen": "20240610092743",
+      "last_seen": "20240610092743",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1217/Nowoczesny-domek-ogrodowy-Karmnik-2.jpg",
+      "timestamps": [
+        "20240610092729"
+      ],
+      "first_seen": "20240610092729",
+      "last_seen": "20240610092729",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1218/Nowoczesny-domek-ogrodowy-Bratek.jpg",
+      "timestamps": [
+        "20240610092734"
+      ],
+      "first_seen": "20240610092734",
+      "last_seen": "20240610092734",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1220/Duzy-domek-ogrodowy-z-tarasem-Agawa-2.jpg",
+      "timestamps": [
+        "20240610092733"
+      ],
+      "first_seen": "20240610092733",
+      "last_seen": "20240610092733",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1221/Drewutnia--wiata-na-drewno.jpg",
+      "timestamps": [
+        "20240610092748"
+      ],
+      "first_seen": "20240610092748",
+      "last_seen": "20240610092748",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1223/Szopa-ogrodowa-na-narzedzia-Klon.jpg",
+      "timestamps": [
+        "20240610092759"
+      ],
+      "first_seen": "20240610092759",
+      "last_seen": "20240610092759",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1226/Tasma-paroprzepuszczalna-25mm33m-do-poliweglanow-komorowych.jpg",
+      "timestamps": [
+        "20240610092730"
+      ],
+      "first_seen": "20240610092730",
+      "last_seen": "20240610092730",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1227/Naped-termiczny-%E2%80%9ESignore-Tomato.jpg",
+      "timestamps": [
+        "20240610092721"
+      ],
+      "first_seen": "20240610092721",
+      "last_seen": "20240610092721",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1228/Moskitiera-do-Altany-Piwonia--Astra-2.jpg",
+      "timestamps": [
+        "20240610092718"
+      ],
+      "first_seen": "20240610092718",
+      "last_seen": "20240610092718",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/environment/cache/images/300_300_productGfx_1230/Drewniana-skrzynia-ogrodowa-2-2.jpg",
+      "timestamps": [
+        "20240610092724"
+      ],
+      "first_seen": "20240610092724",
+      "last_seen": "20240610092724",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:21Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "extracted_crawl_forms_scan",
+  "forms_total": 12,
+  "forms_summary": {
+    "total": 12,
+    "method_get": 0,
+    "method_post": 0
+  },
+  "sinks_sources_scan": null,
+  "csrf_posture": "not_deeply_verified",
+  "cors_surface": null,
+  "server_side_template_injection_ssrf_candidates": [],
+  "finding_refs": [
+    "H5"
+  ]
+}

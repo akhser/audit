@@ -1,0 +1,48 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T19:00:00Z",
+  "status": "FULL",
+  "source": "cross-check subset of a11y/contrast_runtime.json (v1 Phase 1.3 retained artifact name)",
+  "url": "https://dozameh.com",
+  "total_text_nodes_sampled": 323,
+  "body_copy_contrast_failures": 46,
+  "body_copy_fail_rate": 0.1424,
+  "p0_finding": true,
+  "worst_examples": [
+    {
+      "selector": "nav.navbar>div.navbar-header>button.navbar-toggle>span.sr-only",
+      "sample_text": "Toggle navigation",
+      "ratio": 2.39,
+      "apca_lc": -19.4,
+      "template": "home_mobile"
+    },
+    {
+      "selector": "div.col-md-12>div.support>div.ftext>p",
+      "sample_text": "смена ремкомплектов оборудования компании «БелДозаМех» необх",
+      "ratio": 2.85,
+      "apca_lc": 54.6,
+      "template": "home_mobile"
+    },
+    {
+      "selector": "article>div.banner-wrap>p>span",
+      "sample_text": "Приобрели у \"Белдозамех\" линию комбикормовую и грануляцию. Н",
+      "ratio": 2.85,
+      "apca_lc": 54.6,
+      "template": "home_mobile"
+    },
+    {
+      "selector": "article>div.banner-wrap>div.review_name>p",
+      "sample_text": "Владимир. ОАО \"Косино\"",
+      "ratio": 2.85,
+      "apca_lc": 54.6,
+      "template": "home_mobile"
+    },
+    {
+      "selector": "div.wmuSliderWrapper>article>div.banner-wrap>p",
+      "sample_text": "Приобрели электронный весовой дозатор EWPMP-1. В разы упрост",
+      "ratio": 2.85,
+      "apca_lc": 54.6,
+      "template": "home_mobile"
+    }
+  ]
+}

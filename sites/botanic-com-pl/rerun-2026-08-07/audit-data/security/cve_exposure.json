@@ -1,0 +1,15 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "sbom_probe.json found zero client-observable versioned OSS packages to query — OSV.dev lookup (osf.fetch_osv, verified working against api.osv.dev in this run for other checks) has nothing concrete to check for this closed SaaS storefront. Recorded as PART (not BLK-*) because the absence itself is a real, verified finding, not a blocked probe.",
+  "source": "osv.dev",
+  "queries": [],
+  "aggregate": {
+    "packages_checked": 0,
+    "packages_with_vulns": 0,
+    "vulns_total": 0,
+    "vulns_critical": 0,
+    "vulns_high": 0
+  }
+}

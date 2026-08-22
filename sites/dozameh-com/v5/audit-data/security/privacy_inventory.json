@@ -1,0 +1,36 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:35:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "network_log_plus_cookie_inventory_plus_art13_cross_reference",
+  "note": "No schema registered (not a gate_check.py blocking gate; v6.2 artifact -- third-party scripts, fingerprinting surface, consent-banner pre-consent tracking, LINDDUN mapping). Consolidates cookies.json, consent_mode_trace.json, art13_completeness.json, minimization_audit.json, and linddun_severity.json into a single privacy-focused view.",
+  "third_party_scripts": [
+    {"host": "www.googletagmanager.com", "purpose": "GTM containers GTM-T8QMQW9 + gtag.js for AW-17597176625 (Ads) and G-EEMFE860TE (GA4)", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "www.google-analytics.com", "purpose": "legacy Universal Analytics (analytics.js) running alongside GA4", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "stats.g.doubleclick.net / ad.doubleclick.net", "purpose": "Google Ads conversion tracking", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "mc.yandex.ru / mc.yandex.com", "purpose": "Yandex Metrika counter 12917695, webvisor:1, clickmap:1, trackLinks:1, accurateTrackBounce:1, trackHash:1", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "api-maps.yandex.ru / core-renderer-tiles.maps.yandex.net / yastatic.net", "purpose": "Yandex Maps widget (console shows 'Invalid API key' warning -- the map itself is functionally broken but still loads ~1.1-3KB of tile/API requests)", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "cdn-ru.bitrix24.ru", "purpose": "Bitrix24 CRM lead-form widget (loader_6.js) + site-button widget (loader_2_xycv2g.js), portal b16975466", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "unpkg.com", "purpose": "unidentified single request observed in network_log hostStats (240 bytes) -- not resolved to a specific script this run; unpkg.com is on the v6 CSP BYPASSABLE_HOSTS watch-list (any npm package can be served from it) which would matter once a CSP allow-list is built", "loaded": "first_page_load_unconditional", "declared": false},
+    {"host": "assistant.g-leadbot.com", "purpose": "commented-out in the HTML source (<!-- ... -->) -- NOT currently active, listed for completeness since it indicates a previously-integrated or planned additional tracker", "loaded": "not_active_commented_out", "declared": false}
+  ],
+  "fingerprinting_surface": {
+    "canvas_fingerprinting_detected": "not tested (runtime probe has no canvas-API hook this run -- recorded as not-measured, not as a negative)",
+    "font_enumeration_detected": "not tested",
+    "webvisor_behavioural_fingerprint": "present -- Yandex Webvisor session-replay is the most behaviourally-identifying element of the observed surface (mouse movement, click, scroll capture per Metrika's documented feature set)",
+    "cross_site_identifier_correlation_risk": "medium-high -- see linddun_severity.json Linkability row"
+  },
+  "consent_banner_pre_consent_tracking": {
+    "consent_banner_present": false,
+    "tags_fire_before_any_user_action": true,
+    "evidence": "security/consent_mode_trace.json + raw/consent_probe_live.json (live dynamic trace)"
+  },
+  "linddun_mapping_summary": "See security/linddun_severity.json for the full 7-category harm-tree matrix; headline: Unawareness and Non-compliance both score High severity, Disclosure of information scores High (driven primarily by the PHP version leak, a security- rather than privacy-native harm that nonetheless falls under this LINDDUN category), Linkability and Identifiability score Medium/Medium-High, Non-repudiation scores Medium, Detectability is not applicable to this site's context.",
+  "processor_class_summary": {
+    "advertising": ["Google Ads"],
+    "analytics": ["Google Analytics (GA4 + legacy UA)", "Yandex Metrika (incl. Webvisor session-replay)"],
+    "mapping_embed": ["Yandex Maps"],
+    "crm_lead_management": ["Bitrix24"]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "observed_architecture_synthesis",
+  "trust_boundaries": [
+    {
+      "id": "TB1",
+      "type": "network",
+      "name": "Public Internet <-> Shoper edge CDN",
+      "protection": "TLS 1.3 with AES-GCM (observed via CDP securityDetails; TLS1.3)",
+      "observations": "rngst/rngstHash cookies sent without Secure flag, httpOnly false for several"
+    },
+    {
+      "id": "TB2",
+      "type": "application",
+      "name": "Visitor browser <-> storefront JS",
+      "protection": "No CSP header (Observatory csp-not-implemented, score_modifier -25)",
+      "observations": "inline scripts, remote GA/GTM"
+    },
+    {
+      "id": "TB3",
+      "type": "process",
+      "name": "Admin / B2B backoffice (Shoper)",
+      "protection": "Platform-managed, outside observed scope",
+      "observations": "login via Facebook/Google OAuth (Shoper ONE)"
+    }
+  ]
+}

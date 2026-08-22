@@ -299,7 +299,7 @@ def _load_schema(schema_dir: pathlib.Path, name: str) -> dict | None:
     p = schema_dir / f"{name}.schema.json"
     if not p.exists():
         return None
-    return json.loads(p.read_text())
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
 def run(
@@ -326,7 +326,7 @@ def run(
             continue
         r.exists = True
         try:
-            instance = json.loads(path.read_text())
+            instance = json.loads(path.read_text(encoding="utf-8"))
             r.parsed_ok = True
         except Exception as e:
             r.errors.append(f"parse error: {e}")
@@ -369,9 +369,12 @@ def run(
 
 
 _EVIDENCE_MAP_HEADING_RE = __import__("re").compile(
-    # §<version>-E or "Section <version>-E" or a plain "Evidence map".
-    # Require the literal "-E" suffix to avoid matching §…-EXTRAS.
-    r"^#+\s*(?:§[\w\.]+-E\b|Section\s+[\w\.]+-E\b|Evidence[\s-]?[Mm]ap).*$",
+    # §<version>-E or "Section <version>-E" or "Evidence map" anywhere in
+    # the heading line (not just as the first token — real reports write
+    # headings like "## §25 — Evidence map (§Z, ...)" where a section
+    # number precedes it). Require the literal "-E" suffix on the §-form
+    # to avoid matching §…-EXTRAS.
+    r"^#+\s.*(?:§[\w\.]+-E\b|Section\s+[\w\.]+-E\b|Evidence[\s-]?[Mm]ap).*$",
     __import__("re").MULTILINE,
 )
 _TABLE_HEADER_RE = __import__("re").compile(
@@ -471,20 +474,25 @@ def _iter_lines(text: str):
 
 def _discover_report_paths(site_run_root: pathlib.Path) -> list[pathlib.Path]:
     """Heuristic: accept either a single `audit-report.md`, or per-domain
-    reports under common names."""
+    reports under common names — checked both flat under site_run_root and
+    under site_run_root/audit-report/, since that's the convention every
+    actual run in this repo uses (matches bin/analyze.py's
+    `{env.out}/audit-report/{report_name}`)."""
     paths: list[pathlib.Path] = []
-    single = site_run_root / "audit-report.md"
-    if single.exists():
-        paths.append(single)
-    for name in (
+    candidate_dirs = (site_run_root, site_run_root / "audit-report")
+    single_names = ("audit-report.md",)
+    domain_names = (
         "performance-audit-report.md",
         "seo-audit-report.md",
         "security-audit-report.md",
         "accessibility-audit-report.md",
-    ):
-        p = site_run_root / name
-        if p.exists():
-            paths.append(p)
+    )
+    for name in single_names + domain_names:
+        for d in candidate_dirs:
+            p = d / name
+            if p.exists():
+                paths.append(p)
+                break
     return paths
 
 
@@ -510,6 +518,13 @@ def report(results: list[GateResult], *, mode: str) -> tuple[int, int, int]:
 
 
 def main() -> int:
+    # Windows consoles default stdout/stderr to cp1252, which can't encode
+    # the ✓/✗/⚠ glyphs the report below prints — reconfigure defensively
+    # rather than requiring callers to set PYTHONIOENCODING.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
     parser = argparse.ArgumentParser(prog="gate_check")
     parser.add_argument("--site-run-root", required=True)
     parser.add_argument("--schema-dir", required=True)

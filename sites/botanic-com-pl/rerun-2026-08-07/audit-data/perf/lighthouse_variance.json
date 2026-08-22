@@ -1,0 +1,117 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:05:27Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "runtime_browser_probe_v5_lab_lh_mobile_profile",
+  "url": "https://botanic.com.pl",
+  "profiles": {
+    "home_mobile": {
+      "n_runs": 5,
+      "lcp_ms": {
+        "n": 5,
+        "min": 2924,
+        "p50": 8572,
+        "p75": 9148,
+        "p95": 9520,
+        "max": 9520,
+        "sigma": 2921.5225
+      },
+      "fcp_ms": {
+        "n": 5,
+        "min": 948,
+        "p50": 5536,
+        "p75": 5632,
+        "p95": 5716,
+        "max": 5716,
+        "sigma": 2050.01
+      },
+      "ttfb_ms": {
+        "n": 4,
+        "min": 15.4,
+        "p50": 25.6,
+        "p75": 80.4,
+        "p95": 89.6,
+        "max": 89.6,
+        "sigma": 32.6136
+      },
+      "cls": {
+        "n": 5,
+        "min": 0.2504,
+        "p50": 0.3256,
+        "p75": 0.5925,
+        "p95": 0.5931,
+        "max": 0.5931,
+        "sigma": 0.1469
+      },
+      "tbt_ms": {
+        "n": 5,
+        "min": 46170.0,
+        "p50": 61204,
+        "p75": 69386.0,
+        "p95": 72160.0,
+        "max": 72160.0,
+        "sigma": 9530.2271
+      },
+      "lcp_element_top": {
+        "selector": "div.gc__siema-slide-item:nth-of-type(1) > div.gc__siema-slide > a.gc__siema-slide-link > picture.gc__siema-slide-picture > img.gc__siema-slide-image",
+        "tag": "img",
+        "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_ee6bad08-aa0c-410b-b970-0f3401c12b70_0_0.png"
+      }
+    },
+    "home_clean": {
+      "n_runs": 5,
+      "lcp_ms": {
+        "n": 5,
+        "min": 816,
+        "p50": 976,
+        "p75": 996,
+        "p95": 3660,
+        "max": 3660,
+        "sigma": 1102.6177
+      },
+      "fcp_ms": {
+        "n": 5,
+        "min": 816,
+        "p50": 976,
+        "p75": 996,
+        "p95": 3408,
+        "max": 3408,
+        "sigma": 1002.0408
+      },
+      "ttfb_ms": {
+        "n": 5,
+        "min": 79.3,
+        "p50": 99.7,
+        "p75": 108.9,
+        "p95": 2860.5,
+        "max": 2860.5,
+        "sigma": 1106.2928
+      },
+      "cls": {
+        "n": 5,
+        "min": 0.0069,
+        "p50": 0.0076,
+        "p75": 0.0081,
+        "p95": 0.5799,
+        "max": 0.5799,
+        "sigma": 0.229
+      },
+      "tbt_ms": {
+        "n": 5,
+        "min": 4449,
+        "p50": 9196,
+        "p75": 13972,
+        "p95": 19098,
+        "max": 19098,
+        "sigma": 5291.2477
+      },
+      "lcp_element_top": {
+        "selector": "div.gc__siema-slide-item:nth-of-type(1) > div.gc__siema-slide > a.gc__siema-slide-link > picture.gc__siema-slide-picture > img.gc__siema-slide-image",
+        "tag": "img",
+        "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_ee6bad08-aa0c-410b-b970-0f3401c12b70_0_0.png"
+      }
+    }
+  },
+  "method": "lab CWV variance computed from Playwright run_clean_1..5 and run_lh-mobile_1..5 (FCP/TTFB directly, LCP via LCP_fallback, CLS via CLS_fallback, TBT sum(longtask.duration-50)). Lighthouse category scores not available in this posture; metric-level variance is real."
+}

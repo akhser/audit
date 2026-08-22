@@ -1,0 +1,44 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "No SBOM served at any well-known path (all 404). Storefront runs on Shoper's closed-source DCSaaS platform: every script asset is a custom content-hashed bundle (e.g. storefrontApp.BUK2K7zq.min.js) with no version strings, and grep for common OSS fingerprints (jQuery, Swiper, Bootstrap, FontAwesome version comments) found none client-side. The only concretely versioned, publicly-known component is the GA4/gtag.js loader (Google-hosted, not a dependency of this origin). Dependency surface is therefore genuinely opaque from the outside, not merely unqueried.",
+  "probes": [
+    {
+      "path": "/sbom.json",
+      "http_status": 404,
+      "content_type": "text/html",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/sbom",
+      "http_status": 404,
+      "content_type": "text/html",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/cyclonedx.json",
+      "http_status": 404,
+      "content_type": "text/html",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/package.json",
+      "http_status": 404,
+      "content_type": "text/html",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/security.txt",
+      "http_status": 404,
+      "content_type": "text/html",
+      "format": "not_sbom",
+      "size_bytes": null
+    }
+  ],
+  "dependencies": []
+}

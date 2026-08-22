@@ -1,0 +1,18 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:21Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "mozilla_observatory_v2_live_csp_test_plus_header_dump",
+  "note": "Observatory v2 reports content-security-policy pass=false csp-not-implemented over both http and meta.",
+  "csp_header_present": false,
+  "csp_report_only_present": false,
+  "directives_observed": null,
+  "analysis": {
+    "class": "missing -- no script-src / default-src of any kind"
+  },
+  "observatory_score_modifier": -25,
+  "finding_refs": [
+    "H2"
+  ]
+}

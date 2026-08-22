@@ -1,0 +1,2465 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:12:45Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div>a",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>button",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 138,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 138,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 138,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "main#main>div>div>button",
+          "w": 28,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "main#main>div>div>button",
+          "w": 10,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "main#main>div>div>button",
+          "w": 10,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "section>div>div>a",
+          "w": 213,
+          "h": 17,
+          "min_side": 17,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>article>a",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 248,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article>div>div>a",
+          "w": 129,
+          "h": 33,
+          "min_side": 33,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>article>a",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 216,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article>div>div>a",
+          "w": 129,
+          "h": 33,
+          "min_side": 33,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>article>a",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 248,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article>div>div>a",
+          "w": 129,
+          "h": 33,
+          "min_side": 33,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>article>a",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 238,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article>div>div>a",
+          "w": 129,
+          "h": 33,
+          "min_side": 33,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "h2>h-accordion-toggler>div>a",
+          "w": 290,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone01>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone01>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone02>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone02>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide01>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide01>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide02>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide02>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide03>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide03>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide04>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-slide04>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone03>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone03>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone04>article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-1208-clone04>article>section>a",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>button",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>button",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 176,
+          "h": 17,
+          "min_side": 17,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>article>div>a",
+          "w": 169,
+          "h": 17,
+          "min_side": 17,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 314,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "details>div>p>a",
+          "w": 49,
+          "h": 17,
+          "min_side": 17,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "details>div>p>a",
+          "w": 56,
+          "h": 17,
+          "min_side": 17,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>input",
+          "w": 328,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>button",
+          "w": 328,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>p>a",
+          "w": 107,
+          "h": 14,
+          "min_side": 14,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 103,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 192,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 137,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 99,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 65,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 97,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 92,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 77,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 47,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 169,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 127,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 113,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 142,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>p>consents-show-privacy-policy",
+          "w": 349,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-necessary",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-show-advanced",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-all",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div>a",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>button",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav>ol>li>a",
+          "w": 45,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "nav>ol>li>a",
+          "w": 117,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-top-1243",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#113>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#113>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#113-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#90>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#90>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#90-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#75>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#75>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#75-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#192>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#192>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#192-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#191>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#191>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#191-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#69>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#69>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#69-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#179>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#179>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#179-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#65>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#65>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#65-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#89>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#89>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#89-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#40>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#40>a",
+          "w": 316,
+          "h": 59,
+          "min_side": 59,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#40-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#99>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#99>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#99-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#105>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#105>a",
+          "w": 316,
+          "h": 59,
+          "min_side": 59,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#105-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#195-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#196-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#198-list_context_products-1243>div>a",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-bottom-1243",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "section>p>strong>a",
+          "w": 154,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 110,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 120,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 55,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 105,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 81,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "ul>li>strong>a",
+          "w": 33,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "section>p>span>a",
+          "w": 112,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 261,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 341,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 203,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 175,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 255,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 206,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 203,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 258,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 185,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 129,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 167,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 303,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 185,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div#user_digi-categories>a",
+          "w": 330,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 103,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 192,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 137,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 99,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 65,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 97,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 92,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 77,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 47,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 169,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 127,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 113,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 142,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>p>consents-show-privacy-policy",
+          "w": 349,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-necessary",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-show-advanced",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-all",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div>a",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>form>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>nav>button",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav>ol>li>a",
+          "w": 45,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "nav>ol>li>a",
+          "w": 117,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "nav>ol>li>a",
+          "w": 138,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide01>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide02>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide03>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide04>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide05>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-1273-slide06>a",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 63,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 67,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 79,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 245,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 234,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 235,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 226,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 233,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 201,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants>select-variant-option>div>button",
+          "w": 228,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#option-115-1283",
+          "w": 21,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "input#option-116-1283",
+          "w": 21,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-1322>h-input-stepper>h-button-stepper",
+          "w": 44,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#product-quantity-product-quantity-and-availability-1322",
+          "w": 48,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-1322>h-input-stepper>h-button-stepper",
+          "w": 44,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>buy-button>div>button",
+          "w": 316,
+          "h": 52,
+          "min_side": 52,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>div>button",
+          "w": 316,
+          "h": 58,
+          "min_side": 58,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-shipping-prices>div>div>h-modal-opener",
+          "w": 220,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 64,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 84,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 94,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 150,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 102,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 75,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 109,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description>div>div>button",
+          "w": 109,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>p>a",
+          "w": 200,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>div>a",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 103,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 192,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 137,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 99,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 65,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 97,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 92,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 77,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 47,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 169,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 28,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 127,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 113,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>ul>li>a",
+          "w": 142,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "review"
+        },
+        {
+          "selector": "div>div>p>consents-show-privacy-policy",
+          "w": 349,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-necessary",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-show-advanced",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>div>h-modal-footer>consents-accept-all",
+          "w": 352,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ]
+    }
+  ]
+}

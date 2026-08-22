@@ -1,0 +1,11 @@
+HTTP/2 404 
+server: nginx/1.30.2
+date: Sat, 08 Aug 2026 06:03:28 GMT
+content-type: text/html; charset=UTF-8
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-powered-by: MODX Revolution
+set-cookie: PHPSESSID=acc0dd4df6eaa6edccdda42a946cc8ed; expires=Sat, 15-Aug-2026 06:03:28 GMT; Max-Age=604800; path=/; HttpOnly
+cache-control: max-age=0, private, must-revalidate
+

@@ -1,0 +1,115 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:05:00Z",
+  "status": "PART",
+  "reason": "No SBOM or dependency manifest served at any well-known path (7 probed, all HTTP 404, re-verified this pass). The origin identifies itself as MODX Revolution (X-Powered-By header on the public front-end) running on PHP/7.2.34 (X-Powered-By header independently disclosed on /manager/ and /connectors/ -- see security/tls_observed.json and security/headers.json for the full header capture), serving a static Bootstrap-3 era frontend with no owner-published manifest. Dependency surface was reconstructed from versioned CDN URLs and, this pass, deepened by directly fetching every first-party vendor JS asset and byte-scanning the first ~300 bytes for embedded library version banners (a passive read of already-public static files, equivalent to opening the file in a browser devtools Sources panel): bootstrap.min.js, owl.carousel.min.js, and fancybox/jquery.fancybox.min.js all carry unminified version banners. jquery.wmuSlider.js (v2.1, per its own banner) and readmore.min.js (no banner found in the scanned prefix) have no corresponding OSV.dev ecosystem package and were not queried. PHP 7.2.34 itself is also effectively a 'dependency' in the SBOM sense (language runtime) -- PHP 7.2 reached end-of-life 2020-11-30 and receives no security patches from php.net; it is recorded here for completeness and cross-referenced narratively in the audit report rather than as an OSV.dev npm/PyPI-style package row, since OSV.dev does not carry a PHP-runtime advisory feed reachable through this fetcher.",
+  "probes": [
+    {
+      "path": "/sbom.json",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/sbom",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/cyclonedx.json",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/package.json",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/composer.json",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/requirements.txt",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    },
+    {
+      "path": "/.well-known/security.txt",
+      "http_status": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "format": "not_sbom",
+      "size_bytes": null
+    }
+  ],
+  "dependencies": [
+    {
+      "ecosystem": "npm",
+      "name": "jquery",
+      "version": "1.12.4",
+      "source": "url_pattern",
+      "purl": "pkg:npm/jquery@1.12.4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "html5shiv",
+      "version": "3.7.3",
+      "source": "url_pattern",
+      "purl": "pkg:npm/html5shiv@3.7.3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "respond.js",
+      "version": "1.4.2",
+      "source": "url_pattern",
+      "purl": "pkg:npm/respond.js@1.4.2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bootstrap",
+      "version": "3.3.7",
+      "source": "retire_js_fingerprint",
+      "purl": "pkg:npm/bootstrap@3.3.7"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "owl.carousel",
+      "version": "2.2.1",
+      "source": "retire_js_fingerprint",
+      "purl": "pkg:npm/owl.carousel@2.2.1"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fancybox",
+      "version": "3.3.5",
+      "source": "retire_js_fingerprint",
+      "purl": "pkg:npm/fancybox@3.3.5"
+    },
+    {
+      "ecosystem": "unknown",
+      "name": "jquery.wmuSlider",
+      "version": "2.1",
+      "source": "retire_js_fingerprint",
+      "purl": null
+    },
+    {
+      "ecosystem": "unknown",
+      "name": "readmore.min.js",
+      "version": null,
+      "source": "url_pattern",
+      "purl": null
+    }
+  ]
+}

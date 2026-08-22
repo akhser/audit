@@ -1,0 +1,97 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "rrt.fetch_status is forced to 'network_error' on every row because the Google RRT source itself was removed for ToS reasons (see elite-additions-v5.md §AA.2) — there is no enum value for 'intentionally not queried'; validator.schema.org (schema_org.*) is the real, live signal here and returned ok on all 4 pages.",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "rrt": {
+        "fetch_status": "network_error",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [
+          "Google Rich Results Test removed 2026-04-24 (ToS forbids automated access to search.google.com/test/rich-results); validator.schema.org is the sole sanctioned eligibility source per elite-additions-v5.md §AA.2 — the underlying validator engine is the same one RRT used to call."
+        ],
+        "warnings": []
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "OnlineStore"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "rrt": {
+        "fetch_status": "network_error",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [
+          "Google Rich Results Test removed 2026-04-24 (ToS forbids automated access to search.google.com/test/rich-results); validator.schema.org is the sole sanctioned eligibility source per elite-additions-v5.md §AA.2 — the underlying validator engine is the same one RRT used to call."
+        ],
+        "warnings": []
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "OnlineStore",
+          "BreadcrumbList"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "rrt": {
+        "fetch_status": "network_error",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [
+          "Google Rich Results Test removed 2026-04-24 (ToS forbids automated access to search.google.com/test/rich-results); validator.schema.org is the sole sanctioned eligibility source per elite-additions-v5.md §AA.2 — the underlying validator engine is the same one RRT used to call."
+        ],
+        "warnings": []
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [
+          "Product / Offer.valueAddedTaxIncluded: {'ownerSet': {'SPORE': True}, 'errorType': 'UNKNOWN_FIELD', 'args': ['valueAddedTaxIncluded', 'Offer'], 'begin': 3390, 'end': 3394, 'isSevere': False, 'errorID': 0, 'ownerToSeverity': {'SPORE': 'WARNING'}}",
+          "Product / Offer.valueAddedTaxIncluded: {'ownerSet': {'SPORE': True}, 'errorType': 'UNKNOWN_FIELD', 'args': ['valueAddedTaxIncluded', 'Product'], 'begin': 3390, 'end': 3394, 'isSevere': False, 'errorID': 1, 'ownerToSeverity': {'SPORE': 'WARNING'}}"
+        ],
+        "warnings": [
+          "1 warning(s) reported by validator.schema.org"
+        ],
+        "types_validated": [
+          "WebPage",
+          "OnlineStore",
+          "BreadcrumbList",
+          "Product / Offer"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "rrt": {
+        "fetch_status": "network_error",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [
+          "Google Rich Results Test removed 2026-04-24 (ToS forbids automated access to search.google.com/test/rich-results); validator.schema.org is the sole sanctioned eligibility source per elite-additions-v5.md §AA.2 — the underlying validator engine is the same one RRT used to call."
+        ],
+        "warnings": []
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "OnlineStore"
+        ]
+      }
+    }
+  ]
+}

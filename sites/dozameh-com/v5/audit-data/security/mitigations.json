@@ -1,0 +1,32 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:28:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_mitigation_pass_against_attack_trees_and_findings",
+  "note": "No schema registered (not a gate_check.py blocking gate; feeds security cat1 via detection_rules.json override). Residual risk = inherent_risk minus the effect of the recommended control, scored qualitatively (Critical/High/Medium/Low) since no exploit likelihood data exists from a passive-only run.",
+  "mitigations": [
+    {"id": "MIT-01", "addresses": ["SEC-HTTPS-DOWNGRADE-REDIRECT"], "control": "Fix the www vhost redirect target to https://dozameh.com/", "inherent_risk": "Critical", "residual_risk_after_control": "None", "effort_h": "1-2"},
+    {"id": "MIT-02", "addresses": ["SEC-NO-HTTPS-UPGRADE"], "control": "Add unconditional HTTP->HTTPS 301 on port 80 + HSTS includeSubDomains", "inherent_risk": "High", "residual_risk_after_control": "Low (residual: users on very old clients without TLS1.2 support, out of scope)", "effort_h": "0.5-1"},
+    {"id": "MIT-03", "addresses": ["SEC-COOKIE-INSECURE-FLAGS"], "control": "Add Secure + SameSite=Lax/Strict to PHPSESSID and, ideally, the first-party analytics cookies", "inherent_risk": "Medium (High once compounded with MIT-01/02 unmitigated)", "residual_risk_after_control": "Low", "effort_h": "0.5-1"},
+    {"id": "MIT-04", "addresses": ["SEC-SUPPLY-BOOTSTRAP-XSS", "SEC-SUPPLY-JQUERY-XSS", "SEC-HEADERS-MISSING"], "control": "Upgrade Bootstrap/jQuery to maintained versions AND add a CSP (start Report-Only, then enforce)", "inherent_risk": "High", "residual_risk_after_control": "Low (defense-in-depth: even an undiscovered future XSS is constrained by CSP)", "effort_h": "20-80 combined"},
+    {"id": "MIT-05", "addresses": ["SEC-PHP-EOL-DISCLOSED"], "control": "Upgrade PHP to a supported release (8.2/8.3) + MODX core compatibility pass; suppress X-Powered-By in the interim as a stopgap", "inherent_risk": "Critical", "residual_risk_after_control": "Low-Medium (a runtime upgrade is never zero-risk on legacy code, but closes the multi-year unpatched-CVE exposure window)", "effort_h": "40-120"},
+    {"id": "MIT-06", "addresses": [], "control": "Confirm login rate-limiting/lockout exists on /manager/ (owner-side verification; cannot be confirmed from outside without credential-guessing, which is out of scope)", "inherent_risk": "Unknown (speculative branch)", "residual_risk_after_control": "Unknown -- requires owner attestation or a licensed pen-test with scope-auth", "effort_h": "n/a (verification task, not a build task)"},
+    {"id": "MIT-07", "addresses": ["SEC-ART13-UNDECLARED-PROCESSOR", "SEC-CONSENT-PRE-FIRING"], "control": "Publish an Art.13-complete privacy notice; implement Google Consent Mode v2 with a real accept/reject banner gating ad_storage/analytics_storage before any tag fires", "inherent_risk": "High", "residual_risk_after_control": "Low", "effort_h": "8-24"},
+    {"id": "MIT-08", "addresses": ["SEC-ART13-UNDECLARED-PROCESSOR"], "control": "Document DPAs/sub-processor relationships with Google, Yandex, and Bitrix24; add the lead-form's purpose/retention statement", "inherent_risk": "High (regulatory/accountability)", "residual_risk_after_control": "Low", "effort_h": "4-8"},
+    {"id": "MIT-09", "addresses": ["SEC-DMARC-MISSING"], "control": "Publish a DMARC record (p=quarantine to start), tighten SPF to -all once senders are confirmed", "inherent_risk": "Medium", "residual_risk_after_control": "Low", "effort_h": "1-2"},
+    {"id": "MIT-10", "addresses": ["SEC-CSRF-POSTURE-WEAK"], "control": "Add a CSRF token to the orderCall form", "inherent_risk": "Low-Medium", "residual_risk_after_control": "Low", "effort_h": "2-4"},
+    {"id": "MIT-11", "addresses": ["SEC-SRI-MISSING"], "control": "Add SRI integrity attributes to the 3 CDN-hosted scripts", "inherent_risk": "Low-Medium", "residual_risk_after_control": "Low", "effort_h": "1"},
+    {"id": "MIT-12", "addresses": ["SEC-REVERSE-TABNABBING"], "control": "Add rel=noopener noreferrer to all target=_blank anchors", "inherent_risk": "Low", "residual_risk_after_control": "None", "effort_h": "0.5-1"},
+    {"id": "MIT-13", "addresses": ["SEC-SECURITYTXT-ABSENT"], "control": "Publish security.txt", "inherent_risk": "Low", "residual_risk_after_control": "None", "effort_h": "0.5"},
+    {"id": "MIT-14", "addresses": ["SEC-CAA-ABSENT"], "control": "Add a CAA record scoped to letsencrypt.org", "inherent_risk": "Low", "residual_risk_after_control": "None", "effort_h": "0.5"},
+    {"id": "MIT-15", "addresses": ["SEC-XPOWEREDBY-DISCLOSURE"], "control": "Suppress X-Powered-By site-wide", "inherent_risk": "Low", "residual_risk_after_control": "None", "effort_h": "0.5"},
+    {"id": "MIT-16", "addresses": ["SEC-TRUSTEDTYPES-NOT-ENFORCED"], "control": "Add require-trusted-types-for 'script' once CSP lands", "inherent_risk": "Low (forward-looking)", "residual_risk_after_control": "None", "effort_h": "4-8"}
+  ],
+  "priority_sequencing": [
+    "Week 1 (near-zero-cost, highest leverage): MIT-01, MIT-02, MIT-03, MIT-12, MIT-13, MIT-14, MIT-15, MIT-09 -- all under ~2h each, several close Critical/High findings outright.",
+    "Weeks 2-4: MIT-07, MIT-08 (privacy/consent -- regulatory exposure), MIT-10, MIT-11.",
+    "Quarter (planned project): MIT-05 (PHP/MODX runtime upgrade -- the largest single risk-reduction action, also the most expensive and highest-rollback-risk), MIT-04 (Bootstrap/jQuery upgrade + CSP rollout).",
+    "Ongoing/owner-verification: MIT-06, MIT-16."
+  ]
+}

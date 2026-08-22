@@ -1,0 +1,62 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:34:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "runtime_playwright_cdp_plus_direct_header_capture",
+  "note": "No schema registered (not a gate_check.py blocking gate; v6.2 P0 artifact regardless -- Trusted Types / CHIPS / Partitioned cookies / COEP-Report-Only / COOP / Document-Policy / Origin Trials).",
+  "checks": {
+    "trusted_types": {
+      "browser_feature_available": true,
+      "policy_declared_in_first_party_js": false,
+      "csp_require_trusted_types_for_script": false,
+      "verdict": "available but unused -- see SEC-TRUSTEDTYPES-NOT-ENFORCED"
+    },
+    "chips_partitioned_cookies": {
+      "any_cookie_with_partitioned_attribute": false,
+      "applicable_context": "Only the third-party Yandex cookies (SameSite=None) would meaningfully benefit from CHIPS partitioning; none currently carry the Partitioned attribute.",
+      "verdict": "not adopted"
+    },
+    "coep": {
+      "header_present": false,
+      "coep_report_only_present": false,
+      "verdict": "absent -- consistent with the site making no use of cross-origin-isolated features (SharedArrayBuffer feature-detected false in runtime_fast.json), so this is a non-issue for current functionality, not a gap requiring remediation"
+    },
+    "coop": {
+      "header_present": false,
+      "verdict": "absent -- would provide a defense-in-depth boundary against cross-window attacks (relevant given SEC-REVERSE-TABNABBING); low-cost addition (Cross-Origin-Opener-Policy: same-origin-allow-popups is the least-disruptive starting point given the site does open external tabs)"
+    },
+    "corp": {
+      "header_present": false,
+      "verdict": "absent on all static assets checked"
+    },
+    "document_policy": {
+      "header_present": false,
+      "verdict": "absent -- niche header, low priority"
+    },
+    "origin_trials": {
+      "header_or_meta_present": false,
+      "verdict": "none in use -- expected for a static marketing site"
+    },
+    "nel_reporting_endpoints": {
+      "nel_header_present": false,
+      "reporting_endpoints_header_present": false,
+      "report_to_deprecated_present": false,
+      "verdict": "no client-side error/network telemetry channel configured -- operator has no visibility into client-observed connection failures (e.g. the plaintext-HTTP exposure this audit found would not self-report)"
+    },
+    "speculation_rules": {
+      "header_present": false,
+      "verdict": "not in use -- not applicable/no risk given absence"
+    },
+    "permissions_policy": {
+      "header_present": false,
+      "features_denied_count": 0,
+      "verdict": "absent -- 0 explicit feature denials means every Permissions-Policy-gated browser feature (camera, microphone, geolocation, payment, usb, etc.) is left at its permissive default rather than explicitly denied; folds into SEC-HEADERS-MISSING"
+    },
+    "service_worker": {
+      "active": false,
+      "verdict": "no service worker registered -- no offline/PWA capability, and correspondingly no service-worker-specific attack surface either"
+    }
+  },
+  "finding_refs": ["SEC-TRUSTEDTYPES-NOT-ENFORCED", "SEC-HEADERS-MISSING"]
+}

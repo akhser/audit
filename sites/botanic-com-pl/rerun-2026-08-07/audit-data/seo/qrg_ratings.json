@@ -1,0 +1,71 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "qrg_version": "2024-03-05",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "assumed_query": "botanic szklarnie ogrodowe",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "Clear MC (main content): hero + category navigation for a specialty greenhouse manufacturer with a real physical address, NIP/REGON, and phone/email in the footer/privacy policy (E-E-A-T signal).",
+        "Single, correctly-scoped H1 ('Sklep internetowy z pergolami') and functioning OnlineStore JSON-LD with a stable @id.",
+        "No intrusive ads or deceptive design observed; navigation and search are clearly usable."
+      ],
+      "nm_rating": "HighlyMeets",
+      "nm_reasons": [
+        "A branded/navigational query for 'botanic szklarnie' would land the user exactly on the entity they searched for, with clear paths into every product category.",
+        "Homepage title (67 chars) runs slightly past the ~60-char SERP truncation point, a minor NM friction, not a PQ defect."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "assumed_query": "szklarnie z poliwęglanu",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "Category page carries its own H1, meta description, self-referential canonical, and a BreadcrumbList — the baseline signals QRG raters look for on commercial category pages.",
+        "MC is a real, browsable product grid for the query's product category, not a thin doorway page."
+      ],
+      "nm_rating": "FullyMeets",
+      "nm_reasons": [
+        "Query is fully commercial/navigational for 'polycarbonate greenhouses' and the page's entire MC is exactly that category."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "assumed_query": "szklarnia botanic rolnik 5m pro cena",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "Rich Product/Offer/AggregateRating/Review JSON-LD (18 blocks resolving to 4 validated schema.org objects, 0 errors) gives strong machine-readable trust/quality signals.",
+        "6,600+ words of on-page content for a single SKU indicates substantive, non-thin MC (spec details, comparison-to-alternatives copy, warranty/support section observed in the fetched HTML)."
+      ],
+      "nm_rating": "FullyMeets",
+      "nm_reasons": [
+        "A price/spec-seeking query for this exact model is answered directly with price, specs, reviews, and a clear purchase path."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "assumed_query": "(transactional — not a search-landing template)",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "Cart pages aren't meant to rank and QRG PQ is only loosely applicable here; noted for completeness because the gate requires a row per sampled template.",
+        "Missing meta description and no canonical tag observed — immaterial for a cart URL that should carry noindex, but worth confirming that directive is actually present (not independently verified as a meta-robots value in this pass)."
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Not a query-landing page by design; rated only as a fallback for schema completeness."
+      ],
+      "ymyl_flag": false
+    }
+  ]
+}

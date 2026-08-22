@@ -1,0 +1,91 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:31:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "linddun_go_harm_tree_pass",
+  "note": "No schema registered (not a gate_check.py blocking gate; feeds security cat18 alongside art13_completeness.json). LINDDUN GO 7-category severity matrix -- harm-tree probability x impact, replacing the flat linddun_mapping.json pattern per v6's D-P requirement. probability/impact each rated low|medium|high; severity = qualitative combination, not a numeric product (passive-only run has no incident-rate data to multiply against).",
+  "categories": [
+    {
+      "category": "Linkability",
+      "applicable": true,
+      "harm_scenario": "GA client ID (_ga/_ga_EEMFE860TE) + Yandex Metrika UID (_ym_uid) + Yandex advertising ID (yandexuid, third-party) can all be correlated to the same visitor across the Google and Yandex ecosystems, and Webvisor session-replay adds a behavioural fingerprint on top.",
+      "probability": "high (both trackers are live and firing on every page load, confirmed)",
+      "impact": "medium (standard ad-tech linkability; elevated somewhat by the session-replay layer, which is more identifying than click/pageview analytics alone)",
+      "severity": "Medium-High",
+      "pet_mitigations": ["pseudonymization (already partially inherent in GA/Metrika client IDs, but not dozameh's design choice)", "rotating identifiers", "consent-gated loading so linkability only occurs post-opt-in"],
+      "finding_refs": ["SEC-CONSENT-PRE-FIRING"]
+    },
+    {
+      "category": "Identifiability",
+      "applicable": true,
+      "harm_scenario": "The orderCall lead form directly collects name + phone (directly identifying PII), and Webvisor session-replay can capture on-screen behaviour that may include those same fields being typed.",
+      "probability": "medium (form is present and presumably used for its intended purpose by real prospects; identifiability is inherent to a B2B lead-capture form, not a bug)",
+      "impact": "medium (a name+phone lead-capture form is a normal, expected data collection for the business; the LINDDUN concern is the total absence of transparency/purpose-limitation around it, not the collection itself)",
+      "severity": "Medium",
+      "pet_mitigations": ["purpose-limitation statement (Art.13)", "minimize Webvisor's capture scope around form fields if the vendor supports field-masking"],
+      "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR"]
+    },
+    {
+      "category": "Non-repudiation",
+      "applicable": true,
+      "harm_scenario": "Because no consent-event log exists, dozameh.com (or a visitor) has no record of what tracking was active and when -- a visitor cannot later prove what was or wasn't consented to, and the site cannot prove compliance to a regulator.",
+      "probability": "low as a standalone attacker-driven scenario; high as an accountability/evidentiary gap",
+      "impact": "medium (mainly relevant if a DSR or regulatory inquiry occurs)",
+      "severity": "Medium",
+      "pet_mitigations": ["consent-event logging with timestamps once a consent mechanism exists (MIT-07)"],
+      "finding_refs": ["SEC-CONSENT-PRE-FIRING"]
+    },
+    {
+      "category": "Detectability",
+      "applicable": false,
+      "harm_scenario": "n/a -- detectability concerns (can an observer detect that a person used a particular service at all) are not materially elevated here beyond the baseline linkability/identifiability findings already covered; no anonymous/sensitive-service context (e.g. health, whistleblowing) applies to a farm-equipment dealer site.",
+      "probability": "n/a",
+      "impact": "n/a",
+      "severity": "Not applicable",
+      "pet_mitigations": [],
+      "finding_refs": []
+    },
+    {
+      "category": "Disclosure of information",
+      "applicable": true,
+      "harm_scenario": "PHP/7.2.34 version disclosure (SEC-PHP-EOL-DISCLOSED) is itself an information-disclosure harm that materially lowers attacker reconnaissance cost, distinct from any personal-data disclosure. Separately, the lack of Secure-flagged cookies over a reachable plaintext channel is a disclosure vector for session state.",
+      "probability": "high (both conditions are confirmed live, not hypothetical)",
+      "impact": "high for the PHP disclosure (feeds the audit's top Critical finding); medium for the cookie-flag disclosure",
+      "severity": "High",
+      "pet_mitigations": ["MIT-05 (PHP upgrade)", "MIT-15 (suppress X-Powered-By)", "MIT-03 (Secure cookie flags)"],
+      "finding_refs": ["SEC-PHP-EOL-DISCLOSED", "SEC-COOKIE-INSECURE-FLAGS"]
+    },
+    {
+      "category": "Unawareness",
+      "applicable": true,
+      "harm_scenario": "This is the single clearest LINDDUN category on this site: a visitor has literally no way to become aware that Google Ads/Analytics/GTM, Yandex Metrika+Webvisor, Yandex Maps, and Bitrix24 CRM are all receiving data, because zero privacy/cookie disclosure exists anywhere on the site.",
+      "probability": "high (confirmed -- complete nav + full-text scan found zero privacy/cookie/GDPR terms)",
+      "impact": "high (compounded by Webvisor session-replay, the most behaviourally invasive of the four processors, being entirely undisclosed)",
+      "severity": "High",
+      "pet_mitigations": ["transparency: a real privacy notice + consent UI (MIT-07)", "privacy-by-default: gate non-essential tags behind opt-in"],
+      "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR", "SEC-CONSENT-PRE-FIRING"]
+    },
+    {
+      "category": "Non-compliance",
+      "applicable": true,
+      "harm_scenario": "0/11 GDPR Art.13 elements present (art13_completeness.json completeness_score_pct=0.0); ePrivacy Directive Art.5(3) cookie-consent requirement not met for any of the 9 first-party tracking cookies; the jurisdiction caveat (assumption_log.json A4) means GDPR's direct applicability is not certain, but Belarus's own Law No. 99-Z likely applies regardless, and neither framework's requirements are met.",
+      "probability": "high (confirmed structural gap, not a probabilistic risk)",
+      "impact": "high (regulatory exposure, reputational -- and the FIPs checklist below shows 6 of 8 principles unmet)",
+      "severity": "High",
+      "pet_mitigations": ["DPIA if the business ever scales EU-facing marketing", "privacy-by-default config", "MIT-07/MIT-08"],
+      "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR"]
+    }
+  ],
+  "fips_checklist": [
+    {"principle": "Collection limitation", "evidence": "minimization_audit.json: name/phone/msg fields have no stated purpose to compare against -- cannot confirm limitation", "status": "yellow"},
+    {"principle": "Data quality", "evidence": "No validation/sanitization behaviour observed on the lead form (not live-tested)", "status": "yellow"},
+    {"principle": "Purpose specification", "evidence": "Zero purpose statement exists anywhere for any collected/tracked data", "status": "red"},
+    {"principle": "Use limitation", "evidence": "Cannot assess cross-purpose use (e.g. analytics data reused for marketing) without a stated purpose to compare against", "status": "red"},
+    {"principle": "Security safeguards", "evidence": "Mixed: strong TLS transport (A+) but missing cookie flags, missing security headers, EOL PHP runtime", "status": "yellow"},
+    {"principle": "Openness", "evidence": "No privacy policy URL anywhere; no security.txt", "status": "red"},
+    {"principle": "Individual participation", "evidence": "No DSR (data subject rights) mechanism/contact found", "status": "red"},
+    {"principle": "Accountability", "evidence": "No DPO/privacy contact found anywhere on the site", "status": "red"}
+  ],
+  "fips_summary": "6 of 8 FIPs principles are red (unmet), 2 yellow (partially/indeterminate), 0 green."
+}

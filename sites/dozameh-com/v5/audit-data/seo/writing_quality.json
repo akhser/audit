@@ -1,0 +1,212 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:47:13Z",
+  "status": "PART",
+  "reason": "Computed on <main> content text (nav/header/footer boilerplate excluded) from the same 12-URL sample. flesch_kincaid_grade/smog_index/gunning_fog are English-calibrated syllable-count formulas and are left null for Russian content (same convention v5 used for Polish on botanic.com.pl); LIX (language-agnostic word/sentence-length formula) is populated. passive_voice_pct uses a regex heuristic over Russian reflexive/mediopassive verb endings (-ается/-аются/-ился/-илась/-ились/-ялся/-ялась/-ялись/-уется/-уются), a directional proxy comparable in confidence tier to [KING]'s entity-salience-as-proxy framing in seo-audit-prompt-v3.md D7 - not a validated morphological parse (spaCy/pymorphy2 unavailable in this environment). textstat (OSS) is installed and available but its formulas assume English syllable structure.",
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_desktop",
+      "lang": "ru-RU",
+      "word_count": 294,
+      "sentence_count": 20,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 72.9,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 10.0,
+      "avg_sentence_length": 14.7,
+      "repeated_phrase_signal": 0.007,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_desktop",
+      "lang": "ru-RU",
+      "word_count": 51,
+      "sentence_count": 1,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 111.8,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 51.0,
+      "repeated_phrase_signal": 0.0,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "template": "category_desktop",
+      "lang": "ru-RU",
+      "word_count": 662,
+      "sentence_count": 32,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 71.6,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 15.6,
+      "avg_sentence_length": 20.7,
+      "repeated_phrase_signal": 0.082,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 246,
+      "sentence_count": 12,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 64.0,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 20.5,
+      "repeated_phrase_signal": 0.033,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 170,
+      "sentence_count": 10,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 65.8,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 17.0,
+      "repeated_phrase_signal": 0.226,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 127,
+      "sentence_count": 6,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 74.7,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 21.2,
+      "repeated_phrase_signal": 0.16,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 168,
+      "sentence_count": 9,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 71.6,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 18.7,
+      "repeated_phrase_signal": 0.108,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 132,
+      "sentence_count": 10,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 68.5,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 13.2,
+      "repeated_phrase_signal": 0.031,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 122,
+      "sentence_count": 9,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 71.8,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 11.1,
+      "avg_sentence_length": 13.6,
+      "repeated_phrase_signal": 0.033,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "template": "product_desktop",
+      "lang": "ru-RU",
+      "word_count": 156,
+      "sentence_count": 14,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 61.1,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 11.1,
+      "repeated_phrase_signal": 0.026,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "template": "other",
+      "lang": "ru-RU",
+      "word_count": 274,
+      "sentence_count": 18,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 71.8,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 44.4,
+      "avg_sentence_length": 15.2,
+      "repeated_phrase_signal": 0.022,
+      "score": null
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "template": "other",
+      "lang": "ru-RU",
+      "word_count": 403,
+      "sentence_count": 31,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 69.1,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 0.0,
+      "avg_sentence_length": 13.0,
+      "repeated_phrase_signal": 0.017,
+      "score": null
+    }
+  ]
+}

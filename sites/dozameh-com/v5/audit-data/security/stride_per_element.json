@@ -1,0 +1,115 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:24:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_stride_pass_per_dfd_element",
+  "note": "No schema registered (not a gate_check.py blocking gate; feeds security cat1 via detection_rules.json override). Per-element STRIDE, referencing dfd.mermaid IDs and finding IDs from security/findings.json. Session (P1/DS1) modeled as TWO passes per Shostack S4: wire (DF7-adjacent cookie-on-HTTP) and cache (DS1 server-side store).",
+  "elements": [
+    {
+      "dfd_id": "TB1",
+      "element_type": "trust_boundary",
+      "stride": {
+        "spoofing": "On-path attacker on the plaintext-HTTP leg (enabled by SEC-NO-HTTPS-UPGRADE + SEC-HTTPS-DOWNGRADE-REDIRECT) can spoof dozameh.com content to a first-time visitor.",
+        "tampering": "Same plaintext-HTTP window permits response tampering (malicious JS injection into the unencrypted page).",
+        "repudiation": "n/a at this element",
+        "information_disclosure": "PHPSESSID (no Secure flag) and full page content are readable in transit on the plaintext leg.",
+        "denial_of_service": "not assessed (out of passive-observer scope)",
+        "elevation_of_privilege": "n/a at this element"
+      },
+      "primary_findings": ["SEC-NO-HTTPS-UPGRADE", "SEC-HTTPS-DOWNGRADE-REDIRECT", "SEC-COOKIE-INSECURE-FLAGS"]
+    },
+    {
+      "dfd_id": "P2",
+      "element_type": "process",
+      "stride": {
+        "spoofing": "Login form at /manager/ not tested (no credentials, active-testing not authorized) -- rate-limiting/lockout posture unknown (recorded NONE, not assumed-safe).",
+        "tampering": "n/a (no code-exec surface observed from outside)",
+        "repudiation": "not assessed -- server-side audit logging is owner-only and unreachable (BLK-OWNER)",
+        "information_disclosure": "PHP/7.2.34 version disclosed via X-Powered-By -- SEC-PHP-EOL-DISCLOSED, this audit's top finding.",
+        "denial_of_service": "not assessed",
+        "elevation_of_privilege": "An EOL PHP runtime with 5.7 years of unpatched core-language CVEs sitting directly behind the admin/session boundary is the single highest-leverage elevation-of-privilege risk in this DFD -- any unpatched PHP-core RCE/deserialization CVE from the last 5+ years is a candidate, though none was independently confirmed exploitable this run (passive-only)."
+      },
+      "primary_findings": ["SEC-PHP-EOL-DISCLOSED"]
+    },
+    {
+      "dfd_id": "P1_session_wire",
+      "element_type": "data_flow_pass_1_of_2 (Shostack S4 -- session-as-wire-data)",
+      "stride": {
+        "spoofing": "n/a",
+        "tampering": "Session cookie value could be modified in-flight on the unprotected HTTP leg.",
+        "repudiation": "n/a",
+        "information_disclosure": "PHPSESSID value observable on the unprotected HTTP leg (missing Secure flag + reachable plaintext channel).",
+        "denial_of_service": "n/a",
+        "elevation_of_privilege": "If the manager-panel session ever shares the same cookie mechanics (both surfaces set PHPSESSID), a captured front-end session ID pattern gives some insight into session-ID entropy/format, though privilege boundaries between front-end and manager sessions were not tested."
+      },
+      "primary_findings": ["SEC-COOKIE-INSECURE-FLAGS", "SEC-NO-HTTPS-UPGRADE"]
+    },
+    {
+      "dfd_id": "DS1_session_cache",
+      "element_type": "data_flow_pass_2_of_2 (Shostack S4 -- session-as-server-store)",
+      "stride": {
+        "spoofing": "not assessed (server-side session-fixation/regeneration behaviour requires an authenticated test, owner-scoped)",
+        "tampering": "not assessed (owner-scoped)",
+        "repudiation": "not assessed (owner-scoped, server logs unreachable)",
+        "information_disclosure": "not directly assessed; PHP's default session handler (file-based) inherits whatever file-permission hygiene the PHP 7.2.34 host has -- not independently verifiable from outside.",
+        "denial_of_service": "not assessed",
+        "elevation_of_privilege": "not assessed"
+      },
+      "primary_findings": [],
+      "coverage_note": "This pass is intentionally mostly BLK-OWNER -- server-side session-store internals are not observable from outside_observer posture. Recorded per Shostack S4's requirement to model both passes explicitly rather than silently collapsing them into one, even when one pass is mostly unobservable."
+    },
+    {
+      "dfd_id": "DF1-b_and_DF3_DF4",
+      "element_type": "data_flow (page response + tag-loader fan-out)",
+      "stride": {
+        "spoofing": "n/a",
+        "tampering": "No SRI on 3 CDN-loaded scripts (SEC-SRI-MISSING); no CSP to constrain what can execute if any of those CDNs or the origin itself is compromised.",
+        "repudiation": "n/a",
+        "information_disclosure": "SEC-CONSENT-PRE-FIRING -- ad/analytics/session-replay data leaves the browser toward E2/E3 before any consent gate exists (because none exists at all).",
+        "denial_of_service": "n/a",
+        "elevation_of_privilege": "Bootstrap 3.3.7 + jQuery 1.12.4 XSS advisories (SEC-SUPPLY-BOOTSTRAP-XSS, SEC-SUPPLY-JQUERY-XSS) are the concrete client-side code-execution vector; no CSP (SEC-HEADERS-MISSING) means a successful XSS has no defense-in-depth backstop."
+      },
+      "primary_findings": ["SEC-SRI-MISSING", "SEC-CONSENT-PRE-FIRING", "SEC-SUPPLY-BOOTSTRAP-XSS", "SEC-SUPPLY-JQUERY-XSS", "SEC-HEADERS-MISSING"]
+    },
+    {
+      "dfd_id": "DF2-a_DF2-b_lead_form",
+      "element_type": "data_flow (orderCall lead-form submission)",
+      "stride": {
+        "spoofing": "No CSRF token on the form -- SEC-CSRF-POSTURE-WEAK; a cross-site page can trigger spam submissions.",
+        "tampering": "not independently tested (no live submission)",
+        "repudiation": "not assessed (owner-scoped)",
+        "information_disclosure": "name/phone/msg fields have no stated purpose or retention anywhere on the site (SEC-ART13-UNDECLARED-PROCESSOR covers the site-wide gap; this is its most concrete instance since it is actual first-party-collected PII, not just tracking).",
+        "denial_of_service": "No rate-limit signal observed (no Retry-After/X-RateLimit-* headers seen on any response this run; not confirmed via repeated submission, which was not attempted).",
+        "elevation_of_privilege": "n/a"
+      },
+      "primary_findings": ["SEC-CSRF-POSTURE-WEAK", "SEC-ART13-UNDECLARED-PROCESSOR"]
+    },
+    {
+      "dfd_id": "E1_reverse_tabnabbing_surface",
+      "element_type": "data_flow (outbound target=_blank links)",
+      "stride": {
+        "spoofing": "A future-compromised or malicious destination among the 6 target=_blank links could use window.opener to navigate the dozameh.com tab to a spoofed page.",
+        "tampering": "same mechanism, content-tampering variant",
+        "repudiation": "n/a",
+        "information_disclosure": "n/a",
+        "denial_of_service": "n/a",
+        "elevation_of_privilege": "n/a"
+      },
+      "primary_findings": ["SEC-REVERSE-TABNABBING"]
+    },
+    {
+      "dfd_id": "TB2",
+      "element_type": "trust_boundary",
+      "stride": {
+        "spoofing": "n/a",
+        "tampering": "n/a",
+        "repudiation": "No consent-event log exists to demonstrate what was disclosed/consented to at what time -- relevant if a future DSR or regulator inquiry occurs.",
+        "information_disclosure": "The core finding of this audit's privacy axis: 4 processor classes receive data with zero visitor-facing disclosure (SEC-ART13-UNDECLARED-PROCESSOR).",
+        "denial_of_service": "n/a",
+        "elevation_of_privilege": "n/a"
+      },
+      "primary_findings": ["SEC-ART13-UNDECLARED-PROCESSOR", "SEC-CONSENT-PRE-FIRING"]
+    }
+  ]
+}

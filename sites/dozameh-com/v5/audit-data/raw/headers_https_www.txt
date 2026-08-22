@@ -1,0 +1,10 @@
+HTTP/2 301 
+server: nginx/1.30.2
+date: Sat, 08 Aug 2026 06:03:27 GMT
+content-type: text/html; charset=iso-8859-1
+content-length: 227
+location: http://dozameh.com/
+cache-control: max-age=0
+expires: Sat, 08 Aug 2026 06:03:27 GMT
+strict-transport-security: max-age=31536000;
+

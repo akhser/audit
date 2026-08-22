@@ -1,0 +1,2442 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 16,
+            "y": 565,
+            "w": 358,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Силосы для хранения зерна",
+          "bounding_rect": {
+            "x": 33,
+            "y": 790,
+            "w": 185,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 16,
+            "y": 313,
+            "w": 358,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Комбикормовые линии",
+          "bounding_rect": {
+            "x": 33,
+            "y": 538,
+            "w": 149,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 16,
+            "y": 603,
+            "w": 358,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Грануляторы",
+          "bounding_rect": {
+            "x": 33,
+            "y": 828,
+            "w": 84,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 16,
+            "y": 313,
+            "w": 358,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "1/14 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 14 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 14 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "14 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "home",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 45,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 626,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Силосы для хранения зерна",
+          "bounding_rect": {
+            "x": 48,
+            "y": 414,
+            "w": 185,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 479,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Комбикормовые линии",
+          "bounding_rect": {
+            "x": 48,
+            "y": 704,
+            "w": 149,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 626,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "1/13 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 13 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 13 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "13 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "category (products index)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 45,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Каталог",
+          "bounding_rect": {
+            "x": 120,
+            "y": 508,
+            "w": 51,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 32,
+            "y": 626,
+            "w": 326,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Мельница для зерна (дробилка) всасывающая H-119/0 7,5 кВт",
+          "bounding_rect": {
+            "x": 49,
+            "y": 399,
+            "w": 210,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 32,
+            "y": 592,
+            "w": 326,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Мельница для зерна (дробилка) всасывающая H-119/1 11 кВт",
+          "bounding_rect": {
+            "x": 49,
+            "y": 798,
+            "w": 210,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 32,
+            "y": 313,
+            "w": 326,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Мельница для зерна (дробилка) всасывающая H-119/2 15 кВт",
+          "bounding_rect": {
+            "x": 49,
+            "y": 538,
+            "w": 210,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 32,
+            "y": 626,
+            "w": 326,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "1/16 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 16 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 16 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "16 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "subcategory (drobilki)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 45,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Каталог",
+          "bounding_rect": {
+            "x": 120,
+            "y": 508,
+            "w": 51,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 626,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Дробилка для сена Н119/SN 22 кВт",
+          "bounding_rect": {
+            "x": 48,
+            "y": 414,
+            "w": 230,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 479,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "role": "a",
+          "accessible_name": "Дробилка для сена Н119/SN 30 кВт",
+          "bounding_rect": {
+            "x": 48,
+            "y": 704,
+            "w": 230,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 31,
+            "y": 626,
+            "w": 328,
+            "h": 218
+          },
+          "focus_visible": true,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "1/14 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 14 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 14 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "14 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "product detail",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 60,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 30,
+            "y": 757,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 30,
+            "y": 789,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 30,
+            "y": 414,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 30,
+            "y": 446,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 496,
+            "w": 41,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 86,
+            "y": 496,
+            "w": 39,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 125,
+            "y": 496,
+            "w": 44,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 30,
+            "y": 593,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "beldozameh@mail.ru",
+          "bounding_rect": {
+            "x": 30,
+            "y": 669,
+            "w": 133,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "input#name",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 30,
+            "y": 779,
+            "w": 330,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "input#email",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 30,
+            "y": 405,
+            "w": 330,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "input#phone",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 30,
+            "y": 481,
+            "w": 330,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "textarea#msg",
+          "role": "textarea",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 30,
+            "y": 557,
+            "w": 330,
+            "h": 214
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.row>div.col-md-12>form.ajax_form>button.btn",
+          "role": "button",
+          "accessible_name": "Отправить",
+          "bounding_rect": {
+            "x": 30,
+            "y": 786,
+            "w": 95,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7 (4722) 37-59-06",
+          "bounding_rect": {
+            "x": 101,
+            "y": 414,
+            "w": 120,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "info@dag31.ru",
+          "bounding_rect": {
+            "x": 77,
+            "y": 436,
+            "w": 92,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7-980-377-77-76",
+          "bounding_rect": {
+            "x": 65,
+            "y": 490,
+            "w": 112,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7-915-560-32-49",
+          "bounding_rect": {
+            "x": 65,
+            "y": 544,
+            "w": 112,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7 (4722) 37-22-74",
+          "bounding_rect": {
+            "x": 101,
+            "y": 598,
+            "w": 120,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "atbasar_too@mail.ru",
+          "bounding_rect": {
+            "x": 80,
+            "y": 784,
+            "w": 130,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7 776-192-75-57",
+          "bounding_rect": {
+            "x": 207,
+            "y": 806,
+            "w": 112,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+7 776-193-74-47",
+          "bounding_rect": {
+            "x": 30,
+            "y": 806,
+            "w": 309,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 55,
+            "y": 414,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 55,
+            "y": 446,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 55,
+            "y": 478,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 33,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 55,
+            "y": 510,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 34,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 59,
+            "y": 542,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 35,
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "beldozameh@mail.ru",
+          "bounding_rect": {
+            "x": 74,
+            "y": 574,
+            "w": 133,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 36,
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "dozameh",
+          "bounding_rect": {
+            "x": 78,
+            "y": 606,
+            "w": 58,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 37,
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "role": "a",
+          "accessible_name": "Условия",
+          "bounding_rect": {
+            "x": 173,
+            "y": 490,
+            "w": 46,
+            "h": 13
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 38,
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 227,
+            "y": 485,
+            "w": 130,
+            "h": 24
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 39,
+          "selector": "ymaps>ymaps.ymaps-2-1-79-listbox>ymaps.ymaps-2-1-79-listbox__panel>ymaps.ymaps-2-1-79-listbox__list",
+          "role": "ymaps",
+          "accessible_name": "СхемаСпутникГибридПанорамы",
+          "bounding_rect": {
+            "x": 204,
+            "y": -7174,
+            "w": 107,
+            "h": 120
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 40,
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 41,
+            "y": -18204,
+            "w": 197,
+            "h": 28
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        },
+        {
+          "index": 41,
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "role": "a",
+          "accessible_name": "Мы на youtube",
+          "bounding_rect": {
+            "x": 113,
+            "y": 574,
+            "w": 120,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 42,
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "role": "a",
+          "accessible_name": "Новости",
+          "bounding_rect": {
+            "x": 0,
+            "y": 697,
+            "w": 84,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 43,
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "role": "a",
+          "accessible_name": "Статьи",
+          "bounding_rect": {
+            "x": 88,
+            "y": 697,
+            "w": 75,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 44,
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "role": "a",
+          "accessible_name": "О нас",
+          "bounding_rect": {
+            "x": 167,
+            "y": 697,
+            "w": 67,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 45,
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "role": "a",
+          "accessible_name": "отзывов",
+          "bounding_rect": {
+            "x": 244,
+            "y": 753,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 46,
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": "Разработка сайтов под ключ",
+          "bounding_rect": {
+            "x": 15,
+            "y": 815,
+            "w": 186,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 47,
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": "SEO аудит сайта",
+          "bounding_rect": {
+            "x": 255,
+            "y": 815,
+            "w": 111,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "2/48 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "2 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "ymaps>ymaps.ymaps-2-1-79-listbox>ymaps.ymaps-2-1-79-listbox__panel>ymaps.ymaps-2-1-79-listbox__list"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 48 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "48 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "contact/order form",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 45,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 624,
+            "w": 300,
+            "h": 171
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "role": "a",
+          "accessible_name": "BelDozaMech на выставке «Белагро-2019»",
+          "bounding_rect": {
+            "x": 45,
+            "y": 798,
+            "w": 300,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "role": "a",
+          "accessible_name": "Читать далее...",
+          "bounding_rect": {
+            "x": 219,
+            "y": 405,
+            "w": 126,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 475,
+            "w": 300,
+            "h": 171
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "role": "a",
+          "accessible_name": "«БелДозаМех» примет участие в выставке «Белагро-2019»",
+          "bounding_rect": {
+            "x": 45,
+            "y": 660,
+            "w": 300,
+            "h": 66
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "role": "a",
+          "accessible_name": "Читать далее...",
+          "bounding_rect": {
+            "x": 219,
+            "y": 810,
+            "w": 126,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 337,
+            "w": 300,
+            "h": 171
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "role": "a",
+          "accessible_name": "Новая услуга «БелДозаМех»: предлагаем кормоцеха под ключ",
+          "bounding_rect": {
+            "x": 45,
+            "y": 522,
+            "w": 300,
+            "h": 88
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "role": "a",
+          "accessible_name": "Читать далее...",
+          "bounding_rect": {
+            "x": 219,
+            "y": 695,
+            "w": 126,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 674,
+            "w": 300,
+            "h": 171
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "role": "a",
+          "accessible_name": "Модернизированное сито DOZAMECH: новый уровень обработки и транспортировки льнян",
+          "bounding_rect": {
+            "x": 45,
+            "y": 367,
+            "w": 300,
+            "h": 110
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "role": "a",
+          "accessible_name": "Читать далее...",
+          "bounding_rect": {
+            "x": 219,
+            "y": 562,
+            "w": 126,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 45,
+            "y": 632,
+            "w": 300,
+            "h": 171
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "role": "a",
+          "accessible_name": "Продукция «БелДозаМех» сертифицирована в соответствии с требованиями Таможенного",
+          "bounding_rect": {
+            "x": 45,
+            "y": 732,
+            "w": 300,
+            "h": 110
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "role": "a",
+          "accessible_name": "Читать далее...",
+          "bounding_rect": {
+            "x": 219,
+            "y": 405,
+            "w": 126,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "1/23 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 23 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 23 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "23 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "blog/info (news)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 45,
+            "y": 213,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 45,
+            "y": 239,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 45,
+            "y": 264,
+            "w": 300,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 244,
+            "y": 301,
+            "w": 40,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 284,
+            "y": 301,
+            "w": 33,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 317,
+            "y": 301,
+            "w": 28,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "accessible_name": "Toggle navigation",
+          "bounding_rect": {
+            "x": 315,
+            "y": 433,
+            "w": 44,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "role": "a",
+          "accessible_name": "Главная",
+          "bounding_rect": {
+            "x": 45,
+            "y": 508,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-15",
+          "bounding_rect": {
+            "x": 55,
+            "y": 414,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 55,
+            "y": 446,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 674-74-63",
+          "bounding_rect": {
+            "x": 55,
+            "y": 478,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (29) 787-38-89",
+          "bounding_rect": {
+            "x": 55,
+            "y": 510,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "role": "a",
+          "accessible_name": "+375 (152) 55-99-16",
+          "bounding_rect": {
+            "x": 59,
+            "y": 542,
+            "w": 128,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "beldozameh@mail.ru",
+          "bounding_rect": {
+            "x": 74,
+            "y": 574,
+            "w": 133,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "role": "a",
+          "accessible_name": "dozameh",
+          "bounding_rect": {
+            "x": 78,
+            "y": 606,
+            "w": 58,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "role": "a",
+          "accessible_name": "Условия",
+          "bounding_rect": {
+            "x": 173,
+            "y": 501,
+            "w": 46,
+            "h": 13
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 227,
+            "y": 495,
+            "w": 130,
+            "h": 24
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "ymaps>ymaps.ymaps-2-1-79-listbox>ymaps.ymaps-2-1-79-listbox__panel>ymaps.ymaps-2-1-79-listbox__list",
+          "role": "ymaps",
+          "accessible_name": "СхемаСпутникГибридПанорамы",
+          "bounding_rect": {
+            "x": 204,
+            "y": -8832,
+            "w": 107,
+            "h": 120
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 18,
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 41,
+            "y": -19862,
+            "w": 197,
+            "h": 28
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        },
+        {
+          "index": 19,
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "role": "a",
+          "accessible_name": "Мы на youtube",
+          "bounding_rect": {
+            "x": 113,
+            "y": 584,
+            "w": 120,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "role": "a",
+          "accessible_name": "Новости",
+          "bounding_rect": {
+            "x": 0,
+            "y": 703,
+            "w": 84,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "role": "a",
+          "accessible_name": "Статьи",
+          "bounding_rect": {
+            "x": 88,
+            "y": 703,
+            "w": 75,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "role": "a",
+          "accessible_name": "О нас",
+          "bounding_rect": {
+            "x": 167,
+            "y": 703,
+            "w": 67,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "role": "a",
+          "accessible_name": "Контакты",
+          "bounding_rect": {
+            "x": 239,
+            "y": 703,
+            "w": 90,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "role": "a",
+          "accessible_name": "отзывов",
+          "bounding_rect": {
+            "x": 244,
+            "y": 753,
+            "w": 53,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": "Разработка сайтов под ключ",
+          "bounding_rect": {
+            "x": 15,
+            "y": 815,
+            "w": 186,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "role": "a",
+          "accessible_name": "SEO аудит сайта",
+          "bounding_rect": {
+            "x": 255,
+            "y": 815,
+            "w": 111,
+            "h": 16
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        }
+      ],
+      "skip_links": [],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "2/27 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "2 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "ymaps>ymaps.ymaps-2-1-79-listbox>ymaps.ymaps-2-1-79-listbox__panel>ymaps.ymaps-2-1-79-listbox__list"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 27 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "fail",
+          "detail": "No skip-to-content (or other bypass-blocks) link detected on this template."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "27 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "404 (nonexistent path)",
+      "http_status": 404
+    }
+  ]
+}

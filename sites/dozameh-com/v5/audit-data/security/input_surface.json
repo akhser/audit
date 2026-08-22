@@ -1,0 +1,42 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:36:00Z",
+  "status": "PART",
+  "reason": "Static analysis of the fetched first-party JS (script.js, ajaxform/default.js) plus the D9-style sink/source regex pass v6 specifies. Dynamic confirmation (actually submitting the form, actually triggering a candidate sink) was NOT performed -- active-testing is not authorized this run. Every row below is a passive candidate, not a confirmed exploit; this is stated explicitly per Gate-3 no-fabrication discipline rather than left ambiguous.",
+  "source": "static_regex_scan_of_fetched_first_party_js",
+  "sinks_sources_scan": {
+    "files_scanned": ["assets/templates/js/script.js (1.4KB, full content reviewed)", "assets/components/ajaxform/js/default.js (4.9KB, full content reviewed)"],
+    "dangerous_sinks_found": {
+      "innerHTML": 0,
+      "outerHTML": 0,
+      "document_write": 2,
+      "eval": 0,
+      "insertAdjacentHTML": 0,
+      "Function_ctor": 0
+    },
+    "document_write_detail": "Both hits are in ajaxform/default.js, conditionally polyfilling jquery.form.min.js / jquery.jgrowl.min.js via a fixed, non-attacker-controllable afConfig['assetsUrl'] string (first-party MODX asset path config, not derived from location.search/hash/referrer/postMessage). Low risk as used.",
+    "redirect_sinks": {"location_href_assign": 0, "location_replace": 0, "location_assign": 0, "window_open": 0, "top_location": 0, "parent_location": 0},
+    "opener_patterns": {"window_opener_dot_access": 0, "document_domain_write": 0},
+    "prototype_pollution_patterns": {"object_assign_untrusted": 0, "dot_prototype_write": 0, "proto_write": 0},
+    "postmessage_listeners": {"count": 0, "without_origin_check": 0},
+    "sources_referenced": {"location_search": 0, "location_hash": 0, "document_referrer": 0, "window_name": 0}
+  },
+  "note_on_vendor_bundles": "jQuery/Bootstrap/Owl Carousel/Fancybox minified bundles were NOT byte-scanned for sink patterns beyond their version-banner extraction (see retire_js.json) -- their known-CVE status (cve_exposure.json) is the operative risk signal for those files rather than a fresh custom static-analysis pass, since they are unmodified third-party code whose vulnerability history is already externally documented (OSV.dev).",
+  "csrf_posture": {
+    "stateful_forms_observed": 2,
+    "forms_with_csrf_token": 0,
+    "session_cookie_samesite": "not_set (browser-default Lax applies)",
+    "verdict": "SEC-CSRF-POSTURE-WEAK -- no explicit csrf/_token/X-CSRF-Token field or header found in either the orderCall form markup or the ajaxform library; only implicit browser-default SameSite=Lax stands between a cross-site page and a forged submission"
+  },
+  "cors_surface": {
+    "distinct_first_party_api_hosts_observed": ["dozameh.com (via /assets/components/ajaxform/js/action.php)"],
+    "forged_origin_preflight_test_performed": false,
+    "reason_not_performed": "Sending an OPTIONS request with a forged Origin header is directed testing of a specific endpoint's response to a request no real user's browser would generate outside an actual cross-origin fetch; this run's explicit instruction restricts probing to what a normal browser page load would generate, so this specific v6.5-PASSIVE-EXTRAS item is deliberately left un-performed rather than run under a looser interpretation than the run's own legality posture. Passive observation instead: no Access-Control-Allow-Origin header was observed on any normal-load response (Mozilla Observatory's own CORS test independently agrees: 'cross-origin-resource-sharing-not-implemented', scored a pass).",
+    "verdict": "not_tested_by_design -- recorded as NONE with reason, not silently dropped"
+  },
+  "server_side_template_injection_ssrf_candidates": {
+    "url_like_form_field_names_observed": [],
+    "verdict": "no redirect_to/callback/url-style form field names observed in the lead form or search form; no SSTI-pattern reflected content observed on the 404/homepage bodies fetched this run"
+  },
+  "finding_refs": ["SEC-CSRF-POSTURE-WEAK"]
+}

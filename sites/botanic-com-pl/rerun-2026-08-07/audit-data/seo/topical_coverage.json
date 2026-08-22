@@ -1,0 +1,131 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:33:01Z",
+  "status": "BLK-PASS",
+  "reason": "sentence_transformers_unavailable_or_failed",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "corpus_size": 24,
+  "clusters": [],
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-i-klomby",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/wiaty-samochodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-szklarni",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-domowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/prysznice-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-sauny",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/altany-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/domki-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/hustawki-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/klomby-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/kompostowniki",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie/2",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Podaruj-radosc-z-Bonem-Podarunkowym-Botanic/43",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/Kurniki",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/tunele-ogrodowe-z-poliweglanu",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/duze-szklarnie-ogrodowe",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-rolnik",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-partner",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "cluster_id": -1,
+      "intent": "unknown"
+    }
+  ]
+}

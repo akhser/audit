@@ -1,0 +1,169 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "caveat": "Flesch-Kincaid grade is an English-calibrated readability formula; dozameh.com content is Russian. The grade below is a rough cross-lingual proxy (sentence/word length), NOT a validated Russian readability score. Treated as directional only.",
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 21.9,
+        "sentences": 47,
+        "words": 525
+      },
+      "cta_check": {
+        "checked": 11,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "home"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 22.4,
+        "sentences": 11,
+        "words": 178
+      },
+      "cta_check": {
+        "checked": 7,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "category (products index)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 18,
+        "sentences": 30,
+        "words": 417
+      },
+      "cta_check": {
+        "checked": 7,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "subcategory (drobilki)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 20.4,
+        "sentences": 28,
+        "words": 393
+      },
+      "cta_check": {
+        "checked": 7,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "product detail"
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "flesch_kincaid_approx": {
+        "grade": 17.9,
+        "sentences": 29,
+        "words": 242
+      },
+      "cta_check": {
+        "checked": 8,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "contact/order form"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "flesch_kincaid_approx": {
+        "grade": 18.1,
+        "sentences": 21,
+        "words": 179
+      },
+      "cta_check": {
+        "checked": 12,
+        "vague_count": 9,
+        "vague_examples": [
+          "Toggle navigation",
+          "Читать далее...",
+          "Читать далее..."
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "blog/info (news)"
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "flesch_kincaid_approx": {
+        "grade": 18.4,
+        "sentences": 12,
+        "words": 142
+      },
+      "cta_check": {
+        "checked": 7,
+        "vague_count": 4,
+        "vague_examples": [
+          "Toggle navigation",
+          "Мы на youtube",
+          "×"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": true,
+        "phone_in_header": true
+      },
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

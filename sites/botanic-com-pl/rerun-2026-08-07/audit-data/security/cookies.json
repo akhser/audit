@@ -1,0 +1,100 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:21Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "playwright_cdp_context_cookies_session_capture_plus_observatory_cookies_test",
+  "note": "Cookies read from a real Playwright CDP session on https://botanic.com.pl (run_clean_1). String host, no Secure/HttpOnly on several.",
+  "total_cookies_observed": 9,
+  "cookies": [
+    {
+      "name": "rngstHash",
+      "domain": "botanic.com.pl",
+      "expires": 1820678307.932424,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 74
+    },
+    {
+      "name": "rngst",
+      "domain": "botanic.com.pl",
+      "expires": 1820678298.979338,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 70
+    },
+    {
+      "name": "rngst1",
+      "domain": "botanic.com.pl",
+      "expires": 1786118607,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 81
+    },
+    {
+      "name": "rngst2",
+      "domain": "botanic.com.pl",
+      "expires": 1817654300,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 264
+    },
+    {
+      "name": "rngst_callback",
+      "domain": "botanic.com.pl",
+      "expires": 1786120100,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 590
+    },
+    {
+      "name": "fp_ccid",
+      "domain": "botanic.com.pl",
+      "expires": 1817222306,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "size": 47
+    },
+    {
+      "name": "fp_sid",
+      "domain": "botanic.com.pl",
+      "expires": -1,
+      "session": true,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax",
+      "size": 46
+    },
+    {
+      "name": "ccid",
+      "domain": ".edrone.me",
+      "expires": 1820678307.263631,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 72
+    },
+    {
+      "name": "e_dv_undefined",
+      "domain": ".edrone.me",
+      "expires": 1786147200.263887,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 15
+    }
+  ],
+  "observatory_cookies_result": "cookies-not-found",
+  "finding_refs": [
+    "H3"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:52Z",
+  "status": "FULL",
+  "reason": null,
+  "comparison_matrix": [
+    {
+      "host": "botanic.com.pl",
+      "role": "target",
+      "observatory_grade": "F",
+      "observatory_score": 0,
+      "ssl_labs_grade_max": "A"
+    },
+    {
+      "host": "gardenia.pl",
+      "role": "peer",
+      "observatory_grade": "D-",
+      "observatory_score": 25
+    },
+    {
+      "host": "garden-point.pl",
+      "role": "peer",
+      "observatory_grade": "F",
+      "observatory_score": 0
+    },
+    {
+      "host": "leroymerlin.pl",
+      "role": "peer",
+      "observatory_grade": "D+",
+      "observatory_score": 40
+    }
+  ],
+  "headline_takeaway": "Target sits at Observatory grade F (score 0); peer garden retailers scored ['D-', 'F', 'D+'] on the same axis the same day."
+}

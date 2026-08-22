@@ -1,0 +1,4415 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:52:37Z",
+  "status": "FULL",
+  "source": "CDP Accessibility.getFullAXTree (Chromium)",
+  "url": "https://dozameh.com/",
+  "template": "home_mobile",
+  "node_count": 853,
+  "nodes": [
+    {
+      "nodeId": "1",
+      "role": "RootWebArea",
+      "name": "Сельхозоборудование в Беларуси, продажа сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "44"
+      ]
+    },
+    {
+      "nodeId": "44",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "93"
+      ]
+    },
+    {
+      "nodeId": "93",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "94",
+        "193",
+        "259",
+        "301",
+        "304",
+        "372",
+        "413",
+        "451",
+        "676",
+        "725",
+        "728",
+        "730",
+        "732",
+        "734",
+        "736",
+        "738"
+      ]
+    },
+    {
+      "nodeId": "94",
+      "role": "banner",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "17"
+      ]
+    },
+    {
+      "nodeId": "193",
+      "role": "main",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "194"
+      ]
+    },
+    {
+      "nodeId": "259",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "260"
+      ]
+    },
+    {
+      "nodeId": "260",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "261",
+        "264"
+      ]
+    },
+    {
+      "nodeId": "261",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "262"
+      ]
+    },
+    {
+      "nodeId": "262",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "263"
+      ]
+    },
+    {
+      "nodeId": "264",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "265",
+        "271",
+        "277",
+        "283",
+        "289",
+        "295"
+      ]
+    },
+    {
+      "nodeId": "265",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "266"
+      ]
+    },
+    {
+      "nodeId": "271",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "272"
+      ]
+    },
+    {
+      "nodeId": "277",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "278"
+      ]
+    },
+    {
+      "nodeId": "283",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "284"
+      ]
+    },
+    {
+      "nodeId": "289",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "290"
+      ]
+    },
+    {
+      "nodeId": "295",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "296"
+      ]
+    },
+    {
+      "nodeId": "301",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "302"
+      ]
+    },
+    {
+      "nodeId": "302",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "303"
+      ]
+    },
+    {
+      "nodeId": "304",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "305"
+      ]
+    },
+    {
+      "nodeId": "305",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "306",
+        "307",
+        "323",
+        "371"
+      ]
+    },
+    {
+      "nodeId": "306",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "818"
+      ]
+    },
+    {
+      "nodeId": "307",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "308",
+        "313",
+        "318"
+      ]
+    },
+    {
+      "nodeId": "323",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "324"
+      ]
+    },
+    {
+      "nodeId": "371",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "372",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "373"
+      ]
+    },
+    {
+      "nodeId": "373",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "374",
+        "376"
+      ]
+    },
+    {
+      "nodeId": "374",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "375"
+      ]
+    },
+    {
+      "nodeId": "375",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "376",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "377"
+      ]
+    },
+    {
+      "nodeId": "377",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "378"
+      ]
+    },
+    {
+      "nodeId": "413",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "414"
+      ]
+    },
+    {
+      "nodeId": "414",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "415",
+        "418"
+      ]
+    },
+    {
+      "nodeId": "415",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "416"
+      ]
+    },
+    {
+      "nodeId": "416",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "417"
+      ]
+    },
+    {
+      "nodeId": "418",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "419",
+        "437",
+        "440"
+      ]
+    },
+    {
+      "nodeId": "451",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "453"
+      ]
+    },
+    {
+      "nodeId": "453",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "454"
+      ]
+    },
+    {
+      "nodeId": "454",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "455",
+        "492"
+      ]
+    },
+    {
+      "nodeId": "455",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "456",
+        "458"
+      ]
+    },
+    {
+      "nodeId": "492",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "493"
+      ]
+    },
+    {
+      "nodeId": "676",
+      "role": "contentinfo",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "677",
+        "689"
+      ]
+    },
+    {
+      "nodeId": "725",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "955"
+      ]
+    },
+    {
+      "nodeId": "955",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "728",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "956"
+      ]
+    },
+    {
+      "nodeId": "956",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "730",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "732",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "957"
+      ]
+    },
+    {
+      "nodeId": "957",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "734",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "736",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "958"
+      ]
+    },
+    {
+      "nodeId": "958",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "738",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "17",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "95",
+        "133"
+      ]
+    },
+    {
+      "nodeId": "95",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "96",
+        "100",
+        "131"
+      ]
+    },
+    {
+      "nodeId": "96",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "97"
+      ]
+    },
+    {
+      "nodeId": "100",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "101",
+        "108"
+      ]
+    },
+    {
+      "nodeId": "131",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "132"
+      ]
+    },
+    {
+      "nodeId": "133",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "134"
+      ]
+    },
+    {
+      "nodeId": "134",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "135"
+      ]
+    },
+    {
+      "nodeId": "194",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "195"
+      ]
+    },
+    {
+      "nodeId": "195",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "263",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "810"
+      ]
+    },
+    {
+      "nodeId": "266",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "267",
+        "269"
+      ]
+    },
+    {
+      "nodeId": "267",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "268"
+      ]
+    },
+    {
+      "nodeId": "269",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "270"
+      ]
+    },
+    {
+      "nodeId": "272",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "273",
+        "275"
+      ]
+    },
+    {
+      "nodeId": "273",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "274"
+      ]
+    },
+    {
+      "nodeId": "275",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "276"
+      ]
+    },
+    {
+      "nodeId": "278",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "279",
+        "281"
+      ]
+    },
+    {
+      "nodeId": "279",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "280"
+      ]
+    },
+    {
+      "nodeId": "281",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "282"
+      ]
+    },
+    {
+      "nodeId": "284",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "285",
+        "287"
+      ]
+    },
+    {
+      "nodeId": "285",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "286"
+      ]
+    },
+    {
+      "nodeId": "287",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "288"
+      ]
+    },
+    {
+      "nodeId": "290",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "291",
+        "293"
+      ]
+    },
+    {
+      "nodeId": "291",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "292"
+      ]
+    },
+    {
+      "nodeId": "293",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "294"
+      ]
+    },
+    {
+      "nodeId": "296",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "297",
+        "299"
+      ]
+    },
+    {
+      "nodeId": "297",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "298"
+      ]
+    },
+    {
+      "nodeId": "299",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "300"
+      ]
+    },
+    {
+      "nodeId": "303",
+      "role": "link",
+      "name": "Перейти в каталог →",
+      "ignored": false,
+      "childIds": [
+        "817"
+      ]
+    },
+    {
+      "nodeId": "818",
+      "role": "StaticText",
+      "name": "НАШИ ПРЕИМУЩЕСТВА",
+      "ignored": false,
+      "childIds": [
+        "-1000000025"
+      ]
+    },
+    {
+      "nodeId": "308",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "309",
+        "312"
+      ]
+    },
+    {
+      "nodeId": "309",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "10",
+        "310",
+        "311"
+      ]
+    },
+    {
+      "nodeId": "10",
+      "role": "image",
+      "name": "Надежность",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "310",
+      "role": "heading",
+      "name": "Надежность",
+      "ignored": false,
+      "childIds": [
+        "819"
+      ]
+    },
+    {
+      "nodeId": "311",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "820"
+      ]
+    },
+    {
+      "nodeId": "312",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "313",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "314",
+        "317"
+      ]
+    },
+    {
+      "nodeId": "314",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "12",
+        "315",
+        "316"
+      ]
+    },
+    {
+      "nodeId": "12",
+      "role": "image",
+      "name": "Уникальность",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "315",
+      "role": "heading",
+      "name": "Уникальность",
+      "ignored": false,
+      "childIds": [
+        "821"
+      ]
+    },
+    {
+      "nodeId": "316",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "822"
+      ]
+    },
+    {
+      "nodeId": "317",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "318",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "319",
+        "322"
+      ]
+    },
+    {
+      "nodeId": "319",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "14",
+        "320",
+        "321"
+      ]
+    },
+    {
+      "nodeId": "14",
+      "role": "image",
+      "name": "Гибкость",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "320",
+      "role": "heading",
+      "name": "Гибкость",
+      "ignored": false,
+      "childIds": [
+        "823"
+      ]
+    },
+    {
+      "nodeId": "321",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "824"
+      ]
+    },
+    {
+      "nodeId": "322",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "324",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "325"
+      ]
+    },
+    {
+      "nodeId": "325",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "326",
+        "360"
+      ]
+    },
+    {
+      "nodeId": "378",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "379",
+        "380",
+        "383",
+        "386",
+        "392",
+        "411"
+      ]
+    },
+    {
+      "nodeId": "379",
+      "role": "heading",
+      "name": "«ДозаМех»: сельхозоборудование без наценок и посредников",
+      "ignored": false,
+      "childIds": [
+        "841"
+      ]
+    },
+    {
+      "nodeId": "380",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "842",
+        "843",
+        "844",
+        "845",
+        "846"
+      ]
+    },
+    {
+      "nodeId": "383",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "847",
+        "848",
+        "849",
+        "850",
+        "851"
+      ]
+    },
+    {
+      "nodeId": "386",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "387",
+        "388",
+        "389",
+        "390",
+        "391"
+      ]
+    },
+    {
+      "nodeId": "392",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "393",
+        "395",
+        "397",
+        "399",
+        "401",
+        "409"
+      ]
+    },
+    {
+      "nodeId": "411",
+      "role": "link",
+      "name": "Подробнее ",
+      "ignored": false,
+      "childIds": [
+        "890",
+        "412"
+      ]
+    },
+    {
+      "nodeId": "417",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "892"
+      ]
+    },
+    {
+      "nodeId": "419",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "420"
+      ]
+    },
+    {
+      "nodeId": "437",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "438",
+        "439"
+      ]
+    },
+    {
+      "nodeId": "440",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "441",
+        "443",
+        "445",
+        "447"
+      ]
+    },
+    {
+      "nodeId": "456",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "897"
+      ]
+    },
+    {
+      "nodeId": "897",
+      "role": "StaticText",
+      "name": "КОНТАКТЫ",
+      "ignored": false,
+      "childIds": [
+        "-1000000207"
+      ]
+    },
+    {
+      "nodeId": "458",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "459"
+      ]
+    },
+    {
+      "nodeId": "459",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "460",
+        "461",
+        "465",
+        "469",
+        "473",
+        "477",
+        "481",
+        "485",
+        "489"
+      ]
+    },
+    {
+      "nodeId": "493",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "494"
+      ]
+    },
+    {
+      "nodeId": "677",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "678"
+      ]
+    },
+    {
+      "nodeId": "678",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "679",
+        "680",
+        "685"
+      ]
+    },
+    {
+      "nodeId": "679",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "680",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "681"
+      ]
+    },
+    {
+      "nodeId": "685",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "686"
+      ]
+    },
+    {
+      "nodeId": "689",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "690"
+      ]
+    },
+    {
+      "nodeId": "690",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "691"
+      ]
+    },
+    {
+      "nodeId": "691",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "692",
+        "709"
+      ]
+    },
+    {
+      "nodeId": "692",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "693",
+        "702"
+      ]
+    },
+    {
+      "nodeId": "709",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "710"
+      ]
+    },
+    {
+      "nodeId": "710",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "711",
+        "713",
+        "951",
+        "714",
+        "952",
+        "715"
+      ]
+    },
+    {
+      "nodeId": "97",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "2",
+        "99"
+      ]
+    },
+    {
+      "nodeId": "2",
+      "role": "image",
+      "name": "Главная",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "99",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "764"
+      ]
+    },
+    {
+      "nodeId": "101",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "102"
+      ]
+    },
+    {
+      "nodeId": "108",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "109",
+        "112",
+        "125"
+      ]
+    },
+    {
+      "nodeId": "132",
+      "role": "link",
+      "name": "Заказать звонок",
+      "ignored": false,
+      "childIds": [
+        "775"
+      ]
+    },
+    {
+      "nodeId": "135",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "136"
+      ]
+    },
+    {
+      "nodeId": "136",
+      "role": "navigation",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "137",
+        "187",
+        "188"
+      ]
+    },
+    {
+      "nodeId": "810",
+      "role": "StaticText",
+      "name": "НАШИ ПРОДУКТЫ",
+      "ignored": false,
+      "childIds": [
+        "-1000000017"
+      ]
+    },
+    {
+      "nodeId": "268",
+      "role": "link",
+      "name": "Силосы для хранения зерна",
+      "ignored": false,
+      "childIds": [
+        "4"
+      ]
+    },
+    {
+      "nodeId": "270",
+      "role": "link",
+      "name": "Силосы для хранения зерна",
+      "ignored": false,
+      "childIds": [
+        "811"
+      ]
+    },
+    {
+      "nodeId": "274",
+      "role": "link",
+      "name": "Комбикормовые линии",
+      "ignored": false,
+      "childIds": [
+        "5"
+      ]
+    },
+    {
+      "nodeId": "276",
+      "role": "link",
+      "name": "Комбикормовые линии",
+      "ignored": false,
+      "childIds": [
+        "812"
+      ]
+    },
+    {
+      "nodeId": "280",
+      "role": "link",
+      "name": "Грануляторы",
+      "ignored": false,
+      "childIds": [
+        "6"
+      ]
+    },
+    {
+      "nodeId": "282",
+      "role": "link",
+      "name": "Грануляторы",
+      "ignored": false,
+      "childIds": [
+        "813"
+      ]
+    },
+    {
+      "nodeId": "286",
+      "role": "link",
+      "name": "Пневмотранспортеры",
+      "ignored": false,
+      "childIds": [
+        "7"
+      ]
+    },
+    {
+      "nodeId": "288",
+      "role": "link",
+      "name": "Пневмотранспортеры",
+      "ignored": false,
+      "childIds": [
+        "814"
+      ]
+    },
+    {
+      "nodeId": "292",
+      "role": "link",
+      "name": "Мельницы для зерна",
+      "ignored": false,
+      "childIds": [
+        "8"
+      ]
+    },
+    {
+      "nodeId": "294",
+      "role": "link",
+      "name": "Мельницы для зерна",
+      "ignored": false,
+      "childIds": [
+        "815"
+      ]
+    },
+    {
+      "nodeId": "298",
+      "role": "link",
+      "name": "Шнековые транспортеры",
+      "ignored": false,
+      "childIds": [
+        "9"
+      ]
+    },
+    {
+      "nodeId": "300",
+      "role": "link",
+      "name": "Шнековые транспортеры",
+      "ignored": false,
+      "childIds": [
+        "816"
+      ]
+    },
+    {
+      "nodeId": "817",
+      "role": "StaticText",
+      "name": "Перейти в каталог →",
+      "ignored": false,
+      "childIds": [
+        "-1000000024"
+      ]
+    },
+    {
+      "nodeId": "-1000000025",
+      "role": "InlineTextBox",
+      "name": "НАШИ ПРЕИМУЩЕСТВА",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "819",
+      "role": "StaticText",
+      "name": "Надежность",
+      "ignored": false,
+      "childIds": [
+        "-1000000026"
+      ]
+    },
+    {
+      "nodeId": "820",
+      "role": "StaticText",
+      "name": "смена ремкомплектов оборудования компании «БелДозаМех» необходима не ранее, чем через 1000 тонн переработанной продукции",
+      "ignored": false,
+      "childIds": [
+        "-1000000027",
+        "-1000000028",
+        "-1000000029",
+        "-1000000030",
+        "-1000000031"
+      ]
+    },
+    {
+      "nodeId": "821",
+      "role": "StaticText",
+      "name": "Уникальность",
+      "ignored": false,
+      "childIds": [
+        "-1000000032"
+      ]
+    },
+    {
+      "nodeId": "822",
+      "role": "StaticText",
+      "name": "поставляем оборудование напрямую с заводов Польши",
+      "ignored": false,
+      "childIds": [
+        "-1000000033",
+        "-1000000034"
+      ]
+    },
+    {
+      "nodeId": "823",
+      "role": "StaticText",
+      "name": "Гибкость",
+      "ignored": false,
+      "childIds": [
+        "-1000000035"
+      ]
+    },
+    {
+      "nodeId": "824",
+      "role": "StaticText",
+      "name": "цены и сроки доставки оговариваются по телефону и отличаются при каждом заказе",
+      "ignored": false,
+      "childIds": [
+        "-1000000036",
+        "-1000000037",
+        "-1000000038"
+      ]
+    },
+    {
+      "nodeId": "326",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "327",
+        "333",
+        "340",
+        "346",
+        "352"
+      ]
+    },
+    {
+      "nodeId": "327",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "328"
+      ]
+    },
+    {
+      "nodeId": "333",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "334"
+      ]
+    },
+    {
+      "nodeId": "340",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "341"
+      ]
+    },
+    {
+      "nodeId": "346",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "347"
+      ]
+    },
+    {
+      "nodeId": "352",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "353"
+      ]
+    },
+    {
+      "nodeId": "360",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "361",
+        "363",
+        "365",
+        "367",
+        "369"
+      ]
+    },
+    {
+      "nodeId": "841",
+      "role": "StaticText",
+      "name": "«ДозаМех»: сельхозоборудование без наценок и посредников",
+      "ignored": false,
+      "childIds": [
+        "-1000000091",
+        "-1000000092",
+        "-1000000093"
+      ]
+    },
+    {
+      "nodeId": "842",
+      "role": "StaticText",
+      "name": "Какой вы видите идеальное ",
+      "ignored": false,
+      "childIds": [
+        "-1000000094"
+      ]
+    },
+    {
+      "nodeId": "843",
+      "role": "StaticText",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": [
+        "-1000000095"
+      ]
+    },
+    {
+      "nodeId": "844",
+      "role": "StaticText",
+      "name": " для животноводства? Оно должно быть высокопроизводительным и надежным, функциональным и доступным. Можно ли найти такое ",
+      "ignored": false,
+      "childIds": [
+        "-1000000096",
+        "-1000000097",
+        "-1000000098",
+        "-1000000099",
+        "-1000000100"
+      ]
+    },
+    {
+      "nodeId": "845",
+      "role": "StaticText",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": [
+        "-1000000101"
+      ]
+    },
+    {
+      "nodeId": "846",
+      "role": "StaticText",
+      "name": " в Беларуси? Конечно, если обратиться за помощью в компанию полного производственного цикла «ДозаМех».",
+      "ignored": false,
+      "childIds": [
+        "-1000000102",
+        "-1000000103",
+        "-1000000104"
+      ]
+    },
+    {
+      "nodeId": "847",
+      "role": "StaticText",
+      "name": "Продажа ",
+      "ignored": false,
+      "childIds": [
+        "-1000000105"
+      ]
+    },
+    {
+      "nodeId": "848",
+      "role": "StaticText",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "-1000000106"
+      ]
+    },
+    {
+      "nodeId": "849",
+      "role": "StaticText",
+      "name": " в Беларуси – наша основная деятельность с 2002 года. «ДозаМех» – официальный и единственный поставщик польского завода ",
+      "ignored": false,
+      "childIds": [
+        "-1000000107",
+        "-1000000108",
+        "-1000000109",
+        "-1000000110"
+      ]
+    },
+    {
+      "nodeId": "850",
+      "role": "StaticText",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "-1000000111"
+      ]
+    },
+    {
+      "nodeId": "851",
+      "role": "StaticText",
+      "name": " Dozamech в страны СНГ. Нашим клиентам доступно следующее техническое оборудование и техника:",
+      "ignored": false,
+      "childIds": [
+        "-1000000112",
+        "-1000000113",
+        "-1000000114"
+      ]
+    },
+    {
+      "nodeId": "387",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "852",
+        "853"
+      ]
+    },
+    {
+      "nodeId": "388",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "854",
+        "855"
+      ]
+    },
+    {
+      "nodeId": "389",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "856",
+        "857"
+      ]
+    },
+    {
+      "nodeId": "390",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "858",
+        "859"
+      ]
+    },
+    {
+      "nodeId": "391",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "860",
+        "861"
+      ]
+    },
+    {
+      "nodeId": "393",
+      "role": "heading",
+      "name": "«ДозаМех»: продажа качественного сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "862",
+        "863"
+      ]
+    },
+    {
+      "nodeId": "395",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "864",
+        "865",
+        "866"
+      ]
+    },
+    {
+      "nodeId": "397",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "867",
+        "868",
+        "869"
+      ]
+    },
+    {
+      "nodeId": "399",
+      "role": "heading",
+      "name": "4 причины заказать сельхозоборудование у нас",
+      "ignored": false,
+      "childIds": [
+        "870",
+        "871",
+        "872"
+      ]
+    },
+    {
+      "nodeId": "401",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "402",
+        "403",
+        "405",
+        "407"
+      ]
+    },
+    {
+      "nodeId": "409",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "887",
+        "888",
+        "889"
+      ]
+    },
+    {
+      "nodeId": "890",
+      "role": "StaticText",
+      "name": "Подробнее ",
+      "ignored": false,
+      "childIds": [
+        "-1000000201"
+      ]
+    },
+    {
+      "nodeId": "412",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "891"
+      ]
+    },
+    {
+      "nodeId": "892",
+      "role": "StaticText",
+      "name": "ПАРТНЕРЫ",
+      "ignored": false,
+      "childIds": [
+        "-1000000204"
+      ]
+    },
+    {
+      "nodeId": "420",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "421",
+        "423",
+        "425",
+        "427",
+        "429",
+        "431",
+        "433",
+        "435",
+        "893"
+      ]
+    },
+    {
+      "nodeId": "438",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "894"
+      ]
+    },
+    {
+      "nodeId": "439",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "895"
+      ]
+    },
+    {
+      "nodeId": "441",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "442"
+      ]
+    },
+    {
+      "nodeId": "443",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "444"
+      ]
+    },
+    {
+      "nodeId": "445",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "446"
+      ]
+    },
+    {
+      "nodeId": "447",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "448"
+      ]
+    },
+    {
+      "nodeId": "-1000000207",
+      "role": "InlineTextBox",
+      "name": "КОНТАКТЫ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "460",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "898"
+      ]
+    },
+    {
+      "nodeId": "461",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "462"
+      ]
+    },
+    {
+      "nodeId": "462",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "899",
+        "900",
+        "901",
+        "902"
+      ]
+    },
+    {
+      "nodeId": "465",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "466",
+        "468"
+      ]
+    },
+    {
+      "nodeId": "469",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "470",
+        "472"
+      ]
+    },
+    {
+      "nodeId": "473",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "474",
+        "476"
+      ]
+    },
+    {
+      "nodeId": "477",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "478",
+        "480"
+      ]
+    },
+    {
+      "nodeId": "481",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "482",
+        "484"
+      ]
+    },
+    {
+      "nodeId": "485",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "486",
+        "488"
+      ]
+    },
+    {
+      "nodeId": "489",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "490",
+        "491"
+      ]
+    },
+    {
+      "nodeId": "494",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "495"
+      ]
+    },
+    {
+      "nodeId": "681",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "682"
+      ]
+    },
+    {
+      "nodeId": "682",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "683",
+        "684"
+      ]
+    },
+    {
+      "nodeId": "686",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "687"
+      ]
+    },
+    {
+      "nodeId": "687",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "688"
+      ]
+    },
+    {
+      "nodeId": "693",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "694",
+        "696",
+        "698",
+        "700"
+      ]
+    },
+    {
+      "nodeId": "702",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "941",
+        "942",
+        "943",
+        "944",
+        "705",
+        "946"
+      ]
+    },
+    {
+      "nodeId": "711",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "947",
+        "948",
+        "949"
+      ]
+    },
+    {
+      "nodeId": "713",
+      "role": "link",
+      "name": "Разработка сайтов под ключ",
+      "ignored": false,
+      "childIds": [
+        "950"
+      ]
+    },
+    {
+      "nodeId": "951",
+      "role": "StaticText",
+      "name": "  ",
+      "ignored": false,
+      "childIds": [
+        "-1000000254"
+      ]
+    },
+    {
+      "nodeId": "714",
+      "role": "image",
+      "name": "GRIZZLY DIGITAL COMPANY",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "952",
+      "role": "StaticText",
+      "name": "  ",
+      "ignored": false,
+      "childIds": [
+        "-1000000255"
+      ]
+    },
+    {
+      "nodeId": "715",
+      "role": "link",
+      "name": "SEO аудит сайта",
+      "ignored": false,
+      "childIds": [
+        "953"
+      ]
+    },
+    {
+      "nodeId": "764",
+      "role": "StaticText",
+      "name": "Продажа сельскохозяйственного оборудования и запасных частей",
+      "ignored": false,
+      "childIds": [
+        "-1000000002",
+        "-1000000003"
+      ]
+    },
+    {
+      "nodeId": "102",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "103",
+        "105"
+      ]
+    },
+    {
+      "nodeId": "103",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "104"
+      ]
+    },
+    {
+      "nodeId": "104",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "765"
+      ]
+    },
+    {
+      "nodeId": "105",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "106"
+      ]
+    },
+    {
+      "nodeId": "106",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "107"
+      ]
+    },
+    {
+      "nodeId": "109",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "110"
+      ]
+    },
+    {
+      "nodeId": "112",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "113",
+        "117",
+        "121"
+      ]
+    },
+    {
+      "nodeId": "125",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "126",
+        "127",
+        "129"
+      ]
+    },
+    {
+      "nodeId": "775",
+      "role": "StaticText",
+      "name": "Заказать звонок",
+      "ignored": false,
+      "childIds": [
+        "-1000000014"
+      ]
+    },
+    {
+      "nodeId": "137",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "138"
+      ]
+    },
+    {
+      "nodeId": "138",
+      "role": "button",
+      "name": "Toggle navigation",
+      "ignored": false,
+      "childIds": [
+        "139",
+        "140",
+        "141",
+        "142"
+      ]
+    },
+    {
+      "nodeId": "187",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "188",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000017",
+      "role": "InlineTextBox",
+      "name": "НАШИ ПРОДУКТЫ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "4",
+      "role": "image",
+      "name": "Силосы для хранения зерна",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "811",
+      "role": "StaticText",
+      "name": "Силосы для хранения зерна",
+      "ignored": false,
+      "childIds": [
+        "-1000000018"
+      ]
+    },
+    {
+      "nodeId": "5",
+      "role": "image",
+      "name": "Комбикормовые линии",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "812",
+      "role": "StaticText",
+      "name": "Комбикормовые линии",
+      "ignored": false,
+      "childIds": [
+        "-1000000019"
+      ]
+    },
+    {
+      "nodeId": "6",
+      "role": "image",
+      "name": "Грануляторы",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "813",
+      "role": "StaticText",
+      "name": "Грануляторы",
+      "ignored": false,
+      "childIds": [
+        "-1000000020"
+      ]
+    },
+    {
+      "nodeId": "7",
+      "role": "image",
+      "name": "Пневмотранспортеры",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "814",
+      "role": "StaticText",
+      "name": "Пневмотранспортеры",
+      "ignored": false,
+      "childIds": [
+        "-1000000021"
+      ]
+    },
+    {
+      "nodeId": "8",
+      "role": "image",
+      "name": "Мельницы для зерна",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "815",
+      "role": "StaticText",
+      "name": "Мельницы для зерна",
+      "ignored": false,
+      "childIds": [
+        "-1000000022"
+      ]
+    },
+    {
+      "nodeId": "9",
+      "role": "image",
+      "name": "Шнековые транспортеры",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "816",
+      "role": "StaticText",
+      "name": "Шнековые транспортеры",
+      "ignored": false,
+      "childIds": [
+        "-1000000023"
+      ]
+    },
+    {
+      "nodeId": "-1000000024",
+      "role": "InlineTextBox",
+      "name": "Перейти в каталог →",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000026",
+      "role": "InlineTextBox",
+      "name": "Надежность",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000027",
+      "role": "InlineTextBox",
+      "name": "смена ремкомплектов ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000028",
+      "role": "InlineTextBox",
+      "name": "оборудования компании ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000029",
+      "role": "InlineTextBox",
+      "name": "«БелДозаМех» необходима не ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000030",
+      "role": "InlineTextBox",
+      "name": "ранее, чем через 1000 тонн ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000031",
+      "role": "InlineTextBox",
+      "name": "переработанной продукции",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000032",
+      "role": "InlineTextBox",
+      "name": "Уникальность",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000033",
+      "role": "InlineTextBox",
+      "name": "поставляем оборудование ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000034",
+      "role": "InlineTextBox",
+      "name": "напрямую с заводов Польши",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000035",
+      "role": "InlineTextBox",
+      "name": "Гибкость",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000036",
+      "role": "InlineTextBox",
+      "name": "цены и сроки доставки ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000037",
+      "role": "InlineTextBox",
+      "name": "оговариваются по телефону и ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000038",
+      "role": "InlineTextBox",
+      "name": "отличаются при каждом заказе",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "328",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "16",
+        "329",
+        "331"
+      ]
+    },
+    {
+      "nodeId": "16",
+      "role": "image",
+      "name": "фото Владимир. ОАО ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "329",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "825"
+      ]
+    },
+    {
+      "nodeId": "331",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "332"
+      ]
+    },
+    {
+      "nodeId": "332",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "826"
+      ]
+    },
+    {
+      "nodeId": "334",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "335",
+        "336",
+        "338"
+      ]
+    },
+    {
+      "nodeId": "335",
+      "role": "image",
+      "name": "фото Алексей. ОАО ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "336",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "827"
+      ]
+    },
+    {
+      "nodeId": "338",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "339"
+      ]
+    },
+    {
+      "nodeId": "339",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "828"
+      ]
+    },
+    {
+      "nodeId": "341",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "342",
+        "343",
+        "344"
+      ]
+    },
+    {
+      "nodeId": "342",
+      "role": "image",
+      "name": "фото Алексей",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "343",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "829"
+      ]
+    },
+    {
+      "nodeId": "344",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "345"
+      ]
+    },
+    {
+      "nodeId": "345",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "830"
+      ]
+    },
+    {
+      "nodeId": "347",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "348",
+        "349",
+        "350"
+      ]
+    },
+    {
+      "nodeId": "348",
+      "role": "image",
+      "name": "фото Александр",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "349",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "831"
+      ]
+    },
+    {
+      "nodeId": "350",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "351"
+      ]
+    },
+    {
+      "nodeId": "351",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "832"
+      ]
+    },
+    {
+      "nodeId": "353",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "354",
+        "355",
+        "358"
+      ]
+    },
+    {
+      "nodeId": "354",
+      "role": "image",
+      "name": "фото Дмитрий",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "355",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "833",
+        "834"
+      ]
+    },
+    {
+      "nodeId": "358",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "359"
+      ]
+    },
+    {
+      "nodeId": "359",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "835"
+      ]
+    },
+    {
+      "nodeId": "361",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "362"
+      ]
+    },
+    {
+      "nodeId": "363",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "364"
+      ]
+    },
+    {
+      "nodeId": "365",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "366"
+      ]
+    },
+    {
+      "nodeId": "367",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "368"
+      ]
+    },
+    {
+      "nodeId": "369",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "370"
+      ]
+    },
+    {
+      "nodeId": "-1000000091",
+      "role": "InlineTextBox",
+      "name": "«ДозаМех»: сельхозоборудов",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000092",
+      "role": "InlineTextBox",
+      "name": "ание без наценок и ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000093",
+      "role": "InlineTextBox",
+      "name": "посредников",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000094",
+      "role": "InlineTextBox",
+      "name": "Какой вы видите идеальное ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000095",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000096",
+      "role": "InlineTextBox",
+      "name": " для ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000097",
+      "role": "InlineTextBox",
+      "name": "животноводства? Оно должно быть ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000098",
+      "role": "InlineTextBox",
+      "name": "высокопроизводительным и надежным, ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000099",
+      "role": "InlineTextBox",
+      "name": "функциональным и доступным. Можно ли найти ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000100",
+      "role": "InlineTextBox",
+      "name": "такое ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000101",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000102",
+      "role": "InlineTextBox",
+      "name": " в Беларуси? Конечно, ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000103",
+      "role": "InlineTextBox",
+      "name": "если обратиться за помощью в компанию полного ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000104",
+      "role": "InlineTextBox",
+      "name": "производственного цикла «ДозаМех».",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000105",
+      "role": "InlineTextBox",
+      "name": "Продажа ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000106",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000107",
+      "role": "InlineTextBox",
+      "name": " в Беларуси – наша ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000108",
+      "role": "InlineTextBox",
+      "name": "основная деятельность с 2002 года. «ДозаМех» – ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000109",
+      "role": "InlineTextBox",
+      "name": "официальный и единственный поставщик польского ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000110",
+      "role": "InlineTextBox",
+      "name": "завода ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000111",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000112",
+      "role": "InlineTextBox",
+      "name": " Dozamech в страны СНГ. ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000113",
+      "role": "InlineTextBox",
+      "name": "Нашим клиентам доступно следующее техническое ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000114",
+      "role": "InlineTextBox",
+      "name": "оборудование и техника:",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "852",
+      "role": "ListMarker",
+      "name": "• ",
+      "ignored": false,
+      "childIds": [
+        "-1000000115"
+      ]
+    },
+    {
+      "nodeId": "853",
+      "role": "StaticText",
+      "name": "Мини-заводы по приготовлению комбикормов, весы и измельчители сена, зерносушилки и дробилки зерна польского завода Dozamech.",
+      "ignored": false,
+      "childIds": [
+        "-1000000116",
+        "-1000000117",
+        "-1000000118"
+      ]
+    },
+    {
+      "nodeId": "854",
+      "role": "ListMarker",
+      "name": "• ",
+      "ignored": false,
+      "childIds": [
+        "-1000000119"
+      ]
+    },
+    {
+      "nodeId": "855",
+      "role": "StaticText",
+      "name": "Машины для транспортировки и внесения в грунт жидких органических удобрений немецкого производителя Recordia.",
+      "ignored": false,
+      "childIds": [
+        "-1000000120",
+        "-1000000121",
+        "-1000000122"
+      ]
+    },
+    {
+      "nodeId": "856",
+      "role": "ListMarker",
+      "name": "• ",
+      "ignored": false,
+      "childIds": [
+        "-1000000123"
+      ]
+    },
+    {
+      "nodeId": "857",
+      "role": "StaticText",
+      "name": "Разбрасыватели твердых органических удобрений испанского поставщика сельскохозяйственного оборудования Santamaria.",
+      "ignored": false,
+      "childIds": [
+        "-1000000124",
+        "-1000000125",
+        "-1000000126",
+        "-1000000127"
+      ]
+    },
+    {
+      "nodeId": "858",
+      "role": "ListMarker",
+      "name": "• ",
+      "ignored": false,
+      "childIds": [
+        "-1000000128"
+      ]
+    },
+    {
+      "nodeId": "859",
+      "role": "StaticText",
+      "name": "Самоходные и прицепные кормораздатчики и измельчители соломы испанского завода-изготовителя Tatoma.",
+      "ignored": false,
+      "childIds": [
+        "-1000000129",
+        "-1000000130",
+        "-1000000131"
+      ]
+    },
+    {
+      "nodeId": "860",
+      "role": "ListMarker",
+      "name": "• ",
+      "ignored": false,
+      "childIds": [
+        "-1000000132"
+      ]
+    },
+    {
+      "nodeId": "861",
+      "role": "StaticText",
+      "name": "Автоматические высокопроизводительные линии брикетирования польского завода Wektor.",
+      "ignored": false,
+      "childIds": [
+        "-1000000133",
+        "-1000000134"
+      ]
+    },
+    {
+      "nodeId": "862",
+      "role": "StaticText",
+      "name": "«ДозаМех»: продажа качественного ",
+      "ignored": false,
+      "childIds": [
+        "-1000000135",
+        "-1000000136"
+      ]
+    },
+    {
+      "nodeId": "863",
+      "role": "StaticText",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "-1000000137",
+        "-1000000138"
+      ]
+    },
+    {
+      "nodeId": "864",
+      "role": "StaticText",
+      "name": "Как помочь сельскохозяйственным животным активнее расти и набирать вес? Как увеличить урожайность и обеспечить быструю и удобную транспортировку удобрений? Эта работа требует наличия специального ",
+      "ignored": false,
+      "childIds": [
+        "-1000000139",
+        "-1000000140",
+        "-1000000141",
+        "-1000000142",
+        "-1000000143"
+      ]
+    },
+    {
+      "nodeId": "865",
+      "role": "StaticText",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "-1000000144"
+      ]
+    },
+    {
+      "nodeId": "866",
+      "role": "StaticText",
+      "name": " – измельчителей, дробилок, смесителей, шнековых транспортеров зерна и т.д.",
+      "ignored": false,
+      "childIds": [
+        "-1000000145",
+        "-1000000146",
+        "-1000000147"
+      ]
+    },
+    {
+      "nodeId": "867",
+      "role": "StaticText",
+      "name": "Мы знаем, как облегчить тяжелый труд фермера, руководителей сельхозпредприятий и рядовых работников. Вам нужна техника, которая упрощает и ускоряет все процессы, связанные с уходом за крупным рогатым скотом и птицей, а также работы по внесению удобрений и сборке урожая. Хотите купить ",
+      "ignored": false,
+      "childIds": [
+        "-1000000148",
+        "-1000000149",
+        "-1000000150",
+        "-1000000151",
+        "-1000000152",
+        "-1000000153"
+      ]
+    },
+    {
+      "nodeId": "868",
+      "role": "StaticText",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": [
+        "-1000000154"
+      ]
+    },
+    {
+      "nodeId": "869",
+      "role": "StaticText",
+      "name": ", которое не подведет? Обращайтесь к нам.",
+      "ignored": false,
+      "childIds": [
+        "-1000000155",
+        "-1000000156"
+      ]
+    },
+    {
+      "nodeId": "870",
+      "role": "StaticText",
+      "name": "4 причины заказать ",
+      "ignored": false,
+      "childIds": [
+        "-1000000157",
+        "-1000000158"
+      ]
+    },
+    {
+      "nodeId": "871",
+      "role": "StaticText",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": [
+        "-1000000159"
+      ]
+    },
+    {
+      "nodeId": "872",
+      "role": "StaticText",
+      "name": " у нас",
+      "ignored": false,
+      "childIds": [
+        "-1000000160",
+        "-1000000161"
+      ]
+    },
+    {
+      "nodeId": "402",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "873",
+        "874"
+      ]
+    },
+    {
+      "nodeId": "403",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "875",
+        "876",
+        "877",
+        "878"
+      ]
+    },
+    {
+      "nodeId": "405",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "879",
+        "880",
+        "881",
+        "882"
+      ]
+    },
+    {
+      "nodeId": "407",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "883",
+        "884",
+        "885",
+        "886"
+      ]
+    },
+    {
+      "nodeId": "887",
+      "role": "StaticText",
+      "name": "Представляете, каких результатов можно достичь, если укомплектовать предприятие или ферму мощным и функциональным испанским, немецким или польским ",
+      "ignored": false,
+      "childIds": [
+        "-1000000194",
+        "-1000000195",
+        "-1000000196",
+        "-1000000197"
+      ]
+    },
+    {
+      "nodeId": "888",
+      "role": "StaticText",
+      "name": "сельхозоборудованием",
+      "ignored": false,
+      "childIds": [
+        "-1000000198"
+      ]
+    },
+    {
+      "nodeId": "889",
+      "role": "StaticText",
+      "name": "? Закажите ее в Беларуси в компании «ДозаМех»!",
+      "ignored": false,
+      "childIds": [
+        "-1000000199",
+        "-1000000200"
+      ]
+    },
+    {
+      "nodeId": "-1000000201",
+      "role": "InlineTextBox",
+      "name": "Подробнее ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "891",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "-1000000202"
+      ]
+    },
+    {
+      "nodeId": "-1000000202",
+      "role": "StaticText",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "-1000000203"
+      ]
+    },
+    {
+      "nodeId": "-1000000203",
+      "role": "InlineTextBox",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000204",
+      "role": "InlineTextBox",
+      "name": "ПАРТНЕРЫ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "421",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "422"
+      ]
+    },
+    {
+      "nodeId": "423",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "424"
+      ]
+    },
+    {
+      "nodeId": "425",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "426"
+      ]
+    },
+    {
+      "nodeId": "427",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "428"
+      ]
+    },
+    {
+      "nodeId": "429",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "430"
+      ]
+    },
+    {
+      "nodeId": "431",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "432"
+      ]
+    },
+    {
+      "nodeId": "433",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "434"
+      ]
+    },
+    {
+      "nodeId": "435",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "436"
+      ]
+    },
+    {
+      "nodeId": "893",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "894",
+      "role": "StaticText",
+      "name": "prev",
+      "ignored": false,
+      "childIds": [
+        "-1000000205"
+      ]
+    },
+    {
+      "nodeId": "895",
+      "role": "StaticText",
+      "name": "next",
+      "ignored": false,
+      "childIds": [
+        "-1000000206"
+      ]
+    },
+    {
+      "nodeId": "442",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "444",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "446",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "448",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "898",
+      "role": "StaticText",
+      "name": "Наш адрес:",
+      "ignored": false,
+      "childIds": [
+        "-1000000208"
+      ]
+    },
+    {
+      "nodeId": "899",
+      "role": "StaticText",
+      "name": "230029 ",
+      "ignored": false,
+      "childIds": [
+        "-1000000209"
+      ]
+    },
+    {
+      "nodeId": "900",
+      "role": "StaticText",
+      "name": "г. Гродно",
+      "ignored": false,
+      "childIds": [
+        "-1000000210"
+      ]
+    },
+    {
+      "nodeId": "901",
+      "role": "StaticText",
+      "name": " ",
+      "ignored": false,
+      "childIds": [
+        "-1000000211"
+      ]
+    },
+    {
+      "nodeId": "902",
+      "role": "StaticText",
+      "name": "ул. Горького, д. 69",
+      "ignored": false,
+      "childIds": [
+        "-1000000212"
+      ]
+    },
+    {
+      "nodeId": "466",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "903"
+      ]
+    },
+    {
+      "nodeId": "468",
+      "role": "link",
+      "name": "+375 (152) 55-99-15",
+      "ignored": false,
+      "childIds": [
+        "904"
+      ]
+    },
+    {
+      "nodeId": "470",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "905"
+      ]
+    },
+    {
+      "nodeId": "472",
+      "role": "link",
+      "name": "+375 (152) 55-99-16",
+      "ignored": false,
+      "childIds": [
+        "906"
+      ]
+    },
+    {
+      "nodeId": "474",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "907"
+      ]
+    },
+    {
+      "nodeId": "476",
+      "role": "link",
+      "name": "+375 (29) 674-74-63",
+      "ignored": false,
+      "childIds": [
+        "908"
+      ]
+    },
+    {
+      "nodeId": "478",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "909"
+      ]
+    },
+    {
+      "nodeId": "480",
+      "role": "link",
+      "name": "+375 (29) 787-38-89",
+      "ignored": false,
+      "childIds": [
+        "910"
+      ]
+    },
+    {
+      "nodeId": "482",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "911"
+      ]
+    },
+    {
+      "nodeId": "484",
+      "role": "link",
+      "name": "+375 (152) 55-99-16",
+      "ignored": false,
+      "childIds": [
+        "912"
+      ]
+    },
+    {
+      "nodeId": "486",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "913"
+      ]
+    },
+    {
+      "nodeId": "488",
+      "role": "link",
+      "name": "beldozameh@mail.ru",
+      "ignored": false,
+      "childIds": [
+        "914"
+      ]
+    },
+    {
+      "nodeId": "490",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "915"
+      ]
+    },
+    {
+      "nodeId": "491",
+      "role": "link",
+      "name": "dozameh",
+      "ignored": false,
+      "childIds": [
+        "916"
+      ]
+    },
+    {
+      "nodeId": "495",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "496",
+        "497",
+        "500",
+        "526",
+        "640",
+        "666"
+      ]
+    },
+    {
+      "nodeId": "683",
+      "role": "link",
+      "name": "Мы на youtube",
+      "ignored": false,
+      "childIds": [
+        "935"
+      ]
+    },
+    {
+      "nodeId": "684",
+      "role": "image",
+      "name": "канал dozamech на youtube",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "688",
+      "role": "link",
+      "name": "Заказать звонок",
+      "ignored": false,
+      "childIds": [
+        "936"
+      ]
+    },
+    {
+      "nodeId": "694",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "695"
+      ]
+    },
+    {
+      "nodeId": "696",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "697"
+      ]
+    },
+    {
+      "nodeId": "698",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "699"
+      ]
+    },
+    {
+      "nodeId": "700",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "701"
+      ]
+    },
+    {
+      "nodeId": "941",
+      "role": "StaticText",
+      "name": "Рейтинг 5/5",
+      "ignored": false,
+      "childIds": [
+        "-1000000244"
+      ]
+    },
+    {
+      "nodeId": "942",
+      "role": "StaticText",
+      "name": " ★★★★★ на основе ",
+      "ignored": false,
+      "childIds": [
+        "-1000000245"
+      ]
+    },
+    {
+      "nodeId": "943",
+      "role": "StaticText",
+      "name": "12",
+      "ignored": false,
+      "childIds": [
+        "-1000000246"
+      ]
+    },
+    {
+      "nodeId": "944",
+      "role": "StaticText",
+      "name": " ",
+      "ignored": false,
+      "childIds": [
+        "-1000000247"
+      ]
+    },
+    {
+      "nodeId": "705",
+      "role": "link",
+      "name": "отзывов",
+      "ignored": false,
+      "childIds": [
+        "945"
+      ]
+    },
+    {
+      "nodeId": "946",
+      "role": "StaticText",
+      "name": " клиентов.",
+      "ignored": false,
+      "childIds": [
+        "-1000000249"
+      ]
+    },
+    {
+      "nodeId": "947",
+      "role": "StaticText",
+      "name": "Copyright © ",
+      "ignored": false,
+      "childIds": [
+        "-1000000250"
+      ]
+    },
+    {
+      "nodeId": "948",
+      "role": "StaticText",
+      "name": "2020",
+      "ignored": false,
+      "childIds": [
+        "-1000000251"
+      ]
+    },
+    {
+      "nodeId": "949",
+      "role": "StaticText",
+      "name": " DOZAMECH. All rights reserved.",
+      "ignored": false,
+      "childIds": [
+        "-1000000252"
+      ]
+    },
+    {
+      "nodeId": "950",
+      "role": "StaticText",
+      "name": "Разработка сайтов под ключ",
+      "ignored": false,
+      "childIds": [
+        "-1000000253"
+      ]
+    },
+    {
+      "nodeId": "-1000000254",
+      "role": "InlineTextBox",
+      "name": "  ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000255",
+      "role": "InlineTextBox",
+      "name": "  ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "953",
+      "role": "StaticText",
+      "name": "SEO аудит сайта",
+      "ignored": false,
+      "childIds": [
+        "-1000000256"
+      ]
+    },
+    {
+      "nodeId": "-1000000002",
+      "role": "InlineTextBox",
+      "name": "Продажа сельскохозяйственного ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000003",
+      "role": "InlineTextBox",
+      "name": "оборудования и запасных частей",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "765",
+      "role": "StaticText",
+      "name": "Время работы: ПН-ПТ, 8:00 - 16:00",
+      "ignored": false,
+      "childIds": [
+        "-1000000004"
+      ]
+    },
+    {
+      "nodeId": "107",
+      "role": "strong",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "766"
+      ]
+    },
+    {
+      "nodeId": "110",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "113",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "114"
+      ]
+    },
+    {
+      "nodeId": "117",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "118"
+      ]
+    },
+    {
+      "nodeId": "121",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "122"
+      ]
+    },
+    {
+      "nodeId": "126",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "3"
+      ]
+    },
+    {
+      "nodeId": "127",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "128"
+      ]
+    },
+    {
+      "nodeId": "129",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "130"
+      ]
+    },
+    {
+      "nodeId": "-1000000014",
+      "role": "InlineTextBox",
+      "name": "Заказать звонок",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "139",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "776"
+      ]
+    },
+    {
+      "nodeId": "776",
+      "role": "StaticText",
+      "name": "Toggle navigation",
+      "ignored": false,
+      "childIds": [
+        "-1000000015",
+        "-1000000016"
+      ]
+    },
+    {
+      "nodeId": "140",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "141",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "142",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000018",
+      "role": "InlineTextBox",
+      "name": "Силосы для хранения зерна",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000019",
+      "role": "InlineTextBox",
+      "name": "Комбикормовые линии",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000020",
+      "role": "InlineTextBox",
+      "name": "Грануляторы",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000021",
+      "role": "InlineTextBox",
+      "name": "Пневмотранспортеры",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000022",
+      "role": "InlineTextBox",
+      "name": "Мельницы для зерна",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000023",
+      "role": "InlineTextBox",
+      "name": "Шнековые транспортеры",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "825",
+      "role": "StaticText",
+      "name": "Приобрели у \"Белдозамех\" линию комбикормовую и грануляцию. На выходе получаем 1.0 - 1.2 тонны готовых гранул. Удобно на комбикормовой изготавливать и 5, и 6 рационов, а заменив сито за 5 минут, и регулировать крупность помола. Экономия на лицо! Окупилось все за 7 месяцев.",
+      "ignored": false,
+      "childIds": [
+        "-1000000039",
+        "-1000000040",
+        "-1000000041",
+        "-1000000042",
+        "-1000000043",
+        "-1000000044",
+        "-1000000045",
+        "-1000000046",
+        "-1000000047",
+        "-1000000048",
+        "-1000000049"
+      ]
+    },
+    {
+      "nodeId": "826",
+      "role": "StaticText",
+      "name": "Владимир. ОАО \"Косино\"",
+      "ignored": false,
+      "childIds": [
+        "-1000000050"
+      ]
+    },
+    {
+      "nodeId": "827",
+      "role": "StaticText",
+      "name": "Приобрели линию грануляции. Плюсы: работает на воде с минимальным расходом, гранула выходит ровная, а ее крепость можно регулировать \"поигравшись\" с водой! Довольны весьма!",
+      "ignored": false,
+      "childIds": [
+        "-1000000051",
+        "-1000000052",
+        "-1000000053",
+        "-1000000054",
+        "-1000000055",
+        "-1000000056",
+        "-1000000057"
+      ]
+    },
+    {
+      "nodeId": "828",
+      "role": "StaticText",
+      "name": "Алексей. ОАО \"Гастелловское\"",
+      "ignored": false,
+      "childIds": [
+        "-1000000058",
+        "-1000000059"
+      ]
+    },
+    {
+      "nodeId": "829",
+      "role": "StaticText",
+      "name": "Приобрели электронный весовой дозатор EWPMP-1. В разы упростилось приготовление корма, один раз забил рецепт и готово. Можно смешивать до 12 ингредиентов. Очень круто!",
+      "ignored": false,
+      "childIds": [
+        "-1000000060",
+        "-1000000061",
+        "-1000000062",
+        "-1000000063",
+        "-1000000064",
+        "-1000000065",
+        "-1000000066"
+      ]
+    },
+    {
+      "nodeId": "830",
+      "role": "StaticText",
+      "name": "Алексей",
+      "ignored": false,
+      "childIds": [
+        "-1000000067"
+      ]
+    },
+    {
+      "nodeId": "831",
+      "role": "StaticText",
+      "name": "Приобрели шнековый транспортер у компании-представителя Белдозамех. Простая конструкция - эффективная работа. Спасибо!",
+      "ignored": false,
+      "childIds": [
+        "-1000000068",
+        "-1000000069",
+        "-1000000070",
+        "-1000000071",
+        "-1000000072",
+        "-1000000073"
+      ]
+    },
+    {
+      "nodeId": "832",
+      "role": "StaticText",
+      "name": "Александр",
+      "ignored": false,
+      "childIds": [
+        "-1000000074"
+      ]
+    },
+    {
+      "nodeId": "833",
+      "role": "StaticText",
+      "name": "Оснастили наш кормоцех дробилкой от Белдозамех. Производительность как и обещали. ",
+      "ignored": false,
+      "childIds": [
+        "-1000000075",
+        "-1000000076",
+        "-1000000077",
+        "-1000000078",
+        "-1000000079"
+      ]
+    },
+    {
+      "nodeId": "834",
+      "role": "StaticText",
+      "name": "Запчасти пока всегда были в наличии в Гродно. По нашей просьбе доставляют сита экспресс-доставкой прямо в контору! Спасибо большое!",
+      "ignored": false,
+      "childIds": [
+        "-1000000080",
+        "-1000000081",
+        "-1000000082",
+        "-1000000083",
+        "-1000000084"
+      ]
+    },
+    {
+      "nodeId": "835",
+      "role": "StaticText",
+      "name": "Дмитрий",
+      "ignored": false,
+      "childIds": [
+        "-1000000085"
+      ]
+    },
+    {
+      "nodeId": "362",
+      "role": "link",
+      "name": "0",
+      "ignored": false,
+      "childIds": [
+        "836"
+      ]
+    },
+    {
+      "nodeId": "364",
+      "role": "link",
+      "name": "1",
+      "ignored": false,
+      "childIds": [
+        "837"
+      ]
+    },
+    {
+      "nodeId": "366",
+      "role": "link",
+      "name": "2",
+      "ignored": false,
+      "childIds": [
+        "838"
+      ]
+    },
+    {
+      "nodeId": "368",
+      "role": "link",
+      "name": "3",
+      "ignored": false,
+      "childIds": [
+        "839"
+      ]
+    },
+    {
+      "nodeId": "370",
+      "role": "link",
+      "name": "4",
+      "ignored": false,
+      "childIds": [
+        "840"
+      ]
+    },
+    {
+      "nodeId": "-1000000115",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000116",
+      "role": "InlineTextBox",
+      "name": "Мини-заводы по приготовлению комбикормов, ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000117",
+      "role": "InlineTextBox",
+      "name": "весы и измельчители сена, зерносушилки и ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000118",
+      "role": "InlineTextBox",
+      "name": "дробилки зерна польского завода Dozamech.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000119",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000120",
+      "role": "InlineTextBox",
+      "name": "Машины для транспортировки и внесения в ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000121",
+      "role": "InlineTextBox",
+      "name": "грунт жидких органических удобрений немецкого ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000122",
+      "role": "InlineTextBox",
+      "name": "производителя Recordia.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000123",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000124",
+      "role": "InlineTextBox",
+      "name": "Разбрасыватели твердых органических ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000125",
+      "role": "InlineTextBox",
+      "name": "удобрений испанского поставщика ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000126",
+      "role": "InlineTextBox",
+      "name": "сельскохозяйственного оборудования ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000127",
+      "role": "InlineTextBox",
+      "name": "Santamaria.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000128",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000129",
+      "role": "InlineTextBox",
+      "name": "Самоходные и прицепные кормораздатчики и ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000130",
+      "role": "InlineTextBox",
+      "name": "измельчители соломы испанского завода-",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000131",
+      "role": "InlineTextBox",
+      "name": "изготовителя Tatoma.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000132",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000133",
+      "role": "InlineTextBox",
+      "name": "Автоматические высокопроизводительные ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000134",
+      "role": "InlineTextBox",
+      "name": "линии брикетирования польского завода Wektor.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000135",
+      "role": "InlineTextBox",
+      "name": "«ДозаМех»: продажа ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000136",
+      "role": "InlineTextBox",
+      "name": "качественного ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000137",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудов",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000138",
+      "role": "InlineTextBox",
+      "name": "ания",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000139",
+      "role": "InlineTextBox",
+      "name": "Как помочь сельскохозяйственным животным ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000140",
+      "role": "InlineTextBox",
+      "name": "активнее расти и набирать вес? Как увеличить ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000141",
+      "role": "InlineTextBox",
+      "name": "урожайность и обеспечить быструю и удобную ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000142",
+      "role": "InlineTextBox",
+      "name": "транспортировку удобрений? Эта работа требует ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000143",
+      "role": "InlineTextBox",
+      "name": "наличия специального ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000144",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000145",
+      "role": "InlineTextBox",
+      "name": " – ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000146",
+      "role": "InlineTextBox",
+      "name": "измельчителей, дробилок, смесителей, шнековых ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000147",
+      "role": "InlineTextBox",
+      "name": "транспортеров зерна и т.д.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000148",
+      "role": "InlineTextBox",
+      "name": "Мы знаем, как облегчить тяжелый труд фермера, ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000149",
+      "role": "InlineTextBox",
+      "name": "руководителей сельхозпредприятий и рядовых ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000150",
+      "role": "InlineTextBox",
+      "name": "работников. Вам нужна техника, которая упрощает и ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000151",
+      "role": "InlineTextBox",
+      "name": "ускоряет все процессы, связанные с уходом за ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000152",
+      "role": "InlineTextBox",
+      "name": "крупным рогатым скотом и птицей, а также работы по ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000153",
+      "role": "InlineTextBox",
+      "name": "внесению удобрений и сборке урожая. Хотите купить ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000154",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000155",
+      "role": "InlineTextBox",
+      "name": ", которое не подведет? ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000156",
+      "role": "InlineTextBox",
+      "name": "Обращайтесь к нам.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000157",
+      "role": "InlineTextBox",
+      "name": "4 причины ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000158",
+      "role": "InlineTextBox",
+      "name": "заказать ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000159",
+      "role": "InlineTextBox",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000160",
+      "role": "InlineTextBox",
+      "name": " у ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000161",
+      "role": "InlineTextBox",
+      "name": "нас",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "873",
+      "role": "ListMarker",
+      "name": "1. ",
+      "ignored": false,
+      "childIds": [
+        "-1000000162"
+      ]
+    },
+    {
+      "nodeId": "874",
+      "role": "StaticText",
+      "name": "«ДозаМех» – компания полного производственного цикла: мы готовы укомплектовать ваше фермерское хозяйство или сельскохозяйственное предприятие всей необходимой спецтехникой.",
+      "ignored": false,
+      "childIds": [
+        "-1000000163",
+        "-1000000164",
+        "-1000000165",
+        "-1000000166",
+        "-1000000167"
+      ]
+    },
+    {
+      "nodeId": "875",
+      "role": "ListMarker",
+      "name": "2. ",
+      "ignored": false,
+      "childIds": [
+        "-1000000168"
+      ]
+    },
+    {
+      "nodeId": "876",
+      "role": "StaticText",
+      "name": "Поставляем только оригинальное оборудование и запчасти, а также осуществляем доставку по РБ и странам СНГ, гарантийное и постгарантийное обслуживание всего реализуемого ",
+      "ignored": false,
+      "childIds": [
+        "-1000000169",
+        "-1000000170",
+        "-1000000171",
+        "-1000000172",
+        "-1000000173"
+      ]
+    },
+    {
+      "nodeId": "877",
+      "role": "StaticText",
+      "name": "сельхозоборудования",
+      "ignored": false,
+      "childIds": [
+        "-1000000174"
+      ]
+    },
+    {
+      "nodeId": "878",
+      "role": "StaticText",
+      "name": ".",
+      "ignored": false,
+      "childIds": [
+        "-1000000175"
+      ]
+    },
+    {
+      "nodeId": "879",
+      "role": "ListMarker",
+      "name": "3. ",
+      "ignored": false,
+      "childIds": [
+        "-1000000176"
+      ]
+    },
+    {
+      "nodeId": "880",
+      "role": "StaticText",
+      "name": "Купить надежное ",
+      "ignored": false,
+      "childIds": [
+        "-1000000177"
+      ]
+    },
+    {
+      "nodeId": "881",
+      "role": "StaticText",
+      "name": "сельхозоборудование",
+      "ignored": false,
+      "childIds": [
+        "-1000000178"
+      ]
+    },
+    {
+      "nodeId": "882",
+      "role": "StaticText",
+      "name": " в Беларуси теперь проще. У нас в продаже оборудование и техника из стали высокого качества: полная замена ремкомплекта потребуется только после 1000 и более тонн переработанной сельскохозяйственной продукции.",
+      "ignored": false,
+      "childIds": [
+        "-1000000179",
+        "-1000000180",
+        "-1000000181",
+        "-1000000182",
+        "-1000000183",
+        "-1000000184",
+        "-1000000185"
+      ]
+    }
+  ]
+}

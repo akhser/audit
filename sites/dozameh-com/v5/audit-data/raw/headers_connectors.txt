@@ -1,0 +1,11 @@
+HTTP/2 401 
+server: nginx/1.30.2
+date: Sat, 08 Aug 2026 06:03:27 GMT
+content-type: application/json; charset=UTF-8
+x-powered-by: PHP/7.2.34
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: PHPSESSID=a6c037e2e6beaefd5a3f6901fe854dc2; expires=Sat, 15-Aug-2026 06:03:27 GMT; Max-Age=604800; path=/; HttpOnly
+cache-control: max-age=0, private, must-revalidate
+

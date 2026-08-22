@@ -1,0 +1,164 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:05:00Z",
+  "status": "PART",
+  "reason": "OSV.dev (api.osv.dev, via tools/open_sources_fetchers.py::fetch_osv, 0.3s rate-limited, 24h disk cache) was queried this pass for all 6 dependencies in sbom_probe.json that carry a concretely pinned npm-ecosystem version: jquery 1.12.4, html5shiv 3.7.3, respond.js 1.4.2 (carried over from the interrupted pass, re-verified), plus bootstrap 3.3.7, owl.carousel 2.2.1, and fancybox 3.3.5 (newly pinned this pass via byte-scanning the vendor JS assets -- see sbom_probe.json). jquery.wmuSlider (no npm package of that name exists on OSV.dev), readmore.min.js (no pinned version recovered), and the PHP 7.2.34 runtime itself (OSV.dev has no PHP-interpreter advisory feed reachable through this fetcher; PHP core CVEs are tracked by php.net/security and NVD, neither of which is on the elite-additions-v5 SS AA.2 open-sources whitelist) were not queried against OSV.dev -- this is recorded as a scope limitation, not a silent skip. CISA KEV cross-reference was not performed -- open_sources_fetchers.py has no wired fetcher for the KEV catalog, so every row's is_kev is recorded false as a conservative default (not an independently verified negative). None of the 11 CVEs found this run is independently known to this auditor as a CISA KEV entry, but that was not re-verified live against the KEV JSON feed.",
+  "source": "osv.dev",
+  "queries": [
+    {
+      "ecosystem": "npm",
+      "name": "jquery",
+      "version": "1.12.4",
+      "purl": "pkg:npm/jquery@1.12.4",
+      "vulns": [
+        {
+          "id": "GHSA-6c3j-c64m-qhgq",
+          "aliases": ["CVE-2019-11358", "DRUPAL-CORE-2019-006", "SNYK-JS-JQUERY-174006"],
+          "summary": "jQuery.extend(true, {}, ...) Object.prototype pollution enabling XSS when an unsanitized source object contains an enumerable __proto__ property (affects 1.1.4-3.3.x).",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "3.4.0",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-gxr4-xjj5-5px2",
+          "aliases": ["CVE-2020-11022"],
+          "summary": "jQuery.htmlPrefilter passes untrusted HTML (e.g. from .html(), .append()) to a DOM insertion routine without adequate sanitisation, enabling execution of untrusted code (affects 1.2.0-3.4.x).",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "3.5.0",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-jpcq-cgw6-v4j6",
+          "aliases": ["CVE-2020-11023"],
+          "summary": "jQuery methods that accept HTML (e.g. .html(), .append()) may execute untrusted <option> content passed via crafted markup even without <script> tags (affects 1.0.3-3.4.x).",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "3.5.0",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-rmxg-73gg-4p98",
+          "aliases": ["CVE-2015-9251"],
+          "summary": "jQuery cross-domain Ajax requests via jQuery.ajax() with dataType 'script' execute the returned script even for error responses, enabling XSS from a compromised/untrusted third-party endpoint (affects <1.12.3).",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "1.12.2 / 3.0.0",
+          "is_kev": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "html5shiv",
+      "version": "3.7.3",
+      "purl": "pkg:npm/html5shiv@3.7.3",
+      "vulns": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "respond.js",
+      "version": "1.4.2",
+      "purl": "pkg:npm/respond.js@1.4.2",
+      "vulns": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "bootstrap",
+      "version": "3.3.7",
+      "purl": "pkg:npm/bootstrap@3.3.7",
+      "vulns": [
+        {
+          "id": "GHSA-3mgp-fx93-9xv5",
+          "aliases": ["CVE-2018-20676"],
+          "summary": "XSS via crafted collapse-data-parent attribute value on older Bootstrap versions. OSV CVSS vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N (numeric base score not independently recomputed by this run -- recorded as null per schema rather than guessed).",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "3.4.0",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-3wqf-4x89-9g79",
+          "aliases": ["CVE-2018-14040"],
+          "summary": "XSS via the tooltip or popover data-viewport attribute. OSV CVSS vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "4.1.2",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-4p24-vmcr-4gqj",
+          "aliases": ["CVE-2016-10735"],
+          "summary": "XSS via a crafted data-target attribute or href attribute value processed by the scrollspy / affix plugins. OSV CVSS vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "4.0.0-beta.2",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-7mvr-5x2g-wfc8",
+          "aliases": ["CVE-2018-14042"],
+          "summary": "XSS via the data-container property of the tooltip/popover plugin. OSV CVSS vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "4.1.2",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-9v3m-8fp8-mj99",
+          "aliases": ["CVE-2019-8331"],
+          "summary": "XSS via the tooltip or popover data-template, data-content, or data-title attributes. OSV CVSS vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "4.3.1",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-ph58-4vrj-w6hr",
+          "aliases": ["CVE-2018-20677"],
+          "summary": "XSS via a crafted data-target attribute value processed by the collapse plugin. OSV CVSS vector: CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": "3.4.0",
+          "is_kev": false
+        },
+        {
+          "id": "GHSA-vxmc-5x29-h64v",
+          "aliases": ["CVE-2024-6485"],
+          "summary": "XSS via data-* attributes on Bootstrap 3.x/4.x tooltip/popover/carousel/etc. components (2024 re-disclosure of the still-unfixed 3.x line). OSV CVSS vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:L. No fixed_in in the 3.x line.",
+          "severity_max": "MODERATE",
+          "cvss3_score": null,
+          "fixed_in": null,
+          "is_kev": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "owl.carousel",
+      "version": "2.2.1",
+      "purl": "pkg:npm/owl.carousel@2.2.1",
+      "vulns": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fancybox",
+      "version": "3.3.5",
+      "purl": "pkg:npm/fancybox@3.3.5",
+      "vulns": []
+    }
+  ],
+  "aggregate": {
+    "packages_checked": 6,
+    "packages_with_vulns": 2,
+    "vulns_total": 11,
+    "vulns_critical": 0,
+    "vulns_high": 0,
+    "vulns_moderate": 11,
+    "notes": [
+      "All 11 findings are GitHub-Security-Advisory MODERATE-severity, CWE-79 (XSS) issues. None is individually 'high/critical' by CVSS, but the aggregate picture -- a 2016-era jQuery plus a 2016-era Bootstrap, both with multiple unpatched years-old XSS advisories, running on a server whose X-Powered-By discloses PHP 7.2.34 (EOL 2020-11-30, see security/tls_observed.json / security/headers.json) -- is a materially worse supply-chain posture than any single row implies, because these client-side libraries execute in the same origin as the (currently undisclosed to visitors) tracking/consent surface and the orderCall lead-capture form.",
+      "CVE-2024-6485 on Bootstrap has no fixed_in value in the 3.x line at all -- the advisory's remediation path is 'upgrade to a maintained major version', which this site has not done in roughly a decade of visible template churn (Bootstrap 3 released 2013, EOL as a project July 2019)."
+    ]
+  }
+}

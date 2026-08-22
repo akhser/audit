@@ -1,0 +1,241 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:58:00Z",
+  "status": "PART",
+  "reason": "Per elite-additions-v5.md AA.2, the Google Rich Results Test HTML endpoint was removed 2026-04-24 on legality grounds; validator.schema.org (tools/open_sources_fetchers.py::fetch_schema_validator) is the sole sanctioned JSON-LD validation source. That endpoint returned HTTP 429 (Too Many Requests) on 4 separate attempts spaced across this run (immediate, +15s, +30s, +60s-equivalent), so schema_org.fetch_status is 'network_error' for every row below with reason 'validator_schema_org_quota_exhausted' per elite-additions-v5.md SS AA.5 (documented allowed outcome, not a silent drop). In its place this artifact reports a LOCAL JSON-LD syntax/content validation pass (Python json.loads + manual cross-check against schema.org Product/FAQPage/LocalBusiness required-property guidance) over the same 12-URL sample as seo/big5_table.json - recorded in the warnings/errors arrays below and clearly labeled as local, not validator-API-sourced.",
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup - see elite-additions-v5.md SSAA.2"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [],
+        "warnings": [
+          "validator.schema.org returned HTTP 429 on all attempts this run (quota_exhausted) - not independently confirmed via the API",
+          "LOCAL parse check: all 3 JSON-LD blocks (WebSite, LocalBusiness, BreadcrumbList) are syntactically valid JSON",
+          "LOCAL content check: BreadcrumbList itemListElement[1].name is a phone number string ('☎ +375 (29) 674-74-63') rather than a real page/section name - not a JSON syntax error, but a schema.org BreadcrumbList misuse likely to be flagged or ignored by Google's breadcrumb rich-result renderer",
+          "LOCAL content check: WebSite/LocalBusiness use @context 'http://www.schema.org' (non-canonical http, no trailing slash) while the Product blocks elsewhere on the site use 'https://schema.org/' - inconsistent but both forms are generally tolerated by consumers"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness", "BreadcrumbList"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "LOCAL parse check: both JSON-LD blocks (WebSite, LocalBusiness) are syntactically valid JSON",
+          "No ItemList/CollectionPage schema present despite this being the catalog root - a missed structured-data opportunity, not an error in what exists"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [
+          "LOCAL parse check: the FAQPage JSON-LD block on this page fails json.loads() with 'Expecting value: line 1 column 1 (char 0)' - the script content begins with a JavaScript-style '// <![CDATA[' comment line, which is not valid inside a JSON-LD <script type=\"application/ld+json\"> block. Google's structured-data parser will discard this entire block, so none of the on-page FAQ content is eligible for the FAQ rich result despite being well-written for human readers."
+        ],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run - could not independently confirm the parse failure against the live API, but Python's stdlib json parser (RFC 8259 compliant) fails identically and CDATA/JS-comment wrapping is not valid per the JSON-LD 1.1 spec SS3, so high confidence this is a genuine defect, not a validator quirk",
+          "Even if the comment line were stripped, acceptedAnswer is an array of Answer objects rather than the single Answer object the FAQPage schema expects per-Question - a second, independent schema-shape defect visible in the raw (unparsed) text",
+          "WebSite/LocalBusiness blocks on this page parse and validate locally with no issues"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [
+          "LOCAL content check: Offer.price is the string \"0\" - Google's Merchant/Product structured-data guidelines require a real, non-zero price for Product rich-result eligibility; a literal 0 will be treated as missing/invalid pricing"
+        ],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "LOCAL content check: aggregateRating (5.0 / 17 reviews) and the nested review.author.name ('BelDozaMekh customers', a generic non-person string) are byte-identical to every other Product block sampled on this site - this pattern (same rating, same count, same generic author, across unrelated SKUs) is the exact anti-pattern flagged in seo-audit-prompt-v3.md SS2.2 ('self-serving Organization rating -> ignored/penalized' / 'AggregateRating without real reviews -> manual action risk')",
+          "LOCAL content check: mpn field contains 'Sel'skokhozyaystvennaya tekhnika Dozamech - 81' (a business-name-plus-ID string) rather than a real manufacturer part number - mpn is being repurposed as an internal SKU field, a schema misuse though not a hard parse error",
+          "All 3 blocks (WebSite, LocalBusiness, Product) are syntactically valid JSON"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": ["LOCAL content check: Offer.price is the string \"0\" - same Product-pricing defect as every other sampled product page"],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "Same templated aggregateRating (5.0/17, generic author) pattern as every other sampled product",
+          "All blocks syntactically valid JSON"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": ["validator.schema.org quota_exhausted (HTTP 429) this run", "Templated aggregateRating pattern (see kombikormovaya-liniya-do-4-t-ch.html row for detail)"],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "Same templated aggregateRating pattern as every other sampled product",
+          "meta description references a 'feed mixer' (kormosmesitel) while title/H1/Product.name all say 'grain mill/crusher' - a content-template mismatch outside the JSON-LD itself but worth flagging alongside the schema review"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "Same templated aggregateRating pattern as every other sampled product",
+          "Product.image is a bare relative path ('photo/drobilki/119-2.jpg') while sibling product pages use an absolute https:// image URL in the same field - inconsistent, and a relative image URL in JSON-LD is a common cause of Product rich-result image-eligibility failures"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": ["validator.schema.org quota_exhausted (HTTP 429) this run", "Same templated aggregateRating pattern as every other sampled product"],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": ["validator.schema.org quota_exhausted (HTTP 429) this run", "Same templated aggregateRating pattern as every other sampled product"],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": ["LOCAL content check: Offer.price is the string \"0\""],
+        "warnings": ["validator.schema.org quota_exhausted (HTTP 429) this run", "Same templated aggregateRating pattern as every other sampled product"],
+        "types_validated": ["WebSite", "LocalBusiness", "Product"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "LOCAL check: no Article/BlogPosting/BreadcrumbList JSON-LD present at all on this editorial page - only the sitewide WebSite + LocalBusiness blocks, which are syntactically valid but do not describe this page's content, authorship, or date, forfeiting Article rich-result eligibility entirely"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness"]
+      }
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [],
+        "errors": [],
+        "warnings": ["Google Rich Results Test endpoint removed from the v5 pipeline 2026-04-24 per SS3.5-G7 legality cleanup"]
+      },
+      "schema_org": {
+        "fetch_status": "network_error",
+        "errors": [],
+        "warnings": [
+          "validator.schema.org quota_exhausted (HTTP 429) this run",
+          "LOCAL check: no NewsArticle/Article JSON-LD present - only the sitewide WebSite + LocalBusiness blocks. A news-template page with no datePublished is both a structured-data gap and a QDF (query-deserves-freshness) liability - see SS3.5-P policy-aware preamble"
+        ],
+        "types_validated": ["WebSite", "LocalBusiness"]
+      }
+    }
+  ]
+}

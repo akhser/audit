@@ -1,0 +1,1273 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "source": "axe-core-4.10.2-playwright",
+  "axe_version": "4.10.2",
+  "ruleset": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": "critical",
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "help": "Elements must only use supported ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr?application=axeAPI",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2"
+          ],
+          "nodes": 1,
+          "selectors": [
+            "#rmjs-1"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 11,
+          "selectors": [
+            ".support:nth-child(1) > .ftext > p",
+            ".support:nth-child(2) > .ftext > p",
+            ".support:nth-child(3) > .ftext > p",
+            "article:nth-child(1) > .banner-wrap > p > span",
+            "article:nth-child(1) > .banner-wrap > .review_name > p",
+            "#partners > .owl-nav > .owl-prev",
+            "#partners > .owl-nav > .owl-next",
+            ".first[itemprop=\"name\"] > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][rel=\"nofollow\"][itemprop=\"url\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 13,
+          "selectors": [
+            ".content.container-fluid:nth-child(3)",
+            "body > .container",
+            ".fandt",
+            ".content.container-fluid:nth-child(6)",
+            ".partners",
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_1786121176795114987",
+            ".ymaps-2-1-79-listbox__panel"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ],
+          "nodes": 5,
+          "selectors": [
+            ".wmuActive",
+            "li:nth-child(2) > a[href=\"#\"]",
+            "li:nth-child(3) > a[href=\"#\"]",
+            "li:nth-child(4) > a[href=\"#\"]",
+            "li:nth-child(5) > a[href=\"#\"]"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 2,
+        "serious": 24,
+        "moderate": 13,
+        "minor": 0
+      },
+      "passes_count": 43,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 30
+        }
+      ],
+      "error": null,
+      "template_label": "home",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 6,
+          "selectors": [
+            "span[itemprop=\"title\"]",
+            "ol > .active",
+            ".first[itemprop=\"name\"] > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][itemprop=\"url\"][rel=\"nofollow\"]",
+            ".rating > .nav.navbar-nav > .last[itemprop=\"name\"] > a[href$=\"contacts.html\"][itemprop=\"url\"][rel=\"nofollow\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_178612118193856548619",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 1,
+        "serious": 14,
+        "moderate": 8,
+        "minor": 0
+      },
+      "passes_count": 38,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 32
+        }
+      ],
+      "error": null,
+      "template_label": "category (products index)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 7,
+          "selectors": [
+            "a[href$=\"dozameh.com/\"][itemprop=\"url\"] > span[itemprop=\"title\"]",
+            "a[href$=\"products/\"][itemprop=\"url\"] > span[itemprop=\"title\"]",
+            "ol > .active",
+            ".first[itemprop=\"name\"] > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][itemprop=\"url\"][rel=\"nofollow\"]",
+            ".rating > .nav.navbar-nav > .last[itemprop=\"name\"] > a[href$=\"contacts.html\"][itemprop=\"url\"][rel=\"nofollow\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_1786121187227779280",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 2,
+          "selectors": [
+            ".content-text > div:nth-child(2)",
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 1,
+        "serious": 16,
+        "moderate": 8,
+        "minor": 0
+      },
+      "passes_count": 41,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 48
+        }
+      ],
+      "error": null,
+      "template_label": "subcategory (drobilki)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 7,
+          "selectors": [
+            "a[href$=\"dozameh.com/\"][itemprop=\"url\"] > span[itemprop=\"title\"]",
+            "a[href$=\"products/\"][itemprop=\"url\"] > span[itemprop=\"title\"]",
+            "ol > .active",
+            ".first[itemprop=\"name\"] > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][rel=\"nofollow\"][itemprop=\"url\"]",
+            ".rating > .nav.navbar-nav > .last[itemprop=\"name\"] > a[href$=\"contacts.html\"][rel=\"nofollow\"][itemprop=\"url\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_178612119273669376010",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 1,
+        "serious": 15,
+        "moderate": 8,
+        "minor": 0
+      },
+      "passes_count": 38,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 32
+        }
+      ],
+      "error": null,
+      "template_label": "product detail",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 5,
+          "selectors": [
+            "span[itemprop=\"title\"]",
+            "ol > .active",
+            ".first > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li:nth-child(3) > a[href$=\"about-us.html\"][rel=\"nofollow\"][itemprop=\"url\"]"
+          ]
+        },
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "description": "Ensure the order of headings is semantically correct",
+          "help": "Heading levels should only increase by one",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".content-text > h3:nth-child(1)"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 2,
+          "selectors": [
+            ".viber",
+            "img[width=\"38\"]"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 7,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[rel=\"nofollow\"][target=\"_blank\"]",
+            ".header_socials > a[href=\"tg://resolve?domain=Beldozameh\"][rel=\"nofollow\"]",
+            ".contact_socials > a[rel=\"nofollow\"][target=\"_blank\"]",
+            ".contact_socials > a[href=\"tg://resolve?domain=Beldozameh\"][rel=\"nofollow\"]",
+            ".contact_socials > a:nth-child(3)",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_178612119737481145748",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 2,
+        "serious": 16,
+        "moderate": 9,
+        "minor": 0
+      },
+      "passes_count": 38,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 33
+        },
+        {
+          "id": "duplicate-id-aria",
+          "impact": "critical",
+          "nodes": 3
+        }
+      ],
+      "error": null,
+      "template_label": "contact/order form",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 11,
+          "selectors": [
+            "span[itemprop=\"title\"]",
+            "ol > .active",
+            ".news-item.row:nth-child(1) > .news-content.col-md-6 > .row:nth-child(2) > .col-md-12:nth-child(3) > .news-btn.pull-right.btn",
+            ".news-item.row:nth-child(2) > .news-content.col-md-6 > .row:nth-child(2) > .col-md-12:nth-child(3) > .news-btn.pull-right.btn",
+            ".news-item.row:nth-child(3) > .news-content.col-md-6 > .row:nth-child(2) > .col-md-12:nth-child(3) > .news-btn.pull-right.btn",
+            ".news-item.row:nth-child(4) > .news-content.col-md-6 > .row:nth-child(2) > .col-md-12:nth-child(3) > .news-btn.pull-right.btn",
+            ".news-item.row:nth-child(5) > .news-content.col-md-6 > .row:nth-child(2) > .col-md-12:nth-child(3) > .news-btn.pull-right.btn",
+            ".disabled.page-item:nth-child(1) > .page-link[href=\"#\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][rel=\"nofollow\"][itemprop=\"url\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_178612120412154494607",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 1,
+        "serious": 19,
+        "moderate": 8,
+        "minor": 0
+      },
+      "passes_count": 38,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 31
+        }
+      ],
+      "error": null,
+      "template_label": "blog/info (news)",
+      "http_status": 200
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "nodes": 6,
+          "selectors": [
+            "span[itemprop=\"title\"]",
+            ".active",
+            ".first[itemprop=\"name\"] > a[href$=\"news/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(2) > a[href$=\"stati/\"][itemprop=\"url\"]",
+            "li[itemprop=\"name\"]:nth-child(3) > a[href$=\"about-us.html\"][rel=\"nofollow\"][itemprop=\"url\"]",
+            ".rating > .nav.navbar-nav > .last[itemprop=\"name\"] > a[href$=\"contacts.html\"][rel=\"nofollow\"][itemprop=\"url\"]"
+          ]
+        },
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".viber"
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+          "tags": [
+            "cat.color",
+            "wcag2a",
+            "wcag141",
+            "TTv5",
+            "TT13.a",
+            "EN-301-549",
+            "EN-9.1.4.1"
+          ],
+          "nodes": 3,
+          "selectors": [
+            ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[title=\"Разработка сайтов под ключ\"]",
+            "a[title=\"SEO аудит сайта\"]"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "nodes": 4,
+          "selectors": [
+            ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+            ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+            "a[href=\"tg://resolve?domain=Beldozameh\"]",
+            ".ymaps-2-1-79-copyright__logo"
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "description": "Ensure all page content is contained by landmarks",
+          "help": "All page content should be contained by landmarks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "best-practice"
+          ],
+          "nodes": 8,
+          "selectors": [
+            ".contacts > .container > .row > .col-md-3",
+            ".ymaps-2-1-79-copyright__wrap",
+            ".ymaps-2-1-79-gotoymaps",
+            "#id_17861212130836059156",
+            ".ymaps-2-1-79-listbox__panel",
+            ".ymaps-2-1-79-controls__bottom > .ymaps-2-1-79-controls__control > ymaps > ymaps > ymaps:nth-child(1)",
+            ".ymaps-2-1-79-searchbox-input__input",
+            ".ymaps-2-1-79-searchbox__button-cell"
+          ]
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "description": "Ensure elements that have scrollable content are accessible by keyboard",
+          "help": "Scrollable region must have keyboard access",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/scrollable-region-focusable?application=axeAPI",
+          "tags": [
+            "cat.keyboard",
+            "wcag2a",
+            "wcag211",
+            "wcag213",
+            "TTv5",
+            "TT4.a",
+            "EN-301-549",
+            "EN-9.2.1.1",
+            "EN-9.2.1.3"
+          ],
+          "nodes": 1,
+          "selectors": [
+            ".ymaps-2-1-79-listbox__list"
+          ]
+        }
+      ],
+      "counts": {
+        "critical": 1,
+        "serious": 14,
+        "moderate": 8,
+        "minor": 0
+      },
+      "passes_count": 38,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 30
+        }
+      ],
+      "error": null,
+      "template_label": "404 (nonexistent path)",
+      "http_status": 404
+    }
+  ],
+  "totals": {
+    "critical": 9,
+    "serious": 118,
+    "moderate": 62,
+    "minor": 0
+  }
+}

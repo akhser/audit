@@ -1,0 +1,142 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:26:00Z",
+  "status": "FULL",
+  "reason": "3 branching (>=3 OR-branch) Schneier attack/harm trees are rendered below, covering the 3 goals this audit's actual evidence supports as multi-path. A 4th and 5th goal exist in the findings set but resolve to single-path linear kill chains (not artificial branching) -- rendering them as degenerate 1-branch trees would be padding, so they are documented as kill chains in the audit report instead, per Shostack S3's 'attack trees as an alternative to linear kill chains for BRANCHING attacks' framing (trees are not mandated for goals that are not actually branching).",
+  "trees": [
+    {
+      "goal": "Intercept or tamper with a visitor's session / page content in transit",
+      "root": "OR",
+      "branches": [
+        {
+          "path": "SSL-stripping via the www HTTPS-to-HTTP downgrade redirect",
+          "logic": "AND",
+          "steps": [
+            "Attacker is on-path (rogue AP / public Wi-Fi / compromised router)",
+            "Victim navigates to https://www.dozameh.com without a browser that already holds cached HSTS state for the apex host",
+            "Server's own 301 redirects the secure connection to http://dozameh.com/ (SEC-HTTPS-DOWNGRADE-REDIRECT)",
+            "Attacker now controls the cleartext HTTP session"
+          ],
+          "finding_refs": ["SEC-HTTPS-DOWNGRADE-REDIRECT"]
+        },
+        {
+          "path": "Direct plaintext-HTTP entry",
+          "logic": "AND",
+          "steps": [
+            "Attacker is on-path",
+            "Victim types/clicks http://dozameh.com (no scheme, or an old bookmark/link)",
+            "Server serves the full site over plaintext with no redirect (SEC-NO-HTTPS-UPGRADE)"
+          ],
+          "finding_refs": ["SEC-NO-HTTPS-UPGRADE"]
+        },
+        {
+          "path": "Session-cookie theft compounding either downgrade path",
+          "logic": "AND",
+          "steps": [
+            "Either branch above succeeds in getting the victim onto plaintext HTTP",
+            "PHPSESSID lacks the Secure flag (SEC-COOKIE-INSECURE-FLAGS), so it is legally sendable on that plaintext connection",
+            "Attacker captures the cookie and replays it"
+          ],
+          "finding_refs": ["SEC-COOKIE-INSECURE-FLAGS"]
+        },
+        {
+          "path": "Client-side XSS via a known vulnerable library, then cookie/data exfiltration",
+          "logic": "AND",
+          "steps": [
+            "A reachable DOM sink is triggered through one of Bootstrap 3.3.7's 7 documented data-* attribute XSS advisories or jQuery 1.12.4's htmlPrefilter/extend advisories (not independently confirmed exploitable this run -- dynamic/active testing not authorized)",
+            "No CSP exists to block the resulting inline script or restrict exfiltration destinations (SEC-HEADERS-MISSING)",
+            "Non-HttpOnly cookies (all 9 first-party GA/Metrika cookies) are readable by the injected script"
+          ],
+          "finding_refs": ["SEC-SUPPLY-BOOTSTRAP-XSS", "SEC-SUPPLY-JQUERY-XSS", "SEC-HEADERS-MISSING"],
+          "confidence": "candidate only -- static/version-based, no dynamic exploitation attempted (legality posture: no XSS canary this run)"
+        }
+      ],
+      "residual_risk_ref": "MIT-01..MIT-04"
+    },
+    {
+      "goal": "Compromise the MODX Manager backend / underlying PHP runtime",
+      "root": "OR",
+      "branches": [
+        {
+          "path": "Remote exploitation of an unpatched PHP 7.2.34 core CVE",
+          "logic": "AND",
+          "steps": [
+            "A public RCE/deserialization/memory-corruption CVE exists in the PHP 7.2.x line that was fixed only in a later release (highly plausible given 5.7 years without patches, not individually enumerated this run)",
+            "Attacker identifies an exploitable code path reachable through MODX's request handling",
+            "No WAF/CDN edge layer exists to virtually-patch or rate-limit the attempt (waf_fingerprint.json: no CDN/WAF detected)"
+          ],
+          "finding_refs": ["SEC-PHP-EOL-DISCLOSED"],
+          "confidence": "structural risk, not a confirmed exploit -- no active testing performed"
+        },
+        {
+          "path": "Credential-based login to /manager/",
+          "logic": "AND",
+          "steps": [
+            "Weak or reused administrator credentials exist (not assessed -- no credential-guessing attempted, out of legal/ethical scope)",
+            "No rate-limit signal was observed on any response this run (no Retry-After/X-RateLimit-* headers seen anywhere), so a brute-force/credential-stuffing attempt is not visibly throttled from outside -- absence of evidence, not evidence of absence, since throttling could exist server-side without header exposure"
+          ],
+          "finding_refs": [],
+          "confidence": "low -- speculative branch, recorded per Shostack methodology rather than omitted, flagged low-confidence"
+        },
+        {
+          "path": "Session-mechanism weakness shared between front-end and manager surfaces",
+          "logic": "AND",
+          "steps": [
+            "Both the public front-end and /manager/ set a cookie named PHPSESSID (observed)",
+            "IF the same session namespace/regeneration logic is shared between privilege levels (NOT verified -- would require an authenticated test), a front-end session artifact could have some bearing on manager-session mechanics"
+          ],
+          "finding_refs": [],
+          "confidence": "low -- assumption-log item A3, not independently verified"
+        }
+      ],
+      "residual_risk_ref": "MIT-05..MIT-06"
+    },
+    {
+      "goal": "Personal data leaves dozameh.com's control without visitor awareness or consent",
+      "root": "OR",
+      "branches": [
+        {
+          "path": "Ad/analytics tags fire and set tracking cookies before any consent gate",
+          "logic": "AND",
+          "steps": [
+            "No consent banner or Consent Mode v2 implementation exists at all (confirmed both statically and via a live dynamic dataLayer trace)",
+            "GTM/GA/Ads and Yandex Metrika tags load and fire on initial page render",
+            "9 first-party tracking cookies are set (_ga*, _ym_*) before any user interaction"
+          ],
+          "finding_refs": ["SEC-CONSENT-PRE-FIRING"]
+        },
+        {
+          "path": "Yandex Webvisor session-replay records visitor behaviour (potentially including form-field interaction) with zero disclosure",
+          "logic": "AND",
+          "steps": [
+            "webvisor:1 is configured in the Metrika tag's init parameters (observed in the tag-loader query string)",
+            "The _ym_visorc control cookie confirms recording is armed on first load",
+            "No privacy notice discloses this to visitors (art13_completeness.json: 0/11 elements present)"
+          ],
+          "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR", "SEC-CONSENT-PRE-FIRING"]
+        },
+        {
+          "path": "Lead-form PII (name/phone/msg) is collected with no stated purpose, retention, or processor disclosure",
+          "logic": "AND",
+          "steps": [
+            "orderCall form collects name/phone/msg",
+            "No privacy notice states why, for how long, or by whom (assumed MODX/DS2, possibly also forwarded to the Bitrix24 CRM widget) this data is processed"
+          ],
+          "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR"]
+        },
+        {
+          "path": "A sub-processor (Google, Yandex, or Bitrix24) suffers its own breach",
+          "logic": "AND",
+          "steps": [
+            "Visitor data already reached the sub-processor via one of the branches above",
+            "The sub-processor is compromised (outside dozameh.com's control entirely)",
+            "Because no DPA/sub-processor relationship is documented anywhere, neither dozameh.com nor its visitors have any contractual visibility into that processor's security posture"
+          ],
+          "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR"],
+          "confidence": "structural/hypothetical -- illustrates the accountability gap, not a specific incident"
+        }
+      ],
+      "residual_risk_ref": "MIT-07..MIT-08"
+    }
+  ]
+}

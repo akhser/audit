@@ -1,0 +1,3655 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:00:21Z",
+  "status": "FULL",
+  "reason": null,
+  "url": "https://botanic.com.pl",
+  "throttle": "clean",
+  "runs_total": 5,
+  "runs_successful": 5,
+  "cwv_capture_tier_per_run": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "variance": {
+    "LCP_ms": {
+      "n": 5,
+      "p50": 976,
+      "p75": 996,
+      "p95": 3660,
+      "min": 816,
+      "max": 3660,
+      "sigma": 1232.76
+    },
+    "CLS": {
+      "n": 5,
+      "p50": 0.0076119387660044035,
+      "p75": 0.008112407650358316,
+      "p95": 0.5799353469718121,
+      "min": 0.006938367509620928,
+      "max": 0.5799353469718121,
+      "sigma": 0.26
+    },
+    "INP_ms": {
+      "n": 0,
+      "p50": null,
+      "p75": null,
+      "p95": null,
+      "min": null,
+      "max": null,
+      "sigma": 0
+    },
+    "FCP_ms": {
+      "n": 5,
+      "p50": 976,
+      "p75": 996,
+      "p95": 3408,
+      "min": 816,
+      "max": 3408,
+      "sigma": 1120.32
+    },
+    "TTFB_ms": {
+      "n": 5,
+      "p50": 99.7000000178814,
+      "p75": 108.90000000596046,
+      "p95": 2860.5,
+      "min": 79.30000001192093,
+      "max": 2860.5,
+      "sigma": 1236.87
+    },
+    "jsUnusedPercent": {
+      "n": 0,
+      "p50": null,
+      "p75": null,
+      "p95": null,
+      "min": null,
+      "max": null,
+      "sigma": 0
+    },
+    "cssUnusedPercent": {
+      "n": 5,
+      "p50": 82.36291553376371,
+      "p75": 82.36291553376371,
+      "p95": 83.30954741467053,
+      "min": 82.36291553376371,
+      "max": 83.30954741467053,
+      "sigma": 0.42
+    },
+    "requestCount": {
+      "n": 5,
+      "p50": 191,
+      "p75": 191,
+      "p95": 206,
+      "min": 190,
+      "max": 206,
+      "sigma": 6.95
+    },
+    "loaf_count": {
+      "n": 5,
+      "p50": 38,
+      "p75": 48,
+      "p95": 52,
+      "min": 34,
+      "max": 52,
+      "sigma": 8.11
+    }
+  },
+  "coverage_unknown_counts": {
+    "js_p75": 128,
+    "css_p75": 0
+  },
+  "lcp_element_per_run": [
+    {
+      "value": 3660,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "gc__siema-slide-image",
+        "selector": "div.gc__siema-slide-item:nth-of-type(1) > div.gc__siema-slide > a.gc__siema-slide-link > picture.gc__siema-slide-picture > img.gc__siema-slide-image",
+        "boundingClientRect": {
+          "x": 54,
+          "y": 0,
+          "width": 282,
+          "height": 376
+        },
+        "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_ee6bad08-aa0c-410b-b970-0f3401c12b70_0_0.png",
+        "text": null
+      },
+      "url": "https://botanic.com.pl/environment/cache/images/storefrontImages_8b7d27c3-de27-4d9d-a0a1-818019afe772_0_0.webp",
+      "size": 145122
+    },
+    {
+      "value": 816,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "bn-hero__img",
+        "selector": "div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__wrap:nth-of-type(1) > div.bn-hero__slide.is-active:nth-of-type(1) > div.bn-hero__media:nth-of-type(2) > img.bn-hero__img",
+        "boundingClientRect": {
+          "x": 24,
+          "y": 243,
+          "width": 342,
+          "height": 213.75
+        },
+        "src": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+        "text": null
+      },
+      "url": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+      "size": 73102
+    },
+    {
+      "value": 848,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "bn-hero__img",
+        "selector": "div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__wrap:nth-of-type(1) > div.bn-hero__slide.is-active:nth-of-type(1) > div.bn-hero__media:nth-of-type(2) > img.bn-hero__img",
+        "boundingClientRect": {
+          "x": 24,
+          "y": 243,
+          "width": 342,
+          "height": 213.75
+        },
+        "src": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+        "text": null
+      },
+      "url": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+      "size": 73102
+    },
+    {
+      "value": 996,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "bn-hero__img",
+        "selector": "div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__wrap:nth-of-type(1) > div.bn-hero__slide.is-active:nth-of-type(1) > div.bn-hero__media:nth-of-type(2) > img.bn-hero__img",
+        "boundingClientRect": {
+          "x": 24,
+          "y": 243,
+          "width": 342,
+          "height": 213.75
+        },
+        "src": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+        "text": null
+      },
+      "url": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+      "size": 73102
+    },
+    {
+      "value": 976,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "bn-hero__img",
+        "selector": "div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__wrap:nth-of-type(1) > div.bn-hero__slide.is-active:nth-of-type(1) > div.bn-hero__media:nth-of-type(2) > img.bn-hero__img",
+        "boundingClientRect": {
+          "x": 24,
+          "y": 243,
+          "width": 342,
+          "height": 213.75
+        },
+        "src": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+        "text": null
+      },
+      "url": "https://botanic.com.pl/userdata/public/skins/7f68b08a74977525acdb9dc1b97fc796_copy_5/assets/hero_1_partner.webp",
+      "size": 73102
+    }
+  ],
+  "cls_sources_per_run": [
+    [
+      {
+        "value": 0.3296615817535545,
+        "startTime": 5224.5,
+        "sources": [
+          {
+            "node": {
+              "tagName": "main",
+              "id": "main",
+              "className": "context-1",
+              "selector": "#main",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 6967.21875
+              },
+              "src": null,
+              "text": "Sklep internetowy z pergolami\n\nPergole LUXE dla najbardziej wymagających. Teraz dostępne w ratach 0% z możliwością odroc"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 212.234375,
+              "width": 390,
+              "height": 631.765625
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844
+            }
+          },
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "grid",
+              "selector": "html > body > main.context-1 > div.grid:nth-of-type(3)",
+              "boundingClientRect": {
+                "x": 24,
+                "y": 700.6875,
+                "width": 342,
+                "height": 4407.1875
+              },
+              "src": null,
+              "text": "Kategorie\nKup Teraz\nNajpopularniejsze kategorie\n\nNie musisz stosować obu modułów kategorii, pozostaw powyższy jeśli masz"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 8,
+              "y": 700.6875,
+              "width": 382,
+              "height": 143.3125
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.2476303317535545,
+        "startTime": 8904.799999982119,
+        "sources": [
+          {
+            "node": {
+              "tagName": "main",
+              "id": "main",
+              "className": "context-1",
+              "selector": "#main",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 209,
+                "width": 390,
+                "height": 7504.078125
+              },
+              "src": null,
+              "text": "SZKLARNIA PARTNER 2.75M\nTwój ogród zasługuje na więcej\n\nStwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez c"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 209,
+              "width": 390,
+              "height": 635
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0026434334647032023,
+        "startTime": 13630,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 211.859375,
+                "y": 630.5625,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 236.859375,
+              "y": 655.5625,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 211.859375,
+              "y": 630.5625,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0022136674266076684,
+        "startTime": 15173.399999976158,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 813.28125,
+              "width": 390,
+              "height": 30.71875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.616871813301588,
+        "startTime": 15325,
+        "sources": [
+          {
+            "node": {
+              "tagName": "main",
+              "id": "main",
+              "className": "context-1",
+              "selector": "#main",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 901,
+                "width": 390,
+                "height": 8383.515625
+              },
+              "src": null,
+              "text": "SZKLARNIA PARTNER 2.75M\nTwój ogród zasługuje na więcej\n\nStwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez c"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 209,
+              "width": 390,
+              "height": 635
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "value": 0.0002525925535572668,
+        "startTime": 2901.4000000059605,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 231.078125,
+                "y": 649.78125,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 234.078125,
+              "y": 652.78125,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 231.078125,
+              "y": 649.78125,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0002510051436400799,
+        "startTime": 3055,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 226.734375,
+                "y": 645.4375,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 228.734375,
+              "y": 648.4375,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 226.734375,
+              "y": 645.4375,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.001328788085599478,
+        "startTime": 3060.4000000059605,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 213.265625,
+                "y": 631.96875,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 227.265625,
+              "y": 644.96875,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 213.265625,
+              "y": 631.96875,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0022136674266076684,
+        "startTime": 6620.9000000059605,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 813.28125,
+              "width": 390,
+              "height": 30.71875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            }
+          }
+        ]
+      },
+      {
+        "value": 2.074814053465982e-06,
+        "startTime": 6702.4000000059605,
+        "sources": [
+          {
+            "node": {
+              "tagName": "button",
+              "id": null,
+              "className": "bn-hero__dot is-active",
+              "selector": "body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2) > button.bn-hero__dot.is-active:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 191.640625,
+                "y": 786.09375,
+                "width": 17.34375,
+                "height": 10
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 195.03125,
+              "y": 786.09375,
+              "width": 13.953125,
+              "height": 10
+            },
+            "currentRect": {
+              "x": 191.640625,
+              "y": 786.09375,
+              "width": 17.34375,
+              "height": 10
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "value": 0.0026321848116619122,
+        "startTime": 3569,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 211.859375,
+                "y": 630.5625,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 236.859375,
+              "y": 654.5625,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 211.859375,
+              "y": 630.5625,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0022136674266076684,
+        "startTime": 6901.700000017881,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 813.28125,
+              "width": 390,
+              "height": 30.71875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            }
+          }
+        ]
+      },
+      {
+        "value": 1.8141827624992876e-05,
+        "startTime": 7420.700000017881,
+        "sources": [
+          {
+            "node": {
+              "tagName": "button",
+              "id": null,
+              "className": "bn-hero__dot is-active",
+              "selector": "body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2) > button.bn-hero__dot.is-active:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 181,
+                "y": 786.09375,
+                "width": 28,
+                "height": 10
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 199,
+              "y": 786.09375,
+              "width": 10,
+              "height": 10
+            },
+            "currentRect": {
+              "x": 181,
+              "y": 786.09375,
+              "width": 28,
+              "height": 10
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.003244167780373307,
+        "startTime": 12655.300000011921,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 758.90625,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 758.90625,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 799.90625,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 799.90625,
+              "width": 390,
+              "height": 44.09375
+            }
+          }
+        ]
+      },
+      {
+        "value": 2.074814053465982e-06,
+        "startTime": 12760.200000017881,
+        "sources": [
+          {
+            "node": {
+              "tagName": "button",
+              "id": null,
+              "className": "bn-hero__dot is-active",
+              "selector": "body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2) > button.bn-hero__dot.is-active:nth-of-type(3)",
+              "boundingClientRect": {
+                "x": 209.640625,
+                "y": 758.90625,
+                "width": 17.34375,
+                "height": 10
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 213.03125,
+              "y": 758.90625,
+              "width": 13.953125,
+              "height": 10
+            },
+            "currentRect": {
+              "x": 209.640625,
+              "y": 758.90625,
+              "width": 17.34375,
+              "height": 10
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "value": 0.00034100876624629467,
+        "startTime": 3860,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 231.078125,
+                "y": 649.78125,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 235.078125,
+              "y": 653.78125,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 231.078125,
+              "y": 649.78125,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0004288886431583136,
+        "startTime": 3869.2000000178814,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 226.734375,
+                "y": 645.4375,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 230.734375,
+              "y": 650.4375,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 226.734375,
+              "y": 645.4375,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0002510051436400799,
+        "startTime": 4037.9000000059605,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 224.375,
+                "y": 643.078125,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 227.375,
+              "y": 645.078125,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 224.375,
+              "y": 643.078125,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0011211649472245594,
+        "startTime": 4056.100000023842,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 211.859375,
+                "y": 630.5625,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 223.859375,
+              "y": 642.5625,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 211.859375,
+              "y": 630.5625,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0022136674266076684,
+        "startTime": 6750.800000011921,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 813.28125,
+              "width": 390,
+              "height": 30.71875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "value": 0.0002510051436400799,
+        "startTime": 3376.2000000178814,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 226.75,
+                "y": 645.453125,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 228.75,
+              "y": 648.453125,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 226.75,
+              "y": 645.453125,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0012210529862312165,
+        "startTime": 3378.300000011921,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "rngst_phone_button",
+              "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+              "boundingClientRect": {
+                "x": 214.40625,
+                "y": 633.109375,
+                "width": 150,
+                "height": 150
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 227.40625,
+              "y": 645.109375,
+              "width": 150,
+              "height": 150
+            },
+            "currentRect": {
+              "x": 214.40625,
+              "y": 633.109375,
+              "width": 150,
+              "height": 150
+            }
+          }
+        ]
+      },
+      {
+        "value": 0.0022136674266076684,
+        "startTime": 6677.800000011921,
+        "sources": [
+          {
+            "node": {
+              "tagName": "div",
+              "id": null,
+              "className": "bn-hero__dots",
+              "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 813.28125,
+              "width": 390,
+              "height": 30.71875
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 786.09375,
+              "width": 390,
+              "height": 40
+            }
+          },
+          {
+            "node": {
+              "tagName": "section",
+              "id": null,
+              "className": "bn-prods is-home",
+              "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+              "boundingClientRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 1763.515625
+              },
+              "src": null,
+              "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+            },
+            "previousRect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "currentRect": {
+              "x": 0,
+              "y": 827.09375,
+              "width": 390,
+              "height": 16.90625
+            }
+          }
+        ]
+      },
+      {
+        "value": 2.0556913432957887e-06,
+        "startTime": 6749.700000017881,
+        "sources": [
+          {
+            "node": {
+              "tagName": "button",
+              "id": null,
+              "className": "bn-hero__dot is-active",
+              "selector": "body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2) > button.bn-hero__dot.is-active:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 191.65625,
+                "y": 786.09375,
+                "width": 17.328125,
+                "height": 10
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 195.015625,
+              "y": 786.09375,
+              "width": 13.96875,
+              "height": 10
+            },
+            "currentRect": {
+              "x": 191.65625,
+              "y": 786.09375,
+              "width": 17.328125,
+              "height": 10
+            }
+          }
+        ]
+      },
+      {
+        "value": 2.1822386900103033e-06,
+        "startTime": 6766.700000017881,
+        "sources": [
+          {
+            "node": {
+              "tagName": "button",
+              "id": null,
+              "className": "bn-hero__dot is-active",
+              "selector": "body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2) > button.bn-hero__dot.is-active:nth-of-type(2)",
+              "boundingClientRect": {
+                "x": 188.625,
+                "y": 786.09375,
+                "width": 20.359375,
+                "height": 10
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 191.65625,
+              "y": 786.09375,
+              "width": 17.328125,
+              "height": 10
+            },
+            "currentRect": {
+              "x": 188.625,
+              "y": 786.09375,
+              "width": 20.359375,
+              "height": 10
+            }
+          }
+        ]
+      }
+    ]
+  ],
+  "interaction_per_run": [
+    {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 1.9000000059604645,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    },
+    {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 3.0999999940395355,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    },
+    {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 3.0999999940395355,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    },
+    {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 1.2999999821186066,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    },
+    {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 1.800000011920929,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    }
+  ],
+  "representative_run": {
+    "run": 0,
+    "url": "https://botanic.com.pl",
+    "throttle": "clean",
+    "form_factor": "mobile",
+    "navErr": null,
+    "cwvTier": 1,
+    "cwv": {
+      "FCP": {
+        "value": 3408,
+        "rating": "poor",
+        "id": "v4-1786118300723-1377564316051",
+        "delta": 3408,
+        "navigationType": "navigate",
+        "attribution": null
+      },
+      "TTFB": {
+        "value": 2860.5,
+        "rating": "poor",
+        "id": "v4-1786118300723-9612938752687",
+        "delta": 2860.5,
+        "navigationType": "navigate",
+        "attribution": null
+      },
+      "LCP_fallback": {
+        "value": 3660,
+        "element": {
+          "tagName": "img",
+          "id": null,
+          "className": "gc__siema-slide-image",
+          "selector": "div.gc__siema-slide-item:nth-of-type(1) > div.gc__siema-slide > a.gc__siema-slide-link > picture.gc__siema-slide-picture > img.gc__siema-slide-image",
+          "boundingClientRect": {
+            "x": 54,
+            "y": 0,
+            "width": 282,
+            "height": 376
+          },
+          "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_ee6bad08-aa0c-410b-b970-0f3401c12b70_0_0.png",
+          "text": null
+        },
+        "url": "https://botanic.com.pl/environment/cache/images/storefrontImages_8b7d27c3-de27-4d9d-a0a1-818019afe772_0_0.webp",
+        "size": 145122
+      },
+      "CLS_fallback": {
+        "value": 0.5799353469718121,
+        "n": 3,
+        "sources": [
+          {
+            "value": 0.3296615817535545,
+            "startTime": 5224.5,
+            "sources": [
+              {
+                "node": {
+                  "tagName": "main",
+                  "id": "main",
+                  "className": "context-1",
+                  "selector": "#main",
+                  "boundingClientRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 390,
+                    "height": 6967.21875
+                  },
+                  "src": null,
+                  "text": "Sklep internetowy z pergolami\n\nPergole LUXE dla najbardziej wymagających. Teraz dostępne w ratach 0% z możliwością odroc"
+                },
+                "previousRect": {
+                  "x": 0,
+                  "y": 212.234375,
+                  "width": 390,
+                  "height": 631.765625
+                },
+                "currentRect": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 844
+                }
+              },
+              {
+                "node": {
+                  "tagName": "div",
+                  "id": null,
+                  "className": "grid",
+                  "selector": "html > body > main.context-1 > div.grid:nth-of-type(3)",
+                  "boundingClientRect": {
+                    "x": 24,
+                    "y": 700.6875,
+                    "width": 342,
+                    "height": 4407.1875
+                  },
+                  "src": null,
+                  "text": "Kategorie\nKup Teraz\nNajpopularniejsze kategorie\n\nNie musisz stosować obu modułów kategorii, pozostaw powyższy jeśli masz"
+                },
+                "previousRect": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 0,
+                  "height": 0
+                },
+                "currentRect": {
+                  "x": 8,
+                  "y": 700.6875,
+                  "width": 382,
+                  "height": 143.3125
+                }
+              }
+            ]
+          },
+          {
+            "value": 0.2476303317535545,
+            "startTime": 8904.799999982119,
+            "sources": [
+              {
+                "node": {
+                  "tagName": "main",
+                  "id": "main",
+                  "className": "context-1",
+                  "selector": "#main",
+                  "boundingClientRect": {
+                    "x": 0,
+                    "y": 209,
+                    "width": 390,
+                    "height": 7504.078125
+                  },
+                  "src": null,
+                  "text": "SZKLARNIA PARTNER 2.75M\nTwój ogród zasługuje na więcej\n\nStwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez c"
+                },
+                "previousRect": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 844
+                },
+                "currentRect": {
+                  "x": 0,
+                  "y": 209,
+                  "width": 390,
+                  "height": 635
+                }
+              }
+            ]
+          },
+          {
+            "value": 0.0026434334647032023,
+            "startTime": 13630,
+            "sources": [
+              {
+                "node": {
+                  "tagName": "div",
+                  "id": null,
+                  "className": "rngst_phone_button",
+                  "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+                  "boundingClientRect": {
+                    "x": 211.859375,
+                    "y": 630.5625,
+                    "width": 150,
+                    "height": 150
+                  },
+                  "src": null,
+                  "text": null
+                },
+                "previousRect": {
+                  "x": 236.859375,
+                  "y": 655.5625,
+                  "width": 150,
+                  "height": 150
+                },
+                "currentRect": {
+                  "x": 211.859375,
+                  "y": 630.5625,
+                  "width": 150,
+                  "height": 150
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "interaction": {
+      "attempted": true,
+      "matched_selector": "button[aria-label*=\"menu\" i]:not([aria-disabled=\"true\"])",
+      "accessible_name": "Menu",
+      "elapsed_ms": 1.9000000059604645,
+      "element": {
+        "tagName": "button",
+        "id": null,
+        "className": "bn-burger",
+        "selector": "div.grid__row.grid__row_container-width > div.grid__col.grid__col_xs-12 > div.bn-hdr__inner > nav.bn-actions > button.bn-burger",
+        "boundingClientRect": {
+          "x": 141,
+          "y": 98,
+          "width": 44,
+          "height": 44
+        },
+        "src": null,
+        "text": null
+      }
+    },
+    "runtime": {
+      "loaf": [
+        {
+          "name": "long-animation-frame",
+          "startTime": 2867.699999988079,
+          "duration": 522.9000000059605,
+          "blockingDuration": 311.38,
+          "styleAndLayoutStart": 3067.0999999940395,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 3500.199999988079,
+          "duration": 130.69999998807907,
+          "blockingDuration": 72.409,
+          "styleAndLayoutStart": 3519.199999988079,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 3633.0999999940395,
+          "duration": 466,
+          "blockingDuration": 350.706,
+          "styleAndLayoutStart": 3709.899999976158,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 4115.799999982119,
+          "duration": 463,
+          "blockingDuration": 395.656,
+          "styleAndLayoutStart": 4150.199999988079,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "PerformanceObserverCallback",
+              "sourceURL": "",
+              "duration": 15
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 4588,
+          "duration": 636.5999999940395,
+          "blockingDuration": 544.215,
+          "styleAndLayoutStart": 5173.199999988079,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "PerformanceObserverCallback",
+              "sourceURL": "",
+              "duration": 542
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 5240.899999976158,
+          "duration": 479.40000000596046,
+          "blockingDuration": 413.496,
+          "styleAndLayoutStart": 5719.0999999940395,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "PerformanceObserverCallback",
+              "sourceURL": "",
+              "duration": 461
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 5725.899999976158,
+          "duration": 441.90000000596046,
+          "blockingDuration": 385.379,
+          "styleAndLayoutStart": 5744.799999982119,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 6172.5,
+          "duration": 452.39999997615814,
+          "blockingDuration": 384.17,
+          "styleAndLayoutStart": 6203.899999976158,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 6629.199999988079,
+          "duration": 89.30000001192093,
+          "blockingDuration": 32.01,
+          "styleAndLayoutStart": 6649.0999999940395,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 6724.0999999940395,
+          "duration": 491.7999999821186,
+          "blockingDuration": 434.248,
+          "styleAndLayoutStart": 6738,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 7245.399999976158,
+          "duration": 232.60000002384186,
+          "blockingDuration": 126.597,
+          "styleAndLayoutStart": 7469.299999982119,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 74
+            },
+            {
+              "name": "script",
+              "invoker": "https://www.googletagmanager.com/gtag/js?id=G-59ZWDP9ZH4",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-59ZWDP9ZH4",
+              "duration": 143
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 7495.899999976158,
+          "duration": 218.7000000178814,
+          "blockingDuration": 167.619,
+          "styleAndLayoutStart": 7713.899999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-59ZWDP9ZH4",
+              "duration": 216
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 7766.399999976158,
+          "duration": 107,
+          "blockingDuration": 56.774,
+          "styleAndLayoutStart": 7820.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/storefrontApp.BUK2K7zq.min.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/storefrontApp.BUK2K7zq.min.js",
+              "duration": 53
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 7879.5,
+          "duration": 1025.3999999761581,
+          "blockingDuration": 972.977,
+          "styleAndLayoutStart": 8902.699999988079,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/phoenixComponentsLazyLoader.DeLmsyq7.min.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/phoenixComponentsLazyLoader.DeLmsyq7.min.js",
+              "duration": 48
+            },
+            {
+              "name": "script",
+              "invoker": "#document.onDOMContentLoaded",
+              "sourceURL": "https://botanic.com.pl/",
+              "duration": 449
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 8916.59999999404,
+          "duration": 77.90000000596046,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 8992.299999982119,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "XMLHttpRequest.onload",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 9012.399999976158,
+          "duration": 103.30000001192093,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 9114.09999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_form_controls.cuvLdLk.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_form_controls.cuvLdLk.js",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_accordion.Critrov.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_accordion.Critrov.js",
+              "duration": 24
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_input.D8sOISx.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_input.D8sOISx.js",
+              "duration": 15
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_modal.BksYj--.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_modal.BksYj--.js",
+              "duration": 15
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_sheet.CTD_PRp.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_sheet.CTD_PRp.js",
+              "duration": 17
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 9117.899999976158,
+          "duration": 4379.5,
+          "blockingDuration": 4283.121,
+          "styleAndLayoutStart": 13496.799999982119,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_search.CMe6Qol.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_search.CMe6Qol.js",
+              "duration": 13
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_slider.ihVRdOQ.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_slider.ihVRdOQ.js",
+              "duration": 4327
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 13499.799999982119,
+          "duration": 130.30000001192093,
+          "blockingDuration": 64.702,
+          "styleAndLayoutStart": 13629.59999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "FrameRequestCallback",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_slider.ihVRdOQ.js",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "FrameRequestCallback",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-phoenix_components_slider.ihVRdOQ.js",
+              "duration": 101
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 13664.299999982119,
+          "duration": 443.7000000178814,
+          "blockingDuration": 392.079,
+          "styleAndLayoutStart": 13678.699999988079,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 12
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 14153.59999999404,
+          "duration": 56.79999998211861,
+          "blockingDuration": 2.058,
+          "styleAndLayoutStart": 14209.59999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 50
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 14368.799999982119,
+          "duration": 742.8000000119209,
+          "blockingDuration": 692.41,
+          "styleAndLayoutStart": 14752.799999982119,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/userdata/public/storefront/js/172_863b5d69812812fc72d36962b4bb257ded26c390.js",
+              "sourceURL": "https://botanic.com.pl/userdata/public/storefront/js/172_863b5d69812812fc72d36962b4bb257ded26c390.js",
+              "duration": 383
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15114.299999982119,
+          "duration": 59.20000001788139,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 15171.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://botanic.com.pl/userdata/public/storefront/js/172_863b5d69812812fc72d36962b4bb257ded26c390.js",
+              "duration": 22
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15222,
+          "duration": 103,
+          "blockingDuration": 30.936,
+          "styleAndLayoutStart": 15322.59999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/userdata/public/storefront/js/178_58ae91ccdf4d600d2cfa972505cbf4ce599fcc6b.js",
+              "sourceURL": "https://botanic.com.pl/userdata/public/storefront/js/178_58ae91ccdf4d600d2cfa972505cbf4ce599fcc6b.js",
+              "duration": 6
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15331.09999999404,
+          "duration": 214.69999998807907,
+          "blockingDuration": 99.377,
+          "styleAndLayoutStart": 15544.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setInterval",
+              "sourceURL": "https://botanic.com.pl/userdata/public/storefront/js/138_659f19e1fdfa6b5f8555fdba8ef2463711d87b40.js",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "https://botanic.com.pl/application/assets/storefront/chunk-vendor-turbo.1YpwTQ9.js",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-vendor-turbo.1YpwTQ9.js",
+              "duration": 11
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 28
+            },
+            {
+              "name": "script",
+              "invoker": "https://d3bo67muzbfgtl.cloudfront.net/edrone_add_to_cart.js",
+              "sourceURL": "https://d3bo67muzbfgtl.cloudfront.net/edrone_add_to_cart.js",
+              "duration": 147
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15585.299999982119,
+          "duration": 233.90000000596046,
+          "blockingDuration": 167.341,
+          "styleAndLayoutStart": 15818.199999988079,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 12
+            },
+            {
+              "name": "script",
+              "invoker": "https://www.googletagmanager.com/gtm.js?id=GTM-5KCPK6FS&l=dataLayer",
+              "sourceURL": "https://www.googletagmanager.com/gtm.js?id=GTM-5KCPK6FS&l=dataLayer",
+              "duration": 71
+            },
+            {
+              "name": "script",
+              "invoker": "SCRIPT#dataLayer-script.onload",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/storefrontApp.BUK2K7zq.min.js",
+              "duration": 143
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15819.899999976158,
+          "duration": 70.5,
+          "blockingDuration": 0.464,
+          "styleAndLayoutStart": 15889,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "XMLHttpRequest.onreadystatechange",
+              "sourceURL": "https://d3bo67muzbfgtl.cloudfront.net/edrone_2_0.js?app_id=undefined",
+              "duration": 45
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 15894.199999988079,
+          "duration": 259.69999998807907,
+          "blockingDuration": 190.199,
+          "styleAndLayoutStart": 16152.899999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://d3bo67muzbfgtl.cloudfront.net/edrone_2_0.js?app_id=undefined",
+              "duration": 15
+            },
+            {
+              "name": "script",
+              "invoker": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 238
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16156.199999988079,
+          "duration": 150.19999998807907,
+          "blockingDuration": 96.96,
+          "styleAndLayoutStart": 16305.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 145
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16308.299999982119,
+          "duration": 115.09999999403954,
+          "blockingDuration": 14.004,
+          "styleAndLayoutStart": 16412.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://botanic.com.pl/",
+              "duration": 52
+            },
+            {
+              "name": "script",
+              "invoker": "DOMWindow.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 11
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16425.59999999404,
+          "duration": 195.69999998807907,
+          "blockingDuration": 137.921,
+          "styleAndLayoutStart": 16621.19999998808,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://www.googletagmanager.com/gtag/js?id=AW-16606992802&cx=c&gtm=4e6860h2",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=AW-16606992802&cx=c&gtm=4e6860h2",
+              "duration": 187
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16621.59999999404,
+          "duration": 176.09999999403954,
+          "blockingDuration": 124.634,
+          "styleAndLayoutStart": 16797.59999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://www.googletagmanager.com/gtag/js?id=G-3Q5ZV276CY&cx=c&gtm=4e6852",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-3Q5ZV276CY&cx=c&gtm=4e6852",
+              "duration": 174
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16797.899999976158,
+          "duration": 168.5,
+          "blockingDuration": 52.169,
+          "styleAndLayoutStart": 16966.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "https://www.googletagmanager.com/gtag/js?id=G-3Q5ZV276CY&l=dataLayer",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-3Q5ZV276CY&l=dataLayer",
+              "duration": 29
+            },
+            {
+              "name": "script",
+              "invoker": "SCRIPT#gtag-jssdk-dataLayer.onload",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/chunk-analytics_initializer.Z-V2MN6.js",
+              "duration": 5
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 15
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 16966.69999998808,
+          "duration": 109.19999998807907,
+          "blockingDuration": 43.918,
+          "styleAndLayoutStart": 17068.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://www.googletagmanager.com/gtag/js?id=AW-16606992802&cx=c&gtm=4e6860h2",
+              "duration": 86
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 11
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 17078.79999998212,
+          "duration": 149.59999999403954,
+          "blockingDuration": 89.207,
+          "styleAndLayoutStart": 17197.09999999404,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 17240,
+          "duration": 52.5,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 17287.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 8
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 17293.29999998212,
+          "duration": 86.30000001192093,
+          "blockingDuration": 24.554,
+          "styleAndLayoutStart": 17378.899999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 73
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 17380.79999998212,
+          "duration": 86.90000000596046,
+          "blockingDuration": 13.206,
+          "styleAndLayoutStart": 17467.29999998212,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 14
+            },
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 62
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 17555,
+          "duration": 497.89999997615814,
+          "blockingDuration": 438.358,
+          "styleAndLayoutStart": 17586.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "IdleRequestCallback",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/storefrontApp.BUK2K7zq.min.js",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "IdleRequestCallback",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 21
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 18076,
+          "duration": 484.89999997615814,
+          "blockingDuration": 433.837,
+          "styleAndLayoutStart": 18085.09999999404,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "IdleRequestCallback",
+              "sourceURL": "https://botanic.com.pl/application/assets/storefront/storefrontApp.BUK2K7zq.min.js",
+              "duration": 7
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 18563.29999998212,
+          "duration": 325.59999999403954,
+          "blockingDuration": 274.767,
+          "styleAndLayoutStart": 18888.5,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 18889.29999998212,
+          "duration": 178.59999999403954,
+          "blockingDuration": 123.698,
+          "styleAndLayoutStart": 19067.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 172
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 19068.29999998212,
+          "duration": 64.2000000178814,
+          "blockingDuration": 8.218,
+          "styleAndLayoutStart": 19131.899999976158,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 19133.5,
+          "duration": 514.1999999880791,
+          "blockingDuration": 450.189,
+          "styleAndLayoutStart": 19169.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 21
+            },
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 19650,
+          "duration": 120.2999999821186,
+          "blockingDuration": 67.167,
+          "styleAndLayoutStart": 19769.899999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "MessagePort.onmessage",
+              "sourceURL": "https://www.gstatic.com/recaptcha/releases/w_Yb7dGGXaKesJ7BMiqFJqBG/recaptcha__pl.js",
+              "duration": 116
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 19804.899999976158,
+          "duration": 249.60000002384186,
+          "blockingDuration": 198.558,
+          "styleAndLayoutStart": 20050.59999999404,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 20064.5,
+          "duration": 107.69999998807907,
+          "blockingDuration": 29.696,
+          "styleAndLayoutStart": 20171.399999976158,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 78
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 20174.19999998808,
+          "duration": 124.90000000596046,
+          "blockingDuration": 70.241,
+          "styleAndLayoutStart": 20291.69999998808,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 20301.29999998212,
+          "duration": 515.4000000059605,
+          "blockingDuration": 409.641,
+          "styleAndLayoutStart": 20816,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 73
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setInterval",
+              "sourceURL": "https://botanic.com.pl/userdata/public/storefront/js/172_863b5d69812812fc72d36962b4bb257ded26c390.js",
+              "duration": 435
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 20818.09999999404,
+          "duration": 116.7999999821186,
+          "blockingDuration": 28.875,
+          "styleAndLayoutStart": 20899.69999998808,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "https://script.ringostat.com/v4/9e/9e356d287a9a9cf2b946ea34321899aa911a4e62.js",
+              "duration": 7
+            },
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 26
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 20941.09999999404,
+          "duration": 211.69999998807907,
+          "blockingDuration": 159.884,
+          "styleAndLayoutStart": 21152.29999998212,
+          "scripts": []
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 21153.5,
+          "duration": 187.89999997615814,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 21340.5,
+          "scripts": [
+            {
+              "name": "script",
+              "invoker": "TimerHandler:setTimeout",
+              "sourceURL": "",
+              "duration": 6
+            }
+          ]
+        },
+        {
+          "name": "long-animation-frame",
+          "startTime": 21342.79999998212,
+          "duration": 4988.4000000059605,
+          "blockingDuration": 0,
+          "styleAndLayoutStart": 26331,
+          "scripts": []
+        }
+      ],
+      "longtasks": [
+        {
+          "startTime": 3066.899999976158,
+          "duration": 328
+        },
+        {
+          "startTime": 3519.199999988079,
+          "duration": 113
+        },
+        {
+          "startTime": 3709.7999999821186,
+          "duration": 406
+        },
+        {
+          "startTime": 4149.899999976158,
+          "duration": 438
+        },
+        {
+          "startTime": 4620.0999999940395,
+          "duration": 542
+        },
+        {
+          "startTime": 5172.699999988079,
+          "duration": 68
+        },
+        {
+          "startTime": 5256.5,
+          "duration": 461
+        },
+        {
+          "startTime": 5744.5,
+          "duration": 428
+        },
+        {
+          "startTime": 6203.699999988079,
+          "duration": 425
+        },
+        {
+          "startTime": 6648.799999982119,
+          "duration": 75
+        },
+        {
+          "startTime": 6737.399999976158,
+          "duration": 482
+        },
+        {
+          "startTime": 7250.699999988079,
+          "duration": 74
+        },
+        {
+          "startTime": 7325.5999999940395,
+          "duration": 143
+        },
+        {
+          "startTime": 7495.899999976158,
+          "duration": 216
+        },
+        {
+          "startTime": 7766.399999976158,
+          "duration": 53
+        },
+        {
+          "startTime": 7820.299999982119,
+          "duration": 59
+        },
+        {
+          "startTime": 7879.5,
+          "duration": 1020
+        },
+        {
+          "startTime": 9134.899999976158,
+          "duration": 4330
+        },
+        {
+          "startTime": 13520.299999982119,
+          "duration": 112
+        },
+        {
+          "startTime": 13678.399999976158,
+          "duration": 432
+        },
+        {
+          "startTime": 14153.699999988079,
+          "duration": 51
+        },
+        {
+          "startTime": 14368.799999982119,
+          "duration": 383
+        },
+        {
+          "startTime": 14752.399999976158,
+          "duration": 361
+        },
+        {
+          "startTime": 15231.799999982119,
+          "duration": 78
+        },
+        {
+          "startTime": 15396.199999988079,
+          "duration": 147
+        },
+        {
+          "startTime": 15600.299999982119,
+          "duration": 215
+        },
+        {
+          "startTime": 15913.5,
+          "duration": 238
+        },
+        {
+          "startTime": 16159,
+          "duration": 145
+        },
+        {
+          "startTime": 16308.299999982119,
+          "duration": 52
+        },
+        {
+          "startTime": 16431.399999976158,
+          "duration": 187
+        },
+        {
+          "startTime": 16622.29999998212,
+          "duration": 174
+        },
+        {
+          "startTime": 16863.899999976158,
+          "duration": 101
+        },
+        {
+          "startTime": 16967.19999998808,
+          "duration": 86
+        },
+        {
+          "startTime": 17086.69999998808,
+          "duration": 106
+        },
+        {
+          "startTime": 17296,
+          "duration": 73
+        },
+        {
+          "startTime": 17401.19999998808,
+          "duration": 62
+        },
+        {
+          "startTime": 17585.79999998212,
+          "duration": 469
+        },
+        {
+          "startTime": 18084.69999998808,
+          "duration": 478
+        },
+        {
+          "startTime": 18564,
+          "duration": 324
+        },
+        {
+          "startTime": 18893.899999976158,
+          "duration": 172
+        },
+        {
+          "startTime": 19073.59999999404,
+          "duration": 56
+        },
+        {
+          "startTime": 19169.19999998808,
+          "duration": 480
+        },
+        {
+          "startTime": 19652.59999999404,
+          "duration": 116
+        },
+        {
+          "startTime": 19805.59999999404,
+          "duration": 244
+        },
+        {
+          "startTime": 20064.5,
+          "duration": 78
+        },
+        {
+          "startTime": 20178.5,
+          "duration": 112
+        },
+        {
+          "startTime": 20306.79999998212,
+          "duration": 73
+        },
+        {
+          "startTime": 20380.09999999404,
+          "duration": 435
+        },
+        {
+          "startTime": 20942.5,
+          "duration": 208
+        },
+        {
+          "startTime": 21361.399999976158,
+          "duration": 4966
+        },
+        {
+          "startTime": 26354.5,
+          "duration": 458
+        },
+        {
+          "startTime": 26846.5,
+          "duration": 365
+        }
+      ],
+      "lcpCandidates": [
+        {
+          "ts": 4620.199999988079,
+          "startTime": 3660,
+          "renderTime": 3660,
+          "loadTime": 3626,
+          "size": 145122,
+          "url": "https://botanic.com.pl/environment/cache/images/storefrontImages_8b7d27c3-de27-4d9d-a0a1-818019afe772_0_0.webp",
+          "element": {
+            "tagName": "img",
+            "id": null,
+            "className": "gc__siema-slide-image",
+            "selector": "div.gc__siema-slide-item:nth-of-type(1) > div.gc__siema-slide > a.gc__siema-slide-link > picture.gc__siema-slide-picture > img.gc__siema-slide-image",
+            "boundingClientRect": {
+              "x": 54,
+              "y": 0,
+              "width": 282,
+              "height": 376
+            },
+            "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_ee6bad08-aa0c-410b-b970-0f3401c12b70_0_0.png",
+            "text": null
+          }
+        },
+        {
+          "ts": 4120.199999988079,
+          "startTime": 3408,
+          "renderTime": 3408,
+          "loadTime": 3178.0999999940395,
+          "size": 5642,
+          "url": "https://botanic.com.pl/environment/cache/images/storefrontImages_1d70c3b1-0404-4649-b04b-0e5d9cf299d9_265_0.webp",
+          "element": {
+            "tagName": "img",
+            "id": null,
+            "className": "logo",
+            "selector": "div.module > figure.logo > a > picture.image > img.logo",
+            "boundingClientRect": {
+              "x": 103.75,
+              "y": 172.75,
+              "width": 182.5,
+              "height": 30.984375
+            },
+            "src": "https://botanic.com.pl/environment/cache/images/storefrontImages_1d70c3b1-0404-4649-b04b-0e5d9cf299d9_265_0.webp",
+            "text": null
+          }
+        }
+      ],
+      "clsEntries": [
+        {
+          "value": 0.3296615817535545,
+          "startTime": 5224.5,
+          "sources": [
+            {
+              "node": {
+                "tagName": "main",
+                "id": "main",
+                "className": "context-1",
+                "selector": "#main",
+                "boundingClientRect": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 6967.21875
+                },
+                "src": null,
+                "text": "Sklep internetowy z pergolami\n\nPergole LUXE dla najbardziej wymagających. Teraz dostępne w ratach 0% z możliwością odroc"
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 212.234375,
+                "width": 390,
+                "height": 631.765625
+              },
+              "currentRect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              }
+            },
+            {
+              "node": {
+                "tagName": "div",
+                "id": null,
+                "className": "grid",
+                "selector": "html > body > main.context-1 > div.grid:nth-of-type(3)",
+                "boundingClientRect": {
+                  "x": 24,
+                  "y": 700.6875,
+                  "width": 342,
+                  "height": 4407.1875
+                },
+                "src": null,
+                "text": "Kategorie\nKup Teraz\nNajpopularniejsze kategorie\n\nNie musisz stosować obu modułów kategorii, pozostaw powyższy jeśli masz"
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "currentRect": {
+                "x": 8,
+                "y": 700.6875,
+                "width": 382,
+                "height": 143.3125
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.2476303317535545,
+          "startTime": 8904.799999982119,
+          "sources": [
+            {
+              "node": {
+                "tagName": "main",
+                "id": "main",
+                "className": "context-1",
+                "selector": "#main",
+                "boundingClientRect": {
+                  "x": 0,
+                  "y": 209,
+                  "width": 390,
+                  "height": 7504.078125
+                },
+                "src": null,
+                "text": "SZKLARNIA PARTNER 2.75M\nTwój ogród zasługuje na więcej\n\nStwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez c"
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844
+              },
+              "currentRect": {
+                "x": 0,
+                "y": 209,
+                "width": 390,
+                "height": 635
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.0026434334647032023,
+          "startTime": 13630,
+          "sources": [
+            {
+              "node": {
+                "tagName": "div",
+                "id": null,
+                "className": "rngst_phone_button",
+                "selector": "html > body > div.rngst_phone_button:nth-of-type(24)",
+                "boundingClientRect": {
+                  "x": 211.859375,
+                  "y": 630.5625,
+                  "width": 150,
+                  "height": 150
+                },
+                "src": null,
+                "text": null
+              },
+              "previousRect": {
+                "x": 236.859375,
+                "y": 655.5625,
+                "width": 150,
+                "height": 150
+              },
+              "currentRect": {
+                "x": 211.859375,
+                "y": 630.5625,
+                "width": 150,
+                "height": 150
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.0022136674266076684,
+          "startTime": 15173.399999976158,
+          "sources": [
+            {
+              "node": {
+                "tagName": "div",
+                "id": null,
+                "className": "bn-hero__dots",
+                "selector": "html > body > main.context-1 > div.bn-hero.is-home:nth-of-type(1) > div.bn-hero__dots:nth-of-type(2)",
+                "boundingClientRect": {
+                  "x": 0,
+                  "y": 786.09375,
+                  "width": 390,
+                  "height": 40
+                },
+                "src": null,
+                "text": null
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 813.28125,
+                "width": 390,
+                "height": 30.71875
+              },
+              "currentRect": {
+                "x": 0,
+                "y": 786.09375,
+                "width": 390,
+                "height": 40
+              }
+            },
+            {
+              "node": {
+                "tagName": "section",
+                "id": null,
+                "className": "bn-prods is-home",
+                "selector": "html > body > main.context-1 > section.bn-prods.is-home:nth-of-type(1)",
+                "boundingClientRect": {
+                  "x": 0,
+                  "y": 827.09375,
+                  "width": 390,
+                  "height": 1763.515625
+                },
+                "src": null,
+                "text": "NASZE SZKLARNIE\nPolecane produkty\nZobacz wszystkie szklarnie →\nSzklarnia Botanic Rolnik 3M PRO\nod 4 260 zł\nZobacz produk"
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "currentRect": {
+                "x": 0,
+                "y": 827.09375,
+                "width": 390,
+                "height": 16.90625
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.616871813301588,
+          "startTime": 15325,
+          "sources": [
+            {
+              "node": {
+                "tagName": "main",
+                "id": "main",
+                "className": "context-1",
+                "selector": "#main",
+                "boundingClientRect": {
+                  "x": 0,
+                  "y": 901,
+                  "width": 390,
+                  "height": 8383.515625
+                },
+                "src": null,
+                "text": "SZKLARNIA PARTNER 2.75M\nTwój ogród zasługuje na więcej\n\nStwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez c"
+              },
+              "previousRect": {
+                "x": 0,
+                "y": 209,
+                "width": 390,
+                "height": 635
+              },
+              "currentRect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              }
+            }
+          ]
+        }
+      ],
+      "bfcache": {
+        "persisted": false,
+        "ts": 13516.399999976158
+      },
+      "serviceWorker": {
+        "active": false
+      },
+      "perf": {
+        "domContentLoaded": 8409.5,
+        "loadEventEnd": 13516.09999999404,
+        "transferSize": 98503
+      },
+      "cookieJarCount": 7,
+      "featureDetection": {
+        "trustedTypes": true,
+        "crossOriginIsolated": false,
+        "sharedArrayBuffer": false
+      },
+      "metaTags": {
+        "viewport": "width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=2.0, user-scalable=yes, interactive-widget=resizes-content",
+        "description": "Oferujemy wysokiej jakości szklarnie ogrodowe z poliwęglanu od producenta Botanic. Zamów już dziś, aby cieszyć się odpornością na silny wiatr i UV!",
+        "robots": null,
+        "referrer": null
+      },
+      "documentLang": "pl",
+      "scriptsTotal": 74,
+      "scriptsWithNonce": 0,
+      "h1Count": 1,
+      "linksTotal": 289
+    },
+    "coverage": {
+      "jsTotalBytes": 0,
+      "jsUsedBytes": 0,
+      "jsUnusedPercent": null,
+      "jsCoverageUnknownCount": 126,
+      "cssTotalBytes": 908801,
+      "cssUsedBytes": 151683,
+      "cssUnusedPercent": 83.30954741467053,
+      "cssCoverageUnknownCount": 0
+    },
+    "network": {
+      "requestCount": 206,
+      "responseCount": 203,
+      "hostStats": {
+        "botanic.com.pl": {
+          "count": 143,
+          "bytes": 34728,
+          "protocols": {
+            "h2": 143
+          },
+          "cacheHits": 0
+        },
+        "dcsaascdn.net": {
+          "count": 2,
+          "bytes": 943,
+          "protocols": {
+            "h2": 2
+          },
+          "cacheHits": 0
+        },
+        "fonts.gstatic.com": {
+          "count": 10,
+          "bytes": 35991,
+          "protocols": {
+            "h2": 8,
+            "h3": 2
+          },
+          "cacheHits": 0
+        },
+        "": {
+          "count": 6,
+          "bytes": 0,
+          "protocols": {
+            "data": 6
+          },
+          "cacheHits": 0
+        },
+        "script.ringostat.com": {
+          "count": 2,
+          "bytes": 534,
+          "protocols": {
+            "http/1.1": 2
+          },
+          "cacheHits": 0
+        },
+        "www.googletagmanager.com": {
+          "count": 5,
+          "bytes": 504,
+          "protocols": {
+            "h2": 2,
+            "h3": 3
+          },
+          "cacheHits": 0
+        },
+        "analytics.ringostat.net": {
+          "count": 3,
+          "bytes": 643,
+          "protocols": {
+            "http/1.1": 3
+          },
+          "cacheHits": 0
+        },
+        "callback.ringostat.net": {
+          "count": 4,
+          "bytes": 1456,
+          "protocols": {
+            "h2": 4
+          },
+          "cacheHits": 0
+        },
+        "region1.google-analytics.com": {
+          "count": 3,
+          "bytes": 833,
+          "protocols": {
+            "h2": 3
+          },
+          "cacheHits": 0
+        },
+        "pagead2.googlesyndication.com": {
+          "count": 4,
+          "bytes": 431,
+          "protocols": {
+            "h2": 2,
+            "h3": 2
+          },
+          "cacheHits": 0
+        },
+        "unpkg.com": {
+          "count": 1,
+          "bytes": 210,
+          "protocols": {
+            "h2": 1
+          },
+          "cacheHits": 0
+        },
+        "static.ringostat.net": {
+          "count": 1,
+          "bytes": 366,
+          "protocols": {
+            "http/1.1": 1
+          },
+          "cacheHits": 0
+        },
+        "d3bo67muzbfgtl.cloudfront.net": {
+          "count": 4,
+          "bytes": 1549,
+          "protocols": {
+            "h2": 4
+          },
+          "cacheHits": 0
+        },
+        "www.google.com": {
+          "count": 5,
+          "bytes": 884,
+          "protocols": {
+            "h2": 2,
+            "h3": 3
+          },
+          "cacheHits": 0
+        },
+        "api.edrone.me": {
+          "count": 1,
+          "bytes": 563,
+          "protocols": {
+            "h2": 1
+          },
+          "cacheHits": 0
+        },
+        "www.gstatic.com": {
+          "count": 9,
+          "bytes": 42860,
+          "protocols": {
+            "h2": 3,
+            "h3": 6
+          },
+          "cacheHits": 2
+        }
+      }
+    },
+    "cookiesAll": [
+      {
+        "name": "rngstHash",
+        "domain": "botanic.com.pl",
+        "expires": 1820678307.932424,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "size": 74
+      },
+      {
+        "name": "rngst",
+        "domain": "botanic.com.pl",
+        "expires": 1820678298.979338,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "size": 70
+      },
+      {
+        "name": "rngst1",
+        "domain": "botanic.com.pl",
+        "expires": 1786118607,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "size": 81
+      },
+      {
+        "name": "rngst2",
+        "domain": "botanic.com.pl",
+        "expires": 1817654300,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "size": 264
+      },
+      {
+        "name": "rngst_callback",
+        "domain": "botanic.com.pl",
+        "expires": 1786120100,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "size": 590
+      },
+      {
+        "name": "fp_ccid",
+        "domain": "botanic.com.pl",
+        "expires": 1817222306,
+        "session": false,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "size": 47
+      },
+      {
+        "name": "fp_sid",
+        "domain": "botanic.com.pl",
+        "expires": -1,
+        "session": true,
+        "httpOnly": false,
+        "secure": false,
+        "sameSite": "Lax",
+        "size": 46
+      },
+      {
+        "name": "ccid",
+        "domain": ".edrone.me",
+        "expires": 1820678307.263631,
+        "session": false,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "size": 72
+      },
+      {
+        "name": "e_dv_undefined",
+        "domain": ".edrone.me",
+        "expires": 1786147200.263887,
+        "session": false,
+        "httpOnly": false,
+        "secure": true,
+        "sameSite": "None",
+        "size": 15
+      }
+    ],
+    "cookieSetHeaders": [],
+    "securityDetailsByHost": {
+      "botanic.com.pl": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "P-384",
+        "cipher": "AES_256_GCM",
+        "certificateId": 0,
+        "subjectName": "www.botanic.com.pl",
+        "sanList": [
+          "www.botanic.com.pl",
+          "botanic.com.pl"
+        ],
+        "issuer": "Shoper DV TLS G2 R34 CA",
+        "validFrom": 1771455842,
+        "validTo": 1802991841,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 2052,
+        "encryptedClientHello": false
+      },
+      "dcsaascdn.net": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "dcsaascdn.net",
+        "sanList": [
+          "dcsaascdn.net",
+          "*.dcsaascdn.net"
+        ],
+        "issuer": "WE1",
+        "validFrom": 1783138507,
+        "validTo": 1790918103,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "fonts.gstatic.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.gstatic.com",
+        "sanList": [
+          "*.gstatic.com",
+          "gstatic.com",
+          "*.metric.gstatic.com"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570859,
+        "validTo": 1791828458,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "script.ringostat.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519",
+        "cipher": "AES_256_GCM",
+        "certificateId": 0,
+        "subjectName": "*.ringostat.com",
+        "sanList": [
+          "*.ringostat.com",
+          "ringostat.com"
+        ],
+        "issuer": "Sectigo Public Server Authentication CA DV R36",
+        "validFrom": 1759104000,
+        "validTo": 1792108799,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 2052,
+        "encryptedClientHello": false
+      },
+      "www.googletagmanager.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.google-analytics.com",
+        "sanList": [
+          "*.google-analytics.com",
+          "region1.app-measurement.com",
+          "app-measurement.com",
+          "region1.att.app-measurement.com",
+          "att.app-measurement.com",
+          "region1.analytics.app-measurement.com",
+          "analytics.app-measurement.com",
+          "region1.app-analytics-services-att.com",
+          "app-analytics-services-att.com",
+          "region1.app-analytics-services.com",
+          "app-analytics-services.com",
+          "google-analytics.com",
+          "region1.google-analytics.com",
+          "ssl.google-analytics.com",
+          "www.google-analytics.com",
+          "region1.analytics.google.com",
+          "googletagmanager.com",
+          "www.googletagmanager.com",
+          "urchin.com",
+          "service.urchin.com",
+          "fps.goog",
+          "*.fps.goog",
+          "googleoptimize.com",
+          "www.googleoptimize.com"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570768,
+        "validTo": 1791828367,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "analytics.ringostat.net": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519",
+        "cipher": "AES_256_GCM",
+        "certificateId": 0,
+        "subjectName": "*.ringostat.net",
+        "sanList": [
+          "*.ringostat.net",
+          "ringostat.net"
+        ],
+        "issuer": "SSL.com TLS Issuing RSA CA R1",
+        "validFrom": 1785766473,
+        "validTo": 1802874144,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 2052,
+        "encryptedClientHello": false
+      },
+      "callback.ringostat.net": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "ringostat.net",
+        "sanList": [
+          "ringostat.net",
+          "*.ringostat.net"
+        ],
+        "issuer": "WE1",
+        "validFrom": 1785330801,
+        "validTo": 1793110390,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "region1.google-analytics.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.google-analytics.com",
+        "sanList": [
+          "*.google-analytics.com",
+          "region1.app-measurement.com",
+          "app-measurement.com",
+          "region1.att.app-measurement.com",
+          "att.app-measurement.com",
+          "region1.analytics.app-measurement.com",
+          "analytics.app-measurement.com",
+          "region1.app-analytics-services-att.com",
+          "app-analytics-services-att.com",
+          "region1.app-analytics-services.com",
+          "app-analytics-services.com",
+          "google-analytics.com",
+          "region1.google-analytics.com",
+          "ssl.google-analytics.com",
+          "www.google-analytics.com",
+          "region1.analytics.google.com",
+          "googletagmanager.com",
+          "www.googletagmanager.com",
+          "urchin.com",
+          "service.urchin.com",
+          "fps.goog",
+          "*.fps.goog",
+          "googleoptimize.com",
+          "www.googleoptimize.com"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570768,
+        "validTo": 1791828367,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "pagead2.googlesyndication.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.g.doubleclick.net",
+        "sanList": [
+          "*.g.doubleclick.net",
+          "*.invitemedia.com",
+          "g.doubleclick.net",
+          "googleadservices.com",
+          "*.googleadservices.com",
+          "googlesyndication.com",
+          "*.googlesyndication.com",
+          "*.safeframe.googlesyndication.com",
+          "googletagservices.com",
+          "*.googletagservices.com",
+          "media.admob.com",
+          "mediation.goog",
+          "mediation-att.goog"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570764,
+        "validTo": 1791828363,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "static.ringostat.net": {
+        "protocol": "TLS 1.2",
+        "keyExchange": "ECDHE_RSA",
+        "keyExchangeGroup": "X25519",
+        "cipher": "AES_256_GCM",
+        "certificateId": 0,
+        "subjectName": "*.ringostat.net",
+        "sanList": [
+          "*.ringostat.net",
+          "ringostat.net"
+        ],
+        "issuer": "SSL.com TLS Issuing RSA CA R1",
+        "validFrom": 1785766473,
+        "validTo": 1802874144,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 2052,
+        "encryptedClientHello": false
+      },
+      "d3bo67muzbfgtl.cloudfront.net": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.cloudfront.net",
+        "sanList": [
+          "*.cloudfront.net",
+          "cloudfront.net"
+        ],
+        "issuer": "Amazon RSA 2048 M01",
+        "validFrom": 1771891200,
+        "validTo": 1788998399,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 2052,
+        "encryptedClientHello": false
+      },
+      "www.google.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "www.google.com",
+        "sanList": [
+          "www.google.com"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570916,
+        "validTo": 1791828515,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      },
+      "api.edrone.me": {
+        "protocol": "TLS 1.2",
+        "keyExchange": "ECDHE_RSA",
+        "keyExchangeGroup": "P-256",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.edrone.me",
+        "sanList": [
+          "*.edrone.me",
+          "*.edrone-click.me",
+          "*.client1.edrone-click.me",
+          "edrone.io",
+          "*.smstart.link",
+          "*.edrone.io",
+          "edrn.ai",
+          "edrn.io",
+          "edrone.me",
+          "smstart.link",
+          "*.edrn.io",
+          "*.smstop.link",
+          "smstop.link"
+        ],
+        "issuer": "Amazon RSA 2048 M04",
+        "validFrom": 1759708800,
+        "validTo": 1793836799,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1025,
+        "encryptedClientHello": false
+      },
+      "www.gstatic.com": {
+        "protocol": "TLS 1.3",
+        "keyExchange": "",
+        "keyExchangeGroup": "X25519MLKEM768",
+        "cipher": "AES_128_GCM",
+        "certificateId": 0,
+        "subjectName": "*.gstatic.com",
+        "sanList": [
+          "*.gstatic.com",
+          "gstatic.com",
+          "*.metric.gstatic.com"
+        ],
+        "issuer": "WE2",
+        "validFrom": 1784570859,
+        "validTo": 1791828458,
+        "signedCertificateTimestampList": [],
+        "certificateTransparencyCompliance": "unknown",
+        "serverSignatureAlgorithm": 1027,
+        "encryptedClientHello": false
+      }
+    },
+    "axe": {
+      "axeVersion": "4.10.2",
+      "violations": [
+        {
+          "id": "aria-allowed-role",
+          "impact": "minor",
+          "help": "ARIA role should be appropriate for the element",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-role?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "#slider-articles-slider-1208-slide01"
+          ],
+          "tags": [
+            "cat.aria",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": 10,
+          "selectors": [
+            ".bn-sub__group",
+            ".bn-hero__slide:nth-child(3) > .bn-hero__text > .bn-hero__lead",
+            ".bn-hero__btn[href=\"/pl/c/Zadaszenia-basenowe/50\"]",
+            "#slider-articles-slider-1208-slide02 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]"
+          ],
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "nodes": 3,
+          "selectors": [
+            ".bn-actions > a[href$=\"contact\"]",
+            "a[href$=\"login\"]",
+            ".bn-cart"
+          ],
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ]
+        },
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "html"
+          ],
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "nodes": 2,
+          "selectors": [
+            "button[data-i=\"0\"]",
+            "button[data-i=\"1\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ]
+        }
+      ],
+      "incompleteCount": 4,
+      "passCount": 47,
+      "counts": {
+        "minor": 2,
+        "serious": 3,
+        "moderate": 1
+      }
+    },
+    "consoleMsgs": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "type": "error",
+        "text": "TypeError: Failed to fetch dynamically imported module: https://botanic.com.pl/application/assets/storefront/chunk-flash_messenger_initializer.C80s7ko.js"
+      },
+      {
+        "type": "error",
+        "text": "TypeError: Failed to fetch dynamically imported module: https://botanic.com.pl/application/assets/storefront/chunk-flash_messenger_initializer.C80s7ko.js"
+      },
+      {
+        "type": "error",
+        "text": "undefined"
+      },
+      {
+        "type": "error",
+        "text": "undefined"
+      },
+      {
+        "type": "error",
+        "text": "undefined"
+      },
+      {
+        "type": "pageerror",
+        "text": "undefined"
+      },
+      {
+        "type": "log",
+        "text": "[edrone_2_0] Event homepage_view already handled"
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 ()"
+      },
+      {
+        "type": "error",
+        "text": "requestStorageAccess: Permission denied."
+      },
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 401 ()"
+      }
+    ],
+    "totalMs": 31137
+  },
+  "variance_escalation": {
+    "initial_n": 3,
+    "escalated": true,
+    "threshold_exceeded_metric": "LCP_ms"
+  }
+}

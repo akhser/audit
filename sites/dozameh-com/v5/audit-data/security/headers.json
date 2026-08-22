@@ -1,0 +1,138 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:16:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "direct_curl_plus_mozilla_observatory_v2_plus_securityheaders_com",
+  "note": "No schema registered for headers.json (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat15 as an evidence path). Captures the D1 header analysis this run performed both via direct HTTP GET to the live target (headers of the target site itself are outside the AA.2 open-sources-fetcher whitelist requirement, which governs THIRD-PARTY sources, not the audited origin) and cross-checked against Mozilla Observatory v2 and securityheaders.com (both fetched through tools/open_sources_fetchers.py).",
+  "snapshots": [
+    {
+      "label": "https_apex_home",
+      "url": "https://dozameh.com/",
+      "method": "GET",
+      "status_line": "HTTP/2 200",
+      "headers": {
+        "server": "nginx/1.30.2",
+        "content-type": "text/html; charset=UTF-8",
+        "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0, private, must-revalidate",
+        "pragma": "no-cache",
+        "x-powered-by": "MODX Revolution",
+        "set-cookie": "PHPSESSID=<redacted>; expires=+7d; Max-Age=604800; path=/; HttpOnly",
+        "vary": "Accept-Encoding",
+        "strict-transport-security": "max-age=31536000;"
+      },
+      "csp": null,
+      "csp_report_only": null,
+      "x_frame_options": null,
+      "x_content_type_options": null,
+      "referrer_policy": null,
+      "permissions_policy": null,
+      "cross_origin_opener_policy": null,
+      "cross_origin_embedder_policy": null,
+      "cross_origin_resource_policy": null,
+      "nel": null,
+      "reporting_endpoints": null,
+      "expect_ct_present": false,
+      "hsts_present": true,
+      "hsts_max_age_s": 31536000,
+      "hsts_include_subdomains": false,
+      "hsts_preload": false
+    },
+    {
+      "label": "http_apex_home",
+      "url": "http://dozameh.com/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "nginx/1.30.2",
+        "content-type": "text/html; charset=UTF-8",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "MODX Revolution",
+        "set-cookie": "PHPSESSID=<redacted>; expires=+7d; Max-Age=604800; path=/; HttpOnly"
+      },
+      "finding": "SEC-NO-HTTPS-UPGRADE: 200 OK served directly over plaintext HTTP, no 301/302 to https."
+    },
+    {
+      "label": "https_www_home",
+      "url": "https://www.dozameh.com/",
+      "method": "GET",
+      "status_line": "HTTP/2 301",
+      "headers": {
+        "server": "nginx/1.30.2",
+        "content-type": "text/html; charset=iso-8859-1",
+        "location": "http://dozameh.com/",
+        "strict-transport-security": "max-age=31536000;"
+      },
+      "finding": "SEC-HTTPS-DOWNGRADE-REDIRECT: 301 redirect target is http://, not https://."
+    },
+    {
+      "label": "https_manager_login",
+      "url": "https://dozameh.com/manager/",
+      "method": "GET",
+      "status_line": "HTTP/2 200",
+      "headers": {
+        "server": "nginx/1.30.2",
+        "content-type": "text/html; charset=UTF-8",
+        "x-powered-by": "PHP/7.2.34",
+        "set-cookie": "PHPSESSID=<redacted>; expires=+7d; Max-Age=604800; path=/; HttpOnly",
+        "strict-transport-security": "max-age=31536000;"
+      },
+      "finding": "SEC-PHP-EOL-DISCLOSED: X-Powered-By reveals PHP/7.2.34 (EOL 2020-11-30) on the admin login surface."
+    },
+    {
+      "label": "https_connectors",
+      "url": "https://dozameh.com/connectors/",
+      "method": "GET",
+      "status_line": "HTTP/2 401",
+      "headers": { "x-powered-by": "PHP/7.2.34" },
+      "finding": "Auth-gated (401) -- correctly protected; PHP version disclosure repeats here."
+    },
+    {
+      "label": "https_core",
+      "url": "https://dozameh.com/core/",
+      "method": "GET",
+      "status_line": "HTTP/2 403",
+      "headers": {},
+      "finding": "SEC-CORE-DIR-PROTECTED (positive) -- correctly forbidden."
+    },
+    {
+      "label": "https_404",
+      "url": "https://dozameh.com/nonexistent-audit-probe-x9f2/",
+      "method": "GET",
+      "status_line": "HTTP/2 404",
+      "headers": {
+        "server": "nginx/1.30.2",
+        "x-powered-by": "MODX Revolution",
+        "set-cookie": "PHPSESSID=<redacted>; expires=+7d; Max-Age=604800; path=/; HttpOnly"
+      },
+      "body_inspection": "MODX-rendered custom 404 page (og:title etc. still present, same template chrome as the homepage); no stack trace, no framework version string, no file-path disclosure in the body. Negative finding for SEC-ERR-STACKTRACE-LEAK / SEC-ERR-VERSION-LEAK (clean)."
+    }
+  ],
+  "observatory_v2_summary": {
+    "grade": "F",
+    "score": 15,
+    "tests_passed": 4,
+    "tests_failed": 6,
+    "tests_quantity": 10,
+    "failing_tests": [
+      "content-security-policy (csp-not-implemented, -25)",
+      "cookies (cookies-session-without-secure-flag-but-protected-by-hsts, -10)",
+      "redirection (redirection-missing, -20)",
+      "subresource-integrity (sri-not-implemented-but-external-scripts-loaded-securely, -5)",
+      "x-content-type-options (x-content-type-options-not-implemented, -5)",
+      "x-frame-options (x-frame-options-not-implemented, -20)"
+    ],
+    "passing_tests": [
+      "cross-origin-resource-sharing (not-implemented -- i.e. no permissive CORS surface, treated as a pass)",
+      "strict-transport-security (hsts-implemented-max-age-at-least-six-months)",
+      "referrer-policy (not-implemented, but Observatory scores this 0/informational, not a failure)",
+      "cross-origin-resource-policy (not-implemented, 0/informational)"
+    ],
+    "caveat": "Observatory's own cookie-test rationale ('protected by hsts') is weaker than it looks once SEC-HTTPS-DOWNGRADE-REDIRECT and SEC-NO-HTTPS-UPGRADE are factored in -- HSTS only protects a visitor who already holds cached HSTS state for the exact host serving the cookie; a first-time visitor reaching www and being redirected to http://dozameh.com has no such state yet."
+  },
+  "securityheaders_com_summary": {
+    "grade": "F",
+    "corroborates": "Independently confirms the Observatory F grade using a different open-source header-grading implementation."
+  }
+}

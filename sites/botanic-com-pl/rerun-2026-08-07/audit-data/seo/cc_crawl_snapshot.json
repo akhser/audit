@@ -1,0 +1,2105 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:07:13Z",
+  "status": "FULL",
+  "reason": null,
+  "indexes_queried": [
+    "CC-MAIN-2026-30",
+    "CC-MAIN-2025-51",
+    "CC-MAIN-2025-47",
+    "CC-MAIN-2025-43",
+    "CC-MAIN-2025-26"
+  ],
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/robots.txt",
+      "status": 200,
+      "timestamp": "20260721063308",
+      "mime": "text/plain",
+      "length": 1465,
+      "digest": "Z3MRCZDL4N7QGBJITBH373CP5U3OTSWJ"
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "status": 200,
+      "timestamp": "20251208221833",
+      "mime": "text/html",
+      "length": 35337,
+      "digest": "HAA7HTV5HXGS7I4UJHS2ERTF3G7B4ZKV"
+    },
+    {
+      "url": "https://botanic.com.pl/duze-szklarnie-ogrodowe",
+      "status": 200,
+      "timestamp": "20251208230602",
+      "mime": "text/html",
+      "length": 25760,
+      "digest": "2MLC4ZBQIJDC2FKVEBZC42V4HPZPCMLB"
+    },
+    {
+      "url": "https://botanic.com.pl/formy-platnosci",
+      "status": 200,
+      "timestamp": "20251208232246",
+      "mime": "text/html",
+      "length": 22625,
+      "digest": "FJCRPCAT65E4BFITHBPHVZFCRPBZDIOX"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-i-klomby",
+      "status": 200,
+      "timestamp": "20251208215652",
+      "mime": "text/html",
+      "length": 26149,
+      "digest": "XRSLABXKEKHFWRM3FC7SVNKSV7567NIS"
+    },
+    {
+      "url": "https://botanic.com.pl/kompostowniki",
+      "status": 200,
+      "timestamp": "20251208231119",
+      "mime": "text/html",
+      "length": 27395,
+      "digest": "N52KJVOIH7LFSSTVKRDQR36HLT3HGO3W"
+    },
+    {
+      "url": "https://botanic.com.pl/male-szklarnie-ogrodowe",
+      "status": 200,
+      "timestamp": "20251208215434",
+      "mime": "text/html",
+      "length": 25363,
+      "digest": "PU66EAG6VOQR7LVSUH3WLBFAJVALEOHR"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Fundament-pod-szklarnie-z-bloczkow-betonowych-jak-go-zrobic/34",
+      "status": 200,
+      "timestamp": "20251208225736",
+      "mime": "text/html",
+      "length": 29049,
+      "digest": "OE4RBNJLYDAHXGXZP26U7R63SPQARL4Y"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-czesto-podlewac-pomidory-w-szklarni/28",
+      "status": 200,
+      "timestamp": "20251208215746",
+      "mime": "text/html",
+      "length": 29077,
+      "digest": "EKSPCOUPWLME5X2REOPTDSOIWJXTOE7W"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zapewnic-odpowiednia-wentylacje-w-szklarni/16",
+      "status": 200,
+      "timestamp": "20251208232522",
+      "mime": "text/html",
+      "length": 28793,
+      "digest": "GVAZM2UYELAWFRNTHOD7TDWANJKQOC6B"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Ogrzewanie-szklarni-z-poliweglanu-czy-jest-taka-koniecznosc/53",
+      "status": 200,
+      "timestamp": "20251208223834",
+      "mime": "text/html",
+      "length": 29362,
+      "digest": "CZZALUINEET5YIA5E5PGF7LPSLN5HN22"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/page/3",
+      "status": 200,
+      "timestamp": "20251208230501",
+      "mime": "text/html",
+      "length": 29190,
+      "digest": "5QCLMDEFA4DINZVDRET4DAYH34GLBFF5"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-Proste-Sciany-ultramocna-konstrukcja/10",
+      "status": 200,
+      "timestamp": "20251208222554",
+      "mime": "text/html",
+      "length": 28596,
+      "digest": "7ZFFC57YP5FEHF7Q2XN6EL4MMZTDS7ET"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/pielegnacja-roslin",
+      "status": 200,
+      "timestamp": "20251208214711",
+      "mime": "text/html",
+      "length": 28530,
+      "digest": "JECV77GLYC3S2VD2TARYOGXASCSPI7TI"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/pomidory",
+      "status": 200,
+      "timestamp": "20251208220225",
+      "mime": "text/html",
+      "length": 27758,
+      "digest": "EDJKCK4AZD2NDWYJ3WY4VPGNWRKEAK7Q"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/uprawa-owocow",
+      "status": 200,
+      "timestamp": "20251208222945",
+      "mime": "text/html",
+      "length": 28520,
+      "digest": "6RJVDK7JT537SK3JTNH6RPBRARQLO2RI"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Temperatura-w-szklarni-z-poliweglanu-klucz-do-zdrowych-plonow-przez-caly-rok/58",
+      "status": 200,
+      "timestamp": "20251208230400",
+      "mime": "text/html",
+      "length": 33747,
+      "digest": "IJR5JUK7PX67KJ6IUEEVWJ5AVLOIZPG2"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Bon-Podarunkowy/43",
+      "status": 301,
+      "timestamp": "20251208231016",
+      "mime": "text/html",
+      "length": 693,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Palarnie/42",
+      "status": 302,
+      "timestamp": "20251208222625",
+      "mime": "text/html",
+      "length": 651,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Podaruj-radosc-z-Bonem-Podarunkowym-Botanic/43",
+      "status": 200,
+      "timestamp": "20251208231017",
+      "mime": "text/html",
+      "length": 25382,
+      "digest": "O7QJEGQQG6ODRCQMNVZTE5HNR7TCRAY2"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Altana-Ogrodowa-ASTRA/94",
+      "status": 200,
+      "timestamp": "20251208233256",
+      "mime": "text/html",
+      "length": 24163,
+      "digest": "MNU2OCCSCLI3SBLUXIRVF3CWPU6ERYMC"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Drewniany-domek-narzedziowy-Zimowit/66",
+      "status": 200,
+      "timestamp": "20251208215929",
+      "mime": "text/html",
+      "length": 24179,
+      "digest": "S6XZ6IN6BE5AEXA4L7T3R4K2PIC75YK4"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-40cm/79",
+      "status": 200,
+      "timestamp": "20251208220620",
+      "mime": "text/html",
+      "length": 31384,
+      "digest": "KVNCZFGX3KFWOQYCMMI4TFV22BOL2R5U"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Lezak-bujak/119",
+      "status": 200,
+      "timestamp": "20251208223715",
+      "mime": "text/html",
+      "length": 24153,
+      "digest": "MJGPAFV6V2L6ICBJDGUHXJZS65ZLZ54L"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/PIEC-DO-SAUNY-4%2C5-kW-BC45-ze-sterownikiem-zewnetrznym/131",
+      "status": 200,
+      "timestamp": "20251208215832",
+      "mime": "text/html",
+      "length": 24198,
+      "digest": "PD5Z4I3HEDKUNCUJ2NM6FVFDVLEXQ2SD"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/PIEC-DO-SAUNY-8%2C0-kW-BC80-ze-sterownikiem-zewnetrznym/127",
+      "status": 200,
+      "timestamp": "20251208222524",
+      "mime": "text/html",
+      "length": 24202,
+      "digest": "JY5OBZLSWYE22F7RGPDPAQ67ULZNTJXH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Sauna-ogrodowa-Magnolia/114",
+      "status": 200,
+      "timestamp": "20251208222138",
+      "mime": "text/html",
+      "length": 24163,
+      "digest": "IX2JBJNSLXCUATXKUKYZXN6NLOBSLZWC"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Kompakt/109",
+      "status": 200,
+      "timestamp": "20251208220044",
+      "mime": "text/html",
+      "length": 24163,
+      "digest": "VTMOONL5QRO4APY7S5AC5ZRKBJ6CLZR3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Optima-LUKS/154",
+      "status": 200,
+      "timestamp": "20251208231049",
+      "mime": "text/html",
+      "length": 39992,
+      "digest": "4NUVB3LZWWM6W46LG7B6PIQEFZHE5PPJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191",
+      "status": 200,
+      "timestamp": "20251208215207",
+      "mime": "text/html",
+      "length": 33591,
+      "digest": "UVP3EMSYUB7YT2T7J5BZ44DZORBLU4SG"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+      "status": 200,
+      "timestamp": "20251208230021",
+      "mime": "text/html",
+      "length": 41558,
+      "digest": "5AR74MLGF2KC4LME6CRBI6JYM2DKYCSD"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Slawianka-o-profilu-40x20/105",
+      "status": 200,
+      "timestamp": "20251208232033",
+      "mime": "text/html",
+      "length": 38807,
+      "digest": "5GHDL5DJCTGZNCDUJ5RJ4RWEUM5YJZTU"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+      "status": 200,
+      "timestamp": "20251208225708",
+      "mime": "text/html",
+      "length": 35847,
+      "digest": "KIN5EWJOUJBTAXZCKXGNOCRZQWGZINOO"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Typu-Chlebak/97",
+      "status": 200,
+      "timestamp": "20251208232457",
+      "mime": "text/html",
+      "length": 24164,
+      "digest": "JTFIRTLX3IYR5Y3Y7E5DHPQFQ2GV47OK"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Botanic/13",
+      "status": 200,
+      "timestamp": "20251208220320",
+      "mime": "text/html",
+      "length": 29335,
+      "digest": "SSW66AQMO4CWTFC2YVMN3VESHC35V2MP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Megiw/14",
+      "status": 200,
+      "timestamp": "20251208232635",
+      "mime": "text/html",
+      "length": 23708,
+      "digest": "SHKA53ULLHZKL4S3A2X33EYC6NI7L75A"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Megiw/14/3",
+      "status": 200,
+      "timestamp": "20251208223755",
+      "mime": "text/html",
+      "length": 23715,
+      "digest": "VBJ6B3PK4PVN5MUMLJ5IGBNBBJ3T2V7H"
+    },
+    {
+      "url": "https://botanic.com.pl/prysznice-ogrodowe",
+      "status": 200,
+      "timestamp": "20251208224531",
+      "mime": "text/html",
+      "length": 25450,
+      "digest": "XDMBQUXZLEJTW2NU4NPKL6OJL4A3QHHU"
+    },
+    {
+      "url": "https://botanic.com.pl/regulamin",
+      "status": 200,
+      "timestamp": "20251208215543",
+      "mime": "text/html",
+      "length": 33465,
+      "digest": "M7ARJ72MAZ4KRN7WXVSNZGE7ZQMS2WAU"
+    },
+    {
+      "url": "https://botanic.com.pl/robots.txt",
+      "status": 200,
+      "timestamp": "20251208214110",
+      "mime": "text/plain",
+      "length": 828,
+      "digest": "OX67WXGQVYCXOJI5IHWPZNVQF27PJTRK"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-czarne",
+      "status": 200,
+      "timestamp": "20251208215010",
+      "mime": "text/html",
+      "length": 25706,
+      "digest": "QTZ4737MBGJPNROT6EHWE4T2MIUJPH7X"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x10",
+      "status": 200,
+      "timestamp": "20251208214111",
+      "mime": "text/html",
+      "length": 26411,
+      "digest": "FGYSZ2WEXQUHEZLR2YRNK2AQNMERHHX3"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-4x8",
+      "status": 200,
+      "timestamp": "20251208222423",
+      "mime": "text/html",
+      "length": 25624,
+      "digest": "SJ23K4BXHJBZITKEGOGAWY3O3SBWHJMT"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-8mm",
+      "status": 302,
+      "timestamp": "20251208221833",
+      "mime": "text/html",
+      "length": 667,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/tunele-ogrodowe-z-poliweglanu",
+      "status": 200,
+      "timestamp": "20251208231815",
+      "mime": "text/html",
+      "length": 25478,
+      "digest": "MCSECB3AICAEJ2FXXDIADOOMEQCQ3XFA"
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "status": 200,
+      "timestamp": "20251116235556",
+      "mime": "text/html",
+      "length": 34986,
+      "digest": "JRM3XQGDAZZTLOHWUMN2JC6RYC4Y3UWT"
+    },
+    {
+      "url": "https://botanic.com.pl/contact",
+      "status": 200,
+      "timestamp": "20251117011113",
+      "mime": "text/html",
+      "length": 21964,
+      "digest": "XLW3UIUWNIVHMW62BQQQBGH4BS3U4FFG"
+    },
+    {
+      "url": "https://botanic.com.pl/jak-kupic-na-raty",
+      "status": 200,
+      "timestamp": "20251117000720",
+      "mime": "text/html",
+      "length": 21963,
+      "digest": "S7IL5KYLYTNMCBSUAMZCJQ6V33R2AHQD"
+    },
+    {
+      "url": "https://botanic.com.pl/klomby-ogrodowe",
+      "status": 200,
+      "timestamp": "20251116235356",
+      "mime": "text/html",
+      "length": 26963,
+      "digest": "KLXOUW36RVAVZBZTHE5AZD7EG2CVNX6N"
+    },
+    {
+      "url": "https://botanic.com.pl/Kurniki",
+      "status": 200,
+      "timestamp": "20251117010532",
+      "mime": "text/html",
+      "length": 27464,
+      "digest": "GPJNMMIEGIKFKZ7IPZBA7AZAEY47YFZC"
+    },
+    {
+      "url": "https://botanic.com.pl/lawki-do-sauny",
+      "status": 200,
+      "timestamp": "20251117003830",
+      "mime": "text/html",
+      "length": 22683,
+      "digest": "5OWYHPKA5WMQR2AZAZ6FGOANLLYFRWHD"
+    },
+    {
+      "url": "https://botanic.com.pl/mapa-strony",
+      "status": 200,
+      "timestamp": "20251117003742",
+      "mime": "text/html",
+      "length": 22877,
+      "digest": "RQ6RTW6KGCW3HH7STHUQAZ22ISRBZPC4"
+    },
+    {
+      "url": "https://botanic.com.pl/montaz-szklarni",
+      "status": 200,
+      "timestamp": "20251117005543",
+      "mime": "text/html",
+      "length": 23437,
+      "digest": "QJAHIDE3HY5DNEJNSFZ7D4GQFYPUWRMF"
+    },
+    {
+      "url": "https://botanic.com.pl/oparcia-do-sauny",
+      "status": 200,
+      "timestamp": "20251117011925",
+      "mime": "text/html",
+      "length": 22937,
+      "digest": "BAKRXDG3ZXY34XYMQQY3QHNENCKUZYUT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog",
+      "status": 200,
+      "timestamp": "20251117011233",
+      "mime": "text/html",
+      "length": 27785,
+      "digest": "JV5FRYNSQ3TY3VFWUOBS33ZPINPQYPQS"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oplaca-sie-uprawiac-w-szklarni-Od-tego-zacznij/24",
+      "status": 200,
+      "timestamp": "20251117001755",
+      "mime": "text/html",
+      "length": 29047,
+      "digest": "JCQROETUF25YHASDKOEXRHCWMON2FGHT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-oszczedzac-wode-w-szklarni-Inteligentne-nawadnianie-i-inne-triki/55",
+      "status": 200,
+      "timestamp": "20251117004001",
+      "mime": "text/html",
+      "length": 28743,
+      "digest": "D4ZSSHBE6YPYCYGGACL6CL76JNJC72UH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-postawic-szklarnie-do-slonca/33",
+      "status": 200,
+      "timestamp": "20251117002240",
+      "mime": "text/html",
+      "length": 28617,
+      "digest": "TDUO2BLAQSGVQLMFIVDMCTUYY36XEW3Z"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-wkomponowac-szklarnie-w-ogrod%2C-aby-stala-sie-ozdoba-przestrzeni/57",
+      "status": 200,
+      "timestamp": "20251116235315",
+      "mime": "text/html",
+      "length": 29544,
+      "digest": "32PRYSE47DSBQQ4D7JJ5KSKNCCDDOXXU"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-roslina-uzyznia-glebe-w-szklarni-Naturalne-metody-na-zdrowa-i-zyzna-ziemie/59",
+      "status": 200,
+      "timestamp": "20251116235436",
+      "mime": "text/html",
+      "length": 31070,
+      "digest": "AEAIKXOIWLZT5WKXZMUHGYJ5IS5RWHTN"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Montaz-szklarni-z-poliweglanu-jak-zrobic-to-szybko-i-solidnie/56",
+      "status": 200,
+      "timestamp": "20251117012422",
+      "mime": "text/html",
+      "length": 30721,
+      "digest": "KR34QCBLM2IV7H2G442ECFYUBYAD67RR"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Podwiazywanie-pomidorow-w-szklarni-jak-sie-za-to-zabrac/23",
+      "status": 200,
+      "timestamp": "20251117012710",
+      "mime": "text/html",
+      "length": 29007,
+      "digest": "GBKJJVTOVPGPLUGZRPZZXQZGE57DVQJV"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Sadzenie-roslin-w-komposcie-czy-to-dobry-pomysl/52",
+      "status": 200,
+      "timestamp": "20251116234359",
+      "mime": "text/html",
+      "length": 29080,
+      "digest": "DXC3UO3MORZGA4GNIMW46QFYAAYFD426"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/wyposazenie-ogrodu",
+      "status": 200,
+      "timestamp": "20251117000614",
+      "mime": "text/html",
+      "length": 27775,
+      "digest": "BUKKZYDOVZC6PDSZIYSP7ADY7QE6HI6N"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-arbuza-w-szklarni-sadzenie%2C-pielegnacja-i-zbiory/43",
+      "status": 200,
+      "timestamp": "20251117003305",
+      "mime": "text/html",
+      "length": 29643,
+      "digest": "JXAK3LVN24RPRGP6HL7AFYHB7KMFMRVP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-marchwi-w-szklarni-poradnik-dla-ogrodnikow/31",
+      "status": 200,
+      "timestamp": "20251117002402",
+      "mime": "text/html",
+      "length": 28918,
+      "digest": "C4XWMMIW6FVVPC2PO3OUJ4NUX7YG5MYR"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-truskawek-w-pojemnikach-jak-sadzic-truskawki-w-skrzynkach/36",
+      "status": 200,
+      "timestamp": "20251117004147",
+      "mime": "text/html",
+      "length": 29469,
+      "digest": "23PFH2O4GU4LRW5HRDDGTGHMB4OSYJYV"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Kurniki/44",
+      "status": 301,
+      "timestamp": "20251117011739",
+      "mime": "text/html",
+      "length": 668,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Jak-wybrac-szklarnie.-Poradnik/33",
+      "status": 200,
+      "timestamp": "20251116234729",
+      "mime": "text/html",
+      "length": 22669,
+      "digest": "OAR5TIICNPH4II6YHZY4EPWNHDDPKOV3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Malowanie-konstrukcji/23",
+      "status": 200,
+      "timestamp": "20251117003913",
+      "mime": "text/html",
+      "length": 24144,
+      "digest": "TWTYHHQCK3DRGR76BO3DEW2WUYXTXILL"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Opinie-klientow/24",
+      "status": 200,
+      "timestamp": "20251117011359",
+      "mime": "text/html",
+      "length": 22490,
+      "digest": "2X6UY6SNEINPYZEUEQQ322HAJ6WR2TJV"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Program-afiliacyjny-Botanic/21",
+      "status": 200,
+      "timestamp": "20251117012439",
+      "mime": "text/html",
+      "length": 23036,
+      "digest": "Q65UPG75CU3SHCOSGMYNMEBICDZCJPV5"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Zwroty-i-reklamacje/7",
+      "status": 200,
+      "timestamp": "20251116235515",
+      "mime": "text/html",
+      "length": 25522,
+      "digest": "SKRVZ4ACZAUJY65JOYROBOBTW66CNATW"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Automatyczny-otwieracz-okna-do-szklarni-%E2%80%9EUnivent/138",
+      "status": 200,
+      "timestamp": "20251117004117",
+      "mime": "text/html",
+      "length": 29480,
+      "digest": "F5UMTQAZI6JIM3FY3L6RRCXYC6GHQBBT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Domek-dzialkowy-Zawilec/47",
+      "status": 200,
+      "timestamp": "20251117002857",
+      "mime": "text/html",
+      "length": 23873,
+      "digest": "6EZBZ37CPRLDEVRUCJEFJECYLIPX4LH6"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Domek-ogrodowy-Jaskier/41",
+      "status": 200,
+      "timestamp": "20251117005512",
+      "mime": "text/html",
+      "length": 23868,
+      "digest": "26TMCWVNHKWIOR4GTUQSFE6UF4CAMID2"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/file/8b99a28db5ab2bf164169098f7fe87ca/Instrukcja_Szklarnia_Botanic_Rolnik_4M_PRO.pdf",
+      "status": 200,
+      "timestamp": "20251117010505",
+      "mime": "application/force-download",
+      "length": 5243231,
+      "digest": "X3EU3W45WOCLB3WEIA7EBJFVMKMNNRBA"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Fundament-ocynkowany/107",
+      "status": 200,
+      "timestamp": "20251117002336",
+      "mime": "text/html",
+      "length": 28726,
+      "digest": "B4E3NW23UKETKFPZ3I6ZU5CXK6EHI55N"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-20cm/80",
+      "status": 200,
+      "timestamp": "20251117002714",
+      "mime": "text/html",
+      "length": 31322,
+      "digest": "FKY3VQLBM7A5GJBZ5NM5Y4CW2LHVV3FH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Szesciokatny-trzypoziomowy/82",
+      "status": 200,
+      "timestamp": "20251116235226",
+      "mime": "text/html",
+      "length": 29451,
+      "digest": "6J76SEW4XHMVN3QSULBWEUIEIJ6A5VNP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Kompostownik/95",
+      "status": 200,
+      "timestamp": "20251117010142",
+      "mime": "text/html",
+      "length": 30810,
+      "digest": "22UAT2PADI3S4LFRT55CQ6E6LC746Z3Q"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Naped-termiczny-%E2%80%9ESignore-Tomato/138",
+      "status": 301,
+      "timestamp": "20251117004115",
+      "mime": "text/html",
+      "length": 725,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Nowoczesny-domek-ogrodowy-Karmnik/51",
+      "status": 200,
+      "timestamp": "20251116235839",
+      "mime": "text/html",
+      "length": 23875,
+      "digest": "4VVWVRKLQTOZSBWENFR5MWZ7DNXZ47TE"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Sauna-Finska-2520EW0/140",
+      "status": 200,
+      "timestamp": "20251117012242",
+      "mime": "text/html",
+      "length": 23866,
+      "digest": "DEOBL3S35RLH254CDON2ZF645RD5E6KP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Domek/88",
+      "status": 200,
+      "timestamp": "20251117002213",
+      "mime": "text/html",
+      "length": 39063,
+      "digest": "C2S5SUQSU4JJ3IPMCQ4WWE5I2Q7VC5OP"
+    },
+    {
+      "url": "https://botanic.com.pl/polityka-prywatnosci",
+      "status": 200,
+      "timestamp": "20251117010438",
+      "mime": "text/html",
+      "length": 32939,
+      "digest": "KN76RMLXSP32FLGAJ5PCLRVHVM4G4V32"
+    },
+    {
+      "url": "https://botanic.com.pl/realizacje",
+      "status": 200,
+      "timestamp": "20251116233728",
+      "mime": "text/html",
+      "length": 22470,
+      "digest": "PZSCM57ZAQB7E4TR4HFFG7K4IZLTCKLN"
+    },
+    {
+      "url": "https://botanic.com.pl/robots.txt",
+      "status": 200,
+      "timestamp": "20251116233727",
+      "mime": "text/plain",
+      "length": 825,
+      "digest": "OX67WXGQVYCXOJI5IHWPZNVQF27PJTRK"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny",
+      "status": 302,
+      "timestamp": "20251117003139",
+      "mime": "text/html",
+      "length": 647,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-krakow",
+      "status": 200,
+      "timestamp": "20251117010558",
+      "mime": "text/html",
+      "length": 24478,
+      "digest": "UFJ5FQOWR6W4FDVUAJAKLVMLLPJVUZZN"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-20m2",
+      "status": 302,
+      "timestamp": "20251116235555",
+      "mime": "text/html",
+      "length": 664,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-2x4",
+      "status": 200,
+      "timestamp": "20251116234841",
+      "mime": "text/html",
+      "length": 25100,
+      "digest": "YZVHOY2QNHFJJUNP4XPU3CL6LHNMMZRB"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x4",
+      "status": 200,
+      "timestamp": "20251117001603",
+      "mime": "text/html",
+      "length": 26202,
+      "digest": "YAUS3HOUCLSKOYGUIFFT7ISA6ICNTUPN"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x6",
+      "status": 200,
+      "timestamp": "20251117000005",
+      "mime": "text/html",
+      "length": 25222,
+      "digest": "OTD4E27VHV7DKYQVZVECVDTCDMIGBAOF"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x8",
+      "status": 200,
+      "timestamp": "20251116235021",
+      "mime": "text/html",
+      "length": 25796,
+      "digest": "JV3WTA4V47TYDLPNUU22J5GF5UENXDJ3"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-4x6",
+      "status": 200,
+      "timestamp": "20251117003040",
+      "mime": "text/html",
+      "length": 25252,
+      "digest": "22OML34NSIJUXIPB3VNAK5FVKHITL6WM"
+    },
+    {
+      "url": "https://botanic.com.pl/wentylacja%20w%20szklarni",
+      "status": 404,
+      "timestamp": "20251116234605",
+      "mime": "text/html",
+      "length": 22128,
+      "digest": "7DLFGJBWMNJH553M4WZQI4EOVAWMHETQ"
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "status": 200,
+      "timestamp": "20251014031455",
+      "mime": "text/html",
+      "length": 34270,
+      "digest": "NCCHHZEKTFEO4VUAKJVDOTKAOXAT43JU"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-sauny",
+      "status": 200,
+      "timestamp": "20251014045336",
+      "mime": "text/html",
+      "length": 24982,
+      "digest": "7ZRB5J75SNU6PC2YYJHNCIHAWIMUYKSB"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-ogrodowe",
+      "status": 200,
+      "timestamp": "20251014044246",
+      "mime": "text/html",
+      "length": 25403,
+      "digest": "FNBWYBGDTHWGM53Y24TWJ4ACD4DLMKPT"
+    },
+    {
+      "url": "https://botanic.com.pl/altany-ogrodowe",
+      "status": 200,
+      "timestamp": "20251014045908",
+      "mime": "text/html",
+      "length": 25102,
+      "digest": "5T5ZJ27B4MODIKAOE6PQQDPLLDSGJLZM"
+    },
+    {
+      "url": "https://botanic.com.pl/domki-i-altany",
+      "status": 302,
+      "timestamp": "20251014032525",
+      "mime": "text/html",
+      "length": 654,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/domki-ogrodowe",
+      "status": 200,
+      "timestamp": "20251014043952",
+      "mime": "text/html",
+      "length": 26294,
+      "digest": "WFWD2EWPRDEVAFLF3UBKJNPGITN23PNG"
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "status": 200,
+      "timestamp": "20251014033224",
+      "mime": "text/html",
+      "length": 26917,
+      "digest": "3YDYLZR2ZNDRREFBM26NRG5GYZ5CML5A"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-ogrodowe",
+      "status": 200,
+      "timestamp": "20251014032442",
+      "mime": "text/html",
+      "length": 27573,
+      "digest": "NDSSPZZZQADKPPKXPYI4VVXRZCC3VPY2"
+    },
+    {
+      "url": "https://botanic.com.pl/lezaki-do-sauny",
+      "status": 200,
+      "timestamp": "20251014041535",
+      "mime": "text/html",
+      "length": 22106,
+      "digest": "BAH54ZZMFO2MAFEIWI2PQLTX6VWYIZCS"
+    },
+    {
+      "url": "https://botanic.com.pl/o-nas",
+      "status": 200,
+      "timestamp": "20251014030509",
+      "mime": "text/html",
+      "length": 23302,
+      "digest": "IAJAEUVGPD22RMGUZBA2Q4EC6H2BQBKP"
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny",
+      "status": 200,
+      "timestamp": "20251014045837",
+      "mime": "text/html",
+      "length": 22880,
+      "digest": "YWZS2Y6L4PEHRQKYACXNEY2SXLLF53CI"
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-4-5kW",
+      "status": 200,
+      "timestamp": "20251014042128",
+      "mime": "text/html",
+      "length": 23115,
+      "digest": "A6MECSTOATJ6GIH23ZC2JAEB2KNHHIQ7"
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-6kW",
+      "status": 200,
+      "timestamp": "20251014033615",
+      "mime": "text/html",
+      "length": 23418,
+      "digest": "JGOODWHSOMPO75W6PS4NJN5N3U5L3Y7M"
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-8kW",
+      "status": 200,
+      "timestamp": "20251014045100",
+      "mime": "text/html",
+      "length": 23492,
+      "digest": "AEXBHHSXBHQ4OGDUN5IVYHQIMZUYUJ6S"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Akcesoria-do-szklarni-jak-wykorzystac-ich-potencjal/9",
+      "status": 200,
+      "timestamp": "20251014041822",
+      "mime": "text/html",
+      "length": 27952,
+      "digest": "746J62J7SHX2AZAHJTAVKBCUD7M6BLF2"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Budowa-wiaty-czy-potrzebne-jest-pozwolenie/48",
+      "status": 200,
+      "timestamp": "20251014050605",
+      "mime": "text/html",
+      "length": 28063,
+      "digest": "DCBMUFNHUUZZIA4HSTUWFS2JYEK56GRB"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "status": 200,
+      "timestamp": "20251014050046",
+      "mime": "text/html",
+      "length": 27748,
+      "digest": "S25IBKQJCW5XEV4R6J5CGQRM3HTELJQQ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-sadzic-w-szklarni-jesienia/50",
+      "status": 200,
+      "timestamp": "20251014040521",
+      "mime": "text/html",
+      "length": 28853,
+      "digest": "TJS4KKFSOXXPSBHZJMWDTNCMIDZAKSGP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-jest-kompostowanie/37",
+      "status": 200,
+      "timestamp": "20251014031815",
+      "mime": "text/html",
+      "length": 28350,
+      "digest": "WUOZI7O7K2H654YVCJDRL7FPYJLHJZZ7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-jest-poliweglan-wlasciwosci-i-zastosowanie/29",
+      "status": 200,
+      "timestamp": "20251014040838",
+      "mime": "text/html",
+      "length": 28527,
+      "digest": "5LPQ2776SZTOVQGINGNB4WF5T2TV3UCK"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-sa-nowalijki/25",
+      "status": 200,
+      "timestamp": "20251014044103",
+      "mime": "text/html",
+      "length": 27984,
+      "digest": "KIEXJI3CIKYGOIA34WRJ4Z2OLHJD6QIL"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Czego-nie-wolno-wrzucac-do-kompostownika/38",
+      "status": 200,
+      "timestamp": "20251014041459",
+      "mime": "text/html",
+      "length": 28034,
+      "digest": "YTOVTIUMZ4OOFRM5JPPIMDPJ2O4VRJKA"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Czy-poliweglan-jest-szkodliwy-Wlasciwosci-i-zastosowanie-w-szklarniach/42",
+      "status": 200,
+      "timestamp": "20251014041310",
+      "mime": "text/html",
+      "length": 29088,
+      "digest": "IILPERKSKRWQVOTAPPVZAXWMKX45HFMZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "status": 200,
+      "timestamp": "20251014050010",
+      "mime": "text/html",
+      "length": 27899,
+      "digest": "RVAZV3SG5BRRG7RNIZWZ6YJ6FJ6CM3EB"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Ile-od-granicy-dzialki-mozna-postawic-domek-narzedziowy/46",
+      "status": 200,
+      "timestamp": "20251014031357",
+      "mime": "text/html",
+      "length": 28632,
+      "digest": "W3OGCCGQ5RLC6GVCMQ5WYXLUQVC4BEN3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-odkazic-ziemie-w-szklarni-na-nowy-sezon-uprawy/20",
+      "status": 200,
+      "timestamp": "20251014050223",
+      "mime": "text/html",
+      "length": 28424,
+      "digest": "DIKTTYTEU4UDC7BE5VGN3WHWUIJPF5I5"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-przygotowac-idealne-podloze-pod-pomidory-w-szklarni/41",
+      "status": 200,
+      "timestamp": "20251014035748",
+      "mime": "text/html",
+      "length": 28628,
+      "digest": "4TSLH6UWJHF67VBQV7ELOJJ2LTZSKUUD"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-urzadzic-wnetrze-szklarni-pomysly-i-inspiracje/21",
+      "status": 200,
+      "timestamp": "20251014025618",
+      "mime": "text/html",
+      "length": 28395,
+      "digest": "RKRW36NV5LU63XQDDQDDPFNRHC64WIGA"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-wybrac-idealny-domek-ogrodowy-i-narzedziowy-dla-siebie/61",
+      "status": 200,
+      "timestamp": "20251014044429",
+      "mime": "text/html",
+      "length": 29949,
+      "digest": "ANMAEHMOWJV2INEPG7FKCC6GMMQ37VBZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zalozyc-i-prowadzic-przydomowy-kompostownik-Kompletny-przewodnik-po-naturalnym-nawozeniu/60",
+      "status": 200,
+      "timestamp": "20251014034305",
+      "mime": "text/html",
+      "length": 32244,
+      "digest": "CDS5KKT7N77ATPBN43CCNKIYE6UNDBPF"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zapewnic-odpowiednia-wentylacje-w-szklarni/16",
+      "status": 200,
+      "timestamp": "20251014045625",
+      "mime": "text/html",
+      "length": 27884,
+      "digest": "RQKSM7KMCQ2COS7TUTI2C3EKZ5XJKO4N"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-grubosc-poliweglanu-wybrac-naszklarnie/30",
+      "status": 200,
+      "timestamp": "20251014031935",
+      "mime": "text/html",
+      "length": 28894,
+      "digest": "UCXFMKRJWLGE72VFDCLKNZEANG3K2OBM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-szklarnie-ogrodowa-wybrac/19",
+      "status": 200,
+      "timestamp": "20251014035416",
+      "mime": "text/html",
+      "length": 28233,
+      "digest": "UW4C3YWS3KLZULDFXJIRUQNKXXVMYAAY"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jakie-warzywa-sadzic-obok-siebie-Uprawa-wspolrzedna/18",
+      "status": 200,
+      "timestamp": "20251014042403",
+      "mime": "text/html",
+      "length": 29432,
+      "digest": "BNEK7DDWAZHCJJSBLWT64E2XL4R7UNJ3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Kiedy-rozrzucac-kompost-poradnik-dla-ogrodnikow/39",
+      "status": 200,
+      "timestamp": "20251014044642",
+      "mime": "text/html",
+      "length": 27919,
+      "digest": "ITEAUMGSP2FEZ5LCRBP7NNHA2S5DEEVK"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Mala-szklarnia-dla-poczatkujacych-Przedstawiamy-Botanic-Mini/17",
+      "status": 200,
+      "timestamp": "20251014030722",
+      "mime": "text/html",
+      "length": 29693,
+      "digest": "AA7JH2IY62YWPALYCSKH4FKJZNWXYCT7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Najsmaczniejsze-odmiany-pomidorow-do-uprawy-w-szklarni-i-tunelu-foliowym/44",
+      "status": 200,
+      "timestamp": "20251014041346",
+      "mime": "text/html",
+      "length": 28903,
+      "digest": "E6VGYLLMFQ3XXN5QAP7PPPB4GVMEHJRM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Nowosc-Szklarnia-Botanic-ROLNIK-3M-PRO/6",
+      "status": 200,
+      "timestamp": "20251014034340",
+      "mime": "text/html",
+      "length": 27273,
+      "digest": "53SVC4HJBFRZ4MLJBDZ245YPGN2MAE6S"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Nowosci-w-ofercie-Botanic-odkryj-wyjatkowe-produkty-do-Twojego-ogrodu/11",
+      "status": 200,
+      "timestamp": "20251014040114",
+      "mime": "text/html",
+      "length": 27822,
+      "digest": "OWBL3QEMKF3UGUG4AAHZLMOZWUTGWUC7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Plan-ogrodka-warzywnego-dla-poczatkujacych-jak-zaczac-uprawe-w-malej-szklarni/47",
+      "status": 200,
+      "timestamp": "20251014034758",
+      "mime": "text/html",
+      "length": 29094,
+      "digest": "JS6FBLUAW5TYB6X2Q26ATV4AZZ777ZLL"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Poliweglan-mleczny-czy-przezroczysty-ktory-wybrac-na-szklarnie/32",
+      "status": 200,
+      "timestamp": "20251014034923",
+      "mime": "text/html",
+      "length": 28569,
+      "digest": "ETF4BRDKODFFNE5FX665IGWV6K4MDNCZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Poznajcie-nasza-nowosc-Szklarnia-Botanic-Rolnik-5M-PRO/8",
+      "status": 200,
+      "timestamp": "20251014041645",
+      "mime": "text/html",
+      "length": 27366,
+      "digest": "BZQLABI4NX6VJMQCWTZMU5SHFQGTT7R2"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Przygotowanie-szklarni-na-wiosne-jak-to-zrobic/5",
+      "status": 200,
+      "timestamp": "20251014033808",
+      "mime": "text/html",
+      "length": 27300,
+      "digest": "7FTSV3JKSTZUQ574SCZIQSBCSWB77INB"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Rosliny-pnace-jak-obsadzic-altane-lub-pergole-w-ogrodzie/45",
+      "status": 200,
+      "timestamp": "20251014045655",
+      "mime": "text/html",
+      "length": 29704,
+      "digest": "O5KIUSIZG4Y4IQMG7OKOV6EHJE45KI52"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Sauny-finskie-sprawdzony-sposob-na-relaks-w-domowym-zaciszu/3",
+      "status": 200,
+      "timestamp": "20251014044903",
+      "mime": "text/html",
+      "length": 27948,
+      "digest": "N375JTNLSTV2CW6VEUCVEFSQCCXWIWLK"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-balkonowa-jak-uprawiac-warzywa-przez-caly-rok-w-mieszkaniu/51",
+      "status": 200,
+      "timestamp": "20251014040604",
+      "mime": "text/html",
+      "length": 28581,
+      "digest": "G4GMBMDQX26AH3DXIYS7UW2OQ7XVXS2A"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-do-uprawy-roslin-tropikalnych-jak-stworzyc-egzotyczny-raj-w-twoim-ogrodzie/54",
+      "status": 200,
+      "timestamp": "20251014032805",
+      "mime": "text/html",
+      "length": 28920,
+      "digest": "AIR2PWB5UMOMHAW4EYNAOJMUDROFE7QU"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-do-uprawy-rozsad-jak-stworzyc-idealne-warunki-do-wzrostu-roslin/27",
+      "status": 200,
+      "timestamp": "20251014032106",
+      "mime": "text/html",
+      "length": 28017,
+      "digest": "U6A4PLCZDRGIGAI5LHGOVOT4ROROWJLQ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-Proste-Sciany-ultramocna-konstrukcja/10",
+      "status": 200,
+      "timestamp": "20251014034230",
+      "mime": "text/html",
+      "length": 27686,
+      "digest": "77BLMT4VQX55JCZGDW6MZ7WVZG6WCI5Z"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/uprawa-warzyw",
+      "status": 200,
+      "timestamp": "20251014045201",
+      "mime": "text/html",
+      "length": 26764,
+      "digest": "7BT5CPC6G5WCXCBG43WWZNLCXRB7EA6G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-melona-w-szklarni-nie-taka-trudna-jak-sie-wydaje/26",
+      "status": 200,
+      "timestamp": "20251014045939",
+      "mime": "text/html",
+      "length": 28548,
+      "digest": "HVVIBNBEPMH4KDYYNBTOTSDNOTWAJ4ZM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-zima-w-szklarni-jak-cieszyc-sie-swiezymi-warzywami-przez-caly-rok/49",
+      "status": 200,
+      "timestamp": "20251014045804",
+      "mime": "text/html",
+      "length": 28277,
+      "digest": "2N7BG62QNOME32RPFS4YNKVDQPTMWJ5N"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Wiosenne-aranzacje-funkcjonalne-meble-ogrodowe/7",
+      "status": 200,
+      "timestamp": "20251014050535",
+      "mime": "text/html",
+      "length": 28121,
+      "digest": "OMQWRRPRHBVXTNJ67UIX2BFTDOAA65BK"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Wybor-fundamentu-pod-szklarnie-z-poliweglanu/15",
+      "status": 200,
+      "timestamp": "20251014033651",
+      "mime": "text/html",
+      "length": 29039,
+      "digest": "VG2NCNCKP7CUKGBSCJCSEFBV2JTLUJIJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Podaruj-radosc-z-Bonem-Podarunkowym-Botanic/43",
+      "status": 200,
+      "timestamp": "20251014040024",
+      "mime": "text/html",
+      "length": 24157,
+      "digest": "MAH2PTNQ2QPW45MM4K2Y3YGMT7HI37KX"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/collection/Kurniki/35",
+      "status": 200,
+      "timestamp": "20251014044138",
+      "mime": "text/html",
+      "length": 22694,
+      "digest": "CV7HSNCJU3OYEJ45DN3ZGI2SBPHMMKA6"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/collection/Rolnik/34",
+      "status": 200,
+      "timestamp": "20251014041423",
+      "mime": "text/html",
+      "length": 23718,
+      "digest": "4HEDK4TGQDXLQGUNP33RT3K2G5RIMPCP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Czas-i-koszty-dostawy/4",
+      "status": 200,
+      "timestamp": "20251014032230",
+      "mime": "text/html",
+      "length": 22212,
+      "digest": "DHUSTTQFYNQB2Y3OYDQHCYK6256MDAGH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Czas-realizacji-zamowienia/5",
+      "status": 200,
+      "timestamp": "20251014044747",
+      "mime": "text/html",
+      "length": 22013,
+      "digest": "DTV2FZXAYICIJ5WEB66OCWIX55LW77SP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Jak-kupowac/2",
+      "status": 200,
+      "timestamp": "20251014044713",
+      "mime": "text/html",
+      "length": 22387,
+      "digest": "2TNB6H3LN32DAJ7FQGINN4XOVZ5WQB6G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Nagrody-i-wyroznienia/12",
+      "status": 200,
+      "timestamp": "20251014032726",
+      "mime": "text/html",
+      "length": 21630,
+      "digest": "UL7W6OPCMECKHIAXL4YTZWRITPF3OJBR"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Poliweglan-Premium-4mm-0.7kgm2-oraz-6mm-1.1kgm2/17",
+      "status": 200,
+      "timestamp": "20251014033537",
+      "mime": "text/html",
+      "length": 21793,
+      "digest": "DO7AQNHQEUP6HSEGSGWE62DD4QDO7D5R"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Regulamin-Polec%2C-Zyskaj-Grzadke/26",
+      "status": 200,
+      "timestamp": "20251014033337",
+      "mime": "text/html",
+      "length": 24353,
+      "digest": "6L6QLSMHYYT3FGTFPKAEXLN2P34F5RGW"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Zostan-Partnerem-B2B/35",
+      "status": 200,
+      "timestamp": "20251014041717",
+      "mime": "text/html",
+      "length": 22836,
+      "digest": "LBB7SK37VAYHZTOCML4QLGH7VKSFU5LW"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Automatyczny-otwieracz-okna-do-szklarni-%E2%80%9EUnivent/138",
+      "status": 200,
+      "timestamp": "20251014031222",
+      "mime": "text/html",
+      "length": 28771,
+      "digest": "W6XPR7V7TMKGCTPOGKMLGMDQSTKKS7W5"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Bon-Podarunkowy/178",
+      "status": 200,
+      "timestamp": "20251014032855",
+      "mime": "text/html",
+      "length": 26923,
+      "digest": "3CRIUOZO7YUXKMGW3G2WTJ5ZVED4NAWT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Dodatkowy-lufcik-do-szklarni/129",
+      "status": 200,
+      "timestamp": "20251014045027",
+      "mime": "text/html",
+      "length": 30640,
+      "digest": "JXEHDNSHFT3SP6RXKMYJNPHJ3ARP2SZJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Domek-dla-dzieci-z-tarasem-Plomyk-2-x-2-m/63",
+      "status": 200,
+      "timestamp": "20251014032649",
+      "mime": "text/html",
+      "length": 23173,
+      "digest": "62ZN3TYAFRJ64XN2S6JEP6GLG4AL2X2O"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Drewniany-domek-ogrodowy-Hiacynt/53",
+      "status": 200,
+      "timestamp": "20251014031310",
+      "mime": "text/html",
+      "length": 23159,
+      "digest": "ADT2JH33NPCZYRCBMWDDN7BZAIBS2JPP"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Drewniany-domek-ogrodowy-Powojnik/45",
+      "status": 200,
+      "timestamp": "20251014034454",
+      "mime": "text/html",
+      "length": 23161,
+      "digest": "4XQE2L7TR2EYYQ55Q7WUA3YM72UZSOA4"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Fundament-ocynkowany-Garden/85",
+      "status": 200,
+      "timestamp": "20251014050711",
+      "mime": "text/html",
+      "length": 28235,
+      "digest": "WJST5OO6JWDGT45DATG2VLKKZVENRPTM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-40cm/79",
+      "status": 200,
+      "timestamp": "20251014033122",
+      "mime": "text/html",
+      "length": 30405,
+      "digest": "S7XPNEADMBXO5SR4GFWYSKY6GTTO5CI7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa-trzypoziomowa-MINI/81",
+      "status": 200,
+      "timestamp": "20251014030205",
+      "mime": "text/html",
+      "length": 29137,
+      "digest": "ZQKD55H3UE2OR4QBPGIV4CGSQQ3V43TW"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78",
+      "status": 200,
+      "timestamp": "20251014033459",
+      "mime": "text/html",
+      "length": 29119,
+      "digest": "K3BHS2BOS4MEZO6OTX3TZDLSAXNLMG2D"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-prostokatna/76",
+      "status": 200,
+      "timestamp": "20251014031634",
+      "mime": "text/html",
+      "length": 28601,
+      "digest": "PTRNKYJT4IHAMKPBLS6KCYJC66PN25FY"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Szesciokatny/83",
+      "status": 200,
+      "timestamp": "20251014044355",
+      "mime": "text/html",
+      "length": 30989,
+      "digest": "MV7HNI7NCUWXC3MAS4EKI6LBX37I77G4"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Folwark-15-kur/185",
+      "status": 200,
+      "timestamp": "20251014045443",
+      "mime": "text/html",
+      "length": 29605,
+      "digest": "BUD6AKDYFWT6OVWYCEEQMM2SU45PJWEH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Gosciniec-12m/190",
+      "status": 200,
+      "timestamp": "20251014035627",
+      "mime": "text/html",
+      "length": 29976,
+      "digest": "PJH725CAD6D3SAP6PTJTJWEMYPIUOX2H"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Kurnik-z-Wybiegiem-Ptasi-Gosciniec/189",
+      "status": 200,
+      "timestamp": "20251014045729",
+      "mime": "text/html",
+      "length": 29981,
+      "digest": "MXHZ2WSMV343S4EX4YEUQXIA6YR34MME"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/NOVA-MAX-na-jedno-auto/172",
+      "status": 200,
+      "timestamp": "20251014035506",
+      "mime": "text/html",
+      "length": 29817,
+      "digest": "PM5QUBZ4AKKD5QWGI4LT6F6YWM5IZJLO"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Nowoczesny-domek-ogrodowy-Lawenda/42",
+      "status": 200,
+      "timestamp": "20251014044820",
+      "mime": "text/html",
+      "length": 23164,
+      "digest": "HDOH5OTZRGYBGGJIGZFFMQPJK3HKMTN6"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Nowoczesny-domek-ogrodowy-Malwa/44",
+      "status": 200,
+      "timestamp": "20251014044320",
+      "mime": "text/html",
+      "length": 23158,
+      "digest": "BX5HOOLBRD5P777XA6LSJIZXOM4ZMVE7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/PIEC-DO-SAUNY-BIO-9-kW-BC-90-SC-Combi-ze-sterownikiem-zewnetrznym/126",
+      "status": 200,
+      "timestamp": "20251014045233",
+      "mime": "text/html",
+      "length": 23194,
+      "digest": "G27ZFSAGRA75NWMGQZIYF54PIIFY2ZP7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Profil-zamykajacy-U-Profil-2%2C1m/77",
+      "status": 200,
+      "timestamp": "20251014045132",
+      "mime": "text/html",
+      "length": 29153,
+      "digest": "BGKEE4QZHDQGENCXQHUPI22UZQXMUENC"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Sauna-Finska-1815EW0/150",
+      "status": 200,
+      "timestamp": "20251014032315",
+      "mime": "text/html",
+      "length": 23158,
+      "digest": "FTRPHEBSK7PLBR3CQGZS3LXEBAKJCO4Y"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Farmer-5M/74",
+      "status": 200,
+      "timestamp": "20251014050257",
+      "mime": "text/html",
+      "length": 36143,
+      "digest": "772JX373XWW6GK6XIXVFQCF4BOOFS4DJ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Mini/99",
+      "status": 200,
+      "timestamp": "20251014042319",
+      "mime": "text/html",
+      "length": 36901,
+      "digest": "NMQO6HWDV5CLAILRHBPYEU22RQPRDNZT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-2.75M/192",
+      "status": 200,
+      "timestamp": "20251014040157",
+      "mime": "text/html",
+      "length": 32060,
+      "digest": "2XWX57RWOWHU23CMUMLUC77EV47OVUZZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Proste-Sciany/103",
+      "status": 200,
+      "timestamp": "20251014032147",
+      "mime": "text/html",
+      "length": 40185,
+      "digest": "ASXX26IMPSRRC6EXUBVFRJ4MCPJ6YAPZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+      "status": 200,
+      "timestamp": "20251014034608",
+      "mime": "text/html",
+      "length": 40469,
+      "digest": "YDVADAJVF7H333QU6QBWONGVYFY6H3V5"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "status": 200,
+      "timestamp": "20251014031129",
+      "mime": "text/html",
+      "length": 38601,
+      "digest": "LGBURSYKQOUOJ3MHEQGVGOI2QUH4II7E"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "status": 200,
+      "timestamp": "20251014033422",
+      "mime": "text/html",
+      "length": 39377,
+      "digest": "EYDWIHBOEXJLDAYYJZKWEZV2KOOUGNA4"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Strzalka/89",
+      "status": 200,
+      "timestamp": "20251014035126",
+      "mime": "text/html",
+      "length": 38216,
+      "digest": "WHC4O6VHJIPSMPU3HAH2YRZQSJ2B5TO6"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szopa-ogrodowa-Botanic/84",
+      "status": 200,
+      "timestamp": "20251014034719",
+      "mime": "text/html",
+      "length": 31078,
+      "digest": "WE4K6QYCDUE2JXR6TDLMEFGEIOFISY6R"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Tasma-paroprzepuszczalna-25mm33m-do-poliweglanow-komorowych/106",
+      "status": 200,
+      "timestamp": "20251014035004",
+      "mime": "text/html",
+      "length": 27106,
+      "digest": "TYS5RFVU6P63XIXPUMDNTFLFHWBVEB7Q"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-AMX-Double/176",
+      "status": 200,
+      "timestamp": "20251014045410",
+      "mime": "text/html",
+      "length": 29853,
+      "digest": "WIMNU6KU6FCX75DUUBRCN7NU27EAGBRX"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-OMX-Duo-na-2-pojazdy/174",
+      "status": 200,
+      "timestamp": "20251014045520",
+      "mime": "text/html",
+      "length": 29823,
+      "digest": "NPPDLGU3DD66W2VQXN7BSRN5LN2B72MX"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa-5%2C5m/117",
+      "status": 200,
+      "timestamp": "20251014033731",
+      "mime": "text/html",
+      "length": 33016,
+      "digest": "26IMKDDYBNGU72GFQWYODMQXYGGVHU4Y"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa/86",
+      "status": 200,
+      "timestamp": "20251014030957",
+      "mime": "text/html",
+      "length": 32796,
+      "digest": "JAE43Y6TSFICPSPY45Y3ODYHYUKHKSXD"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zegar-sterownik-wielofunkcyjny-LCD/72",
+      "status": 200,
+      "timestamp": "20251014042955",
+      "mime": "text/html",
+      "length": 27283,
+      "digest": "XS2O3F6US7BXRZ3TBVZW5S4FW2MMGOPL"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zegar-sterownik/71",
+      "status": 200,
+      "timestamp": "20251014044211",
+      "mime": "text/html",
+      "length": 26247,
+      "digest": "2H2XVMEHAAYAE4THFUKXCW2E4WL4KNDZ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-160-roslin/73",
+      "status": 200,
+      "timestamp": "20251014034153",
+      "mime": "text/html",
+      "length": 30598,
+      "digest": "QJ7PJ2BLWJZ5QJFGCLB4IUA7ZICWSKHR"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-50m2/68",
+      "status": 200,
+      "timestamp": "20251014044538",
+      "mime": "text/html",
+      "length": 30349,
+      "digest": "J7KW7CILQ6Q3DYYWMEPEX2CSG5GTRAYM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Botanic/13/2",
+      "status": 200,
+      "timestamp": "20251014042216",
+      "mime": "text/html",
+      "length": 26396,
+      "digest": "3NUX7FD2TAFTUEM6GCD6MMUZ7SLGN2DE"
+    },
+    {
+      "url": "https://botanic.com.pl/polityka-zwrotow",
+      "status": 200,
+      "timestamp": "20251014044610",
+      "mime": "text/html",
+      "length": 21297,
+      "digest": "6OFZNIHFGVQTVW5DVAMMTPU2Y4X6MONB"
+    },
+    {
+      "url": "https://botanic.com.pl/robots.txt",
+      "status": 200,
+      "timestamp": "20251014025617",
+      "mime": "text/plain",
+      "length": 830,
+      "digest": "OX67WXGQVYCXOJI5IHWPZNVQF27PJTRK"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-domowe",
+      "status": 200,
+      "timestamp": "20251014045554",
+      "mime": "text/html",
+      "length": 25813,
+      "digest": "XJFOULA5GOJ7KZ2DDEDPROORJ5HZXTQC"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-ogrodowe",
+      "status": 200,
+      "timestamp": "20251014032028",
+      "mime": "text/html",
+      "length": 25401,
+      "digest": "FFGJEGRR7XCQEGO47GHY4SPWEMLZ43QA"
+    },
+    {
+      "url": "https://botanic.com.pl/sauny/3",
+      "status": 302,
+      "timestamp": "20251014031454",
+      "mime": "text/html",
+      "length": 648,
+      "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "status": 200,
+      "timestamp": "20251014041236",
+      "mime": "text/html",
+      "length": 30724,
+      "digest": "VRB6PIGL3R47L3I5MPIJC62FULOMPRFZ"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-biale",
+      "status": 200,
+      "timestamp": "20251014033841",
+      "mime": "text/html",
+      "length": 25085,
+      "digest": "ARMVRAB32I3E5GDVVBHSW4VADLJQEOIT"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-do-hodowli-roslin-egzotycznych",
+      "status": 200,
+      "timestamp": "20251014045304",
+      "mime": "text/html",
+      "length": 24798,
+      "digest": "LL7CGWT4TMBP5EB4MTIO7IRJQA4S5RMW"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-katowice",
+      "status": 200,
+      "timestamp": "20251014044504",
+      "mime": "text/html",
+      "length": 23852,
+      "digest": "HV5Z5T5U3XGPJJZ5VVDILRBILFFQE3DQ"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-na-pomidory",
+      "status": 200,
+      "timestamp": "20251014050118",
+      "mime": "text/html",
+      "length": 25963,
+      "digest": "5EF5YBXNA734OTDECH4RJKJBTBWWNSNC"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-nowy-sacz",
+      "status": 200,
+      "timestamp": "20251014041611",
+      "mime": "text/html",
+      "length": 23750,
+      "digest": "MMNKMSR24UMP7QXXQMVGYVDCRISH4YF5"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-warszawa",
+      "status": 200,
+      "timestamp": "20251014040724",
+      "mime": "text/html",
+      "length": 24113,
+      "digest": "RVSUFIWT72RYEETTDP63QDELCXNFAZTE"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-wroclaw",
+      "status": 200,
+      "timestamp": "20251014042656",
+      "mime": "text/html",
+      "length": 23786,
+      "digest": "VYRM6QRHMN6O6MUTVPZEYJPPC52STMDD"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-6m2",
+      "status": 200,
+      "timestamp": "20251014032359",
+      "mime": "text/html",
+      "length": 24403,
+      "digest": "W2VWLOZ44HV34N7EA5DHANIO5KN76SZG"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-6mm",
+      "status": 200,
+      "timestamp": "20251014044948",
+      "mime": "text/html",
+      "length": 24659,
+      "digest": "QVI54TMRBIBX4LVWSLTGZNJXBKT2TPYB"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-zielone",
+      "status": 200,
+      "timestamp": "20251014032607",
+      "mime": "text/html",
+      "length": 24807,
+      "digest": "N4KCRYFRFLJG4QPCO5AIM6H3RLSJFL57"
+    },
+    {
+      "url": "https://botanic.com.pl/wiaty-samochodowe",
+      "status": 200,
+      "timestamp": "20251014041934",
+      "mime": "text/html",
+      "length": 28723,
+      "digest": "VEYRDF5JLYF2HINHEJANZQ3EWTFOXMGD"
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie",
+      "status": 200,
+      "timestamp": "20251014035911",
+      "mime": "text/html",
+      "length": 33153,
+      "digest": "MCAUNTX7FXR556VXILQMPYRYCN2ESTIW"
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie/2",
+      "status": 200,
+      "timestamp": "20251014034041",
+      "mime": "text/html",
+      "length": 25256,
+      "digest": "E6JEEMLLHXPBO3FEH6VT5FWAZH2UK376"
+    },
+    {
+      "url": "https://botanic.com.pl/zaglowki-do-sauny",
+      "status": 200,
+      "timestamp": "20251014033012",
+      "mime": "text/html",
+      "length": 22214,
+      "digest": "DOYKLVJ3ZWEWRF3MAPXVE5E5CPTVN2WO"
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "status": 200,
+      "timestamp": "20250621015642",
+      "mime": "text/html",
+      "length": 32496,
+      "digest": "P7DNMQNSLYZVFLNRFYJMI6CQD4PK3HIA"
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-ogrodowe",
+      "status": 200,
+      "timestamp": "20250621020809",
+      "mime": "text/html",
+      "length": 25306,
+      "digest": "IB6QYWRAJ7SH35FEK4HYIN54UH5NW6VB"
+    },
+    {
+      "url": "https://botanic.com.pl/domki-i-altany",
+      "status": 200,
+      "timestamp": "20250621005805",
+      "mime": "text/html",
+      "length": 30121,
+      "digest": "DQWC7YJBBSH5VIZ5HOZEG7YFKP2EMUDY"
+    },
+    {
+      "url": "https://botanic.com.pl/domki-i-altany/2",
+      "status": 200,
+      "timestamp": "20250621011007",
+      "mime": "text/html",
+      "length": 25244,
+      "digest": "BAHLGW7ZPYO5T56WHWOUINLJ2HVLGXPJ"
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "status": 200,
+      "timestamp": "20250621010746",
+      "mime": "text/html",
+      "length": 26130,
+      "digest": "INEMNPRKM6F2EVT2WZFRBFTIH4GJEW3Q"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-i-klomby",
+      "status": 200,
+      "timestamp": "20250621005339",
+      "mime": "text/html",
+      "length": 24144,
+      "digest": "3NOIXCMPULYF37GDBRT7KYP32BJ4BMY5"
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-ogrodowe",
+      "status": 200,
+      "timestamp": "20250621005645",
+      "mime": "text/html",
+      "length": 25865,
+      "digest": "WHF4QOPVCBH7CT6MGKSZTKNZK423TGKZ"
+    },
+    {
+      "url": "https://botanic.com.pl/lawki-do-sauny",
+      "status": 200,
+      "timestamp": "20250621014213",
+      "mime": "text/html",
+      "length": 23265,
+      "digest": "XZYVDW2C5D55ULU7HRA7K6ML2SREF4FM"
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny",
+      "status": 200,
+      "timestamp": "20250621021902",
+      "mime": "text/html",
+      "length": 24294,
+      "digest": "V4PHFLTCX2TTU5LSSPB344YE2FKNDYH7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-sadzic-w-szklarni-jesienia/50",
+      "status": 200,
+      "timestamp": "20250621014052",
+      "mime": "text/html",
+      "length": 27692,
+      "digest": "THUCSEOWIHXJNVFAKLBS3FCHE3IJLKU7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-sa-nowalijki/25",
+      "status": 200,
+      "timestamp": "20250621020742",
+      "mime": "text/html",
+      "length": 26900,
+      "digest": "C4QCML36AVOXL4CCVXRIJRIYDATVGGYV"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-oszczedzac-wode-w-szklarni-Inteligentne-nawadnianie-i-inne-triki/55",
+      "status": 200,
+      "timestamp": "20250621014333",
+      "mime": "text/html",
+      "length": 27008,
+      "digest": "2W5FQDFN6UC73HZNSLSN3HFV3KN7AQJX"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-roslina-uzyznia-glebe-w-szklarni-Naturalne-metody-na-zdrowa-i-zyzna-ziemie/59",
+      "status": 200,
+      "timestamp": "20250621005502",
+      "mime": "text/html",
+      "length": 29304,
+      "digest": "WXVDQRNJARLJELSFSAMUBLBUVWBABLI3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Montaz-szklarni-z-poliweglanu-jak-zrobic-to-szybko-i-solidnie/56",
+      "status": 200,
+      "timestamp": "20250621022453",
+      "mime": "text/html",
+      "length": 28906,
+      "digest": "UNRDP7L2IRLQXHQDW5TGQTJCNJZGG3NX"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-balkonowa-jak-uprawiac-warzywa-przez-caly-rok-w-mieszkaniu/51",
+      "status": 200,
+      "timestamp": "20250621014129",
+      "mime": "text/html",
+      "length": 27456,
+      "digest": "2BEOAPODDIDTWEXLEGMTPERD43LJCWT3"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/pomidory",
+      "status": 200,
+      "timestamp": "20250621005849",
+      "mime": "text/html",
+      "length": 25735,
+      "digest": "AEWQ4IO7FJ62OBEHH2HSRDE2SFEIIPRI"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/uprawa-owocow",
+      "status": 200,
+      "timestamp": "20250621012651",
+      "mime": "text/html",
+      "length": 26447,
+      "digest": "HFYBJIB24IZTIO5MI7UQVBZLGVNAWYZA"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-marchwi-w-szklarni-poradnik-dla-ogrodnikow/31",
+      "status": 200,
+      "timestamp": "20250621012913",
+      "mime": "text/html",
+      "length": 27122,
+      "digest": "6F7ETOZT2IGSQRF2LNHOXCNV3WPEMNSI"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Palarnie/42",
+      "status": 200,
+      "timestamp": "20250621012345",
+      "mime": "text/html",
+      "length": 23862,
+      "digest": "7XBTBNI6NGD7UWGYBMAEBQ5WFJUJBQPO"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Program-afiliacyjny-Botanic/21",
+      "status": 200,
+      "timestamp": "20250621022522",
+      "mime": "text/html",
+      "length": 21674,
+      "digest": "OO7UYSYBBUSZUTL5TUQJF57QB5CQS5Z7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Regulamin-Polec%2C-Zyskaj-Grzadke/26",
+      "status": 200,
+      "timestamp": "20250621010932",
+      "mime": "text/html",
+      "length": 23697,
+      "digest": "IP26LCW4UKSE3HRMJYXX6TUR5LGBJZM7"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Altana-Ogrodowa-ASTRA/94",
+      "status": 200,
+      "timestamp": "20250621022305",
+      "mime": "text/html",
+      "length": 32108,
+      "digest": "XJ7TETZITXSVZGJMC32GLWZJEZX3WZNM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Altanka-ogrodowa-drewniana-Irga/61",
+      "status": 200,
+      "timestamp": "20250621021806",
+      "mime": "text/html",
+      "length": 30257,
+      "digest": "6VFEIATQHIQCLLRBUTWJCNP2UDGTDA4K"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Duzy-domek-ogrodowy-z-tarasem-Agawa/67",
+      "status": 200,
+      "timestamp": "20250621014558",
+      "mime": "text/html",
+      "length": 31057,
+      "digest": "BNTOJBU7NH4SOILOHQSFSVZ26RD73R36"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78",
+      "status": 200,
+      "timestamp": "20250621011222",
+      "mime": "text/html",
+      "length": 29194,
+      "digest": "JTHLOV2FE2VVLTIKHGP54NPTMVO7A2JU"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Szesciokatny/83",
+      "status": 200,
+      "timestamp": "20250621020837",
+      "mime": "text/html",
+      "length": 30082,
+      "digest": "6GGK4QKA7HJRIVFYWVBJFP54JGSBC5OS"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Sauna-finska-1515W0/38",
+      "status": 200,
+      "timestamp": "20250621022332",
+      "mime": "text/html",
+      "length": 28783,
+      "digest": "66RBMARCOPBVI4P2VRN2XVCTW6X5EJZQ"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Sauna-Finska-2015EW0/148",
+      "status": 200,
+      "timestamp": "20250621005932",
+      "mime": "text/html",
+      "length": 27485,
+      "digest": "G3YDRU52B3HERO5QGKBP6YCG3WUX5532"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Farmer-5M/74",
+      "status": 200,
+      "timestamp": "20250621022427",
+      "mime": "text/html",
+      "length": 35237,
+      "digest": "EPLSITBUDCDMMSLAFDD4QILNKM7RLEDT"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Optima-2%2C6M/100",
+      "status": 200,
+      "timestamp": "20250621014921",
+      "mime": "text/html",
+      "length": 37304,
+      "digest": "5RCGGVPR4FVROGWVFUVNVW52YRBG5JKL"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Proste-Sciany/103",
+      "status": 200,
+      "timestamp": "20250621005156",
+      "mime": "text/html",
+      "length": 39053,
+      "digest": "7RGKZ2O67JO4AQZ65T23ELO5UKOK6XYM"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+      "status": 200,
+      "timestamp": "20250621015339",
+      "mime": "text/html",
+      "length": 39629,
+      "digest": "MKFAMRFI7QQGG7FVEDYR3IWM7XIH3G6K"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+      "status": 200,
+      "timestamp": "20250621012721",
+      "mime": "text/html",
+      "length": 39422,
+      "digest": "QDOFXJGUZX6WOE77ULO2JD7AQSLJE2RH"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Antystorm/54",
+      "status": 200,
+      "timestamp": "20250621020909",
+      "mime": "text/html",
+      "length": 22488,
+      "digest": "AFPA6D7KQMM6YQ5K2ONJ6TL6HNQE6KFA"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Tasma-paroprzepuszczalna-25mm33m-do-poliweglanow-komorowych/106",
+      "status": 200,
+      "timestamp": "20250621013034",
+      "mime": "text/html",
+      "length": 26265,
+      "digest": "6CYWJKNW2BFXWG74TLRTTVXE6HISOZSG"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa/86",
+      "status": 200,
+      "timestamp": "20250621004840",
+      "mime": "text/html",
+      "length": 31962,
+      "digest": "JP2XDHTBT7E3CTHQIWGM35E7YGM2B3HY"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-5-elementowy-do-sauny/118",
+      "status": 200,
+      "timestamp": "20250621004347",
+      "mime": "text/html",
+      "length": 25317,
+      "digest": "FMR33UUF25JANODKNOL6AZM2S6HV2ZJV"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Botanic/13/2",
+      "status": 200,
+      "timestamp": "20250621015541",
+      "mime": "text/html",
+      "length": 27448,
+      "digest": "BD3NOCNSWFNPZYQSOGYN6XBMTCKII6IO"
+    },
+    {
+      "url": "https://botanic.com.pl/robots.txt",
+      "status": 200,
+      "timestamp": "20250621004347",
+      "mime": "text/plain",
+      "length": 787,
+      "digest": "B2SB4S2GKY6M4IQPOZ4DTMIS6JWCMAQA"
+    }
+  ],
+  "aggregate": {
+    "urls_seen": 260,
+    "status_distribution": {
+      "200": 250,
+      "301": 3,
+      "302": 6,
+      "404": 1
+    },
+    "crawl_depth_inferred": null
+  }
+}

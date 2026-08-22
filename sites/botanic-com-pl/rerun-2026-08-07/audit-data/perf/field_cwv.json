@@ -1,0 +1,8 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "BLK-PASS",
+  "source": "psi_unkeyed",
+  "reason": "psi_quota_exhausted — HTTP 429 Too Many Requests from www.googleapis.com/pagespeedonline/v5/runPagespeed (unkeyed quota ~400/day, shared across all v5 runs against this origin today). Raw response preserved at audit-data/perf/field_cwv_raw_psi.json.",
+  "url": "https://botanic.com.pl/"
+}

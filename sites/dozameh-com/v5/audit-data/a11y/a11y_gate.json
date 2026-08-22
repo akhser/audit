@@ -1,0 +1,49 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T19:00:00Z",
+  "status": "FULL",
+  "axe_serious_critical_count": 127,
+  "wcag22_aa_pass_rate": 0.1818,
+  "heuristic_min_score": null,
+  "contrast_body_fail_count": 46,
+  "inclusive_patterns_honored": null,
+  "inclusive_patterns_total": 7,
+  "verdict": "FAIL",
+  "verdict_reasons": [
+    "axe serious+critical nodes = 127 (threshold 0)",
+    "WCAG 2.2 AA pass rate = 0.1818 (threshold >= 0.90)",
+    "body-copy contrast failures = 46 (threshold 0)"
+  ],
+  "gate_criteria": {
+    "axe_serious_critical": {
+      "threshold": 0,
+      "actual": 127,
+      "pass": false
+    },
+    "wcag22_aa_pass_rate": {
+      "threshold": 0.9,
+      "actual": 0.1818,
+      "pass": false
+    },
+    "body_copy_contrast_failures": {
+      "threshold": 0,
+      "actual": 46,
+      "pass": false
+    },
+    "nielsen_heuristics_min": {
+      "threshold": 3.0,
+      "actual": null,
+      "pass": null,
+      "note": "scored in report §10 (model-rendered against observed home + primary-task flow per v1 §1.6)"
+    }
+  },
+  "critical_blockers": [
+    "No skip-to-content link on any of the 7 audited templates (WCAG 2.4.1)",
+    "Search-form input has no programmatically associated label (WCAG 1.3.1 / 3.3.2), repeated on every template",
+    "46 text node(s) sampled below WCAG 1.4.3 contrast minimum",
+    "93 interactive target(s) below the 24x24 CSS px minimum (WCAG 2.5.8), most repeatedly the header phone-number link",
+    "2 focused elements obscured by overlapping UI on contact-form/404 templates (WCAG 2.4.11)",
+    "axe-core: aria-allowed-attr (critical) + image-alt (critical) + link-name (serious) violations present"
+  ],
+  "coverage_note": "Real Playwright-driven axe-core + keyboard-walk + form-walker + contrast(APCA+WCAG) + target-size + screen-reader-trace probes executed against the live site (outside_observer, open_internet_only, no active testing / §N off). See coverage_self.json for the artifact-presence coverage metric and manual_checklist.md for the automation-unreachable remainder."
+}

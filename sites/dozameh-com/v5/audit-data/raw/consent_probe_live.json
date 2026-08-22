@@ -1,0 +1,23 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T05:51:45Z",
+  "status": "FULL",
+  "reason": null,
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home",
+      "consent_events": [],
+      "verdicts": {
+        "has_default_before_update": false,
+        "ad_storage_default": null,
+        "analytics_storage_default": null,
+        "ad_user_data_declared": false,
+        "ad_personalization_declared": false,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      },
+      "_debug_clicked_accept": false
+    }
+  ]
+}

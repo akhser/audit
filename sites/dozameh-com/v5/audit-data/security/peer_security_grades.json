@@ -1,0 +1,26 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:32:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "mozilla_observatory_v2_via_open_sources_fetchers",
+  "note": "No schema registered (not a gate_check.py blocking gate; v6.3 P0-mandatory artifact regardless). Target + 3 industry peers, all fetched through tools/open_sources_fetchers.py::fetch_mozilla_observatory (MITM-independent by construction per v6.3). Peers chosen for genuine industry relevance: dozamech.pl is the Polish manufacturer whose equipment dozameh.com resells (upstream brand partner); mtz.by is Minsk Tractor Works, the best-known Belarusian agricultural-machinery manufacturer; belagromash.by is a direct Belarusian agromachinery dealer competitor. All 4 domains were live-verified to resolve and respond 200 before selection.",
+  "target": {
+    "host": "dozameh.com",
+    "grade": "F",
+    "score": 15,
+    "tests_passed": 4,
+    "tests_failed": 6,
+    "tests_quantity": 10
+  },
+  "peers": [
+    {"host": "dozamech.pl", "relationship": "upstream manufacturer (Poland)", "grade": "F", "score": 10, "tests_passed": 5, "tests_failed": 5, "tests_quantity": 10},
+    {"host": "mtz.by", "relationship": "large well-known peer manufacturer (Minsk Tractor Works, Belarus)", "grade": "F", "score": 10, "tests_passed": 7, "tests_failed": 3, "tests_quantity": 10},
+    {"host": "belagromash.by", "relationship": "direct dealer competitor (Belarus)", "grade": "F", "score": 0, "tests_passed": 4, "tests_failed": 6, "tests_quantity": 10}
+  ],
+  "peer_relative_analysis": {
+    "target_rank_among_4": "1st (best score of the 4, at 15/100)",
+    "industry_pattern": "All 4 sites in this niche (Belarusian/Polish agricultural-equipment B2B) grade F on Mozilla Observatory. This is a genuine industry-wide baseline-hardening gap, not something unique to dozameh.com -- dozameh.com is relatively the LEAST bad of its 3 chosen peers on this specific metric, which is worth stating plainly rather than implying the site is uniquely negligent. This context does not change any individual finding's severity (a missing CSP is a missing CSP regardless of what competitors do), but it is directly relevant to prioritization/expectation-setting for the site owner.",
+    "caveat": "SSL Labs (transport-layer) was not polled to completion for the 3 peers this run (would require ~2 minutes of active polling per host; deprioritized in favor of covering more passive-evidence breadth elsewhere in the time available). Mozilla Observatory's header-focused grade is the peer-comparison axis of record here, consistent with the v6.3 mandate's own wording ('Mozilla Observatory v2, target + >=3 peers')."
+  }
+}

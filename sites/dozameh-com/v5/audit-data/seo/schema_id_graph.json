@@ -1,0 +1,139 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:47:13Z",
+  "status": "PART",
+  "reason": "JSON-LD harvested via direct HTML fetch + BeautifulSoup parse of <script type=application/ld+json> blocks on the same 12-URL sample as big5_table.json (Playwright runtime probe runtime_fast.json/runtime_throttled.json does not extract JSON-LD in this deployment of runtime_browser_probe_v5.js - no extractJsonLd() step present - so this artifact is built from direct static-HTML fetch instead, cross-checked against the fact that D1.content_in_raw_html=true for JSON-LD on every sampled page, i.e. no client-side schema injection was observed). id_consistency is empty because @id was never observed on ANY of the 12 sampled pages across WebSite / LocalBusiness / BreadcrumbList / Product blocks - see the corresponding SEO-SCHEMA-NO-ID finding in the report; there is nothing to cross-reference.",
+  "blocks": [
+    {
+      "url": "https://dozameh.com/",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "BreadcrumbList"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "ids": [],
+      "graph_count": 2,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": [
+        "block starting '// <![CDATA[ {               \"@context\": \"https://schema.org...': JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "ids": [],
+      "graph_count": 3,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "ids": [],
+      "graph_count": 2,
+      "parse_errors": []
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "ids": [],
+      "graph_count": 2,
+      "parse_errors": []
+    }
+  ],
+  "id_consistency": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:19:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "playwright_cdp_context_cookies_plus_direct_set_cookie_header_capture",
+  "note": "No schema registered for cookies.json (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat3). Cookie jar taken from runtime_fast.json::representative_run.cookiesAll (a real Playwright browser.newContext().cookies() call after a live homepage load) cross-checked against the raw Set-Cookie header on 5+ independent direct curl requests (all showed the identical PHPSESSID attribute set).",
+  "total_cookies_observed": 18,
+  "cookies": [
+    {
+      "name": "PHPSESSID",
+      "domain": "dozameh.com",
+      "party": "first",
+      "purpose": "PHP native session ID (backs the MODX manager auth session AND, on the front-end, an otherwise-unauthenticated anonymous session)",
+      "secure": false,
+      "httpOnly": true,
+      "sameSite": "not_set (browser-default Lax applies in current Chromium; not an explicit server-stated policy)",
+      "max_age_days": 7,
+      "verdict": "SEC-COOKIE-INSECURE-FLAGS: missing Secure is a real gap given SEC-NO-HTTPS-UPGRADE makes the plaintext channel directly reachable for the same cookie name/domain."
+    },
+    {"name": "_ga", "domain": ".dozameh.com", "party": "first (GA cookie set by first-party-loaded gtag.js)", "purpose": "Google Analytics client ID", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 400, "verdict": "no Secure flag; JS-readable by design (analytics)."},
+    {"name": "_gid", "domain": ".dozameh.com", "party": "first", "purpose": "Google Analytics session-scoped client ID", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 1, "verdict": "no Secure flag"},
+    {"name": "_gat", "domain": ".dozameh.com", "party": "first", "purpose": "Google Analytics request-rate throttle", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 0, "verdict": "no Secure flag; sub-day lifetime, low individual risk"},
+    {"name": "_gcl_au", "domain": ".dozameh.com", "party": "first", "purpose": "Google Ads conversion-linker click ID", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 90, "verdict": "no Secure flag"},
+    {"name": "_ga_EEMFE860TE", "domain": ".dozameh.com", "party": "first", "purpose": "GA4 property-scoped session/engagement state (property G-EEMFE860TE)", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 400, "verdict": "no Secure flag"},
+    {"name": "_ym_uid", "domain": ".dozameh.com", "party": "first (set by Yandex Metrika tag loaded first-party)", "purpose": "Yandex Metrika visitor ID", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 365, "verdict": "no Secure flag"},
+    {"name": "_ym_d", "domain": ".dozameh.com", "party": "first", "purpose": "Yandex Metrika first-visit date marker", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 365, "verdict": "no Secure flag"},
+    {"name": "_ym_isad", "domain": ".dozameh.com", "party": "first", "purpose": "Yandex Metrika ad-blocker detection flag", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 0.8, "verdict": "no Secure flag"},
+    {"name": "_ym_visorc", "domain": ".dozameh.com", "party": "first", "purpose": "Yandex Metrika Webvisor (session replay) recording-control flag -- confirms session-replay is armed on first load", "secure": false, "httpOnly": false, "sameSite": "not_set", "max_age_days": 0, "verdict": "no Secure flag; PRIVACY-SIGNIFICANT -- this cookie's mere presence confirms Webvisor session-recording is active pre-consent, feeding SEC-CONSENT-PRE-FIRING"},
+    {"name": "_yasc", "domain": ".yandex.ru", "party": "third (Yandex infrastructure, 2 host variants: .yandex.ru + .yandex.net)", "purpose": "Yandex ad/analytics session correlation", "secure": true, "httpOnly": false, "sameSite": "None", "max_age_days": 400, "verdict": "correctly flagged Secure + SameSite=None for its genuinely cross-site third-party use -- Yandex's own hygiene, not dozameh's."},
+    {"name": "pi", "domain": ".yandex.ru", "party": "third", "purpose": "Yandex internal identifier", "secure": true, "httpOnly": true, "sameSite": "None", "max_age_days": 400, "verdict": "correctly flagged"},
+    {"name": "i", "domain": ".yandex.ru", "party": "third", "purpose": "Yandex internal identifier", "secure": true, "httpOnly": true, "sameSite": "None", "max_age_days": 400, "verdict": "correctly flagged"},
+    {"name": "yandexuid", "domain": ".yandex.ru", "party": "third", "purpose": "Yandex cross-site advertising ID", "secure": true, "httpOnly": false, "sameSite": "None", "max_age_days": 400, "verdict": "correctly flagged"},
+    {"name": "yashr", "domain": ".yandex.ru", "party": "third", "purpose": "Yandex session/behaviour tracking", "secure": true, "httpOnly": true, "sameSite": "None", "max_age_days": 365, "verdict": "correctly flagged"},
+    {"name": "bh", "domain": ".yandex.ru / .yandex.com (2 host variants)", "party": "third", "purpose": "Yandex behavioural/targeting data", "secure": true, "httpOnly": false, "sameSite": "None", "max_age_days": 400, "verdict": "correctly flagged"}
+  ],
+  "aggregate": {
+    "first_party_count": 10,
+    "third_party_count": 8,
+    "secure_flag_missing_count": 10,
+    "secure_flag_missing_are_all_first_party": true,
+    "samesite_explicit_count": 8,
+    "samesite_missing_count": 10,
+    "httponly_count": 4,
+    "session_replay_cookie_present": true
+  },
+  "jwt_in_cookie_scan": {
+    "cookie_names_matching_jwt_pattern": [],
+    "result": "no cookie named jwt|token|auth|access_token|id_token was observed; PHPSESSID's value is a raw PHP session ID (opaque hex string), not a JWT -- no base64url-decodable structure. Nothing to decode."
+  },
+  "finding_refs": ["SEC-COOKIE-INSECURE-FLAGS", "SEC-CONSENT-PRE-FIRING"]
+}

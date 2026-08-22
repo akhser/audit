@@ -1,0 +1,1667 @@
+{
+  "run": 1,
+  "url": "https://dozameh.com",
+  "throttle": "lh-mobile",
+  "form_factor": "mobile",
+  "navErr": null,
+  "cwvTier": 1,
+  "cwv": {
+    "FCP": {
+      "value": 1108,
+      "rating": "good",
+      "id": "v4-1786120301938-2448966491806",
+      "delta": 1108,
+      "navigationType": "navigate",
+      "attribution": null
+    },
+    "TTFB": {
+      "value": 254.40000000596046,
+      "rating": "good",
+      "id": "v4-1786120301938-9192024683772",
+      "delta": 254.40000000596046,
+      "navigationType": "navigate",
+      "attribution": null
+    },
+    "LCP_fallback": {
+      "value": 2464,
+      "element": {
+        "tagName": "img",
+        "id": null,
+        "className": "img-responsive",
+        "selector": "div.col-md-4.col-sm-6:nth-of-type(1) > div.item-wrapper > div.item-image:nth-of-type(1) > a > img.img-responsive",
+        "boundingClientRect": {
+          "x": 16,
+          "y": 564.53125,
+          "width": 324,
+          "height": 218
+        },
+        "src": "https://dozameh.com/assets/components/phpthumbof/cache/silos-zernovoi.3dfea74b3a6a21a7e3417e970fe45f52.jpg",
+        "text": null
+      },
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/silos-zernovoi.3dfea74b3a6a21a7e3417e970fe45f52.jpg",
+      "size": 70632
+    },
+    "CLS_fallback": {
+      "value": 0.00019707977587931708,
+      "n": 1,
+      "sources": [
+        {
+          "value": 0.00019707977587931708,
+          "startTime": 4644.200000017881,
+          "sources": [
+            {
+              "node": null,
+              "previousRect": {
+                "x": 45,
+                "y": 300.28125,
+                "width": 300,
+                "height": 16
+              },
+              "currentRect": {
+                "x": 45,
+                "y": 301.15625,
+                "width": 301,
+                "height": 16
+              }
+            },
+            {
+              "node": {
+                "tagName": "img",
+                "id": null,
+                "className": "viber",
+                "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(1) > img.viber",
+                "boundingClientRect": {
+                  "x": 243.625,
+                  "y": 291.03125,
+                  "width": 31,
+                  "height": 31
+                },
+                "src": "https://dozameh.com/assets/templates/images/from_old_site/viber.png",
+                "text": null
+              },
+              "previousRect": {
+                "x": 252.0625,
+                "y": 290.15625,
+                "width": 31,
+                "height": 31
+              },
+              "currentRect": {
+                "x": 243.625,
+                "y": 291.03125,
+                "width": 31,
+                "height": 31
+              }
+            },
+            {
+              "node": {
+                "tagName": "i",
+                "id": null,
+                "className": "fa fa-whatsapp whatsapp",
+                "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(2) > i.fa.fa-whatsapp",
+                "boundingClientRect": {
+                  "x": 283.515625,
+                  "y": 290.15625,
+                  "width": 24,
+                  "height": 28
+                },
+                "src": null,
+                "text": null
+              },
+              "previousRect": {
+                "x": 291.953125,
+                "y": 288.28125,
+                "width": 21.78125,
+                "height": 31
+              },
+              "currentRect": {
+                "x": 282.515625,
+                "y": 290.15625,
+                "width": 26,
+                "height": 28
+              }
+            },
+            {
+              "node": {
+                "tagName": "i",
+                "id": null,
+                "className": "fa fa-telegram",
+                "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(3) > i.fa.fa-telegram",
+                "boundingClientRect": {
+                  "x": 317,
+                  "y": 290.15625,
+                  "width": 28,
+                  "height": 28
+                },
+                "src": null,
+                "text": null
+              },
+              "previousRect": {
+                "x": 323.21875,
+                "y": 288.28125,
+                "width": 21.78125,
+                "height": 31
+              },
+              "currentRect": {
+                "x": 316,
+                "y": 290.15625,
+                "width": 30,
+                "height": 28
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "interaction": {
+    "attempted": false,
+    "reason": "no_safe_list_match"
+  },
+  "runtime": {
+    "loaf": [
+      {
+        "name": "long-animation-frame",
+        "startTime": 0,
+        "duration": 1096.4000000059605,
+        "blockingDuration": 97.017,
+        "styleAndLayoutStart": 960,
+        "scripts": []
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1151.5,
+        "duration": 53.599999994039536,
+        "blockingDuration": 0,
+        "styleAndLayoutStart": 1204.9000000059605,
+        "scripts": []
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1218.9000000059605,
+        "duration": 194.80000001192093,
+        "blockingDuration": 141.893,
+        "styleAndLayoutStart": 1231.9000000059605,
+        "scripts": []
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 1421.7000000178814,
+        "duration": 62.79999998211861,
+        "blockingDuration": 0,
+        "styleAndLayoutStart": 1481.2000000178814,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "PerformanceObserverCallback",
+            "sourceURL": "",
+            "duration": 40
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3397.2000000178814,
+        "duration": 69.59999999403954,
+        "blockingDuration": 17.523,
+        "styleAndLayoutStart": 3464.300000011921,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "https://dozameh.com/",
+            "sourceURL": "https://dozameh.com/",
+            "duration": 57
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 3924.300000011921,
+        "duration": 107,
+        "blockingDuration": 48.557,
+        "styleAndLayoutStart": 4029.2000000178814,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "#document.onDOMContentLoaded",
+            "sourceURL": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "duration": 92
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 4513.800000011921,
+        "duration": 130.40000000596046,
+        "blockingDuration": 72.515,
+        "styleAndLayoutStart": 4637.700000017881,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "https://mc.yandex.ru/metrika/watch.js",
+            "sourceURL": "https://mc.yandex.ru/metrika/watch.js",
+            "duration": 116
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 5789.0999999940395,
+        "duration": 88.18,
+        "blockingDuration": 38.18,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "https://www.googletagmanager.com/gtag/js?id=AW-17597176625",
+            "sourceURL": "https://www.googletagmanager.com/gtag/js?id=AW-17597176625",
+            "duration": 87
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 5890.4000000059605,
+        "duration": 176.678,
+        "blockingDuration": 126.678,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://www.googletagmanager.com/gtag/js?id=AW-17597176625",
+            "duration": 176
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 6368.0999999940395,
+        "duration": 248.063,
+        "blockingDuration": 198.063,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "https://www.googletagmanager.com/gtag/js?id=G-EEMFE860TE&cx=c&_slc=1",
+            "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-EEMFE860TE&cx=c&_slc=1",
+            "duration": 247
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 6617.5999999940395,
+        "duration": 59.147,
+        "blockingDuration": 9.147,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://www.googletagmanager.com/gtag/js?id=G-EEMFE860TE&cx=c&_slc=1",
+            "duration": 59
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 8982.800000011921,
+        "duration": 141.829,
+        "blockingDuration": 91.829,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "https://yastatic.net/s3/front-maps-static/maps-front-jsapi-v2-1/2.1.79-19906405/out/release/full.js",
+            "sourceURL": "https://yastatic.net/s3/front-maps-static/maps-front-jsapi-v2-1/2.1.79-19906405/out/release/full.js",
+            "duration": 141
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 9124.59999999404,
+        "duration": 316.535,
+        "blockingDuration": 266.535,
+        "styleAndLayoutStart": 0,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "duration": 316
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 9565.800000011921,
+        "duration": 449.7999999821186,
+        "blockingDuration": 381.041,
+        "styleAndLayoutStart": 10015.59999999404,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://api-maps.yandex.ru/2.1/?lang=ru_RU",
+            "duration": 430
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 10017,
+        "duration": 888.8000000119209,
+        "blockingDuration": 806.482,
+        "styleAndLayoutStart": 10884,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://dozameh.com/",
+            "duration": 767
+          },
+          {
+            "name": "script",
+            "invoker": "FrameRequestCallback",
+            "sourceURL": "https://yastatic.net/s3/front-maps-static/maps-front-jsapi-v2-1/2.1.79-19906405/out/release/full.js",
+            "duration": 66
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 10931.5,
+        "duration": 192.5,
+        "blockingDuration": 48.591,
+        "styleAndLayoutStart": 11123.40000000596,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://dozameh.com/assets/templates/js/readmore.min.js",
+            "duration": 25
+          },
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://mc.yandex.ru/metrika/watch.js",
+            "duration": 20
+          },
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://mc.yandex.ru/metrika/watch.js",
+            "duration": 92
+          },
+          {
+            "name": "script",
+            "invoker": "FrameRequestCallback",
+            "sourceURL": "https://yastatic.net/s3/front-maps-static/maps-front-jsapi-v2-1/2.1.79-19906405/out/release/full.js",
+            "duration": 5
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 11126.800000011921,
+        "duration": 80.2999999821186,
+        "blockingDuration": 0,
+        "styleAndLayoutStart": 11205.5,
+        "scripts": [
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "duration": 6
+          },
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://dozameh.com/assets/templates/js/jquery.wmuSlider.js",
+            "duration": 7
+          },
+          {
+            "name": "script",
+            "invoker": "IMG[src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgeD0iMHB4IiB5PSIwcHgiIHdpZHRoPSIzNCIgaGVpZ2h0PSI0MSIgdmlld0JveD0iMCAwIDM0IDQxIiB4bWw6c3BhY2U9InByZXNlcnZlIj48Zz48bGluZWFyR3JhZGllbnQgaWQ9InNoYWRvdy1ncmFkaWVudDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iLTQ0MC45NTY1IiB5MT0iNzEuNjczOCIgeDI9Ii00NDAuMDU2NSIgeTI9IjcwLjg3MzgiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMjEuMjE2MSAwIDAgMjEuNzg3OSA5MzY4LjQ4ODMgLTE1MjQuNTMyMikiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzAwMCIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMDAiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggb3BhY2l0eT0iMC41IiBmaWxsPSJ1cmwoI3NoYWRvdy1ncmFkaWVudDIpIiBkPSJNMTIuNzE5LDM5LjdjNC43MTEtMi4zOTUsMTcuODE4LTExLjUxOCwxOC4zMDQtMTEuOTc5YzAuNTUzLTAuNTIxLDEuMDYyLTEuMDYyLDEuNDktMS42MTkgYzMtNCwxLjEyLTcuNjIxLTQuNDMxLTguMDNjLTAuNDc4LTAuMDM2LTEuMDY3LTAuMTA3LTEuNjgxLTAuMTYxYy0wLjk1OSwzLjQyNy0zLjIyMiw3LjYwNC02LjQzMywxMi4zMjkgYy0xLjQ3MSwyLjE2Ni0zLjA0NCw0LjI5OS00LjYxNSw2LjNjLTAuNTUxLDAuNzA1LTEuMDYyLDEuMzQ0LTEuNTIxLDEuOTA1Yy0wLjI0NiwwLjMwMi0wLjQzMiwwLjUyNC0wLjU0NywwLjY2MiBjLTAuMTE4LDAuMTUzLTAuMjcsMC4zMjEtMC40NjcsMC41QzEyLjc4NywzOS42LDEyLjgsMzkuNiwxMi43LDM5LjY2NmgwLjAxOVYzOS43eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC44IiBkPSJNMCwxMy41QzAsNiw2LDAsMTMuNSwwUzI3LDYsMjcsMTMuNWMwLDAuNzgyLTAuMDY2LDEuNTU3LTAuMTk4LDIuMzE3bDAuMDEzLDAuMTY2bC0wLjAzNywwLjIyOSBjLTAuNTk2LDMuNzAyLTMuMDUzLDguNDcyLTYuODAzLDE0Yy0xLjQ3MiwyLjE2Ni0zLjA0NSw0LjI5OS00LjYxNyw2LjMxYy0wLjU0OSwwLjcwNS0xLjA2MSwxLjM0NC0xLjUyMSwxLjkwNSBjLTAuMjQ2LDAuMzAyLTAuNDMzLDAuNTI0LTAuNTQ3LDAuN2MtMC4xMTgsMC4xNTMtMC4yNzEsMC4zMjEtMC40NjgsMC40OTVjLTAuMjIzLDAuMTk1LTAuNDYzLDAuMzYxLTAuNzI3LDAuNDgyIGMtMC40MDYsMC4xODctMC44NjUsMC4yNjQtMS40LDAuMmMtMC4xMTYtMC4wMjItMC4xNDgtMC4wMjgtMC4yMTctMC4wNDljLTAuODYzLTAuMjI2LTEuNDYzLTAuODgxLTEuNjYtMS42OCBjLTAuMTA2LTAuNDM0LTAuMDg4LTAuODE0LTAuMDA2LTEuMTgyYzAuMDE3LTAuMDcsMC4wMzItMC4xMzUsMC4wNTEtMC4xOTNsMi43Ny0xMC4yNThDNS4wNTksMjYsMCwyMC4zLDAsMTMuNUwwLDEzLjV6Ii8+PHBhdGggZmlsbD0iIzFFOThGRiIgZD0iTTIsMTMuNUMyLDcuMSw3LjEsMiwxMy41LDJTMjUsNy4xLDI1LDEzLjVjMCwwLjc2OC0wLjA3NSwxLjUxNy0wLjIxOSwyLjJjMC4wMSwwLDAsMC4xLDAsMC4xNTEgYy0xLjI4NCw4LjAwMi0xMy4wODMsMjEuOTQ4LTEzLjA4MywyMS45NDhzLTAuMzc1LDAuNTIzLTAuNzMyLDAuNGMtMC4zNjctMC4wOTQtMC4yMDQtMC41NjItMC4yMDQtMC41NjJsMy40MzItMTIuNzA5IEMxMy45NzcsMjUsMTMuNywyNSwxMy41LDI1QzcuMTQ4LDI1LDIsMTkuOSwyLDEzLjVMMiwxMy41eiIvPjxjaXJjbGUgZmlsbD0iI2ZmZiIgY3g9IjEzLjUiIGN5PSIxMy41IiByPSI4LjUiLz48L2c+PC9zdmc+PCEtLTA6MTc4NjEyMDMwMTE1MzowLjM2ODY1Mzc4MDQyOTk2MTQ0LS0+\"].onload",
+            "sourceURL": "https://yastatic.net/s3/front-maps-static/maps-front-jsapi-v2-1/2.1.79-19906405/out/release/full.js",
+            "duration": 20
+          },
+          {
+            "name": "script",
+            "invoker": "TimerHandler:setTimeout",
+            "sourceURL": "https://mc.yandex.ru/metrika/watch.js",
+            "duration": 7
+          }
+        ]
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 22678.59999999404,
+        "duration": 241.2000000178814,
+        "blockingDuration": 0,
+        "styleAndLayoutStart": 22919.70000001788,
+        "scripts": []
+      },
+      {
+        "name": "long-animation-frame",
+        "startTime": 22920.30000001192,
+        "duration": 1638.199999988079,
+        "blockingDuration": 0,
+        "styleAndLayoutStart": 24558.5,
+        "scripts": []
+      }
+    ],
+    "longtasks": [
+      {
+        "startTime": 959.5999999940395,
+        "duration": 141
+      },
+      {
+        "startTime": 1231.9000000059605,
+        "duration": 188
+      },
+      {
+        "startTime": 3397.2000000178814,
+        "duration": 65
+      },
+      {
+        "startTime": 3930.9000000059605,
+        "duration": 96
+      },
+      {
+        "startTime": 4513.800000011921,
+        "duration": 116
+      },
+      {
+        "startTime": 5789.0999999940395,
+        "duration": 88
+      },
+      {
+        "startTime": 5890.4000000059605,
+        "duration": 176
+      },
+      {
+        "startTime": 6368.0999999940395,
+        "duration": 248
+      },
+      {
+        "startTime": 6617.5999999940395,
+        "duration": 59
+      },
+      {
+        "startTime": 8982.800000011921,
+        "duration": 141
+      },
+      {
+        "startTime": 9124.59999999404,
+        "duration": 316
+      },
+      {
+        "startTime": 9565.800000011921,
+        "duration": 430
+      },
+      {
+        "startTime": 10017,
+        "duration": 767
+      },
+      {
+        "startTime": 10817,
+        "duration": 113
+      },
+      {
+        "startTime": 10987.40000000596,
+        "duration": 92
+      },
+      {
+        "startTime": 24763.30000001192,
+        "duration": 238
+      }
+    ],
+    "lcpCandidates": [
+      {
+        "ts": 2473.0999999940395,
+        "startTime": 2464,
+        "renderTime": 2464,
+        "loadTime": 2458.4000000059605,
+        "size": 70632,
+        "url": "https://dozameh.com/assets/components/phpthumbof/cache/silos-zernovoi.3dfea74b3a6a21a7e3417e970fe45f52.jpg",
+        "element": {
+          "tagName": "img",
+          "id": null,
+          "className": "img-responsive",
+          "selector": "div.col-md-4.col-sm-6:nth-of-type(1) > div.item-wrapper > div.item-image:nth-of-type(1) > a > img.img-responsive",
+          "boundingClientRect": {
+            "x": 16,
+            "y": 564.53125,
+            "width": 324,
+            "height": 218
+          },
+          "src": "https://dozameh.com/assets/components/phpthumbof/cache/silos-zernovoi.3dfea74b3a6a21a7e3417e970fe45f52.jpg",
+          "text": null
+        }
+      },
+      {
+        "ts": 1540.0999999940395,
+        "startTime": 1532,
+        "renderTime": 1532,
+        "loadTime": 1514.5999999940395,
+        "size": 21080,
+        "url": "https://dozameh.com/assets/templates/images/bg.png",
+        "element": {
+          "tagName": "header",
+          "id": null,
+          "className": "container-fluid",
+          "selector": "html > body > header.container-fluid",
+          "boundingClientRect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 495.15625
+          },
+          "src": null,
+          "text": "Продажа сельскохозяйственного оборудования и запасных частей\n\nВремя работы: ПН-ПТ, 8:00 - 16:00\n\n230029, г. Гродно, ул. "
+        }
+      },
+      {
+        "ts": 1435.300000011921,
+        "startTime": 1108,
+        "renderTime": 1108,
+        "loadTime": 0,
+        "size": 8930,
+        "url": "",
+        "element": {
+          "tagName": "p",
+          "id": null,
+          "className": "logo_caption",
+          "selector": "div.container > div.row.header-top:nth-of-type(1) > div.col-md-3:nth-of-type(1) > div.logo > p.logo_caption",
+          "boundingClientRect": {
+            "x": 30,
+            "y": 93,
+            "width": 235,
+            "height": 44
+          },
+          "src": null,
+          "text": "Продажа сельскохозяйственного оборудования и запасных частей"
+        }
+      }
+    ],
+    "clsEntries": [
+      {
+        "value": 0.00019707977587931708,
+        "startTime": 4644.200000017881,
+        "sources": [
+          {
+            "node": null,
+            "previousRect": {
+              "x": 45,
+              "y": 300.28125,
+              "width": 300,
+              "height": 16
+            },
+            "currentRect": {
+              "x": 45,
+              "y": 301.15625,
+              "width": 301,
+              "height": 16
+            }
+          },
+          {
+            "node": {
+              "tagName": "img",
+              "id": null,
+              "className": "viber",
+              "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(1) > img.viber",
+              "boundingClientRect": {
+                "x": 243.625,
+                "y": 291.03125,
+                "width": 31,
+                "height": 31
+              },
+              "src": "https://dozameh.com/assets/templates/images/from_old_site/viber.png",
+              "text": null
+            },
+            "previousRect": {
+              "x": 252.0625,
+              "y": 290.15625,
+              "width": 31,
+              "height": 31
+            },
+            "currentRect": {
+              "x": 243.625,
+              "y": 291.03125,
+              "width": 31,
+              "height": 31
+            }
+          },
+          {
+            "node": {
+              "tagName": "i",
+              "id": null,
+              "className": "fa fa-whatsapp whatsapp",
+              "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(2) > i.fa.fa-whatsapp",
+              "boundingClientRect": {
+                "x": 283.515625,
+                "y": 290.15625,
+                "width": 24,
+                "height": 28
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 291.953125,
+              "y": 288.28125,
+              "width": 21.78125,
+              "height": 31
+            },
+            "currentRect": {
+              "x": 282.515625,
+              "y": 290.15625,
+              "width": 26,
+              "height": 28
+            }
+          },
+          {
+            "node": {
+              "tagName": "i",
+              "id": null,
+              "className": "fa fa-telegram",
+              "selector": "div.col-md-7.header-contacts:nth-of-type(2) > div.col-md-7.cont:nth-of-type(2) > div.header_socials.col-md-4:nth-of-type(3) > a:nth-of-type(3) > i.fa.fa-telegram",
+              "boundingClientRect": {
+                "x": 317,
+                "y": 290.15625,
+                "width": 28,
+                "height": 28
+              },
+              "src": null,
+              "text": null
+            },
+            "previousRect": {
+              "x": 323.21875,
+              "y": 288.28125,
+              "width": 21.78125,
+              "height": 31
+            },
+            "currentRect": {
+              "x": 316,
+              "y": 290.15625,
+              "width": 30,
+              "height": 28
+            }
+          }
+        ]
+      }
+    ],
+    "bfcache": {
+      "persisted": false,
+      "ts": 9469.09999999404
+    },
+    "serviceWorker": {
+      "active": false
+    },
+    "perf": {
+      "domContentLoaded": 4023.9000000059605,
+      "loadEventEnd": 9468.300000011921,
+      "transferSize": 14123
+    },
+    "cookieJarCount": 9,
+    "featureDetection": {
+      "trustedTypes": true,
+      "crossOriginIsolated": false,
+      "sharedArrayBuffer": false
+    },
+    "metaTags": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Единственный официальный дилер компании Дозамех в Беларуси. Покупайте сельхозоборудование от известного польского производителя. Продажа сельхозоборудования с доставкой и монтажом в Минске и по Беларуси. Звоните! ✆",
+      "robots": null,
+      "referrer": null
+    },
+    "documentLang": "ru",
+    "scriptsTotal": 32,
+    "scriptsWithNonce": 0,
+    "h1Count": 1,
+    "linksTotal": 66
+  },
+  "coverage": {
+    "jsTotalBytes": 0,
+    "jsUsedBytes": 0,
+    "jsUnusedPercent": null,
+    "jsCoverageUnknownCount": 29,
+    "cssTotalBytes": 213812,
+    "cssUsedBytes": 21890,
+    "cssUnusedPercent": 89.76203393635531,
+    "cssCoverageUnknownCount": 0
+  },
+  "network": {
+    "requestCount": 100,
+    "responseCount": 95,
+    "hostStats": {
+      "dozameh.com": {
+        "count": 48,
+        "bytes": 542995,
+        "protocols": {
+          "h2": 48
+        },
+        "cacheHits": 0
+      },
+      "api-maps.yandex.ru": {
+        "count": 2,
+        "bytes": 13848,
+        "protocols": {
+          "h2": 2
+        },
+        "cacheHits": 0
+      },
+      "www.google-analytics.com": {
+        "count": 2,
+        "bytes": 21871,
+        "protocols": {
+          "h2": 2
+        },
+        "cacheHits": 0
+      },
+      "stats.g.doubleclick.net": {
+        "count": 2,
+        "bytes": 939,
+        "protocols": {
+          "h2": 2
+        },
+        "cacheHits": 0
+      },
+      "ajax.googleapis.com": {
+        "count": 1,
+        "bytes": 34593,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "mc.yandex.ru": {
+        "count": 1,
+        "bytes": 71905,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "mc.yandex.com": {
+        "count": 3,
+        "bytes": 1454,
+        "protocols": {
+          "h2": 3
+        },
+        "cacheHits": 0
+      },
+      "www.googletagmanager.com": {
+        "count": 2,
+        "bytes": 334768,
+        "protocols": {
+          "h2": 2
+        },
+        "cacheHits": 0
+      },
+      "www.google.com": {
+        "count": 1,
+        "bytes": 337,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "ad.doubleclick.net": {
+        "count": 1,
+        "bytes": 337,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "region1.analytics.google.com": {
+        "count": 1,
+        "bytes": 555,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "www.google.pl": {
+        "count": 1,
+        "bytes": 408,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "yastatic.net": {
+        "count": 5,
+        "bytes": 69910,
+        "protocols": {
+          "h2": 5
+        },
+        "cacheHits": 0
+      },
+      "": {
+        "count": 15,
+        "bytes": 0,
+        "protocols": {
+          "data": 15
+        },
+        "cacheHits": 0
+      },
+      "core-renderer-tiles.maps.yandex.net": {
+        "count": 6,
+        "bytes": 194394,
+        "protocols": {
+          "h2": 6
+        },
+        "cacheHits": 0
+      },
+      "unpkg.com": {
+        "count": 1,
+        "bytes": 2865,
+        "protocols": {
+          "h2": 1
+        },
+        "cacheHits": 0
+      },
+      "log.api-maps.yandex.ru": {
+        "count": 3,
+        "bytes": 1986,
+        "protocols": {
+          "h2": 3
+        },
+        "cacheHits": 0
+      }
+    }
+  },
+  "cookiesAll": [
+    {
+      "name": "PHPSESSID",
+      "domain": "dozameh.com",
+      "expires": 1786725090.610604,
+      "session": false,
+      "httpOnly": true,
+      "secure": false,
+      "size": 41
+    },
+    {
+      "name": "_yasc",
+      "domain": ".yandex.ru",
+      "expires": 1820680291.599657,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 77
+    },
+    {
+      "name": "pi",
+      "domain": ".yandex.ru",
+      "expires": 1820680291.599757,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 94
+    },
+    {
+      "name": "i",
+      "domain": ".yandex.ru",
+      "expires": 1820680291.599801,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 93
+    },
+    {
+      "name": "yandexuid",
+      "domain": ".yandex.ru",
+      "expires": 1820680291.599822,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 28
+    },
+    {
+      "name": "yashr",
+      "domain": ".yandex.ru",
+      "expires": 1817656291.599841,
+      "session": false,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "size": 23
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.ru",
+      "expires": 1820680291.992826,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ga",
+      "domain": ".dozameh.com",
+      "expires": 1820680293.255871,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 30
+    },
+    {
+      "name": "_gid",
+      "domain": ".dozameh.com",
+      "expires": 1786206693,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 30
+    },
+    {
+      "name": "_gat",
+      "domain": ".dozameh.com",
+      "expires": 1786120353,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 5
+    },
+    {
+      "name": "_ym_uid",
+      "domain": ".dozameh.com",
+      "expires": 1817656294,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 26
+    },
+    {
+      "name": "_ym_d",
+      "domain": ".dozameh.com",
+      "expires": 1817656294,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 15
+    },
+    {
+      "name": "bh",
+      "domain": ".yandex.com",
+      "expires": 1820680295,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 174
+    },
+    {
+      "name": "_ym_isad",
+      "domain": ".dozameh.com",
+      "expires": 1786192295,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 9
+    },
+    {
+      "name": "_ym_visorc",
+      "domain": ".dozameh.com",
+      "expires": 1786122095,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 11
+    },
+    {
+      "name": "_gcl_au",
+      "domain": ".dozameh.com",
+      "expires": 1793896296,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 31
+    },
+    {
+      "name": "_ga_EEMFE860TE",
+      "domain": ".dozameh.com",
+      "expires": 1820680296.897015,
+      "session": false,
+      "httpOnly": false,
+      "secure": false,
+      "size": 59
+    },
+    {
+      "name": "_yasc",
+      "domain": ".yandex.net",
+      "expires": 1820680301.048228,
+      "session": false,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "size": 77
+    }
+  ],
+  "cookieSetHeaders": [],
+  "securityDetailsByHost": {
+    "dozameh.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "dozameh.com",
+      "sanList": [
+        "dozameh.com",
+        "www.dozameh.com"
+      ],
+      "issuer": "YR1",
+      "validFrom": 1783142383,
+      "validTo": 1790918382,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "api-maps.yandex.ru": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "api-maps.yandex.ru",
+      "sanList": [
+        "api-maps.yandex.ru",
+        "enterprise.api-maps.yandex.ru",
+        "api-maps.yandex.com.tr",
+        "api-maps.yandex.com"
+      ],
+      "issuer": "GlobalSign RSA OV SSL CA 2018",
+      "validFrom": 1771794426,
+      "validTo": 1787086799,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "www.google-analytics.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.google-analytics.com",
+      "sanList": [
+        "*.google-analytics.com",
+        "region1.app-measurement.com",
+        "app-measurement.com",
+        "region1.att.app-measurement.com",
+        "att.app-measurement.com",
+        "region1.analytics.app-measurement.com",
+        "analytics.app-measurement.com",
+        "region1.app-analytics-services-att.com",
+        "app-analytics-services-att.com",
+        "region1.app-analytics-services.com",
+        "app-analytics-services.com",
+        "google-analytics.com",
+        "region1.google-analytics.com",
+        "ssl.google-analytics.com",
+        "www.google-analytics.com",
+        "region1.analytics.google.com",
+        "googletagmanager.com",
+        "www.googletagmanager.com",
+        "urchin.com",
+        "service.urchin.com",
+        "fps.goog",
+        "*.fps.goog",
+        "googleoptimize.com",
+        "www.googleoptimize.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570768,
+      "validTo": 1791828367,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "stats.g.doubleclick.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.g.doubleclick.net",
+      "sanList": [
+        "*.g.doubleclick.net",
+        "*.invitemedia.com",
+        "g.doubleclick.net",
+        "googleadservices.com",
+        "*.googleadservices.com",
+        "googlesyndication.com",
+        "*.googlesyndication.com",
+        "*.safeframe.googlesyndication.com",
+        "googletagservices.com",
+        "*.googletagservices.com",
+        "media.admob.com",
+        "mediation.goog",
+        "mediation-att.goog"
+      ],
+      "issuer": "WR2",
+      "validFrom": 1784570756,
+      "validTo": 1791828355,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "ajax.googleapis.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "upload.video.google.com",
+      "sanList": [
+        "upload.video.google.com",
+        "*.clients.google.com",
+        "*.docs.google.com",
+        "*.drive.google.com",
+        "*.gdata.youtube.com",
+        "*.googleapis.com",
+        "*.photos.google.com",
+        "*.youtube-3rd-party.com",
+        "upload.google.com",
+        "*.upload.google.com",
+        "upload.youtube.com",
+        "*.upload.youtube.com",
+        "uploads.stage.gdata.youtube.com",
+        "bg-call-donation.goog",
+        "bg-call-donation-alpha.goog",
+        "bg-call-donation-canary.goog",
+        "bg-call-donation-dev.goog"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570863,
+      "validTo": 1791828462,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.ru": {
+      "protocol": "TLS 1.2",
+      "keyExchange": "ECDHE_ECDSA",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.ru",
+      "sanList": [
+        "mc.yandex.ru",
+        "mc.yandex.kz",
+        "mc.yandex.com.tr",
+        "mc.yandex.by",
+        "mc.yandex.com",
+        "informer.yandex.ru"
+      ],
+      "issuer": "GlobalSign ECC OV SSL CA 2018",
+      "validFrom": 1781299095,
+      "validTo": 1795381199,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "mc.yandex.com": {
+      "protocol": "TLS 1.2",
+      "keyExchange": "ECDHE_ECDSA",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "mc.yandex.ru",
+      "sanList": [
+        "mc.yandex.ru",
+        "mc.yandex.kz",
+        "mc.yandex.com.tr",
+        "mc.yandex.by",
+        "mc.yandex.com",
+        "informer.yandex.ru"
+      ],
+      "issuer": "GlobalSign ECC OV SSL CA 2018",
+      "validFrom": 1781299095,
+      "validTo": 1795381199,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.googletagmanager.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.google-analytics.com",
+      "sanList": [
+        "*.google-analytics.com",
+        "region1.app-measurement.com",
+        "app-measurement.com",
+        "region1.att.app-measurement.com",
+        "att.app-measurement.com",
+        "region1.analytics.app-measurement.com",
+        "analytics.app-measurement.com",
+        "region1.app-analytics-services-att.com",
+        "app-analytics-services-att.com",
+        "region1.app-analytics-services.com",
+        "app-analytics-services.com",
+        "google-analytics.com",
+        "region1.google-analytics.com",
+        "ssl.google-analytics.com",
+        "www.google-analytics.com",
+        "region1.analytics.google.com",
+        "googletagmanager.com",
+        "www.googletagmanager.com",
+        "urchin.com",
+        "service.urchin.com",
+        "fps.goog",
+        "*.fps.goog",
+        "googleoptimize.com",
+        "www.googleoptimize.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570768,
+      "validTo": 1791828367,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.google.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "www.google.com",
+      "sanList": [
+        "www.google.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570916,
+      "validTo": 1791828515,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "ad.doubleclick.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.doubleclick.net",
+      "sanList": [
+        "*.doubleclick.net",
+        "*.2mdn.net",
+        "*.au.doubleclick.net",
+        "*.cc-dt.com",
+        "*.de.doubleclick.net",
+        "doubleclick.com",
+        "*.doubleclick.com",
+        "*.fls.doubleclick.net",
+        "*.fr.doubleclick.net",
+        "*.jp.doubleclick.net",
+        "*.uk.doubleclick.net",
+        "ad.mo.doubleclick.net",
+        "doubleclick.net"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570762,
+      "validTo": 1791828361,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "region1.analytics.google.com": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.google-analytics.com",
+      "sanList": [
+        "*.google-analytics.com",
+        "region1.app-measurement.com",
+        "app-measurement.com",
+        "region1.att.app-measurement.com",
+        "att.app-measurement.com",
+        "region1.analytics.app-measurement.com",
+        "analytics.app-measurement.com",
+        "region1.app-analytics-services-att.com",
+        "app-analytics-services-att.com",
+        "region1.app-analytics-services.com",
+        "app-analytics-services.com",
+        "google-analytics.com",
+        "region1.google-analytics.com",
+        "ssl.google-analytics.com",
+        "www.google-analytics.com",
+        "region1.analytics.google.com",
+        "googletagmanager.com",
+        "www.googletagmanager.com",
+        "urchin.com",
+        "service.urchin.com",
+        "fps.goog",
+        "*.fps.goog",
+        "googleoptimize.com",
+        "www.googleoptimize.com"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570768,
+      "validTo": 1791828367,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "www.google.pl": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_128_GCM",
+      "certificateId": 0,
+      "subjectName": "*.google.pl",
+      "sanList": [
+        "*.google.pl",
+        "google.pl"
+      ],
+      "issuer": "WE2",
+      "validFrom": 1784570976,
+      "validTo": 1791828575,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 1027,
+      "encryptedClientHello": false
+    },
+    "yastatic.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519MLKEM768",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.yastatic-net.ru",
+      "sanList": [
+        "*.yastatic-net.ru",
+        "*.yastat.net",
+        "*.yastatic.net",
+        "i.yandex.st",
+        "img-css.friends.yandex.net",
+        "js.static.yandex.net",
+        "lego.static.yandex.net",
+        "site.yandex.net",
+        "static.yandex.net",
+        "static.yandex.st",
+        "static.yandex.sx",
+        "www.yandex.st",
+        "yandex.st",
+        "yastat.net",
+        "yastatic.net",
+        "css.yandex.ru",
+        "css.yandex.net",
+        "img.yandex.net",
+        "img.yandex.ru",
+        "imgl.yandex.net",
+        "yastatic-net.ru"
+      ],
+      "issuer": "GlobalSign RSA OV SSL CA 2018",
+      "validFrom": 1777548847,
+      "validTo": 1793221199,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "core-renderer-tiles.maps.yandex.net": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "*.core-renderer-tiles.maps.yandex.net",
+      "sanList": [
+        "*.core-renderer-tiles.maps.yandex.net",
+        "core-renderer-tiles.maps.yandex.uz",
+        "core-renderer-tiles.maps.yandex.tm",
+        "core-renderer-tiles.maps.yandex.tj",
+        "core-renderer-tiles.maps.yandex.ru",
+        "core-renderer-tiles.maps.yandex.pl",
+        "core-renderer-tiles.maps.yandex.md",
+        "core-renderer-tiles.maps.yandex.lv",
+        "core-renderer-tiles.maps.yandex.lt",
+        "core-renderer-tiles.maps.yandex.kz",
+        "core-renderer-tiles.maps.yandex.fr",
+        "core-renderer-tiles.maps.yandex.fi",
+        "core-renderer-tiles.maps.yandex.eu",
+        "core-renderer-tiles.maps.yandex.ee",
+        "core-renderer-tiles.maps.yandex.com.tr",
+        "core-renderer-tiles.maps.yandex.com.ge",
+        "core-renderer-tiles.maps.yandex.com",
+        "core-renderer-tiles.maps.yandex.co.il",
+        "core-renderer-tiles.maps.yandex.by",
+        "core-renderer-tiles.maps.yandex.az",
+        "core-renderer-tiles-osm.maps.yandex.net",
+        "core-renderer-tiles.maps.yandex.net"
+      ],
+      "issuer": "GlobalSign GCC R46 OV TLS CA 2025",
+      "validFrom": 1785533377,
+      "validTo": 1801256399,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    },
+    "log.api-maps.yandex.ru": {
+      "protocol": "TLS 1.3",
+      "keyExchange": "",
+      "keyExchangeGroup": "X25519",
+      "cipher": "AES_256_GCM",
+      "certificateId": 0,
+      "subjectName": "log.api-maps.yandex.ru",
+      "sanList": [
+        "log.api-maps.yandex.ru",
+        "log.api-maps.yandex.com",
+        "log.api-maps.yandex.com.tr",
+        "log.enterprise.api-maps.yandex.ru"
+      ],
+      "issuer": "GlobalSign RSA OV SSL CA 2018",
+      "validFrom": 1779103507,
+      "validTo": 1794776399,
+      "signedCertificateTimestampList": [],
+      "certificateTransparencyCompliance": "unknown",
+      "serverSignatureAlgorithm": 2052,
+      "encryptedClientHello": false
+    }
+  },
+  "axe": {
+    "axeVersion": "4.10.2",
+    "violations": [
+      {
+        "id": "aria-allowed-attr",
+        "impact": "critical",
+        "help": "Elements must only use supported ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-attr?application=axeAPI",
+        "nodes": 1,
+        "selectors": [
+          "#rmjs-1"
+        ],
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag412",
+          "EN-301-549",
+          "EN-9.4.1.2"
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 11,
+        "selectors": [
+          ".support:nth-child(1) > .ftext > p",
+          ".support:nth-child(2) > .ftext > p",
+          ".support:nth-child(3) > .ftext > p",
+          "article:nth-child(3) > .banner-wrap > p",
+          "article:nth-child(3) > .banner-wrap > .review_name > p"
+        ],
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT"
+        ]
+      },
+      {
+        "id": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+        "nodes": 1,
+        "selectors": [
+          ".viber"
+        ],
+        "tags": [
+          "cat.text-alternatives",
+          "wcag2a",
+          "wcag111",
+          "section508",
+          "section508.22.a",
+          "TTv5",
+          "TT7.a",
+          "TT7.b",
+          "EN-301-549",
+          "EN-9.1.1.1",
+          "ACT"
+        ]
+      },
+      {
+        "id": "link-in-text-block",
+        "impact": "serious",
+        "help": "Links must be distinguishable without relying on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-in-text-block?application=axeAPI",
+        "nodes": 3,
+        "selectors": [
+          ".rating-col > a[target=\"_blank\"][rel=\"nofollow\"]",
+          "a[title=\"Разработка сайтов под ключ\"]",
+          "a[title=\"SEO аудит сайта\"]"
+        ],
+        "tags": [
+          "cat.color",
+          "wcag2a",
+          "wcag141",
+          "TTv5",
+          "TT13.a",
+          "EN-301-549",
+          "EN-9.1.4.1"
+        ]
+      },
+      {
+        "id": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+        "nodes": 4,
+        "selectors": [
+          ".header_socials > a[rel=\"nofollow\"]:nth-child(1)",
+          ".header_socials > a[target=\"_blank\"][rel=\"nofollow\"]",
+          "a[href=\"tg://resolve?domain=Beldozameh\"]",
+          ".ymaps-2-1-79-copyright__logo"
+        ],
+        "tags": [
+          "cat.name-role-value",
+          "wcag2a",
+          "wcag244",
+          "wcag412",
+          "section508",
+          "section508.22.a",
+          "TTv5",
+          "TT6.a",
+          "EN-301-549",
+          "EN-9.2.4.4",
+          "EN-9.4.1.2",
+          "ACT"
+        ]
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "help": "All page content should be contained by landmarks",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/region?application=axeAPI",
+        "nodes": 13,
+        "selectors": [
+          ".content.container-fluid:nth-child(3)",
+          "body > .container",
+          ".fandt",
+          ".content.container-fluid:nth-child(6)",
+          ".partners"
+        ],
+        "tags": [
+          "cat.keyboard",
+          "best-practice"
+        ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+        "nodes": 5,
+        "selectors": [
+          "li:nth-child(1) > a[href=\"#\"]",
+          "li:nth-child(2) > a[href=\"#\"]",
+          ".wmuActive",
+          "li:nth-child(4) > a[href=\"#\"]",
+          "li:nth-child(5) > a[href=\"#\"]"
+        ],
+        "tags": [
+          "cat.sensory-and-visual-cues",
+          "wcag22aa",
+          "wcag258"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passCount": 43,
+    "counts": {
+      "critical": 2,
+      "serious": 4,
+      "moderate": 1
+    }
+  },
+  "consoleMsgs": [
+    {
+      "type": "warning",
+      "text": "(Yandex Maps JS API): Invalid API key"
+    },
+    {
+      "type": "log",
+      "text": "%c%s color: inherit Yandex.Metrika counter is initialized"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()"
+    }
+  ],
+  "totalMs": 26994
+}

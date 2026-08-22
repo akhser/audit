@@ -1,0 +1,76 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "textstat/sentence-transformer OSS libs not available in this run environment; word/sentence counts and LIX (language-neutral readability index) computed directly from extracted visible text. Passive-voice ratio, repeated-phrase signal, and English-syllable-calibrated formulas (Flesch-Kincaid/SMOG/Gunning-Fog) are not meaningfully applicable to Polish without a proper NLP pipeline and are left null rather than guessed.",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "lang": "pl",
+      "word_count": 2525,
+      "sentence_count": 155,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 60.6,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": null,
+      "avg_sentence_length": 16.3,
+      "repeated_phrase_signal": null,
+      "score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "lang": "pl",
+      "word_count": 3128,
+      "sentence_count": 202,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 59.5,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": null,
+      "avg_sentence_length": 15.5,
+      "repeated_phrase_signal": null,
+      "score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "lang": "pl",
+      "word_count": 7910,
+      "sentence_count": 558,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 54.6,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": null,
+      "avg_sentence_length": 14.2,
+      "repeated_phrase_signal": null,
+      "score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "lang": "pl",
+      "word_count": 1572,
+      "sentence_count": 99,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 62.3,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": null,
+      "avg_sentence_length": 15.9,
+      "repeated_phrase_signal": null,
+      "score": null
+    }
+  ]
+}

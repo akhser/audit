@@ -1,0 +1,44 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "providers": [
+    {
+      "kind": "origin",
+      "name": "DCSaaS/httpd",
+      "confidence": "high",
+      "evidence_headers": [
+        "server: DCSaaS/httpd"
+      ]
+    },
+    {
+      "kind": "origin",
+      "name": "DCSaaS (SaaS platform — Shoper)",
+      "confidence": "high",
+      "evidence_headers": [
+        "x-powered-by: DCSaaS"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "name": "no CDN/WAF header markers observed",
+      "confidence": "medium",
+      "evidence_headers": [
+        "connection",
+        "content-type",
+        "date",
+        "server",
+        "strict-transport-security",
+        "transfer-encoding",
+        "x-cache-namespace",
+        "x-content-type-options",
+        "x-powered-by",
+        "x-xss-protection"
+      ]
+    }
+  ],
+  "waf_rule_bypass_risk_hints": [
+    "No CDN/edge-WAF response-header fingerprint (cf-ray, x-akamai-*, x-amz-cf-id, x-served-by, x-cache) observed on the origin response — traffic appears to hit the DCSaaS/Shoper origin directly rather than through a WAF/CDN edge, which (if accurate) removes a layer of DDoS/bot mitigation most competitors of this size run."
+  ]
+}

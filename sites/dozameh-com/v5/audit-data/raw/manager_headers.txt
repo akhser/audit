@@ -1,0 +1,13 @@
+HTTP/2 200 
+server: nginx/1.30.2
+date: Sat, 08 Aug 2026 06:00:31 GMT
+content-type: text/html; charset=UTF-8
+x-powered-by: PHP/7.2.34
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: PHPSESSID=befb4fb4ece8901d5314b0025c7b4f96; expires=Sat, 15-Aug-2026 06:00:31 GMT; Max-Age=604800; path=/; HttpOnly
+vary: Accept-Encoding
+cache-control: max-age=0, private, must-revalidate
+strict-transport-security: max-age=31536000;
+

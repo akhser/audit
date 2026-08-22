@@ -1,0 +1,9 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:32:25Z",
+  "url": "https://dozameh.com",
+  "fast_LCP_p75": 888,
+  "throttled_LCP_p75": 2480,
+  "ratio": 2.79,
+  "note": "Compare throttled_LCP_p75 against Lighthouse mobile LCP; ratio/LH_LCP should fall in [0.5, 2.0]."
+}

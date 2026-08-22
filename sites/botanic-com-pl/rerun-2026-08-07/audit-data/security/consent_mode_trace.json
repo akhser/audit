@@ -1,0 +1,100 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:16:39Z",
+  "status": "FULL",
+  "reason": null,
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "consent_events": [
+        {
+          "type": "default",
+          "t_ms": 0,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        },
+        {
+          "type": "default",
+          "t_ms": 855,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        },
+        {
+          "type": "default",
+          "t_ms": 1011,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        }
+      ],
+      "verdicts": {
+        "has_default_before_update": true,
+        "ad_storage_default": "denied",
+        "analytics_storage_default": "denied",
+        "ad_user_data_declared": true,
+        "ad_personalization_declared": true,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      },
+      "_debug_clicked_accept": false
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "consent_events": [
+        {
+          "type": "default",
+          "t_ms": 0,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        },
+        {
+          "type": "default",
+          "t_ms": 1627,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        },
+        {
+          "type": "default",
+          "t_ms": 1779,
+          "values": {
+            "ad_storage": "denied",
+            "ad_user_data": "denied",
+            "ad_personalization": "denied",
+            "analytics_storage": "denied"
+          }
+        }
+      ],
+      "verdicts": {
+        "has_default_before_update": true,
+        "ad_storage_default": "denied",
+        "analytics_storage_default": "denied",
+        "ad_user_data_declared": true,
+        "ad_personalization_declared": true,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      },
+      "_debug_clicked_accept": false
+    }
+  ]
+}

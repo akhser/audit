@@ -1126,7 +1126,8 @@ function aggregate(runs, url, throttleMode) {
   return {
     schema_version: 'v5.0',
     generated_at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'),
-    status: successful.length ? 'ok' : 'BLK-PASS',
+    status: !successful.length ? 'BLK-PASS'
+      : successful.length === runs.length ? 'FULL' : 'PART',
     reason: successful.length ? null : 'all_runs_failed',
     url,
     throttle: throttleMode,

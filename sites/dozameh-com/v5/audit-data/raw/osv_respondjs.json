@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "source": "osv.dev",
+  "url": "https://api.osv.dev/v1/query",
+  "method": "POST",
+  "http_status": 200,
+  "body": {},
+  "error": null,
+  "fetched_at": "2026-08-07T16:48:52.181329+00:00",
+  "cached": false
+}

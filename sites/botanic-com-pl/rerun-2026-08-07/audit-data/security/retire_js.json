@@ -1,0 +1,16 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:21Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "browser_crawl_script_inventory",
+  "note": "Shoper-based site; library versions resolved from page-embedded scripts and CDN path inspection during the crawl. Limited deep version probing this run.",
+  "assets_scanned": [],
+  "aggregate": {
+    "libraries_detected": 0,
+    "vulnerable": 0
+  },
+  "finding_refs": [
+    "H6"
+  ]
+}

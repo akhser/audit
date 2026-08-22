@@ -1,0 +1,474 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:12:45Z",
+  "status": "FULL",
+  "reason": null,
+  "forms": [
+    {
+      "form_index": 0,
+      "form_selector": "div>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body>div>h-storefront-search>form",
+      "fields": [
+        {
+          "selector": "h-search>div>h-search-input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label.",
+          "selector": "h-search>div>h-search-input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "section>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "email",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "review",
+          "detail": "1 likely-personal-data field(s) missing an autocomplete token."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "1 HTML-required field(s) do not also expose aria-required."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body>div>h-storefront-search>form",
+      "fields": [
+        {
+          "selector": "h-search>div>h-search-input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label.",
+          "selector": "h-search>div>h-search-input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "section>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "email",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "review",
+          "detail": "1 likely-personal-data field(s) missing an autocomplete token."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "1 HTML-required field(s) do not also expose aria-required."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body>div>h-storefront-search>form",
+      "fields": [
+        {
+          "selector": "h-search>div>h-search-input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label.",
+          "selector": "h-search>div>h-search-input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "autocomplete tokens present where applicable."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "form#product-ask-questions-form-1337",
+      "fields": [
+        {
+          "selector": "input#product-ask-questions-email-1337",
+          "type": "email",
+          "name": "mail",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#product-ask-questions-question-1337",
+          "type": "textarea",
+          "name": "question",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "form#product-ask-questions-form-1337>div>input",
+          "type": "text",
+          "name": "email_verify",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/3 field(s) have no programmatically associated label.",
+          "selector": "form#product-ask-questions-form-1337>div>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "review",
+          "detail": "1 likely-personal-data field(s) missing an autocomplete token."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 3,
+      "form_selector": "form#product-rate-and-review-form-1279",
+      "fields": [
+        {
+          "selector": "textarea#rating-and-review-review-1279",
+          "type": "textarea",
+          "name": "review",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": false,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#rating-and-review-reviewer-1279",
+          "type": "text",
+          "name": "reviewer",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": false,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "form#product-rate-and-review-form-1279>div>input",
+          "type": "text",
+          "name": "email_verify",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/3 field(s) have no programmatically associated label.",
+          "selector": "form#product-rate-and-review-form-1279>div>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "review",
+          "detail": "1 likely-personal-data field(s) missing an autocomplete token."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent."
+        }
+      ]
+    },
+    {
+      "form_index": 4,
+      "form_selector": "section>div>div>form",
+      "fields": [
+        {
+          "selector": "div>div>form>input",
+          "type": "email",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "review",
+          "detail": "1 likely-personal-data field(s) missing an autocomplete token."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "1 HTML-required field(s) do not also expose aria-required."
+        }
+      ]
+    }
+  ]
+}

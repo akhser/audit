@@ -1,0 +1,3405 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 185,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 142,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 149,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 152,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 84,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 172,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 141,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 154,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 137,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 155,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 358,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 163,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 142,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "body>div.container>div.center-block>a",
+          "w": 236,
+          "h": 27,
+          "min_side": 27,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.wmuSlider>ul.wmuSliderPagination>li>a.wmuActive",
+          "w": 12,
+          "h": 12,
+          "min_side": 12,
+          "spacing_px": 20,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.wmuSlider>ul.wmuSliderPagination>li>a",
+          "w": 12,
+          "h": 12,
+          "min_side": 12,
+          "spacing_px": 20,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.wmuSlider>ul.wmuSliderPagination>li>a",
+          "w": 12,
+          "h": 12,
+          "min_side": 12,
+          "spacing_px": 20,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.wmuSlider>ul.wmuSliderPagination>li>a",
+          "w": 12,
+          "h": 12,
+          "min_side": 12,
+          "spacing_px": 20,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.wmuSlider>ul.wmuSliderPagination>li>a",
+          "w": 12,
+          "h": 12,
+          "min_side": 12,
+          "spacing_px": 20,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.content-text>a.readmore_button",
+          "w": 360,
+          "h": 22,
+          "min_side": 22,
+          "spacing_px": 586,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 102,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "home"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 255,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 185,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 135,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 149,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 144,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 84,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 162,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 141,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 146,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 137,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 147,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 163,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 140,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 95,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 159,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 191,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 134,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 114,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 153,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 72,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 166,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 34,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 180,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 195,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 133,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 282,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 70,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 167,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 220,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 129,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 93,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 160,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 249,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 256,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 104,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 156,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 102,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "category (products index)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 74,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 51,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 74,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 210,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 276,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 225,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 225,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 225,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 225,
+          "h": 46,
+          "min_side": 46,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 280,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 274,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 256,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 286,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 281,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-image>a",
+          "w": 326,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper-dr>div.item-title>a",
+          "w": 273,
+          "h": 76,
+          "min_side": 76,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.owl-stage>div.owl-item>div.item>a.single_image",
+          "w": 360,
+          "h": 266,
+          "min_side": 266,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 366,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 246,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 366,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 246,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 366,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 246,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 203,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 356,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 239,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 356,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 203,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 356,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 203,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 210,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>div.center-block>a",
+          "w": 258,
+          "h": 27,
+          "min_side": 27,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 102,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "subcategory (drobilki)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 74,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 51,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 74,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 230,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 128,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 230,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 128,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-image>a",
+          "w": 328,
+          "h": 218,
+          "min_side": 218,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.item-wrapper>div.item-title>a",
+          "w": 230,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 128,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 366,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 288,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>p>a.single_image_content",
+          "w": 357,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 288,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>div.content-text>div.center-block>a",
+          "w": 258,
+          "h": 27,
+          "min_side": 27,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 102,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "product detail"
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 242,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "w": 41,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 40,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "w": 39,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 40,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>div.col-md-12>a",
+          "w": 44,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 76,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.content-text>p>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 76,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#name",
+          "w": 330,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#email",
+          "w": 330,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#phone",
+          "w": 330,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "textarea#msg",
+          "w": 330,
+          "h": 214,
+          "min_side": 214,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>form.ajax_form>button.btn",
+          "w": 95,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 120,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_m",
+          "w": 92,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 112,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 112,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 120,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_m",
+          "w": 130,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 112,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-6>p>a.ga_ym_t",
+          "w": 309,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 107,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "contact/order form"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 229,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "w": 300,
+          "h": 171,
+          "min_side": 171,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "w": 300,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "w": 126,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "w": 300,
+          "h": 171,
+          "min_side": 171,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "w": 300,
+          "h": 66,
+          "min_side": 66,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "w": 126,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "w": 300,
+          "h": 171,
+          "min_side": 171,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "w": 300,
+          "h": 88,
+          "min_side": 88,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "w": 126,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "w": 300,
+          "h": 171,
+          "min_side": 171,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "w": 300,
+          "h": 110,
+          "min_side": 110,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "w": 126,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.rows>div.row>div.col-md-6>a",
+          "w": 300,
+          "h": 171,
+          "min_side": 171,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.news-title-prev>a",
+          "w": 300,
+          "h": 110,
+          "min_side": 110,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-6>div.row>div.col-md-12>a.btn",
+          "w": 126,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 74,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 34,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 34,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 34,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 34,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 34,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.pagination>ul.pagination>li.page-item>a.page-link",
+          "w": 98,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 45,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 106,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "blog/info (news)"
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "targets": [
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "w": 300,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 26,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 40,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 33,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "w": 28,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.container>div.row>div.col-md-2>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "w": 44,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ol.breadcrumb>li>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 255,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_t",
+          "w": 128,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.col-md-12>p>span>a.ga_ym_m",
+          "w": 133,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 37,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.row>div.col-md-12>p>a.ga_ym_m",
+          "w": 58,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 46,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__content-cell>ymaps.ymaps-2-1-79-copyright__content>ymaps.ymaps-2-1-79-copyright__agreement>a.ymaps-2-1-79-copyright__link",
+          "w": 46,
+          "h": 13,
+          "min_side": 13,
+          "spacing_px": 96,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps.ymaps-2-1-79-copyright__wrap>ymaps.ymaps-2-1-79-copyright__layout>ymaps.ymaps-2-1-79-copyright__logo-cell>a.ymaps-2-1-79-copyright__logo",
+          "w": 130,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "ymaps>ymaps.ymaps-2-1-79-searchbox__input-cell>ymaps.ymaps-2-1-79-searchbox-input>input.ymaps-2-1-79-searchbox-input__input",
+          "w": 197,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a",
+          "w": 120,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-4>div.row>div.col-md-12>a.btn",
+          "w": 131,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.first>a",
+          "w": 84,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 75,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li>a",
+          "w": 67,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.col-md-12>ul.nav>li.last>a",
+          "w": 90,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.col-md-12>div.rating-col>a",
+          "w": 53,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 41,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 186,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 102,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.row>div.row>div.col-md-6>a",
+          "w": 111,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

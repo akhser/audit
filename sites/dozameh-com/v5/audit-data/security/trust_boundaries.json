@@ -1,0 +1,42 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:22:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "dfd_derivation",
+  "note": "No schema registered (not a gate_check.py blocking gate; feeds security cat1 via detection_rules.json override). Companion to dfd.mermaid.",
+  "trust_boundaries": [
+    {
+      "id": "TB1",
+      "type": "network",
+      "name": "Public Internet <-> Origin server",
+      "crosses": ["E1 <-> P1", "E6 <-> P1"],
+      "protection": "TLS 1.2/1.3 on the HTTPS listener (SSL Labs A+); NOT enforced -- plain HTTP (port 80) serves full content unredirected (SEC-NO-HTTPS-UPGRADE), and the www host's HTTPS listener actively redirects into the unprotected HTTP side of this same boundary (SEC-HTTPS-DOWNGRADE-REDIRECT).",
+      "integrity_verdict": "conditional -- strong when a client happens to use the exact URL form that stays on HTTPS; broken for several realistic navigation paths (bare http:// entry, www subdomain entry, any hostile-network first-touch)."
+    },
+    {
+      "id": "TB2",
+      "type": "organizational",
+      "name": "Origin/browser <-> third-party ad-tech, analytics, CRM processors",
+      "crosses": ["P1 -> E2/E3/E4/E5", "E1 -> E2/E3/E4/E5 (direct, does not transit P1)"],
+      "protection": "None at the disclosure layer -- no privacy notice, no consent gate, no documented DPA/sub-processor list (security/art13_completeness.json). Transport is HTTPS to each third party individually (TLS not the gap here; disclosure/consent is).",
+      "integrity_verdict": "weak -- data crosses into 4 distinct third-party organizations' infrastructure (Google, Yandex x2 properties, Bitrix24) with zero visitor-facing acknowledgment that this boundary is being crossed at all, and Yandex Webvisor specifically captures session-replay (mouse movement, clicks, potentially form-field interaction) across this boundary."
+    },
+    {
+      "id": "TB3",
+      "type": "role",
+      "name": "Public surface <-> MODX Manager/admin backend",
+      "crosses": ["E1 -> P2"],
+      "protection": "Login-gated at /manager/ (form-based auth, not tested this run -- no credentials, active-testing not authorized); /connectors/ returns 401; /core/ returns 403. robots.txt Disallow entries are crawler-etiquette signals only, not access control, and are correctly backed by real HTTP-level access control for /core/ and /connectors/.",
+      "integrity_verdict": "access control mechanics appear sound from the outside (403/401 where expected), but the surface discloses PHP/7.2.34 (SEC-PHP-EOL-DISCLOSED) -- an EOL runtime sitting directly behind this boundary is the single highest-severity finding in this audit, because everything downstream of a runtime compromise (DS1, DS2, the admin session itself) is in scope."
+    },
+    {
+      "id": "TB4",
+      "type": "runtime",
+      "name": "Browser sandbox <-> client-side cookie/storage jar",
+      "crosses": ["E1 <-> DS3"],
+      "protection": "HttpOnly present on 4/18 cookies (PHPSESSID + 3 Yandex-domain cookies); Secure present on 8/18 (all third-party Yandex cookies, correctly using SameSite=None+Secure for their genuinely cross-site use); the 10 first-party cookies (PHPSESSID + 9 GA/Metrika cookies) all lack Secure.",
+      "integrity_verdict": "partial -- the third-party Yandex cookies are textbook-correctly flagged; the first-party cookies, including the actual session identifier, are not."
+    }
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "reason": null,
+  "forms": [
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "div.col-md-6>div.row>div.col-md-12>form.ajax_form",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#email",
+          "type": "text",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 4 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "3 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+      "form_action": "search.html",
+      "fields": [
+        {
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control",
+          "type": "text",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Поиск",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form>div.form-group>input.form-control"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "form#orderCall",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#name",
+          "type": "text",
+          "name": "name",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#phone",
+          "type": "text",
+          "name": "phone",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#msg",
+          "type": "textarea",
+          "name": "msg",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 3 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "2 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#name"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "3 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    }
+  ]
+}

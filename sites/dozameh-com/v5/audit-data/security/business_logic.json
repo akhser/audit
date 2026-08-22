@@ -1,0 +1,80 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:37:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_abuse_case_reasoning_over_observed_surface",
+  "note": "No schema registered (not a gate_check.py blocking gate; overridden from the CATEGORY_DEFAULTS owner-only mapping via universe/detection_rules.json C11.* entries, since Block A abuse-case/abuser-story analysis is reasoning over already-observed surface -- no owner access, credentials, or live interaction required, consistent with how minimization_audit.json and input_surface.json were built). Block A -- >=5 abuse cases, each rendered in BOTH McGraw abuse-case and Bell-et-al abuser-story format per v6 Block A.",
+  "abuse_cases": [
+    {
+      "id": "AC-1",
+      "title": "Lead-form spam / nuisance flooding via CSRF or direct POST",
+      "mcgraw": {
+        "actor": "opportunistic spammer / competitor harassment",
+        "goal": "flood the orderCall inbox/CRM with junk leads, degrading the sales team's ability to find real prospects",
+        "pre": "no CSRF token, no observed rate-limit signal on /assets/components/ajaxform/action.php",
+        "path": "script a direct POST loop against action.php, or host a page that auto-submits the form cross-site",
+        "impact": "operational nuisance, wasted sales-team time, possible Bitrix24 CRM quota/cost impact"
+      },
+      "abuser_story": "As a competitor or bored actor, I want to script repeated POSTs to dozameh.com's lead-capture endpoint so that the sales team wastes time on fake leads and the CRM fills with noise.",
+      "rejection_criteria": ["CSRF token required and validated (MIT-10)", "basic rate-limit (e.g. 5 submissions per IP per 10 min)", "honeypot field or equivalent bot-friction"],
+      "finding_refs": ["SEC-CSRF-POSTURE-WEAK"]
+    },
+    {
+      "id": "AC-2",
+      "title": "Session hijack via SSL-stripped first visit",
+      "mcgraw": {
+        "actor": "on-path attacker on a hostile network (public Wi-Fi, compromised router)",
+        "goal": "capture or ride a visitor's session by forcing/allowing a plaintext-HTTP path",
+        "pre": "SEC-NO-HTTPS-UPGRADE + SEC-HTTPS-DOWNGRADE-REDIRECT + SEC-COOKIE-INSECURE-FLAGS all present simultaneously",
+        "path": "wait for or induce a visit to http://dozameh.com or https://www.dozameh.com (which redirects to http), observe/modify the unencrypted session",
+        "impact": "session-cookie theft; on a marketing site with no authenticated customer accounts this is bounded (no PII-bearing account to take over), but the manager-panel session shares the same cookie mechanics if an admin ever visits over the same hostile network"
+      },
+      "abuser_story": "As an attacker on a coffee-shop Wi-Fi network, I want any visitor (including, on a bad day, the site's own administrator) to reach dozameh.com over plaintext HTTP at least once, so that I can intercept or tamper with their session.",
+      "rejection_criteria": ["MIT-01 (fix www redirect target)", "MIT-02 (force HTTPS on port 80)", "MIT-03 (Secure cookie flag)", "HSTS includeSubDomains + eventual preload"],
+      "finding_refs": ["SEC-HTTPS-DOWNGRADE-REDIRECT", "SEC-NO-HTTPS-UPGRADE", "SEC-COOKIE-INSECURE-FLAGS"]
+    },
+    {
+      "id": "AC-3",
+      "title": "Client-side defacement/redirect via a known Bootstrap/jQuery XSS gadget",
+      "mcgraw": {
+        "actor": "external attacker seeking to deface the site, plant a phishing redirect, or pivot to visitor-targeted malware",
+        "goal": "execute attacker-controlled script in a real visitor's browser session on dozameh.com",
+        "pre": "Bootstrap 3.3.7 (7 known data-* attribute XSS advisories) + jQuery 1.12.4 (4 known advisories) + zero CSP to contain the blast radius",
+        "path": "identify a page location where attacker-influenceable content reaches one of the vulnerable component patterns (not confirmed reachable this run -- static/version-based candidate only)",
+        "impact": "arbitrary script execution in visitor browsers -- defacement, credential-phishing overlay, or redirect to a malicious site, undetectable to the operator (no CSP report-uri, no NEL)"
+      },
+      "abuser_story": "As an attacker, I want to find any page on dozameh.com where I control content that flows into a Bootstrap tooltip/popover/collapse data-* attribute or a jQuery .html()-family call, so that my script runs in every visitor's browser without needing to compromise the server itself.",
+      "rejection_criteria": ["MIT-04 (upgrade Bootstrap/jQuery)", "CSP as defense-in-depth even if the library upgrade is deferred"],
+      "finding_refs": ["SEC-SUPPLY-BOOTSTRAP-XSS", "SEC-SUPPLY-JQUERY-XSS", "SEC-HEADERS-MISSING"]
+    },
+    {
+      "id": "AC-4",
+      "title": "Reconnaissance-to-exploit chain against the EOL PHP admin surface",
+      "mcgraw": {
+        "actor": "opportunistic mass-scanner or a targeted attacker who has already fingerprinted the stack",
+        "goal": "gain code execution or data access via an unpatched PHP-core vulnerability",
+        "pre": "X-Powered-By: PHP/7.2.34 on /manager/ and /connectors/ hands the attacker the exact runtime version for free",
+        "path": "cross-reference PHP 7.2.x's ~6-year unpatched CVE history against whatever code paths MODX's manager/connectors surface exposes; no WAF/CDN edge to virtually-patch in the meantime",
+        "impact": "server-side compromise -- the highest-impact scenario in this whole audit, since it reaches DS1 (session store) and the assumed DS2 (content DB) directly"
+      },
+      "abuser_story": "As an attacker running mass internet-wide PHP-version fingerprint scans, I want dozameh.com's admin surface to keep announcing PHP/7.2.34 so that I can prioritize it in my exploit queue over sites running a supported, unfingerprintable runtime.",
+      "rejection_criteria": ["MIT-05 (PHP upgrade)", "MIT-15 (suppress X-Powered-By as an interim stopgap, though this alone does not fix the underlying unpatched runtime)"],
+      "finding_refs": ["SEC-PHP-EOL-DISCLOSED"]
+    },
+    {
+      "id": "AC-5",
+      "title": "Undisclosed data harvesting exploiting the transparency gap for social-engineering or profiling",
+      "mcgraw": {
+        "actor": "an actor with access to the Yandex Metrika / Google Analytics dashboards (could be an insider, a compromised employee account, or -- in the harm-tree sense -- the processor itself), or simply the processors' own downstream advertising use",
+        "goal": "build a behavioural profile of site visitors (via Webvisor session-replay + cross-service linkability) with zero visitor awareness or ability to opt out",
+        "pre": "SEC-ART13-UNDECLARED-PROCESSOR + SEC-CONSENT-PRE-FIRING -- no disclosure, no consent gate, no opt-out mechanism exists",
+        "path": "no technical exploitation needed -- the 'abuse' here is that the current configuration itself constitutes the harm; any legitimate or illegitimate access to the Metrika/GA dashboards already has full behavioural visibility",
+        "impact": "privacy harm to every site visitor, ongoing and cumulative, plus regulatory/reputational exposure to the site owner"
+      },
+      "abuser_story": "As a marketing team member (or anyone with dashboard access), I want visitor behaviour data to keep flowing to Yandex Metrika/Webvisor and Google Analytics with no consent gate, so that I retain maximum behavioural visibility without the friction (and data loss) a real consent banner would introduce -- regardless of whether visitors would have agreed if asked.",
+      "rejection_criteria": ["MIT-07 (privacy notice + Consent Mode v2)", "MIT-08 (document processor relationships/DPAs)"],
+      "finding_refs": ["SEC-ART13-UNDECLARED-PROCESSOR", "SEC-CONSENT-PRE-FIRING"]
+    }
+  ]
+}

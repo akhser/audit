@@ -1,0 +1,45 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:29:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_threat_model_assumption_log",
+  "note": "No schema registered (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat19). Shostack S2 -- every place the DFD/STRIDE/attack-tree set relied on an inference rather than a direct observation is logged here with impact-if-false and evidence source, per Block C.4.",
+  "assumptions": [
+    {
+      "id": "A1",
+      "statement": "The MODX AjaxForm component (P1.2) persists orderCall lead-form submissions (name/phone/msg) into the MODX content database (DS2) rather than only emailing them, or in addition to emailing them.",
+      "impact_if_false": "If the form only emails submissions and never writes to DS2, the DFD's DF2-b flow and DS2's PII classification tag are overstated for this specific form -- though the privacy/consent findings (SEC-ART13-UNDECLARED-PROCESSOR) are unaffected either way, since email-only processing is still personal-data processing under GDPR Art.4.",
+      "evidence_source": "AjaxForm actionUrl wiring in the fetched homepage HTML + typical MODX AjaxForm component default behaviour (public documentation, not owner-confirmed)",
+      "verified": false
+    },
+    {
+      "id": "A2",
+      "statement": "A MODX Revolution manager/administrative backend exists at /manager/ with a conventional login form, and /core/, /mgr/, /connectors/ are real MODX internal paths.",
+      "impact_if_false": "Would remove process P2 and trust boundary TB3 from the DFD, along with the SEC-PHP-EOL-DISCLOSED finding's attack-tree relevance to the admin surface specifically (the PHP version would still be disclosed, but without an admin login surface directly behind it, the elevation-of-privilege framing weakens).",
+      "evidence_source": "VERIFIED this run -- robots.txt (a file the site owner published) discloses exactly these 4 paths; single passive GET to each (following an owner-published link, not path-guessing) confirmed /manager/ =200 (login page), /connectors/=401 (auth-gated), /core/=403 (forbidden), /mgr/=404 (not present). See raw/headers_manager.txt, raw/headers_connectors.txt, raw/headers_core.txt, raw/headers_mgr.txt.",
+      "verified": true
+    },
+    {
+      "id": "A3",
+      "statement": "The PHPSESSID cookie namespace/regeneration logic is NOT necessarily shared between the front-end anonymous session and an authenticated manager session in a way that would let front-end session mechanics inform an attack on manager sessions.",
+      "impact_if_false": "If session mechanics ARE meaningfully shared (e.g. session-fixation possible across privilege levels), the attack_trees.json 'Compromise the MODX Manager backend' tree's third branch would move from low-confidence/speculative to a confirmed, higher-priority path.",
+      "evidence_source": "Both surfaces observably set a cookie named PHPSESSID (same name is expected -- it is PHP's default session cookie name, used by virtually every PHP app on the box, and does not by itself imply a shared session namespace). Not independently verified since that would require an authenticated test session, which this outside_observer, non-active-testing run does not have.",
+      "verified": false
+    },
+    {
+      "id": "A4",
+      "statement": "dozameh.com's actual visitor base is predominantly Belarusian/CIS (given the Belarus hosting, Russian-language content, and .by-adjacent SPF/MX/NS infrastructure), meaning GDPR's territorial-scope trigger (Art.3(2) -- offering goods/services to, or monitoring, EU-resident data subjects) may or may not actually apply, even though this audit uses GDPR Art.13 as its analytical reference framework per the security-audit-prompt-v6.5 canon.",
+      "impact_if_false": "If a material share of traffic/customers is EU-resident (plausible for cross-border industrial-equipment B2B sales), the privacy findings move from 'best-practice gap under a reference framework' to 'confirmed GDPR Art.13/consent violation with direct regulatory exposure'. Either way, Belarus's own Law No. 99-Z 'On Personal Data Protection' (2021, GDPR-influenced) plausibly applies domestically and independently supports the same remediation.",
+      "evidence_source": "og:title/meta text is Russian, explicitly names Belarus ('...в Беларуси'); MX/NS/SPF infrastructure all point to hoster.by (Belarusian hosting); no visitor geography/analytics data was available to this outside_observer run to confirm actual traffic mix.",
+      "verified": false
+    },
+    {
+      "id": "A5",
+      "statement": "The absence of any Retry-After/X-RateLimit-* header on observed responses reflects an actual absence of rate-limiting on /manager/'s login form, not merely that such headers are not surfaced even when rate-limiting exists server-side (e.g. fail2ban at the network layer, which would not emit application-level rate-limit headers at all).",
+      "impact_if_false": "If server-side/network-layer rate-limiting exists without HTTP-header signaling, the credential-stuffing branch in the 'Compromise the MODX Manager backend' attack tree is weaker than modeled.",
+      "evidence_source": "Absence of headers on the handful of GET requests made this run (not a repeated-login-attempt test, which was not performed -- active-testing not authorized). This is explicitly flagged as 'absence of evidence, not evidence of absence' in attack_trees.json.",
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "source": "ssl_labs",
+  "url": "https://api.ssllabs.com/api/v3/analyze",
+  "method": "GET",
+  "http_status": 200,
+  "body": {
+    "host": "dozameh.com",
+    "port": 443,
+    "protocol": "http",
+    "isPublic": false,
+    "status": "READY",
+    "startTime": 1786120991645,
+    "testTime": 1786121279580,
+    "engineVersion": "2.4.2",
+    "criteriaVersion": "2009q",
+    "endpoints": [
+      {
+        "ipAddress": "2a0a:7d80:1:7:0:0:0:131",
+        "statusMessage": "Ready",
+        "grade": "A+",
+        "gradeTrustIgnored": "A+",
+        "hasWarnings": false,
+        "isExceptional": true,
+        "progress": 100,
+        "duration": 143170,
+        "delegation": 1
+      },
+      {
+        "ipAddress": "87.232.64.131",
+        "serverName": "shared-vh131-inf-pub-b1.hosterby.com",
+        "statusMessage": "Ready",
+        "grade": "A+",
+        "gradeTrustIgnored": "A+",
+        "hasWarnings": false,
+        "isExceptional": true,
+        "progress": 100,
+        "duration": 143613,
+        "delegation": 1
+      }
+    ]
+  },
+  "error": null,
+  "fetched_at": "2026-08-07T16:48:14Z",
+  "cached": false
+}

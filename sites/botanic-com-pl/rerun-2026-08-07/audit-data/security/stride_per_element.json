@@ -1,0 +1,39 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "elements": [
+    {
+      "dfd_id": "TB1",
+      "element_type": "trust_boundary",
+      "stride": {
+        "spoofing": "Low (TLS A/A, real cert)",
+        "tampering": "Low on TLS leg",
+        "repudiation": "N/A",
+        "information_disclosure": "Cookie flags not all Secure/HttpOnly",
+        "denial_of_service": "Platform-managed (DCS)",
+        "elevation_of_privilege": "N/A"
+      }
+    },
+    {
+      "dfd_id": "TB2",
+      "element_type": "application",
+      "stride": {
+        "spoofing": "Cookie TSV risk via insecure cookies",
+        "tampering": "XSS surface expressive (no CSP)",
+        "information_disclosure": "Medium",
+        "denial_of_service": "N/A"
+      }
+    },
+    {
+      "dfd_id": "TB3",
+      "element_type": "process",
+      "stride": {
+        "spoofing": "OAuth (FB/Google) credential-stuffing surface",
+        "elevation_of_privilege": "B2B back-office if pivot",
+        "note": "platform-managed, unobserved"
+      }
+    }
+  ]
+}

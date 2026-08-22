@@ -1,0 +1,693 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T08:25:47Z",
+  "status": "FULL",
+  "reason": null,
+  "indexes_queried": [
+    "CC-MAIN-2026-30",
+    "CC-MAIN-2025-47",
+    "CC-MAIN-2025-26",
+    "CC-MAIN-2024-51"
+  ],
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "status": 200,
+      "timestamp": "20251108160413",
+      "mime": "text/html",
+      "length": 14283,
+      "digest": "C3UMQWR3BGVSOB5HTB5Q4Z54C33QC2DR"
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "status": 200,
+      "timestamp": "20251108144707",
+      "mime": "text/html",
+      "length": 10443,
+      "digest": "2ZQQB77F5JECB4CGVFTBTE2C5M3RZKBG"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-30-kvt.html",
+      "status": 200,
+      "timestamp": "20251108151639",
+      "mime": "text/html",
+      "length": 9976,
+      "digest": "DXUOKTNLYJHUUCXHCO356FKA34TY6P37"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-30-kvt-smesitel-2-tonnyy-2-shtuki-vesy-elektronnyye-shnek-100-mm-6-m.html",
+      "status": 200,
+      "timestamp": "20251108151607",
+      "mime": "text/html",
+      "length": 9461,
+      "digest": "H6PNFH2LI5GDAFRAQ64L5NLHPT4PRZGJ"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-22-kvt.html",
+      "status": 200,
+      "timestamp": "20251108163159",
+      "mime": "text/html",
+      "length": 9379,
+      "digest": "SVSPIJAWOVCIHCX6QYQN2AJNMEUDZXMS"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-1193.html",
+      "status": 200,
+      "timestamp": "20251108154627",
+      "mime": "text/html",
+      "length": 10159,
+      "digest": "E54ULZNGRKL3D6QA6Z7HZOLHQYCRESON"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1191z.html",
+      "status": 200,
+      "timestamp": "20251108163514",
+      "mime": "text/html",
+      "length": 10044,
+      "digest": "U6GSEAZONKJXEJ7N3XWORASUGM4WJRS5"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1193z.html",
+      "status": 200,
+      "timestamp": "20251108162319",
+      "mime": "text/html",
+      "length": 9907,
+      "digest": "VYPXI2IZBRQ7N44ACQ75KJXOCAMNCHPB"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-250.html",
+      "status": 200,
+      "timestamp": "20251108161535",
+      "mime": "text/html",
+      "length": 10867,
+      "digest": "YBLZCMLEB426RGLEPXTH5O3KKZRFEMUF"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-300.html",
+      "status": 200,
+      "timestamp": "20251108162636",
+      "mime": "text/html",
+      "length": 10733,
+      "digest": "XPZLMF56X5L5EN3H2CBPTO43PWRAE3MZ"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/uzel-zatarki-dlja-granuljatorov.html",
+      "status": 200,
+      "timestamp": "20251108162959",
+      "mime": "text/html",
+      "length": 10382,
+      "digest": "QQLO74UJTJFNMLP5QHSNALTK4C2HLWXS"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "status": 200,
+      "timestamp": "20251108145212",
+      "mime": "text/html",
+      "length": 10938,
+      "digest": "GWNL6IFDMAM2ZP2NMXCNHR6EAR5MEKZ6"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "status": 200,
+      "timestamp": "20251108162447",
+      "mime": "text/html",
+      "length": 10060,
+      "digest": "V7XRRERGXLLZODHJDL2EVBUEGIZBK7O7"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "status": 200,
+      "timestamp": "20251108145703",
+      "mime": "text/html",
+      "length": 10026,
+      "digest": "VK3U2ICYK5BA3YM6BNHTMQLHWGCR3OVE"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-6.html",
+      "status": 200,
+      "timestamp": "20251108163420",
+      "mime": "text/html",
+      "length": 9894,
+      "digest": "FRBYRHEBJKIAYSJYOVN3IXDOJUCKSVYW"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-8.html",
+      "status": 200,
+      "timestamp": "20251108153615",
+      "mime": "text/html",
+      "length": 9947,
+      "digest": "ID26ZEPRMB4NGKHINOQADZJHIINW2TZO"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "status": 200,
+      "timestamp": "20251108154926",
+      "mime": "text/html",
+      "length": 10198,
+      "digest": "HGUILN73LI5HP322RI6SBIFO67OI2L5T"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/uzel-zatarki-dlja-kombikormovyh-linij.html",
+      "status": 200,
+      "timestamp": "20251108145527",
+      "mime": "text/html",
+      "length": 10363,
+      "digest": "2F6EIZEJUZOJ6TPQPS3IZ6Q5NIN47GRO"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-vn.html",
+      "status": 200,
+      "timestamp": "20251108161833",
+      "mime": "text/html",
+      "length": 10406,
+      "digest": "VIVK6EM3NTZ2PI5EVLQP2NIT6XNZPV5Z"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mbs.html",
+      "status": 200,
+      "timestamp": "20251108154418",
+      "mime": "text/html",
+      "length": 10355,
+      "digest": "WDKTYOOBLO76G7CSOULERGEJPQKMDB6U"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mts.html",
+      "status": 200,
+      "timestamp": "20251108161505",
+      "mime": "text/html",
+      "length": 10409,
+      "digest": "MXH74475AQ5GVGBPHCUMK4JR6Y262RLF"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t-378-1-2.html",
+      "status": 200,
+      "timestamp": "20251108161309",
+      "mime": "text/html",
+      "length": 10021,
+      "digest": "DJTST5X6RL663J3E373QXVHUF7UI3XGQ"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t-450-electro.html",
+      "status": 200,
+      "timestamp": "20251108155942",
+      "mime": "text/html",
+      "length": 9959,
+      "digest": "LPRWPC6P7VJYCNOUFKIX6DFV7HFWVRSR"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t207-electro.html",
+      "status": 200,
+      "timestamp": "20251108145831",
+      "mime": "text/html",
+      "length": 10187,
+      "digest": "4XV4LVZ433TFISVRUL2VRNY75G7ASZ6Q"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t470.html",
+      "status": 200,
+      "timestamp": "20251108160011",
+      "mime": "text/html",
+      "length": 9973,
+      "digest": "FLJUVO4JQIK3DAWZFQQJ7N7BRE3CUND4"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-organicheskikh-udobreniy/vakuumnogo-tipa.html",
+      "status": 200,
+      "timestamp": "20251108154801",
+      "mime": "text/html",
+      "length": 10672,
+      "digest": "T6NDRWQGEDJ4GZUXDBGJOEFSYE5ETFKY"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-tverdykh-organicheskikh-udobreniy/seriya-h-95.html",
+      "status": 200,
+      "timestamp": "20251108154525",
+      "mime": "text/html",
+      "length": 10173,
+      "digest": "NOMS67A2PBYIZPGJ7FJ7QMOCU47QMSW5"
+    },
+    {
+      "url": "https://dozameh.com/products/separatory.html",
+      "status": 200,
+      "timestamp": "20251108160047",
+      "mime": "text/html",
+      "length": 11036,
+      "digest": "ELYJIN76UHRHIEDLFFXGTYY24ZDFBXWI"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/protravlivatel-semyan.html",
+      "status": 200,
+      "timestamp": "20251108150634",
+      "mime": "text/html",
+      "length": 9614,
+      "digest": "QQLHCXSNF2PU4NRAJSW6IROOTGZWFNAP"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/",
+      "status": 200,
+      "timestamp": "20251108163256",
+      "mime": "text/html",
+      "length": 9995,
+      "digest": "KYMHNF2N627FO6L3XA7UDWHWJPVQVEDL"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-2-2-kvt-4-2-m.html",
+      "status": 200,
+      "timestamp": "20251108162222",
+      "mime": "text/html",
+      "length": 9842,
+      "digest": "XWXPSIRBCJVEGR2X36SQBTPWAM2DYMVN"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-4-0-kvt-10-2-m.html",
+      "status": 200,
+      "timestamp": "20251108161009",
+      "mime": "text/html",
+      "length": 9930,
+      "digest": "HQR7XSELD4ETX6EPK2EKTZYMWEGAZHPL"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/",
+      "status": 200,
+      "timestamp": "20251108163446",
+      "mime": "text/html",
+      "length": 12081,
+      "digest": "FTUOY4CB5ZXXRCDKIV37PTQAXZP5LPD3"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/nakladka-na-vygruzku.html",
+      "status": 200,
+      "timestamp": "20251108162349",
+      "mime": "text/html",
+      "length": 9421,
+      "digest": "GWBYZPPDBKTYKUWETVTI2KEDBWI7JMOB"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/sita-dlja-drobilok.html",
+      "status": 200,
+      "timestamp": "20251108153816",
+      "mime": "text/html",
+      "length": 9309,
+      "digest": "FC4PEMXVBJ477ZEAOUSLVPS743ROVU7I"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/stanina-drobilki.html",
+      "status": 200,
+      "timestamp": "20251108163541",
+      "mime": "text/html",
+      "length": 9192,
+      "digest": "AK4GXQYQL6MP25HG6727RXYNPYOO6RUQ"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kreplenie-shneka-verxnee.html",
+      "status": 200,
+      "timestamp": "20251108145410",
+      "mime": "text/html",
+      "length": 9224,
+      "digest": "S7YSDQJGGCQ5CGXAKRSHB4FIVBQ2OEGT"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/kreplenie-shneka-smesitelya.html",
+      "status": 200,
+      "timestamp": "20251108155456",
+      "mime": "text/html",
+      "length": 9368,
+      "digest": "3CEWIYTBJ2YQ3WCYY67PPX7FPRZDGD6F"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/korpus-nagnetatelya-pnevmotransportera-t420.html",
+      "status": 200,
+      "timestamp": "20251108160838",
+      "mime": "text/html",
+      "length": 9248,
+      "digest": "J4Y6OD5P733QNQY5SS52MMKAOZ37ZJPD"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/opora-pod-transportiruyushhuyu-trassu-pnevmotransportera.html",
+      "status": 200,
+      "timestamp": "20251108151353",
+      "mime": "text/html",
+      "length": 9273,
+      "digest": "KR6ZGLN3SII7X4LT36Y2LSBEXZWRQBDC"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-2.html",
+      "status": 200,
+      "timestamp": "20251108162542",
+      "mime": "text/html",
+      "length": 10056,
+      "digest": "RXHVXQ4MHNSKNRVJU5C2MTGXEKCZ4YS5"
+    },
+    {
+      "url": "https://dozameh.com/robots.txt",
+      "status": 200,
+      "timestamp": "20251108144707",
+      "mime": "text/plain",
+      "length": 704,
+      "digest": "D4DFUBNO357UHJRY4BBM5F6DC2K6W7XN"
+    },
+    {
+      "url": "https://dozameh.com/stati/plyushchilka-dlya-zerna-alternativa-granulyatoru.html",
+      "status": 200,
+      "timestamp": "20251108163059",
+      "mime": "text/html",
+      "length": 9846,
+      "digest": "HFBWVSZTJONOLONAZCBWMJWE4ELQCMVF"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "status": 200,
+      "timestamp": "20250621035803",
+      "mime": "text/html",
+      "length": 5526,
+      "digest": "T7W7SHHWJQN7WI3H2LTIZUV4HRLMYSNS"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-30-kvt.html",
+      "status": 200,
+      "timestamp": "20250621042339",
+      "mime": "text/html",
+      "length": 5576,
+      "digest": "B4XLKBBSNDBBK75O3Z2CXT5OUAQ23XIS"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-37-kvt.html",
+      "status": 200,
+      "timestamp": "20250621041922",
+      "mime": "text/html",
+      "length": 5577,
+      "digest": "PHQLTEMNVJ37I2RIOZXH7WPHVK2RDZQN"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-18-5-kvt-smesitel-2-tonnyy-vesy-elektronnyye-shnek-130-mm-6-m.html",
+      "status": 200,
+      "timestamp": "20250621044640",
+      "mime": "text/html",
+      "length": 5610,
+      "digest": "S3T2E2AQVBMDWDCISTPTGH6LP7QU53KX"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-18-5-kvt-smesitel-2-tonnyy-vesy-mekhanicheskiye-shnek-100-mm-6-m.html",
+      "status": 200,
+      "timestamp": "20250621051901",
+      "mime": "text/html",
+      "length": 5627,
+      "digest": "EQXUA4QFRQ6ZTGDKVDZX2K4E4E76YQFO"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-22-kvt-smesitel-2-tonnyy-vesy-mekhanicheskiye-shnek-130-mm-6-m.html",
+      "status": 200,
+      "timestamp": "20250621040900",
+      "mime": "text/html",
+      "length": 5616,
+      "digest": "Y2YR6BZ23Y46UEYMVC34577P34BRHH7Y"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-11-kvt.html",
+      "status": 200,
+      "timestamp": "20250621041443",
+      "mime": "text/html",
+      "length": 5573,
+      "digest": "VRJOEIQSP7737YFWEN7ULX6SPA5MWPL6"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-30-kvt.html",
+      "status": 200,
+      "timestamp": "20250621045313",
+      "mime": "text/html",
+      "length": 5571,
+      "digest": "J6MEK7GASVCP2ASE3HCBHVSQWJZ5D4L7"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1194z.html",
+      "status": 200,
+      "timestamp": "20250621052324",
+      "mime": "text/html",
+      "length": 5571,
+      "digest": "XXWQONC4FDU2UJ4T26GQ3GVG4MK4XTVP"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-360.html",
+      "status": 200,
+      "timestamp": "20250621045005",
+      "mime": "text/html",
+      "length": 5585,
+      "digest": "CMSFKNQVY3RX5RYBHKPXWVEMY4MG4MAO"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-400.html",
+      "status": 200,
+      "timestamp": "20250621040940",
+      "mime": "text/html",
+      "length": 5577,
+      "digest": "D754IBHGMG4E7VMA4RRH6KNX4D2VOLWQ"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/uzel-zatarki-dlja-granuljatorov.html",
+      "status": 200,
+      "timestamp": "20250621053421",
+      "mime": "text/html",
+      "length": 5585,
+      "digest": "HHPEV7QT6EXUJWC2TX2XQQFKY5UUTZLS"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "status": 200,
+      "timestamp": "20250621052925",
+      "mime": "text/html",
+      "length": 5581,
+      "digest": "4IRVCNTTZJ5KIY2GRJXWXPQVFX24NZIG"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-4.html",
+      "status": 200,
+      "timestamp": "20250621045528",
+      "mime": "text/html",
+      "length": 5582,
+      "digest": "GKKMAYUXNVJLEUR5NATMU6GLQ4X5MHSB"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-mv.html",
+      "status": 200,
+      "timestamp": "20250621044255",
+      "mime": "text/html",
+      "length": 5574,
+      "digest": "YR6NMK3MNGO3BHDE5GK2QDEVM5XM4DWD"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mms.html",
+      "status": 200,
+      "timestamp": "20250621045223",
+      "mime": "text/html",
+      "length": 5583,
+      "digest": "EMAXZIVQRM5ZIFFKE3DW6FULFN3TISYT"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t207-nagnetatelnie.html",
+      "status": 200,
+      "timestamp": "20250621052709",
+      "mime": "text/html",
+      "length": 5559,
+      "digest": "Q62WLTUNRR2SCIV6U6NYRYTEFTDOYH5O"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-organicheskikh-udobreniy/vakuumnogo-tipa.html",
+      "status": 200,
+      "timestamp": "20250621045451",
+      "mime": "text/html",
+      "length": 5584,
+      "digest": "C3TKECSZLYVRY76HP35KRIM66KPPP3KL"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/pogruzochno-razgruzochnaya-vanna-wrz5-6.html",
+      "status": 200,
+      "timestamp": "20250621052419",
+      "mime": "text/html",
+      "length": 5588,
+      "digest": "IDRFQGRV3WHOHSVUBZW4ZOBIC3FUK5UU"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyij-transporter-ocinkovan/",
+      "status": 200,
+      "timestamp": "20250621041402",
+      "mime": "text/html",
+      "length": 5570,
+      "digest": "TFHCWTTEEFT5AQDAD3TPWBJG3YKLUCXL"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyij-transporter-t-403-dvigatel-vverhu.html",
+      "status": 200,
+      "timestamp": "20250621045122",
+      "mime": "text/html",
+      "length": 5576,
+      "digest": "ZOUQRUF2C2WXMIJPNEC23ZGWQAKBF2SP"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-2-2-kvt-4-2-m.html",
+      "status": 200,
+      "timestamp": "20250621052735",
+      "mime": "text/html",
+      "length": 5598,
+      "digest": "MPHI4WIUVR3WWB4VOM3J3OYARWAV2MVD"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-3-0-kvt-8-2-m.html",
+      "status": 200,
+      "timestamp": "20250621052446",
+      "mime": "text/html",
+      "length": 5600,
+      "digest": "E4XVIWPFM6OT75TQBFUA2TMTURXP67RO"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/",
+      "status": 200,
+      "timestamp": "20250621053833",
+      "mime": "text/html",
+      "length": 5542,
+      "digest": "5K6RSG7DFVBVNW3XL7MZBNNUKNW4C7K6"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-1.html",
+      "status": 200,
+      "timestamp": "20250621035242",
+      "mime": "text/html",
+      "length": 5577,
+      "digest": "SMFHDEKYYDOPVXRMUIPHAV5RPQ6FPNBG"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-2-2-55.html",
+      "status": 200,
+      "timestamp": "20250621050811",
+      "mime": "text/html",
+      "length": 5575,
+      "digest": "IEUROY4B2LRZ5MZN6FMBYYZQTN5UGXU2"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-4.html",
+      "status": 200,
+      "timestamp": "20250621041157",
+      "mime": "text/html",
+      "length": 5581,
+      "digest": "X4D2DVUNX7ER6OCFZQMSHXZF6XYQ3TIC"
+    },
+    {
+      "url": "https://dozameh.com/products/ustanovka-vvoda-zhira-ntp.html",
+      "status": 200,
+      "timestamp": "20250621044513",
+      "mime": "text/html",
+      "length": 5558,
+      "digest": "CXZP3HRS73PXVRGE4QVV3RLFPHS4BG23"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/korpus-drobilki-n119234.html",
+      "status": 200,
+      "timestamp": "20250621041634",
+      "mime": "text/html",
+      "length": 5587,
+      "digest": "LQBIBVP6URJCBFKYYFSNPPOP27C4X6VM"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/korpus-drobilki.html",
+      "status": 200,
+      "timestamp": "20250621042427",
+      "mime": "text/html",
+      "length": 5584,
+      "digest": "DZFMPJMWWRMDYCITQR6ZFB4GJI62PPWZ"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/remontnye-zapchasti-dlja-drobilok.html",
+      "status": 200,
+      "timestamp": "20250621044601",
+      "mime": "text/html",
+      "length": 5587,
+      "digest": "ZCDZWHTDBSZHB6N2KALIPEMZANGYNBRA"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/stanina-pod-elektrodvigatiel-k-drobilke-n119234.html",
+      "status": 200,
+      "timestamp": "20250621053804",
+      "mime": "text/html",
+      "length": 5606,
+      "digest": "XWDEPFNXGH3MCCGXQGLX4OCL2YLJMZOH"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/udarnye-molotki-dlja-drobilok.html",
+      "status": 200,
+      "timestamp": "20250621045845",
+      "mime": "text/html",
+      "length": 5593,
+      "digest": "ZFG7M2XK5YGCA6GZDCWEPTHEIJMHZ43F"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kryishka-so-vtulkoj-dlya-shneka.html",
+      "status": 200,
+      "timestamp": "20250621043919",
+      "mime": "text/html",
+      "length": 5595,
+      "digest": "2QYCQYIALT35ZWJKF3RZ3W3HQFZY2ZZA"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/stanina-pod-dvigatel-dlya-shneka.html",
+      "status": 200,
+      "timestamp": "20250621051621",
+      "mime": "text/html",
+      "length": 5589,
+      "digest": "KBCNUGJRHQEN4UZQIO2SO3NTX75OPF6H"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/tyilnaya-stenka-shneka-s-podshipnikom.html",
+      "status": 200,
+      "timestamp": "20250621053226",
+      "mime": "text/html",
+      "length": 5594,
+      "digest": "2UP4PEHD4J6PCG67VQN6N4WIAS5JFJVL"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/vitok-shneka.html",
+      "status": 200,
+      "timestamp": "20250621052257",
+      "mime": "text/html",
+      "length": 5583,
+      "digest": "ZVUO5R6CCXTZP6NHNFDA4WVHSB2C4YQ6"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/val-pnevmotransportera-t420.html",
+      "status": 200,
+      "timestamp": "20250621043823",
+      "mime": "text/html",
+      "length": 5589,
+      "digest": "TQRG2QJR2VB2YZVNQK7C4HQMZOUQX4S3"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-2.html",
+      "status": 200,
+      "timestamp": "20250621053024",
+      "mime": "text/html",
+      "length": 5561,
+      "digest": "4LHCHL4G7RGNNIDJ3YJQNYIEXPF6ASGC"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-3.html",
+      "status": 200,
+      "timestamp": "20250621050325",
+      "mime": "text/html",
+      "length": 5563,
+      "digest": "NUCE6AQV6ED4CYLSYSJGLQTYCNSJFOVZ"
+    },
+    {
+      "url": "https://dozameh.com/stati/?page=7",
+      "status": 200,
+      "timestamp": "20250621044717",
+      "mime": "text/html",
+      "length": 5542,
+      "digest": "H4FJCZZESU2WANVFLSDVJRISSK5VKFN5"
+    }
+  ],
+  "aggregate": {
+    "urls_seen": 84,
+    "status_distribution": {
+      "200": 84
+    },
+    "crawl_depth_inferred": null
+  }
+}

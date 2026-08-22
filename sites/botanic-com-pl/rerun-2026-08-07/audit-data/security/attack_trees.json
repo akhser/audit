@@ -1,0 +1,54 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "trees": [
+    {
+      "goal": "Render-time code execution (XSS) on a visitor page",
+      "root": "OR",
+      "branches": [
+        {
+          "path": "Stored/rendered input w/o CSP/trusted-types",
+          "logic": "AND",
+          "steps": [
+            "Attacker payload in product/review content",
+            "Storefront renders unwrapped",
+            "Bypass (no CSP blocklist)",
+            "JS runs in visitor origin"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Session replay via cookie exposure",
+      "branches": [
+        {
+          "path": "read rngst/rngstHash via insecure transport or XSS",
+          "logic": "AND",
+          "steps": [
+            "PH mail no Secure",
+            "transit sniff or XSS",
+            "replay cookie",
+            "impersonate basket"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Abuse lead/contact endpoints for spam",
+      "branches": [
+        {
+          "path": "POST forms without CSRF/rate-limit",
+          "logic": "AND",
+          "steps": [
+            "collect 10+ public forms",
+            "POST scripted",
+            "no rate limit",
+            "flood platform"
+          ]
+        }
+      ]
+    }
+  ]
+}

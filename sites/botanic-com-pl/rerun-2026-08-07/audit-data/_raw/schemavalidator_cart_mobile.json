@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "source": "validator_schema_org",
+  "url": "https://validator.schema.org/validate",
+  "method": "POST",
+  "http_status": 200,
+  "body": ")]}'\n{\"isRendered\":false,\"tripleGroups\":[{\"ownerSet\":{},\"nodes\":[{\"types\":[{\"pred\":\"itemtype\",\"value\":\"OnlineStore\",\"errors\":[],\"begin\":131,\"end\":144}],\"typeGroup\":\"OnlineStore\",\"idProperty\":{\"pred\":\"urn:spore:url\",\"value\":\"https://botanic.com.pl/22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3\",\"errors\":[],\"begin\":153,\"end\":195},\"errors\":[],\"properties\":[{\"pred\":\"name\",\"value\":\"Botanic\",\"errors\":[],\"begin\":205,\"end\":214},{\"pred\":\"legalName\",\"value\":\"Botanic\",\"errors\":[],\"begin\":229,\"end\":238},{\"pred\":\"logo\",\"value\":\"https://example-test.site/environment/cache/images/storefrontImages_1d70c3b1-0404-4649-b04b-0e5d9cf299d9_265_0.webp\",\"errors\":[],\"begin\":248,\"end\":340},{\"pred\":\"url\",\"value\":\"https://botanic.com.pl/\",\"errors\":[],\"begin\":349,\"end\":374}],\"nodeProperties\":[],\"numErrors\":0,\"numWarnings\":0}],\"numNodesWithError\":0,\"numNodesWithWarning\":0,\"numErrors\":0,\"numWarnings\":0,\"type\":\"OnlineStore\"}],\"numObjects\":1,\"html\":\"\\u003chtml\\u003e\\u003chead\\u003e\\u003cscript type\\u003d\\\"application/ld+json\\\"\\u003e{\\\"@context\\\": [\\\"http://schema.org/\\\", {\\\"@base\\\": \\\"https://botanic.com.pl/\\\"}], \\\"@type\\\": \\\"OnlineStore\\\", \\\"@id\\\": \\\"22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3\\\", \\\"name\\\": \\\"Botanic\\\", \\\"legalName\\\": \\\"Botanic\\\", \\\"logo\\\": \\\"/environment/cache/images/storefrontImages_1d70c3b1-0404-4649-b04b-0e5d9cf299d9_265_0.webp\\\", \\\"url\\\": \\\"https://botanic.com.pl/\\\"}\\u003c/script\\u003e\\u003c/head\\u003e\\u003cbody\\u003e\\u003c/body\\u003e\\u003c/html\\u003e\",\"errors\":[],\"totalNumErrors\":0,\"totalNumWarnings\":0}",
+  "error": null,
+  "fetched_at": "2026-08-07T16:22:03.703316+00:00",
+  "cached": false
+}

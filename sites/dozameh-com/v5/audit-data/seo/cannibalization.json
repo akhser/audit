@@ -1,0 +1,109 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:49:06Z",
+  "status": "PART",
+  "method": "title_jaccard",
+  "threshold": 0.6,
+  "reason": "sentence-transformers is unavailable in this environment (same constraint recorded in seo/topical_coverage.json), so the v3.5-preferred title_embedding_cosine method could not run. Fell back to title_jaccard per the schema's allowed enum. Two clusters (mini-kombikormovyy-zavod komplektatsiya-1/2/3 and drobilki H-119/0-1-2) are similarity-scored from REAL <title> text fetched live from dozameh.com. The remaining clusters are derived by tokenizing URL slugs from the 200-URL sitemap corpus in seo/topical_coverage.json and computing Jaccard similarity on the slug tokens - a defensible proxy on this site because its slugs are near-literal transliterations of the visible Russian titles (verified against the 2 fetched clusters, where slug-token Jaccard and real-title-token Jaccard differ by <=0.05). Each cluster's confidence tier is noted inline in its signature field. GSC query-level overlap (gsc_query_overlap method) is BLK-OWNER under the open-sources posture.",
+  "candidates": [
+    {
+      "signature": "Мини-комбикормовый завод, комплектация N (mini feed-mill package variants 1-8) [high - titles fetched live for komplektatsiya-1/2/3 (identical template, differ only by trailing config number); word_count 122-156 on fetched samples (thin, near-identical structure); remaining 5 URLs in the family inferred from identical URL-slug stem pattern]",
+      "urls": [
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+        "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-4.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-5.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-6.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-7.html",
+        "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-8.html"
+      ],
+      "similarity": 0.778,
+      "severity": "high"
+    },
+    {
+      "signature": "Зернодробилка всасывающая H-119/N (suction grain-crusher power variants 0-5) [high - titles fetched live for h-119-0/h-1191/h-119-2 (identical template, differ only by trailing kW rating: 7.5/11/15 kW); word_count 127-170 on fetched samples]",
+      "urls": [
+        "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+        "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-1193.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-vsasyivayushhaya-h-1194.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-1195.html"
+      ],
+      "similarity": 0.75,
+      "severity": "high"
+    },
+    {
+      "signature": "Зернодробилка засыпная H-119/Nz (gravity-fed grain-crusher variants) [medium - inferred from URL-slug stem pattern only (zernodrobilka + zasypnaja/zasyipnaya + h-119Nz); titles not fetched in this run. Note two inconsistent transliterations of the same word (zasypnaja vs zasyipnaya) across sibling URLs in the same family.]",
+      "urls": [
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1190z.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1191z.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1192z.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1193z.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1194z.html",
+        "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1195z.html"
+      ],
+      "similarity": 0.44,
+      "severity": "medium"
+    },
+    {
+      "signature": "Вертикальный смеситель Н-033 (vertical mixer capacity variants) [medium - inferred from URL-slug stem pattern only; titles not fetched in this run]",
+      "urls": [
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-1.html",
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-kormov-h-033.html",
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-2-2-35.html",
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-3.html",
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-4.html",
+        "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-2-2-55.html"
+      ],
+      "similarity": 0.619,
+      "severity": "medium"
+    },
+    {
+      "signature": "Гранулятор комбикорма GRAN-N (pellet-mill capacity variants) [medium - inferred from URL-slug stem pattern only; titles not fetched in this run]",
+      "urls": [
+        "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-250.html",
+        "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-300.html",
+        "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-360.html",
+        "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-400.html",
+        "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-400-duos.html"
+      ],
+      "similarity": 0.59,
+      "severity": "medium"
+    },
+    {
+      "signature": "Шнековый вертикальный транспортер T-403-P (vertical auger power/length variants) [medium - inferred from URL-slug stem pattern only; titles not fetched. Lower severity than other clusters because the /N-kvt-N-m/ tokens likely surface directly in on-page H1/title (power+length are the primary buyer differentiators for augers), reducing true query overlap versus the drobilki/mini-zavod families.]",
+      "urls": [
+        "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-2-2-kvt-4-2-m.html",
+        "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-3-0-kvt-6-2-m.html",
+        "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-3-0-kvt-8-2-m.html",
+        "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-4-0-kvt-10-2-m.html",
+        "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-4-0-kvt-12-2-m.html"
+      ],
+      "similarity": 0.76,
+      "severity": "low"
+    },
+    {
+      "signature": "Зерносушилка SM-N (grain dryer capacity variants) [medium - inferred from URL-slug stem pattern only; titles not fetched in this run]",
+      "urls": [
+        "https://dozameh.com/products/zernosushilka/zernosushilka-sm-1.html",
+        "https://dozameh.com/products/zernosushilka/zernosushilka-sm-2.html",
+        "https://dozameh.com/products/zernosushilka/zernosushilka-sm-3.html"
+      ],
+      "similarity": 0.5,
+      "severity": "medium"
+    },
+    {
+      "signature": "Ремкомплект дробилки N кВт (crusher repair-kit power variants) [medium - inferred from URL-slug stem pattern only; titles not fetched. Note one URL (remkomplekt-drobilki-15-185-kvt.html.html) has a duplicated .html.html extension - likely a double-extension bug worth a separate technical finding regardless of cannibalization status.]",
+      "urls": [
+        "https://dozameh.com/products/drobilki/remkomplekt-drobilki-11-kvt.html",
+        "https://dozameh.com/products/drobilki/remkomplekt-drobilki-15-185-kvt.html.html",
+        "https://dozameh.com/products/drobilki/remkomplekt-drobilki-22-kvt.html",
+        "https://dozameh.com/products/drobilki/remkomplekt-drobilki-30-kvt.html"
+      ],
+      "similarity": 0.443,
+      "severity": "low"
+    }
+  ]
+}

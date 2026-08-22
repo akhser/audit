@@ -1,0 +1,30 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:39:00Z",
+  "status": "BLK-PASS",
+  "reason": "dozameh.com exposes no OAuth-protected API, no JWT-bearing surface, and no versioned REST API of the kind Block M targets -- it is a server-rendered marketing/lead-capture site, not an API product. Every sub-probe below ran and returned a genuine negative, which is the correct and complete result for this target's actual surface, not a blocked measurement.",
+  "source": "openssl_msg_handshake_trace_plus_direct_well_known_get",
+  "mtls_probe": {
+    "certificate_request_observed": false,
+    "method": "openssl s_client -msg (handshake message trace), no client cert presented",
+    "verdict": "server does not request client certificates -- expected, no mTLS-gated API exists"
+  },
+  "oauth_well_known": {
+    "url_checked": "https://dozameh.com/.well-known/oauth-authorization-server",
+    "http_status": 404,
+    "verdict": "no OAuth authorization server metadata -- expected, site has no OAuth integration"
+  },
+  "jwt_claim_scan": {
+    "jwt_pattern_matches_in_html_or_cookies": 0,
+    "verdict": "no JWT-format token observed anywhere in the fetched HTML or the cookie jar -- nothing to parse"
+  },
+  "api_version_coexistence": {
+    "tested": false,
+    "reason": "SCOPE_CONSENT env-gated per the v6 D17 script's own design (only runs when explicitly enabled); this run does not enable it, consistent with the broader active-testing-off posture. Also moot: no /api/v1, /api/v2 etc. surface was observed anywhere in the site's HTML/network log to make this check meaningful."
+  },
+  "well_known_security_related_paths": {
+    "security.txt": 404,
+    "change-password": 404
+  },
+  "finding_refs": []
+}

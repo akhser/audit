@@ -1,0 +1,77 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "home"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "category (products index)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "subcategory (drobilki)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "product detail"
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "contact/order form"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "blog/info (news)"
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "reduced_motion_emulated": true,
+      "animated_elements": 0,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 4,
+      "findings": [],
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "No Google Search Console query data available under the open-internet-only posture (§AA); cannibalization inferred from title-token Jaccard overlap across only the 4 sampled templates (home/category/product/cart), not a full-site crawl.",
+  "method": "title_jaccard",
+  "threshold": 0.3,
+  "candidates": [
+    {
+      "signature": "Szklarnie ogrodowe z poliwęglanu od producenta z montażem - Botanic ~ Szklarnie z poliwęglanu ogrodowe od producenta - Botanic",
+      "urls": [
+        "https://botanic.com.pl/",
+        "https://botanic.com.pl/szklarnie"
+      ],
+      "similarity": 0.875,
+      "severity": "high"
+    }
+  ]
+}

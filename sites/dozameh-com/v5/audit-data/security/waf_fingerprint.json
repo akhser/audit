@@ -1,0 +1,29 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:51:22Z",
+  "status": "FULL",
+  "reason": null,
+  "providers": [
+    {
+      "kind": "origin",
+      "name": "nginx/1.30.2 (direct origin -- no CDN/WAF edge layer detected)",
+      "confidence": "high",
+      "evidence_headers": [
+        "server: nginx/1.30.2",
+        "x-powered-by: MODX Revolution"
+      ]
+    },
+    {
+      "kind": "origin",
+      "name": "hosterby.com shared hosting (SSL Labs endpoint reverse-DNS: shared-vh131-inf-pub-b1.hosterby.com)",
+      "confidence": "medium",
+      "evidence_headers": [
+        "ssl_labs endpoint.serverName"
+      ]
+    }
+  ],
+  "waf_rule_bypass_risk_hints": [
+    "No CDN/edge-WAF response-header fingerprint (cf-ray, cf-cache-status, x-akamai-*, akamai-grn, x-amz-cf-id, x-amz-cf-pop, x-served-by, fastly-debug, x-azure-ref, x-iinfo, x-sucuri-id, via) was observed across three independent fetch paths this run: a direct GET of https://dozameh.com/, the Mozilla Observatory v2 scan (response_headers block), and the securityheaders.com raw-headers report -- all three see the same bare nginx/1.30.2 + MODX Revolution origin. Traffic is not fronted by a CDN or WAF.",
+    "Combined with the missing HTTP->HTTPS redirect (see art13/headers findings) and the absent CSP / X-Frame-Options / X-Content-Type-Options headers, there is no edge-layer compensating control standing in front of the missing application-layer hardening -- every gap is directly exposed at the origin."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:38:00Z",
+  "status": "FULL",
+  "reason": null,
+  "status_note": "Block L ran to completion against the full, non-minified first-party JS surface (script.js + ajaxform/default.js, both fully reviewed, not sampled) and found zero app-level cryptography of any kind. Recorded FULL (not BLK-PASS) because the scan produced a complete, meaningful, non-empty result -- 'zero smells after a complete scan' is itself the substantive finding, distinct from the not-applicable/empty-collection case BLK-PASS is reserved for.",
+  "source": "manual_regex_scan_plus_full_read_of_first_party_js",
+  "smells_checked": {
+    "math_random_as_key_or_iv": 0,
+    "static_iv_aes": 0,
+    "hardcoded_aes_key": 0,
+    "localStorage_key_secret_pattern": 0,
+    "hmac_without_salt": 0,
+    "md5_sha1_in_crypto_context": 0,
+    "eval_on_remote_fetch": 0,
+    "crypto_subtle_without_catch": 0,
+    "custom_handrolled_crypto": 0
+  },
+  "interpretation": "The site implements no client-side cryptography whatsoever -- no crypto.subtle usage, no localStorage-based secret storage, no custom AES/hashing. This is the cleanest single axis in the entire audit: there is simply no attack surface here because nothing was built. Recorded per v6 Block L as SEC-APP-CRYPTO-CLEAN (positive finding), consistent with the completion-gate requirement to document absence-of-smells explicitly rather than leave the block silently empty.",
+  "vendor_bundle_caveat": "jQuery/Bootstrap/Owl Carousel/Fancybox minified bundles were not scanned for crypto smells -- they are UI/DOM libraries with no cryptographic functionality by design, so this scope limitation does not materially affect the FULL verdict.",
+  "finding_refs": ["SEC-APP-CRYPTO-CLEAN"]
+}

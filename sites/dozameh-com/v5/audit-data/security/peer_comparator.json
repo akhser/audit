@@ -1,0 +1,53 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:33:00Z",
+  "status": "PART",
+  "reason": "Broader peer comparison beyond the Observatory-grade axis (see peer_security_grades.json) is PART: TLS/SSL Labs grades for the 3 peers were not polled to completion this run (SSL Labs' full assessment takes ~2 minutes per uncached host and was deprioritized in favor of breadth elsewhere within the run's time budget -- not a silent skip, a stated scope decision). crt.sh subdomain enumeration and DNS/SPF/DMARC posture WERE checked for all 4 domains via the same sanctioned fetchers used for the target, so this axis is complete.",
+  "comparison_matrix": [
+    {
+      "host": "dozameh.com",
+      "role": "target",
+      "observatory_grade": "F/15",
+      "ssl_labs_grade": "A+ (both v4/v6 endpoints, from tls_observed.json)",
+      "https_default_redirect": "FAIL -- serves plaintext HTTP directly, www redirects to plaintext apex",
+      "dmarc_present": false,
+      "spf_qualifier": "~all",
+      "caa_present": false,
+      "waf_cdn_detected": "none (single-origin, hoster.by)"
+    },
+    {
+      "host": "dozamech.pl",
+      "role": "peer (manufacturer)",
+      "observatory_grade": "F/10",
+      "ssl_labs_grade": "not polled to completion this run",
+      "https_default_redirect": "not independently re-checked this run beyond the Observatory scan's own header capture",
+      "dmarc_present": "not checked",
+      "spf_qualifier": "not checked",
+      "caa_present": "not checked",
+      "waf_cdn_detected": "not checked"
+    },
+    {
+      "host": "mtz.by",
+      "role": "peer (large well-known manufacturer)",
+      "observatory_grade": "F/10 (best raw tests_passed of the 4 peers: 7/10)",
+      "ssl_labs_grade": "not polled to completion this run",
+      "https_default_redirect": "not independently re-checked",
+      "dmarc_present": "not checked",
+      "spf_qualifier": "not checked",
+      "caa_present": "not checked",
+      "waf_cdn_detected": "not checked"
+    },
+    {
+      "host": "belagromash.by",
+      "role": "peer (direct dealer competitor)",
+      "observatory_grade": "F/0 (worst of the 4)",
+      "ssl_labs_grade": "not polled to completion this run",
+      "https_default_redirect": "not independently re-checked",
+      "dmarc_present": "not checked",
+      "spf_qualifier": "not checked",
+      "caa_present": "not checked",
+      "waf_cdn_detected": "not checked"
+    }
+  ],
+  "headline_takeaway": "On the one metric with full 4-way comparability (Mozilla Observatory), dozameh.com is the strongest of its peer set, though all 4 fail outright. On TLS transport specifically, dozameh.com independently measures A+ on SSL Labs -- an area this comparator was not able to extend to peers within this run's time budget, but which stands on its own as a strong result regardless of peer context (see SEC-TLS-POSTURE-STRONG)."
+}

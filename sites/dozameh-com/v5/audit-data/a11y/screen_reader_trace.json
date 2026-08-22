@@ -1,0 +1,1025 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "lang_attribute": "ru",
+      "title": "Сельхозоборудование в Беларуси, продажа сельхозоборудования",
+      "heading_outline": [
+        {
+          "level": 4,
+          "text": "Надежность",
+          "selector": "div.col-md-12>div.support>div.ftext>h4"
+        },
+        {
+          "level": 4,
+          "text": "Уникальность",
+          "selector": "div.col-md-12>div.support>div.ftext>h4"
+        },
+        {
+          "level": 4,
+          "text": "Гибкость",
+          "selector": "div.col-md-12>div.support>div.ftext>h4"
+        },
+        {
+          "level": 1,
+          "text": "«ДозаМех»: сельхозоборудование без наценок и посредников",
+          "selector": "div.row>div.col-md-12>div.content-text>h1"
+        },
+        {
+          "level": 2,
+          "text": "«ДозаМех»: продажа качественного сельхозоборудования",
+          "selector": "div#rmjs-1>h2"
+        },
+        {
+          "level": 3,
+          "text": "4 причины заказать сельхозоборудование у нас",
+          "selector": "div#rmjs-1>h3"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "home",
+      "ax_tree_full_path": "a11y/ax_tree_full_home_mobile.json"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "lang_attribute": "ru",
+      "title": "Каталог сельхозоборудования БелДозаМех",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Продукция компании БелДозаМех",
+          "selector": "div.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h4 at \"Оставьте свой телефон и мы вам перезвони\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Грануляторы"
+        }
+      ],
+      "template_label": "category (products index)",
+      "ax_tree_full_path": null
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "lang_attribute": "ru",
+      "title": "Купить мельницу для зерна | Продажа зернодробилок в Минске",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Мельницы для зерна (дробилки)",
+          "selector": "div.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 2,
+          "text": "Измельчитель зерна Dozamech",
+          "selector": "div.row>div.col-md-12>div.content-text>h2"
+        },
+        {
+          "level": 3,
+          "text": "Как работает дробилка для зерна?",
+          "selector": "div.row>div.col-md-12>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "«БелДозаМех»: зернодробилки Dozamech по цене производителя",
+          "selector": "div.row>div.col-md-12>div.content-text>h3"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "subcategory (drobilki)",
+      "ax_tree_full_path": null
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "lang_attribute": "ru",
+      "title": "Измельчитель сена и соломы, купить сеноизмельчитель",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Дробилки для сена",
+          "selector": "div.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 2,
+          "text": "Измельчители сена Dozamech",
+          "selector": "div.row>div.col-md-12>div.content-text>h2"
+        },
+        {
+          "level": 3,
+          "text": "Почему стоит купить дробилку для сена Dozamech?",
+          "selector": "div.row>div.col-md-12>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "«БелДозаМех»: сельхозтехника европейского качества без наценки",
+          "selector": "div.row>div.col-md-12>div.content-text>h3"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "product detail",
+      "ax_tree_full_path": null
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "lang_attribute": "ru",
+      "title": "Контактная информация компании БелДозаМех",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Контактные данные",
+          "selector": "main.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 3,
+          "text": "Адрес:",
+          "selector": "div.row>div.col-md-6>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "Телефон:",
+          "selector": "div.row>div.col-md-6>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "Мобильный:",
+          "selector": "div.row>div.col-md-6>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "Факс:",
+          "selector": "div.row>div.col-md-6>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "Email:",
+          "selector": "div.row>div.col-md-6>div.content-text>h3"
+        },
+        {
+          "level": 3,
+          "text": "Форма обратной связи",
+          "selector": "div.col-md-6>div.row>div.col-md-12>h3"
+        },
+        {
+          "level": 3,
+          "text": "Наше представительство в России",
+          "selector": "div.container>div.row>div.col-md-6>h3"
+        },
+        {
+          "level": 3,
+          "text": "Наше представительство в Казахстане",
+          "selector": "div.container>div.row>div.col-md-6>h3"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h3 at \"Адрес:\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "form",
+        "contentinfo",
+        "dialog"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "div.col-md-6>div.row>div.col-md-12>form.ajax_form",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "contact/order form",
+      "ax_tree_full_path": null
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "lang_attribute": "ru",
+      "title": "Новостной блог компании БелДозаМех",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Новости компании",
+          "selector": "div.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h4 at \"Оставьте свой телефон и мы вам перезвони\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "blog/info (news)",
+      "ax_tree_full_path": null
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "lang_attribute": "ru",
+      "title": "404",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "404",
+          "selector": "div.container-fluid>div.container>div.content-title>h1"
+        },
+        {
+          "level": 4,
+          "text": "Оставьте свой телефон и мы вам перезвоним",
+          "selector": "h4#myModalLabel"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h4 at \"Оставьте свой телефон и мы вам перезвони\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "navigation",
+        "search",
+        "main",
+        "contentinfo",
+        "dialog",
+        "form"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.container-fluid",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.row>div.col-md-12>div.row>nav.navbar",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div#bs-example-navbar-collapse-1>form.navbar-form",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "html>body>main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "div#popup",
+          "accessible_name": null
+        },
+        {
+          "role": "form",
+          "selector": "form#orderCall",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 787-38-89"
+        },
+        {
+          "index": 1,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (29) 674-74-63"
+        },
+        {
+          "index": 2,
+          "selector": "div.col-md-7>div.header-phone>div>a.ga_ym_t",
+          "role": "a",
+          "announcement": "+375 (152) 55-99-15"
+        },
+        {
+          "index": 3,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 4,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 5,
+          "selector": "div.col-md-7>div.col-md-7>div.header_socials>a",
+          "role": "a",
+          "announcement": "(no accessible name)"
+        },
+        {
+          "index": 6,
+          "selector": "div.row>nav.navbar>div.navbar-header>button.navbar-toggle",
+          "role": "button",
+          "announcement": "Toggle navigation"
+        },
+        {
+          "index": 7,
+          "selector": "div#bs-example-navbar-collapse-1>ul.nav>li.first>a",
+          "role": "a",
+          "announcement": "Каталог"
+        },
+        {
+          "index": 8,
+          "selector": "li.first>ul.submenu>li.first>a",
+          "role": "a",
+          "announcement": "Силосы для хранения зерна"
+        },
+        {
+          "index": 9,
+          "selector": "li.first>ul.submenu>li>a",
+          "role": "a",
+          "announcement": "Комбикормовые линии"
+        }
+      ],
+      "template_label": "404 (nonexistent path)",
+      "ax_tree_full_path": null
+    }
+  ]
+}

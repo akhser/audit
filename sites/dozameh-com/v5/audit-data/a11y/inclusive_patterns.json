@@ -1,0 +1,140 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "home"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_mobile",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "category (products index)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "template": "filtered_category_mobile",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "subcategory (drobilki)"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "template": "product_mobile",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "product detail"
+    },
+    {
+      "url": "https://dozameh.com/contacts.html",
+      "template": "other",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "contact/order form"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "template": "other",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "blog/info (news)"
+    },
+    {
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "prefers_color_scheme": {
+        "media_query_supported": true,
+        "css_responds_to_dark_mode": false
+      },
+      "video_embeds": {
+        "youtube_embeds": 0,
+        "youtube_urls": [],
+        "native_videos": []
+      },
+      "text_resize_200pct": {
+        "horizontal_overflow_px": 0,
+        "verdict": "pass",
+        "method": "html{font-size:200%} then measured scrollWidth-clientWidth (proxy for browser text-only zoom; not a substitute for a real 400%-zoom/320px-viewport manual check)"
+      },
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

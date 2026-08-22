@@ -1,0 +1,606 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:13:29Z",
+  "status": "FULL",
+  "source": "axe-core-4.10.2-playwright",
+  "axe_version": "4.10.2",
+  "ruleset": "WCAG 2.1 A/AA + best-practice",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_clean",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "aria-allowed-role",
+          "impact": "minor",
+          "help": "ARIA role should be appropriate for the element",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-role?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "#slider-articles-slider-1208-slide01"
+          ],
+          "tags": [
+            "cat.aria",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": 10,
+          "selectors": [
+            ".bn-sub__group",
+            ".bn-hero__slide:nth-child(3) > .bn-hero__text > .bn-hero__lead",
+            ".bn-hero__btn[href=\"/pl/c/Zadaszenia-basenowe/50\"]",
+            "#slider-articles-slider-1208-slide02 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]"
+          ],
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "nodes": 3,
+          "selectors": [
+            ".bn-actions > a[href$=\"contact\"]",
+            "a[href$=\"login\"]",
+            ".bn-cart"
+          ],
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ]
+        },
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "html"
+          ],
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "nodes": 2,
+          "selectors": [
+            "button[data-i=\"0\"]",
+            "button[data-i=\"1\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 2,
+        "serious": 3,
+        "moderate": 1
+      },
+      "passes_count": 47,
+      "incomplete": 4,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_clean",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_clean",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_clean",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_clean",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_lh-mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_lh-mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "aria-allowed-role",
+          "impact": "minor",
+          "help": "ARIA role should be appropriate for the element",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-role?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "#slider-articles-slider-1208-slide01"
+          ],
+          "tags": [
+            "cat.aria",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": 8,
+          "selectors": [
+            ".bn-sub__group",
+            "#slider-articles-slider-1208-slide02 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide04 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 22-06-2025\"]",
+            "#slider-articles-slider-1208-clone03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 15-05-2026\"]"
+          ],
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "nodes": 3,
+          "selectors": [
+            ".bn-actions > a[href$=\"contact\"]",
+            "a[href$=\"login\"]",
+            ".bn-cart"
+          ],
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ]
+        },
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "html"
+          ],
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "nodes": 2,
+          "selectors": [
+            "button[data-i=\"1\"]",
+            "button[data-i=\"2\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 2,
+        "serious": 3,
+        "moderate": 1
+      },
+      "passes_count": 47,
+      "incomplete": 4,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_lh-mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_lh-mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 1
+      },
+      "passes_count": 32,
+      "incomplete": 3,
+      "http_status": 200
+    },
+    {
+      "url": "https://botanic.com.pl",
+      "template": "home_lh-mobile",
+      "axe_version": "4.10.2",
+      "violations": [
+        {
+          "id": "aria-allowed-role",
+          "impact": "minor",
+          "help": "ARIA role should be appropriate for the element",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-allowed-role?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "#slider-articles-slider-1208-slide01"
+          ],
+          "tags": [
+            "cat.aria",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": 8,
+          "selectors": [
+            ".bn-sub__group",
+            "#slider-articles-slider-1208-slide02 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 11-02-2026\"]",
+            "#slider-articles-slider-1208-slide04 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 22-06-2025\"]",
+            "#slider-articles-slider-1208-clone03 > .article.masonry-grid__item.article__slide > .article__main-section.article__main-section_full-padding > .article__header > .article__date[aria-label=\"Dodano 15-05-2026\"]"
+          ],
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/link-name?application=axeAPI",
+          "nodes": 3,
+          "selectors": [
+            ".bn-actions > a[href$=\"contact\"]",
+            "a[href$=\"login\"]",
+            ".bn-cart"
+          ],
+          "tags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag244",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "ACT"
+          ]
+        },
+        {
+          "id": "meta-viewport-large",
+          "impact": "minor",
+          "help": "Users should be able to zoom and scale the text up to 500%",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/meta-viewport-large?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "meta[name=\"viewport\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "help": "Page should contain a level-one heading",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/page-has-heading-one?application=axeAPI",
+          "nodes": 1,
+          "selectors": [
+            "html"
+          ],
+          "tags": [
+            "cat.semantics",
+            "best-practice"
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/target-size?application=axeAPI",
+          "nodes": 2,
+          "selectors": [
+            "button[data-i=\"0\"]",
+            "button[data-i=\"1\"]"
+          ],
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ]
+        }
+      ],
+      "counts": {
+        "minor": 2,
+        "serious": 3,
+        "moderate": 1
+      },
+      "passes_count": 47,
+      "incomplete": 4,
+      "http_status": 200
+    }
+  ],
+  "totals": {
+    "critical": 0,
+    "serious": 9,
+    "moderate": 3,
+    "minor": 13
+  },
+  "violations_by_rule_count": {
+    "aria-allowed-role": {
+      "rule": "aria-allowed-role",
+      "pages_affected": 3,
+      "impact": "minor"
+    },
+    "color-contrast": {
+      "rule": "color-contrast",
+      "pages_affected": 3,
+      "impact": "serious"
+    },
+    "link-name": {
+      "rule": "link-name",
+      "pages_affected": 3,
+      "impact": "serious"
+    },
+    "meta-viewport-large": {
+      "rule": "meta-viewport-large",
+      "pages_affected": 10,
+      "impact": "minor"
+    },
+    "page-has-heading-one": {
+      "rule": "page-has-heading-one",
+      "pages_affected": 3,
+      "impact": "moderate"
+    },
+    "target-size": {
+      "rule": "target-size",
+      "pages_affected": 3,
+      "impact": "serious"
+    }
+  }
+}

@@ -357,23 +357,36 @@ if command -v node >/dev/null 2>&1 && [[ -f "$RUNNER" ]]; then
     echo "[run_audit] runner: node $RUNNER ${RUNNER_ARGS[*]}"
     if ! node "$RUNNER" "${RUNNER_ARGS[@]}"; then
         echo "[run_audit] runner exited non-zero — emitting BLK-PASS fallbacks" >&2
-        for rel in \
-            perf/runtime_throttled.json \
-            a11y/keyboard_walk.json a11y/form_walker.json \
-            a11y/target_size_scan.json a11y/contrast_runtime.json ; do
+        for rel in perf/runtime_throttled.json ; do
             [[ -f "$OUT_ABS/audit-data/$rel" ]] || \
                 write_blk_pass "$rel" "runner_failed_or_missing_playwright"
         done
     fi
 else
     echo "[run_audit] node runner unavailable — emitting BLK-PASS for runner-sourced gates" >&2
-    for rel in \
-        perf/runtime_throttled.json \
-        a11y/keyboard_walk.json a11y/form_walker.json \
-        a11y/target_size_scan.json a11y/contrast_runtime.json ; do
-        write_blk_pass "$rel" "node_runner_not_available"
-    done
+    write_blk_pass "perf/runtime_throttled.json" "node_runner_not_available"
 fi
+
+# gate_check expects perf/runtime_throttled.json; the runner (throttle
+# ladder shared with the flat runtime_fast.json path) writes it flat under
+# audit-data/. Mirror it into perf/ so the gate sees real data instead of
+# reporting it missing.
+if [[ -f "$OUT_ABS/audit-data/runtime_throttled.json" && ! -f "$OUT_ABS/audit-data/perf/runtime_throttled.json" ]]; then
+    mkdir -p "$OUT_ABS/audit-data/perf"
+    cp "$OUT_ABS/audit-data/runtime_throttled.json" "$OUT_ABS/audit-data/perf/runtime_throttled.json"
+fi
+
+# The runner has no a11y orchestrator yet (keyboard walk / form walker /
+# target-size scan / contrast runtime) regardless of its own exit code —
+# see runners/runtime_browser_probe_v5.js's own TODO on this. Stamp
+# BLK-PASS unconditionally so these gates are present-but-blocked instead
+# of silently absent (§X discipline), whether or not the runner succeeded.
+for rel in \
+    a11y/keyboard_walk.json a11y/form_walker.json \
+    a11y/target_size_scan.json a11y/contrast_runtime.json ; do
+    [[ -f "$OUT_ABS/audit-data/$rel" ]] || \
+        write_blk_pass "$rel" "a11y_orchestrator_not_implemented_in_runner"
+done
 
 # ------------------------------------------------------------
 # 4. Open-sources fetchers (Python) — PSI, OSV, Observatory, SSL Labs,
@@ -398,34 +411,133 @@ except Exception as e:
     print(f"[run_audit] open_sources_fetchers import failed: {e}", file=sys.stderr)
     sys.exit(0)  # BLK-PASS fallbacks will be emitted by later steps
 
-def _emit(rel, obj, reason=None):
+import subprocess
+
+def _emit_blk(rel, reason):
+    # Reuse the proven schema-aware skeleton writer (emit_blk_pass.py)
+    # instead of a hand-rolled shape — the generic {"entries": []} stub
+    # used here previously does not match most artifact schemas
+    # (additionalProperties: false rejects it).
+    schema_name = pathlib.Path(rel).stem
+    p = out / rel
+    subprocess.run([sys.executable, str(pathlib.Path(tools_dir) / "emit_blk_pass.py"),
+                     "--schema", schema_name,
+                     "--schema-dir", str(pathlib.Path(tools_dir).parent / "schemas"),
+                     "--out", str(p),
+                     "--reason", reason], check=False)
+    print(f"[run_audit] open-sources BLK-PASS -> {rel} ({reason})", file=sys.stderr)
+
+def _emit_ok(rel, result):
     p = out / rel
     p.parent.mkdir(parents=True, exist_ok=True)
-    if obj is None:
-        obj = {"schema_version": "v5.0",
-               "generated_at": __import__("datetime").datetime.now(
-                   __import__("datetime").timezone.utc
-               ).strftime("%Y-%m-%dT%H:%M:%SZ"),
-               "status": "BLK-PASS", "reason": reason or "fetcher_unavailable",
-               "entries": []}
+    obj = result.to_dict() if hasattr(result, "to_dict") else result
     p.write_text(json.dumps(obj, indent=2))
     print(f"[run_audit] open-sources -> {rel}", file=sys.stderr)
+
+def _emit_shaped(rel, obj):
+    p = out / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(obj, indent=2))
+    print(f"[run_audit] open-sources -> {rel} (status={obj.get('status')})", file=sys.stderr)
+
+import datetime as _dt
+def _now():
+    return _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+_ALLOWED_METRICS = {
+    "LARGEST_CONTENTFUL_PAINT_MS", "INTERACTION_TO_NEXT_PAINT",
+    "CUMULATIVE_LAYOUT_SHIFT_SCORE", "FIRST_CONTENTFUL_PAINT_MS",
+    "EXPERIMENTAL_TIME_TO_FIRST_BYTE",
+}
+
+def _transform_field_cwv(result, site):
+    # field_cwv.schema.json wants a flat {status, source, url,
+    # loadingExperience, originLoadingExperience} shape, not the raw
+    # FetchResult envelope (which carries body/http_status/etc that
+    # additionalProperties:false rejects).
+    base = {"schema_version": "v5.0", "generated_at": _now(),
+            "source": "psi_unkeyed", "url": f"https://{site}/"}
+    if not result.ok or not isinstance(result.body, dict):
+        reason = ("psi_quota_exhausted" if result.http_status == 429
+                   else f"psi_unavailable: {result.error}")
+        return {**base, "status": "BLK-PASS", "reason": reason}
+    body = result.body
+    le, ole = body.get("loadingExperience"), body.get("originLoadingExperience")
+    if not le and not ole:
+        return {**base, "status": "BLK-PASS", "reason": "insufficient_field_data"}
+    def conv(block):
+        metrics = {}
+        for k, v in (block.get("metrics") or {}).items():
+            if k in _ALLOWED_METRICS:
+                metrics[k] = {"percentile": v.get("percentile"),
+                              "category": v.get("category"),
+                              "distributions": v.get("distributions")}
+        return {"overall_category": block.get("overall_category", "NONE"), "metrics": metrics}
+    out_obj = {**base, "status": "FULL", "strategy": "mobile"}
+    if le:
+        out_obj["loadingExperience"] = conv(le)
+    if ole:
+        out_obj["originLoadingExperience"] = conv(ole)
+    return out_obj
+
+def _transform_wayback(result):
+    # wayback_history.schema.json wants rows grouped by URL with
+    # first/last/snapshot-count, not the raw CDX table-of-arrays.
+    base = {"schema_version": "v5.0", "generated_at": _now(), "source": "web.archive.org"}
+    if not result.ok or not isinstance(result.body, list):
+        return {**base, "status": "BLK-PASS", "reason": f"wayback_unavailable: {result.error}"}
+    raw = result.body
+    if len(raw) < 2:
+        return {**base, "status": "BLK-PASS", "reason": "no_snapshots_found"}
+    header = raw[0]
+    idx = {name: i for i, name in enumerate(header)}
+    by_url: dict = {}
+    for row in raw[1:]:
+        url = row[idx.get("original", 2)]
+        rec = by_url.setdefault(url, {"timestamps": [], "codes": set(), "mimes": set()})
+        rec["timestamps"].append(row[idx.get("timestamp", 1)])
+        try:
+            rec["codes"].add(int(row[idx.get("statuscode", 4)]))
+        except (ValueError, IndexError):
+            pass
+        rec["mimes"].add(row[idx.get("mimetype", 3)])
+    rows_out = []
+    for url, rec in by_url.items():
+        ts = sorted(rec["timestamps"])
+        rows_out.append({
+            "url": url, "timestamps": ts,
+            "first_seen": ts[0] if ts else None,
+            "last_seen": ts[-1] if ts else None,
+            "snapshots_count": len(ts),
+            "status_codes_seen": sorted(rec["codes"]),
+            "mime_types_seen": sorted(rec["mimes"]),
+        })
+    return {**base, "status": "FULL", "rows": rows_out}
+
+SHAPED_TRANSFORMS = {
+    "perf/field_cwv.json": lambda result: _transform_field_cwv(result, site),
+    "seo/wayback_history.json": _transform_wayback,
+}
 
 for rel, attr, kwargs, blk_reason in [
     ("perf/field_cwv.json", "fetch_psi", {"url": f"https://{site}/"}, "psi_unavailable"),
     ("security/waf_fingerprint.json", "fetch_waf_fingerprint", {"host": site}, "waf_fingerprint_unavailable"),
-    ("seo/wayback_history.json", "fetch_wayback_cdx", {"domain": site}, "wayback_unavailable"),
+    ("seo/wayback_history.json", "fetch_wayback_cdx", {"url_pattern": f"{site}/*"}, "wayback_unavailable"),
     ("seo/cc_crawl_snapshot.json", "fetch_common_crawl", {"domain": site}, "common_crawl_unavailable"),
 ]:
     fn = getattr(osf, attr, None)
     if not fn:
-        _emit(rel, None, f"{attr}_not_exported")
+        _emit_blk(rel, f"{attr}_not_exported")
         continue
     try:
-        _emit(rel, fn(**kwargs))
+        result = fn(**kwargs)
+        if rel in SHAPED_TRANSFORMS:
+            _emit_shaped(rel, SHAPED_TRANSFORMS[rel](result))
+        else:
+            _emit_ok(rel, result)
     except Exception as e:
         print(f"[run_audit] {attr} raised: {e}", file=sys.stderr)
-        _emit(rel, None, blk_reason)
+        _emit_blk(rel, blk_reason)
 PY
 else
     echo "[run_audit] open_sources_fetchers.py unavailable — BLK-PASS for open-sources artifacts" >&2

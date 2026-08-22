@@ -1,0 +1,38 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "crawl_and_platform_fingerprint",
+  "external_entities": [
+    {
+      "id": "E1",
+      "name": "Visitor browser"
+    },
+    {
+      "id": "E2",
+      "name": "Shoper platform backend (DCSaaS)"
+    },
+    {
+      "id": "E3",
+      "name": "3rd-party scripts / trackers found in crawl"
+    },
+    {
+      "id": "E4",
+      "name": "SSL Labs observed A/A grade"
+    }
+  ],
+  "data_stores": [
+    {
+      "name": "Shoper storefront DB (orders, B2B, reviews)",
+      "trust": "platform-managed"
+    }
+  ],
+  "software_asset_inventory": [
+    {
+      "name": "Shoper Modern 3.0 storefront",
+      "vendor": "Shoper S.A.",
+      "version_hint": "storefront theme Modern 3.0"
+    }
+  ]
+}

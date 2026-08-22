@@ -1,0 +1,55 @@
+%% dozameh.com -- Level-0/Level-1 combined DFD, outside_observer scope
+%% Numbering convention (Shostack S1): External entities E*, Processes P*(.n),
+%% Data stores DS*, Data flows DF*-a/b, Trust boundaries TB*.
+%% Elements built from externally-observable evidence are solid; elements that
+%% are inferred rather than directly observed are marked (assumed) and are
+%% tracked in security/assumption_log.json.
+flowchart LR
+    E1["E1: Site visitor / browser\n(prospective B2B customer)"]
+    E2["E2: Google Ads/Analytics/GTM\n(2 GTM containers + legacy UA)"]
+    E3["E3: Yandex Metrika + Webvisor\n(session-replay analytics)"]
+    E4["E4: Yandex Maps widget"]
+    E5["E5: Bitrix24 CRM widget\n(lead-form + site-button loaders)"]
+    E6["E6: Search engine crawlers"]
+    E7["E7: Let's Encrypt CA\n(cert issuance, out-of-band)"]
+
+    subgraph TB1["TB1: Public Internet <-> Origin (network boundary)"]
+        subgraph P1["P1: nginx 1.30.2 + MODX Revolution origin\n(single box, hoster.by shared hosting, no CDN/WAF)"]
+            P1_1["P1.1: MODX front-end controller\n(page render, PHP version suppressed here)"]
+            P1_2["P1.2: AjaxForm component\n/assets/components/ajaxform/action.php"]
+        end
+        subgraph TB3["TB3: Admin/role boundary"]
+            P2["P2: MODX Manager backend\n/manager/ (verified 200, login page)\n/connectors/ (verified 401, auth-gated)\ndiscloses PHP/7.2.34 (EOL) here"]
+        end
+        DS1["DS1: PHP session store\n(class: session-secret)"]
+        DS2["DS2: MODX content DB (assumed MySQL)\n(class: business content + PII -- assumed)"]
+    end
+
+    subgraph TB4["TB4: Browser-local storage boundary"]
+        DS3["DS3: Cookie jar (client-side)\n18 cookies observed, 10 first-party w/o Secure\n(class: quasi-identifiers + tracking)"]
+    end
+
+    subgraph TB2["TB2: Origin <-> third-party ad-tech/analytics/CRM\n(org boundary -- client-initiated, bypasses P1 entirely)"]
+        E2
+        E3
+        E4
+        E5
+    end
+
+    E1 -- "DF1-a: HTTPS GET (or unredirected HTTP GET, see SEC-NO-HTTPS-UPGRADE)" --> P1_1
+    P1_1 -- "DF1-b: HTML/CSS/JS + Set-Cookie: PHPSESSID (no Secure flag)" --> E1
+    E1 -- "DF2-a: POST name/phone/msg (assumed; not live-submitted this run)" --> P1_2
+    P1_2 -. "DF2-b: persist lead (assumed)" .-> DS2
+    P1_1 -- "DF7: session read/write" --> DS1
+    E1 <-- "DF8: cookie read/write (incl. 10 first-party analytics cookies, no Secure)" --> DS3
+    P1_1 -- "DF3: tag loader script (fires pre-consent)" --> E2
+    E1 -- "DF3b: direct browser->Google hit collection (bypasses origin)" --> E2
+    P1_1 -- "DF4: Metrika tag loader (fires pre-consent, Webvisor armed)" --> E3
+    E1 -- "DF4b: direct browser->Yandex hit + session-replay stream" --> E3
+    E1 -- "DF5: direct map tile/API load" --> E4
+    E1 -- "DF6: direct CRM widget loader + site-button" --> E5
+    E6 -- "DF9: crawl (robots.txt discloses /manager/, /core/, /mgr/, /connectors/)" --> P1_1
+    E7 -. "out-of-band: 90-day cert issuance/renewal" .-> P1
+
+    classDef assumed stroke-dasharray: 5 5
+    class P1_2,DS2 assumed

@@ -1,0 +1,29 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "dfd_stride_attack_tree_synthesis",
+  "note": "Manifest artifact consolidating the DFD-based threat model (Shostack) for the outside_observer scope of this run. This is deliberately an external/black-box threat model, not a full internal-architecture threat model -- items requiring owner knowledge (internal microservice topology, actual DB schema, deployment/IaC) are explicitly out of reach and logged in assumption_log.json rather than guessed. Per Shostack's own methodology, external/black-box DFDs are a legitimate and standard threat-modeling posture for third-party security assessments, not a degraded substitute -- this is why security cat1 (DFD/threat-model) is treated as producible in outside_observer mode by this run (via universe/detection_rules.json), rather than defaulting to BLK-OWNER as the bare CATEGORY_DEFAULTS fallback would.",
+  "companion_artifacts": {
+    "dfd_diagram": "security/dfd.mermaid",
+    "trust_boundaries": "security/trust_boundaries.json",
+    "asset_inventory": "security/asset_inventory.json",
+    "stride_per_element": "security/stride_per_element.json",
+    "attack_trees": "security/attack_trees.json",
+    "mitigations": "security/mitigations.json",
+    "assumption_log": "security/assumption_log.json"
+  },
+  "summary": {
+    "external_entities_count": 7,
+    "processes_count": 4,
+    "data_stores_count": 3,
+    "trust_boundaries_count": 4,
+    "data_flows_modeled": 9,
+    "elements_with_stride_pass": 8,
+    "attack_trees_rendered": 3,
+    "mitigations_defined": 16,
+    "assumption_log_entries": 5,
+    "dfd_numbering_convention": "Shostack S1 (E*, P*(.n), DS*, DF*-a/b, TB*) applied throughout"
+  }
+}

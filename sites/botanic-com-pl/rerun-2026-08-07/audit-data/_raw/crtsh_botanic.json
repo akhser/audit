@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "source": "crt.sh",
+  "url": "https://crt.sh/?q=botanic.com.pl&output=json",
+  "method": "GET",
+  "http_status": 404,
+  "body": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found on this server.</p>\n<hr>\n<address>Apache Server at crt.sh Port 443</address>\n</body></html>\n",
+  "error": "HTTP 404: Not Found",
+  "fetched_at": "2026-08-07T16:17:50.459318+00:00",
+  "cached": false
+}

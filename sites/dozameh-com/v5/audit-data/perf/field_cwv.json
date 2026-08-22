@@ -1,0 +1,8 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:32:31Z",
+  "source": "psi_unkeyed",
+  "url": "https://dozameh.com/",
+  "status": "BLK-PASS",
+  "reason": "psi_unavailable: HTTP 429: Too Many Requests"
+}

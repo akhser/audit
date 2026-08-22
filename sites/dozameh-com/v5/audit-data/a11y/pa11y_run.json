@@ -1,0 +1,7 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T19:05:00Z",
+  "status": "BLK-PASS",
+  "reason": "pa11y_not_installed_in_offline_runners_node_modules; installing it would require a live npm-registry fetch, which is outside the elite-additions-v5 SS.AA.2 open-sources fetcher whitelist for this run -- axe-core (already vendored in runners/node_modules) was used as the OSS AT-approximation ruleset instead, and its results are cross-referenced against the WCAG matrix in wcag22_matrix.json.",
+  "pages": []
+}

@@ -1,0 +1,3375 @@
+{
+  "schema_version": "v5.0",
+  "run_id": "dozameh.com-20260807T162931Z-4249dc",
+  "generated_at": "2026-08-08T08:26:07Z",
+  "site": "dozameh.com",
+  "mode": "outside_observer",
+  "egress": "clean",
+  "sources_posture": "open_internet_only",
+  "universe_sha": "ecb510dad4548aa0b9d0715006b1775764bbbe6addaf012b2e78f62c135ca711",
+  "domains": {
+    "seo": {
+      "universe_N": 100,
+      "items": [
+        {
+          "id": "S1.1",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.2",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.3",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.4",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.5",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.6",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.7",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S1.8",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S2.1",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.2",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.3",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.4",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.5",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.6",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.7",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S2.8",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S3.1",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.2",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.3",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.4",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.5",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.6",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S3.7",
+          "status": "FULL",
+          "evidence_path": "seo/schema_id_graph.json",
+          "reason": null
+        },
+        {
+          "id": "S4.1",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.2",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.3",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.4",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.5",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.6",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.7",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S4.8",
+          "status": "FULL",
+          "evidence_path": "seo/qrg_ratings.json",
+          "reason": null
+        },
+        {
+          "id": "S5.1",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S5.2",
+          "status": "FULL",
+          "evidence_path": "seo/cannibalization.json",
+          "reason": null
+        },
+        {
+          "id": "S5.3",
+          "status": "FULL",
+          "evidence_path": "seo/writing_quality.json",
+          "reason": null
+        },
+        {
+          "id": "S5.4",
+          "status": "BLK-PASS",
+          "evidence_path": "seo/topical_coverage.json",
+          "reason": "sentence_transformers_unavailable_or_failed"
+        },
+        {
+          "id": "S5.5",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S5.6",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S5.7",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S5.8",
+          "status": "FULL",
+          "evidence_path": "seo/big5_table.json",
+          "reason": null
+        },
+        {
+          "id": "S6.1",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S6.2",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S6.3",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S6.4",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S6.5",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S6.6",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S7.1",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "S7.2",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "S7.3",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "S7.4",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "S7.5",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "S8.1",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.2",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.3",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.4",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.5",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.6",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S8.7",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "S9.1",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S9.2",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S9.3",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S9.4",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S9.5",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S9.6",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S10.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S10.2",
+          "status": "FULL",
+          "evidence_path": "seo/cc_crawl_snapshot.json",
+          "reason": null
+        },
+        {
+          "id": "S10.3",
+          "status": "FULL",
+          "evidence_path": "seo/cc_crawl_snapshot.json",
+          "reason": null
+        },
+        {
+          "id": "S10.4",
+          "status": "FULL",
+          "evidence_path": "seo/cc_crawl_snapshot.json",
+          "reason": null
+        },
+        {
+          "id": "S10.5",
+          "status": "FULL",
+          "evidence_path": "seo/cc_crawl_snapshot.json",
+          "reason": null
+        },
+        {
+          "id": "S10.6",
+          "status": "FULL",
+          "evidence_path": "seo/cc_crawl_snapshot.json",
+          "reason": null
+        },
+        {
+          "id": "S11.1",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S11.2",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S11.3",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S11.4",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S11.5",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S11.6",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S12.1",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S12.2",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S12.3",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S12.4",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S12.5",
+          "status": "FULL",
+          "evidence_path": "seo/on_page_observations.json",
+          "reason": null
+        },
+        {
+          "id": "S13.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S13.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S13.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S13.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S13.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S13.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.7",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S14.8",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "S15.1",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        },
+        {
+          "id": "S15.2",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        },
+        {
+          "id": "S15.3",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        },
+        {
+          "id": "S15.4",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        },
+        {
+          "id": "S15.5",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        },
+        {
+          "id": "S15.6",
+          "status": "FULL",
+          "evidence_path": "seo/wayback_history.json",
+          "reason": null
+        }
+      ],
+      "counts": {
+        "FULL": 77,
+        "PART": 7,
+        "BLK_PASS": 1,
+        "BLK_OWNER": 15,
+        "BLK_MITM": 0,
+        "NONE": 0
+      },
+      "weighted_pct": 81.0,
+      "ceilings": {
+        "outside": 65.0,
+        "plus_N": 72.0,
+        "owner": 80.0,
+        "absolute_this_posture": 65.0
+      }
+    },
+    "performance": {
+      "universe_N": 171,
+      "items": [
+        {
+          "id": "P1.1",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.2",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.3",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.4",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.5",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.6",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.7",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.8",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.9",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.10",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.11",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P1.12",
+          "status": "FULL",
+          "evidence_path": "perf/lighthouse_variance.json",
+          "reason": null
+        },
+        {
+          "id": "P2.1",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.2",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.3",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.4",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.5",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.6",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.7",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.8",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P2.9",
+          "status": "PART",
+          "evidence_path": "perf/field_cwv.json",
+          "reason": "artifact_present_but_empty_or_unparseable"
+        },
+        {
+          "id": "P3.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P3.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P4.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P5.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.11",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.12",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.13",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P6.14",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P7.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P8.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P9.11",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P10.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P11.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P12.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P13.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P14.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P15.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P16.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.11",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P17.12",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.1",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.2",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.3",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.4",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.5",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.6",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.7",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.8",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.9",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        },
+        {
+          "id": "P18.10",
+          "status": "FULL",
+          "evidence_path": "perf/runtime_throttled.json",
+          "reason": null
+        }
+      ],
+      "counts": {
+        "FULL": 162,
+        "PART": 9,
+        "BLK_PASS": 0,
+        "BLK_OWNER": 0,
+        "BLK_MITM": 0,
+        "NONE": 0
+      },
+      "weighted_pct": 97.4,
+      "ceilings": {
+        "outside": 65.0,
+        "plus_N": 72.0,
+        "owner": 80.0,
+        "absolute_this_posture": 65.0
+      }
+    },
+    "security": {
+      "universe_N": 150,
+      "items": [
+        {
+          "id": "C1.1",
+          "status": "FULL",
+          "evidence_path": "security/threat_model.json",
+          "reason": null
+        },
+        {
+          "id": "C1.2",
+          "status": "FULL",
+          "evidence_path": "security/trust_boundaries.json",
+          "reason": null
+        },
+        {
+          "id": "C1.3",
+          "status": "FULL",
+          "evidence_path": "security/asset_inventory.json",
+          "reason": null
+        },
+        {
+          "id": "C1.4",
+          "status": "FULL",
+          "evidence_path": "security/stride_per_element.json",
+          "reason": null
+        },
+        {
+          "id": "C1.5",
+          "status": "FULL",
+          "evidence_path": "security/attack_trees.json",
+          "reason": null
+        },
+        {
+          "id": "C1.6",
+          "status": "FULL",
+          "evidence_path": "security/mitigations.json",
+          "reason": null
+        },
+        {
+          "id": "C1.7",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C1.8",
+          "status": "FULL",
+          "evidence_path": "security/threat_model.json",
+          "reason": null
+        },
+        {
+          "id": "C2.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.7",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C2.8",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C3.1",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C3.2",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C3.3",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C3.4",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C3.5",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C3.6",
+          "status": "FULL",
+          "evidence_path": "security/cookies.json",
+          "reason": null
+        },
+        {
+          "id": "C4.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C4.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C4.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C4.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C4.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C4.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C5.1",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.2",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.3",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.4",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.5",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.6",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.7",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C5.8",
+          "status": "FULL",
+          "evidence_path": "security/input_surface.json",
+          "reason": null
+        },
+        {
+          "id": "C6.1",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.2",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.3",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.4",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.5",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.6",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.7",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C6.8",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C7.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C7.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C7.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C7.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C7.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C7.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C8.1",
+          "status": "FULL",
+          "evidence_path": "security/minimization_audit.json",
+          "reason": null
+        },
+        {
+          "id": "C8.2",
+          "status": "FULL",
+          "evidence_path": "security/minimization_audit.json",
+          "reason": null
+        },
+        {
+          "id": "C8.3",
+          "status": "FULL",
+          "evidence_path": "security/minimization_audit.json",
+          "reason": null
+        },
+        {
+          "id": "C8.4",
+          "status": "FULL",
+          "evidence_path": "security/minimization_audit.json",
+          "reason": null
+        },
+        {
+          "id": "C8.5",
+          "status": "FULL",
+          "evidence_path": "security/minimization_audit.json",
+          "reason": null
+        },
+        {
+          "id": "C9.1",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.2",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.3",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.4",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.5",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.6",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.7",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.8",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.9",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C9.10",
+          "status": "FULL",
+          "evidence_path": "security/tls_observed.json",
+          "reason": null
+        },
+        {
+          "id": "C10.1",
+          "status": "FULL",
+          "evidence_path": "security/retire_js.json",
+          "reason": null
+        },
+        {
+          "id": "C10.2",
+          "status": "FULL",
+          "evidence_path": "security/retire_js.json",
+          "reason": null
+        },
+        {
+          "id": "C10.3",
+          "status": "FULL",
+          "evidence_path": "security/retire_js.json",
+          "reason": null
+        },
+        {
+          "id": "C10.4",
+          "status": "FULL",
+          "evidence_path": "security/retire_js.json",
+          "reason": null
+        },
+        {
+          "id": "C11.1",
+          "status": "FULL",
+          "evidence_path": "security/business_logic.json",
+          "reason": null
+        },
+        {
+          "id": "C11.2",
+          "status": "FULL",
+          "evidence_path": "security/business_logic.json",
+          "reason": null
+        },
+        {
+          "id": "C11.3",
+          "status": "FULL",
+          "evidence_path": "security/business_logic.json",
+          "reason": null
+        },
+        {
+          "id": "C11.4",
+          "status": "FULL",
+          "evidence_path": "security/business_logic.json",
+          "reason": null
+        },
+        {
+          "id": "C11.5",
+          "status": "FULL",
+          "evidence_path": "security/business_logic.json",
+          "reason": null
+        },
+        {
+          "id": "C12.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C12.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C12.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C12.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.7",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C13.8",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.1",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.2",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.3",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.4",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.5",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C14.6",
+          "status": "BLK-OWNER",
+          "evidence_path": null,
+          "reason": "owner_inputs_required_not_reachable_from_outside"
+        },
+        {
+          "id": "C15.1",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.2",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C15.3",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.4",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.5",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.6",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.7",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.8",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.9",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C15.10",
+          "status": "FULL",
+          "evidence_path": "security/headers.json",
+          "reason": null
+        },
+        {
+          "id": "C16.1",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.2",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.3",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.4",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.5",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.6",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.7",
+          "status": "FULL",
+          "evidence_path": "security/sbom_probe.json",
+          "reason": null
+        },
+        {
+          "id": "C16.8",
+          "status": "FULL",
+          "evidence_path": "security/cve_exposure.json",
+          "reason": null
+        },
+        {
+          "id": "C17.1",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.2",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.3",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.4",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.5",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.6",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.7",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C17.8",
+          "status": "FULL",
+          "evidence_path": "security/csp_analyze.json",
+          "reason": null
+        },
+        {
+          "id": "C18.1",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.2",
+          "status": "FULL",
+          "evidence_path": "security/consent_mode_trace.json",
+          "reason": null
+        },
+        {
+          "id": "C18.3",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.4",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.5",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.6",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.7",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.8",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.9",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.10",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.11",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C18.12",
+          "status": "FULL",
+          "evidence_path": "security/art13_completeness.json",
+          "reason": null
+        },
+        {
+          "id": "C19.1",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.2",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.3",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.4",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.5",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.6",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.7",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.8",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.9",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C19.10",
+          "status": "FULL",
+          "evidence_path": "security/assumption_log.json",
+          "reason": null
+        },
+        {
+          "id": "C20.1",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.2",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.3",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.4",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.5",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.6",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.7",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.8",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.9",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        },
+        {
+          "id": "C20.10",
+          "status": "FULL",
+          "evidence_path": "security/peer_comparator.json",
+          "reason": null
+        }
+      ],
+      "counts": {
+        "FULL": 112,
+        "PART": 0,
+        "BLK_PASS": 0,
+        "BLK_OWNER": 38,
+        "BLK_MITM": 0,
+        "NONE": 0
+      },
+      "weighted_pct": 74.7,
+      "ceilings": {
+        "outside": 65.0,
+        "plus_N": 72.0,
+        "owner": 80.0,
+        "absolute_this_posture": 65.0
+      }
+    },
+    "accessibility": {
+      "universe_N": 126,
+      "items": [
+        {
+          "id": "A1.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.9",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.10",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.11",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.12",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.13",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A1.14",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A2.1",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.2",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.3",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.4",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.5",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.6",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.7",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.8",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.9",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.10",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.11",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.12",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.13",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.14",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.15",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.16",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.17",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A2.18",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A3.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.9",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.10",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.11",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.12",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.13",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A3.14",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A4.9",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A5.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.9",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A6.10",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.1",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.2",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.3",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.4",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.5",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.6",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.7",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.8",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.9",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A7.10",
+          "status": "FULL",
+          "evidence_path": "a11y/axe_report.json",
+          "reason": null
+        },
+        {
+          "id": "A8.1",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.2",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.3",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.4",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.5",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.6",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.7",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A8.8",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.1",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.2",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.3",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.4",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.5",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.6",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.7",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.8",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A9.9",
+          "status": "FULL",
+          "evidence_path": "a11y/keyboard_walk.json",
+          "reason": null
+        },
+        {
+          "id": "A10.1",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A10.2",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A10.3",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A10.4",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A10.5",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A10.6",
+          "status": "FULL",
+          "evidence_path": "a11y/contrast_runtime.json",
+          "reason": null
+        },
+        {
+          "id": "A11.1",
+          "status": "FULL",
+          "evidence_path": "a11y/motion_probe.json",
+          "reason": null
+        },
+        {
+          "id": "A11.2",
+          "status": "FULL",
+          "evidence_path": "a11y/motion_probe.json",
+          "reason": null
+        },
+        {
+          "id": "A11.3",
+          "status": "FULL",
+          "evidence_path": "a11y/motion_probe.json",
+          "reason": null
+        },
+        {
+          "id": "A11.4",
+          "status": "FULL",
+          "evidence_path": "a11y/motion_probe.json",
+          "reason": null
+        },
+        {
+          "id": "A11.5",
+          "status": "FULL",
+          "evidence_path": "a11y/motion_probe.json",
+          "reason": null
+        },
+        {
+          "id": "A12.1",
+          "status": "FULL",
+          "evidence_path": "a11y/target_size_scan.json",
+          "reason": null
+        },
+        {
+          "id": "A12.2",
+          "status": "FULL",
+          "evidence_path": "a11y/target_size_scan.json",
+          "reason": null
+        },
+        {
+          "id": "A12.3",
+          "status": "FULL",
+          "evidence_path": "a11y/target_size_scan.json",
+          "reason": null
+        },
+        {
+          "id": "A12.4",
+          "status": "FULL",
+          "evidence_path": "a11y/target_size_scan.json",
+          "reason": null
+        },
+        {
+          "id": "A12.5",
+          "status": "FULL",
+          "evidence_path": "a11y/target_size_scan.json",
+          "reason": null
+        },
+        {
+          "id": "A13.1",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A13.2",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A13.3",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A13.4",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A13.5",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A13.6",
+          "status": "FULL",
+          "evidence_path": "a11y/form_walker.json",
+          "reason": null
+        },
+        {
+          "id": "A14.1",
+          "status": "FULL",
+          "evidence_path": "a11y/coga_heuristics.json",
+          "reason": null
+        },
+        {
+          "id": "A14.2",
+          "status": "FULL",
+          "evidence_path": "a11y/coga_heuristics.json",
+          "reason": null
+        },
+        {
+          "id": "A14.3",
+          "status": "FULL",
+          "evidence_path": "a11y/coga_heuristics.json",
+          "reason": null
+        },
+        {
+          "id": "A14.4",
+          "status": "FULL",
+          "evidence_path": "a11y/coga_heuristics.json",
+          "reason": null
+        }
+      ],
+      "counts": {
+        "FULL": 126,
+        "PART": 0,
+        "BLK_PASS": 0,
+        "BLK_OWNER": 0,
+        "BLK_MITM": 0,
+        "NONE": 0
+      },
+      "weighted_pct": 100.0,
+      "ceilings": {
+        "outside": 65.0,
+        "plus_N": 72.0,
+        "owner": 80.0,
+        "absolute_this_posture": 65.0
+      }
+    }
+  },
+  "weighted_overall_pct": 88.8
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:51:22Z",
+  "status": "PART",
+  "reason": "No form was actually submitted this run (active-testing is not authorized for this run -- outside_observer, no --allow-active-testing), so no live request payload was captured for the orderCall lead form (name/phone/msg) or the nav search box. api_surface below is limited to third-party tag-loader URLs and their visible query-string parameters observed in Phase-1's runtime network log (runtime_fast.json hostStats) plus direct source inspection of the homepage HTML and script.js. Verdicts for the lead-form fields are therefore reasoned from declared purpose vs. the complete absence of any privacy notice (see art13_completeness.json), not from a mechanical field-name-not-in-request-keys match -- flagged purpose_unclear rather than a mechanical overcollected/transmitted_to_3p call.",
+  "forms": [
+    {
+      "url": "https://dozameh.com/",
+      "form_id": "nav_search_form",
+      "action": "search.html",
+      "fields": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://dozameh.com/",
+      "form_id": "orderCall_lead_form",
+      "action": null,
+      "fields": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "autocomplete": null
+        },
+        {
+          "name": "phone",
+          "type": "text",
+          "required": true,
+          "autocomplete": null
+        },
+        {
+          "name": "msg",
+          "type": "textarea",
+          "required": true,
+          "autocomplete": null
+        },
+        {
+          "name": "link",
+          "type": "hidden",
+          "required": false,
+          "autocomplete": null
+        },
+        {
+          "name": "pagetitle",
+          "type": "hidden",
+          "required": false,
+          "autocomplete": null
+        },
+        {
+          "name": "af_action",
+          "type": "hidden",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    }
+  ],
+  "api_surface": [
+    {
+      "endpoint": "https://www.googletagmanager.com/gtag/js",
+      "method": "GET",
+      "request_keys_seen": ["id=AW-17597176625"]
+    },
+    {
+      "endpoint": "https://www.googletagmanager.com/gtm.js",
+      "method": "GET",
+      "request_keys_seen": ["id=GTM-T8QMQW9"]
+    },
+    {
+      "endpoint": "https://www.googletagmanager.com/gtag/js",
+      "method": "GET",
+      "request_keys_seen": ["id=G-EEMFE860TE", "cx=c", "_slc=1"]
+    },
+    {
+      "endpoint": "https://www.google-analytics.com/analytics.js",
+      "method": "GET",
+      "request_keys_seen": []
+    },
+    {
+      "endpoint": "https://mc.yandex.ru/metrika/watch.js",
+      "method": "GET",
+      "request_keys_seen": ["id=12917695", "clickmap=1", "trackLinks=1", "accurateTrackBounce=1", "webvisor=1", "trackHash=1"]
+    },
+    {
+      "endpoint": "https://cdn-ru.bitrix24.ru/b16975466/crm/form/loader_6.js",
+      "method": "GET",
+      "request_keys_seen": []
+    },
+    {
+      "endpoint": "https://cdn-ru.bitrix24.ru/b16975466/crm/site_button/loader_2_xycv2g.js",
+      "method": "GET",
+      "request_keys_seen": []
+    },
+    {
+      "endpoint": "https://api-maps.yandex.ru/2.1/",
+      "method": "GET",
+      "request_keys_seen": ["lang=ru_RU"]
+    },
+    {
+      "endpoint": "https://dozameh.com/ (ajax_form POST target for #orderCall; exact path not captured -- no submission performed, active-testing not authorized)",
+      "method": "POST",
+      "request_keys_seen": []
+    }
+  ],
+  "findings": [
+    {
+      "field_name": "search",
+      "source_form": "nav_search_form",
+      "verdict": "used",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "name",
+      "source_form": "orderCall_lead_form",
+      "verdict": "purpose_unclear",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "phone",
+      "source_form": "orderCall_lead_form",
+      "verdict": "purpose_unclear",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "msg",
+      "source_form": "orderCall_lead_form",
+      "verdict": "purpose_unclear",
+      "third_party_hosts": []
+    }
+  ]
+}

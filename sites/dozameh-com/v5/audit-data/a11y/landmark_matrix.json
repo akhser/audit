@@ -1,0 +1,92 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:46:58Z",
+  "status": "FULL",
+  "landmark_keys": [
+    "banner",
+    "navigation",
+    "main",
+    "contentinfo",
+    "search",
+    "complementary"
+  ],
+  "matrix": [
+    {
+      "template": "home_mobile",
+      "template_label": "home",
+      "url": "https://dozameh.com/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "category_mobile",
+      "template_label": "category (products index)",
+      "url": "https://dozameh.com/products/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "filtered_category_mobile",
+      "template_label": "subcategory (drobilki)",
+      "url": "https://dozameh.com/products/drobilki/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "product_mobile",
+      "template_label": "product detail",
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "other",
+      "template_label": "contact/order form",
+      "url": "https://dozameh.com/contacts.html",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "other",
+      "template_label": "blog/info (news)",
+      "url": "https://dozameh.com/news/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    },
+    {
+      "template": "other",
+      "template_label": "404 (nonexistent path)",
+      "url": "https://dozameh.com/this-page-does-not-exist-a11y-audit-404test",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": false
+    }
+  ]
+}

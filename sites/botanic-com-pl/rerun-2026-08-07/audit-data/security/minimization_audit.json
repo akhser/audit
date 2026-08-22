@@ -1,0 +1,201 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "PART",
+  "reason": "api_surface is limited to endpoints concretely observed in fetched HTML (GA4/GTM loaders, the sitemap console endpoint) — no form was actually submitted (§N active-testing not enabled this run), so real request payload keys for the newsletter/contact forms were not captured; 'transmitted_to_3p' verdicts below are inferred from GA4/GTM presence on the same templates, not from an observed network payload containing the field value.",
+  "forms": [
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "home_mobile_form_0",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": "off"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "home_mobile_form_1",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "home_mobile_form_2",
+      "action": null,
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "form_id": "category_mobile_form_0",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": "off"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "form_id": "category_mobile_form_1",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "form_id": "category_mobile_form_2",
+      "action": null,
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "form_id": "product_mobile_form_0",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": "off"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "form_id": "product_mobile_form_1",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "form_id": "product_mobile_form_2",
+      "action": null,
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "form_id": "cart_mobile_form_0",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": "off"
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "form_id": "cart_mobile_form_1",
+      "action": "/pl/s",
+      "fields": [
+        {
+          "name": "search",
+          "type": "search",
+          "required": false,
+          "autocomplete": null
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "form_id": "cart_mobile_form_2",
+      "action": null,
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "autocomplete": null
+        }
+      ]
+    }
+  ],
+  "api_surface": [
+    {
+      "endpoint": "https://www.googletagmanager.com/gtag/js",
+      "method": "GET",
+      "request_keys_seen": [
+        "id=G-59ZWDP9ZH4"
+      ]
+    },
+    {
+      "endpoint": "https://www.googletagmanager.com/gtm.js",
+      "method": "GET",
+      "request_keys_seen": [
+        "id=GTM-T8QMQW9"
+      ]
+    },
+    {
+      "endpoint": "https://botanic.com.pl/console/integration/execute/name/GoogleSitemap",
+      "method": "GET",
+      "request_keys_seen": []
+    }
+  ],
+  "findings": [
+    {
+      "field_name": "search",
+      "source_form": "home_mobile_form_0",
+      "verdict": "used",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "email",
+      "source_form": "home_mobile_form_2",
+      "verdict": "transmitted_to_3p",
+      "third_party_hosts": [
+        "googletagmanager.com (GA4 measures form-adjacent page events, not field values directly observed)"
+      ]
+    }
+  ]
+}

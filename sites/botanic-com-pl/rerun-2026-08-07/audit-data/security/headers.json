@@ -1,0 +1,51 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:21Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "mozilla_observatory_v2_live_plus_securityheaders_com_live",
+  "note": "Mozilla Observatory v2 grade F/0 live (2026-08-07T16:17Z); securityheaders.com scrape; header names from Observatory response_headers.",
+  "snapshots": [
+    {
+      "label": "home",
+      "url": "https://botanic.com.pl/",
+      "headers": {
+        "date": "Fri, 07 Aug 2026 16:17:31 GMT",
+        "x-fmc": "5",
+        "server": "DCSaaS/httpd",
+        "connection": "close",
+        "content-type": "text/html; charset=\"utf-8\"",
+        "x-powered-by": "DCSaaS",
+        "content-length": "98202",
+        "x-tracking-event": "8",
+        "x-tracking-object": "0",
+        "x-content-type-options": "nosniff",
+        "strict-transport-security": "max-age=60; includeSubdomains"
+      }
+    }
+  ],
+  "observatory_v2_summary": {
+    "grade": "F",
+    "score": 0,
+    "scanned_at": "2026-08-07T16:17:30.553Z",
+    "recommends_csp": "csp-not-implemented",
+    "csp_score_modifier": -25,
+    "cookies_result": "cookies-not-found",
+    "x_xss_result": null,
+    "hsts_result": null
+  },
+  "securityheaders_com_summary": {
+    "grade": "D",
+    "headers_seen": [
+      "Content-Security-Policy",
+      "Cross-Origin-Embedder-Policy",
+      "Cross-Origin-Opener-Policy",
+      "Cross-Origin-Resource-Policy",
+      "Permissions-Policy",
+      "Referrer-Policy"
+    ]
+  },
+  "finding_refs": [
+    "H1"
+  ]
+}

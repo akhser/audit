@@ -1,0 +1,314 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:12:45Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-necessary.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj tylko niezbędne",
+          "bounding_rect": {
+            "x": 19,
+            "y": 669,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-advanced.btn",
+          "role": "button",
+          "accessible_name": "Dostosuj zgody",
+          "bounding_rect": {
+            "x": 19,
+            "y": 725,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-all.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj wszystkie",
+          "bounding_rect": {
+            "x": 19,
+            "y": 781,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div>div.p>p>consents-show-privacy-policy.link",
+          "role": "button",
+          "accessible_name": "Więcej o plikach cookies przeczytasz w naszej Polityce prywatności.",
+          "bounding_rect": {
+            "x": 19,
+            "y": 603,
+            "w": 349,
+            "h": 39
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Kup Teraz",
+          "href": "#",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Sprawdź",
+          "href": "#",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Kup Teraz",
+          "href": "#",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Sprawdź",
+          "href": "#",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "pass",
+          "detail": "0/4 focusable elements had no visible focus indicator (outline:none + no box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "0 focused elements had zero-size bounding rect (possibly obscured or off-screen)."
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and wrapped after 4 stops — no trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "5 in-page skip/anchor link(s) found near top of DOM."
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-necessary.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj tylko niezbędne",
+          "bounding_rect": {
+            "x": 19,
+            "y": 669,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-advanced.btn",
+          "role": "button",
+          "accessible_name": "Dostosuj zgody",
+          "bounding_rect": {
+            "x": 19,
+            "y": 725,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-all.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj wszystkie",
+          "bounding_rect": {
+            "x": 19,
+            "y": 781,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div>div.p>p>consents-show-privacy-policy.link",
+          "role": "button",
+          "accessible_name": "Więcej o plikach cookies przeczytasz w naszej Polityce prywatności.",
+          "bounding_rect": {
+            "x": 19,
+            "y": 603,
+            "w": 349,
+            "h": 39
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Pomiń menu z kategoriami produktów",
+          "href": "#skip-side-menu-categories-1335",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "pass",
+          "detail": "0/4 focusable elements had no visible focus indicator (outline:none + no box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "0 focused elements had zero-size bounding rect (possibly obscured or off-screen)."
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and wrapped after 4 stops — no trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "2 in-page skip/anchor link(s) found near top of DOM."
+        }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-necessary.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj tylko niezbędne",
+          "bounding_rect": {
+            "x": 19,
+            "y": 669,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-advanced.btn",
+          "role": "button",
+          "accessible_name": "Dostosuj zgody",
+          "bounding_rect": {
+            "x": 19,
+            "y": 725,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-accept-all.btn",
+          "role": "button",
+          "accessible_name": "Zaakceptuj wszystkie",
+          "bounding_rect": {
+            "x": 19,
+            "y": 781,
+            "w": 352,
+            "h": 46
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div>div.p>p>consents-show-privacy-policy.link",
+          "role": "button",
+          "accessible_name": "Więcej o plikach cookies przeczytasz w naszej Polityce prywatności.",
+          "bounding_rect": {
+            "x": 19,
+            "y": 603,
+            "w": 349,
+            "h": 39
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "pass",
+          "detail": "0/4 focusable elements had no visible focus indicator (outline:none + no box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "0 focused elements had zero-size bounding rect (possibly obscured or off-screen)."
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and wrapped after 4 stops — no trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found near top of DOM."
+        }
+      ]
+    }
+  ]
+}

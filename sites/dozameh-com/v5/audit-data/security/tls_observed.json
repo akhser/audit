@@ -1,0 +1,80 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:18:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "openssl_s_client_multi_probe_plus_ssl_labs_plus_crtsh_plus_dns",
+  "note": "No schema registered for tls_observed.json (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat6 and cat9). §0.A MITM probe result is authoritative here: issuer independently confirmed via local openssl s_client AND via the Playwright CDP securityDetailsByHost capture in runtime_fast.json -- both agree (Let's Encrypt / 'YR1'), neither matches any known corporate-MITM CA pattern (goskope.com/Netskope, zscaler.net, bluecoat.com, websense.com, or an internal-CA naming pattern). mitm_state=clean, consistent with mode_declaration.json.",
+  "host": "dozameh.com",
+  "port": 443,
+  "mitm_probe": {
+    "observed_issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "observed_subject": "CN=dozameh.com",
+    "expected_ca_family": "any well-known public CA (no target-specific pin required for a shared-hosting SME site)",
+    "corporate_mitm_pattern_match": false,
+    "cdp_sct_cross_check": "runtime_fast.json securityDetailsByHost.dozameh.com.issuer = 'YR1', matches",
+    "verdict": "clean -- no MITM-OBSCURED labeling applied to any finding below"
+  },
+  "certificate": {
+    "subject_cn": "dozameh.com",
+    "san_entries": ["dozameh.com", "www.dozameh.com"],
+    "issuer_cn": "YR1 (Let's Encrypt)",
+    "not_before": "2026-07-04T05:19:43Z",
+    "not_after": "2026-10-02T05:19:42Z",
+    "lifetime_days": 90,
+    "signature_algorithm": "sha256WithRSAEncryption",
+    "public_key_algorithm": "rsaEncryption",
+    "public_key_size_bits": 2048,
+    "chain_length": 3,
+    "sct_embedded_count_openssl": 0,
+    "sct_embedded_count_cdp": 0,
+    "certificate_transparency_compliance_cdp": "unknown",
+    "cert_lifetime_roadmap_verdict": "green -- a 90-day cert already satisfies the CA/B Forum's <=100-day Mar-2027 target and is close to the <=47-day Mar-2029 target; 4+ years ahead of the mandatory curve"
+  },
+  "protocol_matrix": {
+    "tls13": {"offered": true, "negotiated_cipher": "TLS_AES_256_GCM_SHA384", "handshake_completed": true},
+    "tls12": {"offered": true, "negotiated_cipher": "ECDHE-RSA-CHACHA20-POLY1305", "forward_secrecy": true, "handshake_completed": true},
+    "tls11": {"offered": false, "handshake_completed": false, "evidence": "openssl -tls1_1 returns Cipher is (NONE), no peer certificate available -- correctly rejected"},
+    "tls10": {"offered": false, "handshake_completed": false, "evidence": "openssl -tls1 returns Cipher is (NONE), no peer certificate available -- correctly rejected"}
+  },
+  "key_exchange_group_playwright_cdp": {
+    "dozameh_com": "X25519 (classical only, no post-quantum hybrid observed on the origin's own TLS 1.3 handshake)",
+    "third_party_google_hosts": "X25519MLKEM768 (post-quantum hybrid) observed on ajax.googleapis.com, www.google-analytics.com, www.googletagmanager.com -- Google's edge already negotiates PQ hybrid KEX with this Chromium build; the origin server (nginx 1.30.2 on shared hosting) does not."
+  },
+  "alpn": "h2",
+  "http3_quic": {"advertised": false, "evidence": "no alt-svc header on any response, no HTTPS/SVCB DNS record"},
+  "ocsp": {
+    "stapling_offered": false,
+    "evidence": "openssl -status returns 'OCSP response: no response sent'",
+    "interpretation": "Not stapled. Per Valsorda V2 (2026 benchmark), Let's Encrypt discontinued its OCSP responder in May 2025, so absent stapling here is expected/industry-wide rather than a site-specific misconfiguration; not weighted as a standalone negative finding."
+  },
+  "session_resumption_probe": {
+    "method": "dual handshake, first-connection TLS 1.3 session ticket saved, second connection 62s later presented the saved ticket",
+    "handshake_1_ticket_lifetime_hint_s": 300,
+    "handshake_2_result": "Reused, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384 -- resumption succeeded",
+    "handshake_2_ticket_lifetime_hint_s": 237,
+    "raw_ticket_files_byte_identical": false,
+    "interpretation": "TLS 1.3 always issues a fresh NewSessionTicket with a random per-ticket nonce on every connection by design (RFC 8446 §4.6.1), so byte-differing ticket files do NOT by themselves indicate STEK rotation -- that comparison method (naive hash-diff, as v6 D3 prose literally describes) is unreliable for TLS 1.3 and this is flagged rather than silently trusted. What IS a reliable signal here is that resumption succeeded 62 seconds after issuance, meaning the server's ticket-encryption key was still valid across that window; a genuinely short observation window (62s) cannot establish the server's actual STEK rotation cadence (commonly hours), so this is recorded as informational only, not scored."
+  },
+  "cert_compression_rfc8879": {"observed": false},
+  "post_quantum_radar_fallback": {"attempted": false, "reason": "local openssl 1.1.1m has no PQ group support at all (not just 'did not negotiate'), so the negative result would not be informative; Cloudflare Radar cross-check was skipped for the origin since dozameh.com is not Cloudflare-fronted (see waf_fingerprint.json) and Radar's PQ-adoption endpoint is scoped to CF-observed traffic, not arbitrary origins."},
+  "crtsh": {
+    "unique_hostnames_observed": ["dozameh.com", "www.dozameh.com"],
+    "certificate_count_in_ct_logs": 108,
+    "interpretation": "Small, consistent CT footprint -- exactly the two hostnames actually served, no forgotten/orphaned subdomains, no wildcard cert history, no evidence of a shadow staging/dev subdomain leaking into CT logs."
+  },
+  "dns_transport_related": {
+    "caa_present": false,
+    "dnssec_signed": false,
+    "https_svcb_record_present": false,
+    "a_record": "87.232.64.131",
+    "aaaa_record": "2a0a:7d80:1:7::131",
+    "source": "raw/dns_probe.json"
+  },
+  "mtls_probe": {
+    "certificate_request_observed_in_handshake": false,
+    "method": "openssl s_client -msg (verbose handshake message trace), no client certificate presented",
+    "interpretation": "Server does not request a client certificate on the public HTTPS listener -- expected for a public marketing site with no mTLS-gated API."
+  },
+  "finding_refs": ["SEC-TLS-POSTURE-STRONG", "SEC-CAA-ABSENT", "SEC-DNSSEC-ABSENT"]
+}

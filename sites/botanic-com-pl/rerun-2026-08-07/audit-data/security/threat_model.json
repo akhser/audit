@@ -1,0 +1,19 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "outside_observer_synthesis",
+  "note": "Synthesis of Shostr building blocks from the observed platform (Shoper/DCSasi storefront, TLS A/A, Observatory grade F).",
+  "summary": {
+    "platform": "Shoper (DCSaaS) managed e-commerce",
+    "observed_tls_max": "1.3",
+    "observatory_grade": "F",
+    "observatory_score": 0,
+    "badges_ssl_labs": [
+      "A",
+      "A"
+    ],
+    "csp_missing": true
+  }
+}

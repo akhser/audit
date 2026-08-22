@@ -1,0 +1,228 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:55:00Z",
+  "status": "PART",
+  "reason": "QRG Page Quality (PQ) and Needs Met (NM) ratings rendered by the model against the 2024-03-05 Google Quality Rater Guidelines rubric, using the observable page content, JSON-LD, and structural facts collected live from the same 12-URL sample as seo/big5_table.json. This is a directional analyst rating, not a Google-internal rater score - PART because it covers a representative sample (12 of ~187 sitemap URLs), not the full site.",
+  "qrg_version": "2024-03-05",
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_desktop",
+      "assumed_query": "сельхозоборудование в беларуси купить",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "Real, verifiable NAP block present: street address (ul. Gorkogo 69, Grodno, 230029), 3 phone numbers, email - all rendered in raw HTML, not JS-injected",
+        "LocalBusiness JSON-LD present with geo coordinates and a Google Maps link, reinforcing the physical-business claim",
+        "Clear single-purpose value proposition ('exclusive official dealer of Dozamech in Belarus') stated in both title and H1",
+        "Full site navigation to 13+ product categories present in raw HTML, not hidden behind JS",
+        "Deducted from Highest: zero canonical tag; BreadcrumbList JSON-LD's second item is a phone number ('☎ +375 (29) 674-74-63') used as a breadcrumb label, not a real navigation node - a schema anti-pattern that would not appear on a Highest-tier implementation"
+      ],
+      "nm_rating": "HighlyMeets",
+      "nm_reasons": [
+        "Homepage immediately exposes the full category catalog (silos, feed lines, pelletizers, augers, dryers, crushers, mixers, spreaders, spare parts) matching a broad navigational/commercial browse intent",
+        "Contact/order path is one click away from every module on the page (phone numbers repeated in header and JSON-LD)",
+        "Manufacturer/dealer credential claim answers the implicit trust question a B2B buyer has before dialing",
+        "Does not fully meet because there is no price list, no comparison aid, and no clear 'start here' guidance for a first-time visitor unsure which of the 13 categories they need"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_desktop",
+      "assumed_query": "каталог сельхозоборудования",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "Main-content extraction yields only 51 words and a single detected sentence - effectively a bare tile grid with almost no unique descriptive copy",
+        "No canonical tag; meta description is present and reasonable (142 chars) but the on-page text does not support it",
+        "23 images with only 1 missing alt (good technically) but the images are category tiles, not informative content",
+        "Functions correctly as a navigational hub but adds no unique value beyond a directory listing"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Successfully lists all top-level product categories, satisfying a pure navigational 'show me everything you sell' intent",
+        "Provides no differentiation, buying guidance, or 'which category do I need' decision support for a query with commercial-investigation intent",
+        "No canonical means this exact URL is not guaranteed to be the version Google indexes for the catalog root, weakening its ability to rank for the head query at all"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "template": "category_desktop",
+      "assumed_query": "комбикормовая линия купить",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "662 words of substantive main-content copy explaining feed-line capacity tiers, components, and a price anchor ('от 15 000 BYN')",
+        "Includes an on-page FAQ section addressing real buyer questions (cost optimization, why choose a Polish manufacturer)",
+        "91 images cataloged with only 1 missing alt",
+        "Deducted from Highest: the FAQPage JSON-LD block on this exact page is broken (invalid JSON - see seo/schema_id_graph.json parse_errors), so none of that FAQ content is machine-readable to Google despite being well-written for humans; no canonical tag"
+      ],
+      "nm_rating": "HighlyMeets",
+      "nm_reasons": [
+        "Directly addresses commercial-investigation and transactional intent with capacity tiers, components list, and a starting price",
+        "FAQ content pre-answers common objections (cost, why this manufacturer) reducing pogo-sticking back to the SERP",
+        "Links onward to individual product/configuration pages for the next decision step",
+        "Slightly short of FullyMeets because the FAQ's structured-data breakage means AI Overviews / rich results cannot surface this page's own FAQ answers directly"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "template": "product_desktop",
+      "assumed_query": "комбикормовая линия до 4 т/ч купить минск",
+      "pq_rating": "High",
+      "pq_reasons": [
+        "246 words of genuine spec content: crusher power range, mixer homogeneity ratio, auger diameter/throughput, weighing-dispenser options, and an explicit starting price with VAT",
+        "Product JSON-LD present in raw HTML (not client-side-only) with brand, offers, and review/aggregateRating blocks",
+        "Deducted: Offer.price is literally \"0\" in the JSON-LD despite the visible copy stating „от 15 000 р. с НДС“ - a Product rich-result eligibility defect since Google requires a non-zero price; aggregateRating (5.0, 17 reviews) and the review block are IDENTICAL byte-for-byte to every other product page sampled (author name literally 'BelDozaMekh customers') - a templated/fabricated-looking rating pattern, not per-SKU review evidence",
+        "9 of 18 images (50%) missing alt text on this page specifically"
+      ],
+      "nm_rating": "HighlyMeets",
+      "nm_reasons": [
+        "Precisely matches a spec-specific transactional query with capacity, components, and price anchor",
+        "Clear phone/order CTA present",
+        "Does not reach FullyMeets because the price signal is contradictory between visible text (real number) and structured data (0), which is exactly the kind of inconsistency that erodes buyer and crawler trust simultaneously"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "template": "product_desktop",
+      "assumed_query": "зернодробилка всасывающая h-119 7.5 квт купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "Only 170 words of main content, and repeated_phrase_signal of 0.226 (highest of any sampled page) - almost a quarter of 3-word phrases repeat, consistent with templated spec-bullet boilerplate rather than unique per-model writing",
+        "Real spec data present (7.5 kW, separator, magnet trap, hose lengths) so not valueless, but thin relative to a page whose entire differentiator from 5 sibling pages is a single kW number",
+        "Same fabricated-looking aggregateRating (5.0/17, generic author) and Offer.price=\"0\" pattern as every other product page"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Matches the exact spec variant a buyer searching this kW rating would want",
+        "Because 6 near-identical H-119/N pages exist with almost the same copy (see seo/cannibalization.json), a buyer or crawler landing on the 'wrong' variant gets no in-page comparison to the other 5, and Google has to arbitrate ranking among 6 thin, similar pages for the shared head term",
+        "No canonical and no @id linkage back to a parent 'H-119 family' entity to signal the relationship explicitly"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "template": "product_desktop",
+      "assumed_query": "зернодробилка всасывающая h-119/1 11 квт купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "127 words - the thinnest of the three fetched H-119 variants",
+        "URL itself has a typo/inconsistency versus its siblings ('zernodrobilkavsasyvayushchaya' with no hyphen between the two words, vs '-vsasyvayushchaya-' elsewhere in the family) - a minor but real URL-hygiene defect",
+        "Meta description swaps in an unrelated product term ('Кормосмеситель' / feed-mixer) instead of the mill/crusher term used in the title and H1 - a copy-paste template error"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Still answers the specific spec query with the correct kW rating in title/H1",
+        "The meta-description mismatch (mentions a mixer, not a crusher) will produce a misleading SERP snippet, risking a pogo-stick click",
+        "Thin, templated content structurally identical to 5 siblings"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "template": "product_desktop",
+      "assumed_query": "зернодробилка всасывающая h-119/2 15 квт купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "168 words, same templated structure as its two siblings sampled",
+        "Product image path is a relative, unqualified URL ('photo/drobilki/119-2.jpg') while sibling pages use an absolute https:// image URL in the same JSON-LD field - an inconsistent implementation that risks the image not resolving in some structured-data consumers",
+        "Same fabricated-looking review/aggregateRating and price=0 pattern"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Matches the spec-exact query",
+        "Same family-fragmentation issue as its siblings reduces the odds any single H-119 page is the clear best answer for the shared head term 'зернодробилка h-119'"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "template": "product_desktop",
+      "assumed_query": "мини-комбикормовый завод комплектация 1 купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "132 words of main content plus a configuration diagram image; content is real but minimal per page",
+        "2 of 6 images (33%) missing alt text",
+        "Same templated aggregateRating/price=0 pattern as every other product on the site"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Names the exact configuration number a returning buyer or salesperson-shared link would target",
+        "For a new visitor comparing configurations 1 through 8, this page offers no comparison table or clear differentiator versus its 7 siblings beyond the diagram image - all 8 pages compete for the same 'мини-комбикормовый завод' head term (see seo/cannibalization.json)"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "template": "product_desktop",
+      "assumed_query": "мини-комбикормовый завод комплектация 2 купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "122 words - thinnest of the 3 fetched komplektatsiya pages",
+        "3 of 7 images (43%) missing alt text",
+        "Highest passive-voice heuristic reading among the 3 komplektatsiya pages sampled (11.1%), still moderate in absolute terms"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Same reasoning as komplektatsiya-1: answers the exact-configuration query but not the broader comparison-shopping intent",
+        "Thinnest content of its cluster, slightly weaker candidate to be Google's chosen canonical result among the 8 near-duplicates"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "template": "product_desktop",
+      "assumed_query": "мини-комбикормовый завод комплектация 3 купить",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "156 words, slightly fuller than siblings 1 and 2",
+        "URL itself drops a letter versus its siblings ('minikombikormovy' vs 'mini-kombikormovyy' elsewhere in the family) - the same URL-hygiene inconsistency pattern seen in the drobilki family",
+        "4 of 8 images (50%) missing alt text - highest of the three komplektatsiya pages sampled"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Answers the exact-configuration query",
+        "Same fragmentation-across-8-pages issue as siblings 1 and 2"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "template": "other",
+      "assumed_query": "технология производства комбикормов",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "274 words of genuinely informational content about the feed-production process and pelletizer role",
+        "No Article/BlogPosting JSON-LD at all (only the sitewide WebSite + LocalBusiness blocks) - no author, no datePublished, no dateModified, so there is no machine-readable freshness or authorship signal for an editorial page",
+        "44.4% passive-voice heuristic reading, the highest of any sampled page - consistent with an impersonal, process-description register rather than a first-hand, experience-based account",
+        "No visible author byline or credentials anywhere on the page"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Covers the core mechanics of feed production at a basic-to-intermediate depth, useful for an early-funnel informational query",
+        "Does not reach HighlyMeets: no publish/update date means a reader cannot judge whether the described equipment lineup is current, and the absence of author credentials weakens the expertise signal for what is otherwise a technical-authority opportunity"
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "template": "other",
+      "assumed_query": "белдозамех новости полного производственного цикла",
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "403 words, the longest main-content sample on the site, describing the company's move to full-cycle production",
+        "No NewsArticle/Article JSON-LD, no datePublished - a news item with no machine-readable date is a direct QDF (query-deserves-freshness) liability, since freshness is exactly what a 'news' template should signal",
+        "Promotional tone typical of a company PR post rather than independent reporting - acceptable for a company news section but not an authority signal beyond the brand itself"
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Fully answers 'what did BelDozaMeh announce' for a brand-navigational visitor already on the news section",
+        "Undated content means neither users nor Google can confirm recency, which matters specifically for a news template",
+        "No related/next article links observed in the sampled content, missing an opportunity to route engaged readers deeper into the news archive"
+      ],
+      "ymyl_flag": false
+    }
+  ]
+}

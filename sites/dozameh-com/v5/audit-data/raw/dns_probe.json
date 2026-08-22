@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-08-08T06:10:00Z",
+  "method": "tools/open_sources_fetchers.py::fetch_doh (resolver=google, dns.google/resolve) -- cloudflare-dns.com attempt failed with a local TLS trust-store error in this sandbox (SSL: CERTIFICATE_VERIFY_FAILED, unable to get local issuer certificate) so the fetcher's built-in Google DoH fallback path was used instead; a raw curl sanity-check against cloudflare-dns.com from the shell (outside the fetcher, not cached, not used as an evidentiary source) returned the same SPF answer, corroborating that the TLS failure is local-environment-specific and not a DNS discrepancy. All results below also cross-checked against a local `nslookup` (non-authoritative resolver) for the SPF/MX/NS/DMARC rows.",
+  "records": {
+    "A": [{"name": "dozameh.com.", "data": "87.232.64.131", "ttl": 3600}],
+    "AAAA": [{"name": "dozameh.com.", "data": "2a0a:7d80:1:7::131", "ttl": 3600}],
+    "TXT_SPF": {
+      "present": true,
+      "value": "v=spf1 ip4:93.125.99.130 +a +mx include:_spf.hoster.by ~all",
+      "qualifier": "~all (softfail)"
+    },
+    "TXT_DMARC": {
+      "queried_name": "_dmarc.dozameh.com",
+      "status_code": 3,
+      "status_meaning": "NXDOMAIN",
+      "present": false
+    },
+    "MX": [{"preference": 30, "exchange": "mailbe01.hoster.by"}],
+    "NS": ["ns1.hoster.by", "ns2.hoster.by"],
+    "CAA": {"present": false, "answer": null},
+    "DNSKEY": {"present": false, "answer": null, "interpretation": "no DNSSEC signing"},
+    "HTTPS_SVCB": {"present": false, "answer": null, "interpretation": "no HTTPS/SVCB resource record; no ECH config advertised via DNS, no HTTP/3 alt-svc advertised via DNS"}
+  },
+  "cross_checks": {
+    "www_ssllabs_ip_match": "SSL Labs endpoint IPs (2a0a:7d80:1:7:0:0:0:131 and 87.232.64.131) match the A/AAAA records resolved here -- single-origin hosting confirmed, no CDN edge IP.",
+    "reverse_dns_hint": "SSL Labs reports serverName shared-vh131-inf-pub-b1.hosterby.com for the IPv4 endpoint -- consistent with hoster.by shared hosting, matching the SPF include and MX/NS records."
+  }
+}

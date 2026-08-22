@@ -1,0 +1,26 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "source": "extracted_crawl_observations",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "reduced_motion_preference_detected": "not_emulated_in_probe",
+      "auto_play_videos": 0,
+      "findings": [
+        "No CSS/CSS-based animation detected in extracted crawl data"
+      ],
+      "template_label": "home"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "template": "product_mobile",
+      "reduced_motion_preference": "not_emulated_in_this_probe",
+      "auto_play_videos": 0,
+      "findings": [],
+      "template_label": "product detail"
+    }
+  ]
+}

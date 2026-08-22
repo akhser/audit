@@ -1,0 +1,65 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:17:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "direct_curl_header_dump_plus_html_meta_scan",
+  "note": "No schema registered for csp_analyze.json (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat17). No CSP exists in any form (header, Report-Only header, or <meta http-equiv> tag) across the 8 pages/paths fetched this run (home, 404, /manager/, /connectors/, /core/, http apex, https www, homepage source re-scanned for <meta http-equiv=\"Content-Security-Policy\">).",
+  "csp_header_present": false,
+  "csp_report_only_present": false,
+  "csp_meta_present": false,
+  "directives_observed": [],
+  "analysis": {
+    "class": "missing -- no script-src / default-src of any kind, effectively unrestricted script execution surface",
+    "has_nonce": false,
+    "nonce_count": 0,
+    "has_hash": false,
+    "has_strict_dynamic": false,
+    "has_unsafe_inline": null,
+    "has_unsafe_eval": null,
+    "has_trusted_types_directive": false,
+    "require_trusted_types_for_script": false,
+    "base_uri_present": false,
+    "base_uri_restrictive": false,
+    "object_src_restrictive": false,
+    "form_action_present": false,
+    "has_frame_ancestors": false,
+    "bypass_vectors": []
+  },
+  "nonce_uniqueness_check": {
+    "attempted": false,
+    "reason": "no_nonce_to_sample -- N=20 Shannon-entropy sampling (v6 Z1) is only meaningful when a CSP nonce exists; recorded as not-applicable rather than skipped-silently."
+  },
+  "trusted_types_policies_found_in_first_party_js": [],
+  "runtime_trusted_types_feature_support": {
+    "window_trustedTypes_available": true,
+    "source": "runtime_fast.json::representative_run.runtime.featureDetection.trustedTypes",
+    "interpretation": "The browser build supports the API; the site does not use it (no policy created, no CSP requiring it). Feature availability is not the same as enforcement."
+  },
+  "base_tag": {
+    "present": true,
+    "href": "https://dozameh.com/",
+    "risk_note": "A <base href> pointing at the canonical origin is benign by itself, but in the total absence of a base-uri CSP directive, any future XSS could rewrite it to redirect all relative-URL script/link/form loads to an attacker-controlled origin. This is a latent amplifier for SEC-SUPPLY-BOOTSTRAP-XSS / SEC-SUPPLY-JQUERY-XSS, not a standalone finding."
+  },
+  "meta_charset": "utf-8",
+  "utf7_bom_present": false,
+  "xcto_nosniff": false,
+  "charset_declared_in_header": true,
+  "charset_declared_in_meta": true,
+  "charset_mismatch_header_vs_meta": false,
+  "target_blank_scan": {
+    "note": "Homepage HTML re-scanned for target=\"_blank\" anchors without rel=\"noopener\"/\"noreferrer\" (Zalewski Z4, v6 Block G.8).",
+    "target_blank_total": 6,
+    "target_blank_with_noopener": 0,
+    "reverse_tabnabbing_candidates": 6,
+    "destinations": [
+      "WhatsApp click handler (2x, href not captured in this grep pass -- onclick GA/Metrika event tracking present)",
+      "https://www.youtube.com/channel/UCtJMLt0egIDqn1mzD7Yxknw/feed?activity_view=3",
+      "https://www.google.com/maps/place/... (rel=nofollow, but nofollow does not add noopener)",
+      "https://dev.grizzly.by/ (site-developer credit link)",
+      "https://seo.grizzly.by/uslugi/audit.html (site-developer credit link)"
+    ],
+    "interpretation": "All 6 target=_blank anchors lack rel=\"noopener\"/\"noreferrer\". Exploitability is currently low (all 6 destinations are either large reputable platforms -- Google/YouTube/WhatsApp -- or the site developer's own domains, none plausibly attacker-controlled today), but the pattern gives any of those destinations, or any future compromise of them, window.opener access back to the dozameh.com tab (able to navigate it via window.opener.location). Cheap, zero-risk fix."
+  },
+  "finding_refs": ["SEC-HEADERS-MISSING", "SEC-TRUSTEDTYPES-NOT-ENFORCED", "SEC-REVERSE-TABNABBING"]
+}

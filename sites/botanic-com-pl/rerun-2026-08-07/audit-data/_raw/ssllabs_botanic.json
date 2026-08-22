@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "source": "ssl_labs",
+  "url": "https://api.ssllabs.com/api/v3/analyze?host=botanic.com.pl&publish=off&fromCache=on&maxAge=24",
+  "method": "GET",
+  "http_status": 200,
+  "error": null,
+  "fetched_at": "2026-08-07T16:22:24.023367+00:00",
+  "cached": false,
+  "body": {
+    "host": "botanic.com.pl",
+    "port": 443,
+    "protocol": "http",
+    "isPublic": false,
+    "status": "READY",
+    "startTime": 1786119472954,
+    "testTime": 1786119673855,
+    "engineVersion": "2.4.2",
+    "criteriaVersion": "2009q",
+    "endpoints": [
+      {
+        "ipAddress": "77.79.221.151",
+        "serverName": "ip-151.net-77-79-221-0.eco.atman.pl",
+        "statusMessage": "Ready",
+        "grade": "A",
+        "gradeTrustIgnored": "A",
+        "hasWarnings": false,
+        "isExceptional": false,
+        "progress": 100,
+        "duration": 100489,
+        "delegation": 1
+      },
+      {
+        "ipAddress": "77.79.221.183",
+        "serverName": "ip-183.net-77-79-221-0.eco.atman.pl",
+        "statusMessage": "Ready",
+        "grade": "A",
+        "gradeTrustIgnored": "A",
+        "hasWarnings": false,
+        "isExceptional": false,
+        "progress": 100,
+        "duration": 99497,
+        "delegation": 1
+      }
+    ]
+  }
+}

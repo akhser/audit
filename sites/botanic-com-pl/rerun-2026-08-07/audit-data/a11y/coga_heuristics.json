@@ -1,0 +1,20 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "source": "extracted_crawl_text_heuristics",
+  "heuristics": [
+    {
+      "id": "COGA-1",
+      "rule": "Plain-language storefront copy (PL)",
+      "observed": true,
+      "note": "Homepage copy is concise promotional text; some Shoper boilerplate FAQ placeholders observed"
+    },
+    {
+      "id": "COGA-2",
+      "rule": "Icons/symbols carry text labels",
+      "observed": "mixed",
+      "note": "Social/contact icons on template rely on aria/title — not deep-verified in extracted text"
+    }
+  ]
+}

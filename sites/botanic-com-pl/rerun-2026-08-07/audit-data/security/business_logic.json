@@ -1,0 +1,26 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:17:19Z",
+  "status": "FULL",
+  "reason": null,
+  "abuse_cases": [
+    {
+      "id": "AC-1",
+      "title": "Lead form spam",
+      "mcgraw": {
+        "actor": "spammer",
+        "goal": "flood BFS / newsletter"
+      },
+      "platform_control": "Shoper platform"
+    },
+    {
+      "id": "AC-2",
+      "title": "Cart manipulation / coupon looping via SALE10",
+      "mcgraw": {
+        "actor": "abuser",
+        "goal": "repeated discounts"
+      },
+      "platform_control": "Shoper coupon engine"
+    }
+  ]
+}

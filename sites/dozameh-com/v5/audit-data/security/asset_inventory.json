@@ -1,0 +1,65 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:23:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "dfd_derivation",
+  "note": "No schema registered (not a gate_check.py blocking gate; feeds security cat1 via detection_rules.json override). Shostack S5 data-classification tags on every data store; process/external-entity assets listed for completeness.",
+  "external_entities": [
+    {"id": "E1", "name": "Site visitor / browser", "trust_level": "untrusted"},
+    {"id": "E2", "name": "Google Ads/Analytics/GTM", "trust_level": "trusted_3rd_party_processor (undeclared to visitors)"},
+    {"id": "E3", "name": "Yandex Metrika + Webvisor", "trust_level": "trusted_3rd_party_processor (undeclared to visitors; session-replay class)"},
+    {"id": "E4", "name": "Yandex Maps widget", "trust_level": "trusted_3rd_party_embed (undeclared to visitors)"},
+    {"id": "E5", "name": "Bitrix24 CRM widget", "trust_level": "trusted_3rd_party_processor (undeclared to visitors; receives lead-form-adjacent data)"},
+    {"id": "E6", "name": "Search engine crawlers", "trust_level": "semi_trusted"},
+    {"id": "E7", "name": "Let's Encrypt CA", "trust_level": "trusted_root_of_trust"}
+  ],
+  "processes": [
+    {"id": "P1", "name": "nginx 1.30.2 + MODX Revolution origin", "confidence": "observed (Server + X-Powered-By headers)"},
+    {"id": "P1.1", "name": "MODX front-end controller", "confidence": "observed"},
+    {"id": "P1.2", "name": "AjaxForm component action.php", "confidence": "observed (action URL present in fetched JS; live submission not performed)"},
+    {"id": "P2", "name": "MODX Manager backend", "confidence": "observed (200 on /manager/, 401 on /connectors/, PHP/7.2.34 disclosed on both)"}
+  ],
+  "data_stores": [
+    {
+      "id": "DS1",
+      "name": "PHP session store (backs PHPSESSID)",
+      "classification": "session-secret",
+      "stride_weight_emphasis": ["T", "I", "D"],
+      "confidence": "observed (Set-Cookie behaviour, 7-day Max-Age)"
+    },
+    {
+      "id": "DS2",
+      "name": "MODX content database (assumed MySQL, standard MODX Revolution architecture)",
+      "classification": "business_content + PII (assumed: lead-form submissions if persisted server-side)",
+      "stride_weight_emphasis": ["T", "R", "I", "D"],
+      "confidence": "assumed -- see security/assumption_log.json A1; not directly observed, no owner/DB access, no live form submission this run"
+    },
+    {
+      "id": "DS3",
+      "name": "Browser-side cookie jar",
+      "classification": "quasi-identifiers + tracking (18 cookies: 10 first-party analytics/session, 8 third-party Yandex)",
+      "stride_weight_emphasis": ["I", "D"],
+      "confidence": "observed (Playwright context.cookies() live capture)"
+    }
+  ],
+  "software_asset_inventory": [
+    {"name": "nginx", "version": "1.30.2", "role": "web_server", "eol_status": "current (2026 release line)"},
+    {"name": "MODX Revolution", "version": "not_disclosed (no version string found in HTML/manager login page)", "role": "cms"},
+    {"name": "PHP", "version": "7.2.34", "role": "language_runtime", "eol_status": "EOL 2020-11-30 (~5.7 years unpatched as of this audit) -- SEC-PHP-EOL-DISCLOSED"},
+    {"name": "jQuery", "version": "1.12.4", "role": "client_js_library", "eol_status": "unmaintained; 4 known CVEs"},
+    {"name": "Bootstrap", "version": "3.3.7", "role": "client_css_js_framework", "eol_status": "project EOL July 2019; 7 known CVEs"},
+    {"name": "html5shiv", "version": "3.7.3", "role": "client_js_polyfill", "eol_status": "unmaintained since ~2015 (IE<=8 polyfill, no longer needed for any real 2026 traffic)"},
+    {"name": "respond.js", "version": "1.4.2", "role": "client_js_polyfill", "eol_status": "unmaintained since ~2015"},
+    {"name": "Owl Carousel", "version": "2.2.1", "role": "client_js_widget", "eol_status": "unmaintained project, no known CVEs"},
+    {"name": "Fancybox", "version": "3.3.5", "role": "client_js_widget", "eol_status": "superseded by Fancybox 4/5, no known CVEs at 3.3.5"},
+    {"name": "jquery.wmuSlider", "version": "2.1", "role": "client_js_widget", "eol_status": "unknown (niche plugin)"}
+  ],
+  "hosting_asset": {
+    "provider": "hoster.by (shared hosting)",
+    "reverse_dns": "shared-vh131-inf-pub-b1.hosterby.com",
+    "cdn_waf": "none detected (security/waf_fingerprint.json)",
+    "ip_v4": "87.232.64.131",
+    "ip_v6": "2a0a:7d80:1:7::131"
+  }
+}

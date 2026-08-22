@@ -1,0 +1,22 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:51:22Z",
+  "status": "FULL",
+  "reason": "Phase-1's runtime_fast.json/runtime_throttled.json did not capture window.dataLayer (no 'dataLayer' or 'consent' string appears in either artifact), so this trace was originally produced (interrupted pass) by direct inspection of the live page source: the homepage's inline gtag bootstrap and the separately fetched assets/templates/js/script.js were read verbatim, finding no gtag('consent', ...) call anywhere. This pass adds independent live corroboration: runners/consent_probe.js (a Playwright script already present in the repo, not previously executed) was run against https://dozameh.com/ this cycle -- it installs an init-script that wraps window.dataLayer.push BEFORE any page script runs, then loads the real homepage and watches for 1.2s, then attempts to click a consent-accept button (none found -- _debug_clicked_accept:false, confirming no consent UI exists to click at all). Result: zero consent events captured, ads_fired_before_update=true, analytics_fired_before_update=true -- identical verdict to the static-source-read method, now backed by a live dynamic trace. Raw output archived at raw/consent_probe_live.json.",
+  "pages": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_mobile",
+      "consent_events": [],
+      "verdicts": {
+        "has_default_before_update": false,
+        "ad_storage_default": null,
+        "analytics_storage_default": null,
+        "ad_user_data_declared": false,
+        "ad_personalization_declared": false,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      }
+    }
+  ]
+}

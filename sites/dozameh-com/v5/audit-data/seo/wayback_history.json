@@ -1,0 +1,3042 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:32:37Z",
+  "source": "web.archive.org",
+  "status": "FULL",
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "timestamps": [
+        "20190109193341",
+        "20190717012616",
+        "20190717135714",
+        "20190820192625",
+        "20190915131417",
+        "20191016082228",
+        "20191120154936",
+        "20191210220400",
+        "20200804113505",
+        "20200921130104",
+        "20210302015818",
+        "20210623025436",
+        "20210623025436",
+        "20210801174727",
+        "20211225080526",
+        "20220331004830",
+        "20220808135139",
+        "20230610041136",
+        "20230610041530",
+        "20230714084915",
+        "20230927221205",
+        "20231203043134",
+        "20231206145151",
+        "20240228031839",
+        "20240413131521",
+        "20240523001310",
+        "20240614222945",
+        "20240909130947",
+        "20241001202836",
+        "20241122112214",
+        "20241122123923",
+        "20241224140647",
+        "20250303185849",
+        "20250304010453",
+        "20250420133358",
+        "20250508071903",
+        "20250712040203",
+        "20251108160413",
+        "20251212162400",
+        "20260117165138",
+        "20260201013113",
+        "20260210001459"
+      ],
+      "first_seen": "20190109193341",
+      "last_seen": "20260210001459",
+      "snapshots_count": 42,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "unk"
+      ]
+    },
+    {
+      "url": "http://dozameh.com:80/",
+      "timestamps": [
+        "20190214094124",
+        "20190416170307",
+        "20190616121848",
+        "20190818021920"
+      ],
+      "first_seen": "20190214094124",
+      "last_seen": "20190818021920",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://www.dozameh.com/",
+      "timestamps": [
+        "20210925223601",
+        "20231031004139",
+        "20240319193347",
+        "20240630110903",
+        "20240713205636"
+      ],
+      "first_seen": "20210925223601",
+      "last_seen": "20240713205636",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200,
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/",
+      "timestamps": [
+        "20211201065449",
+        "20230714084757",
+        "20230714084829",
+        "20240319193349",
+        "20240319210002",
+        "20240713205637",
+        "20240909160853",
+        "20250303185848",
+        "20250303210823",
+        "20251017095535",
+        "20260201013112",
+        "20260513061347"
+      ],
+      "first_seen": "20211201065449",
+      "last_seen": "20260513061347",
+      "snapshots_count": 12,
+      "status_codes_seen": [
+        200,
+        301
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "unk"
+      ]
+    },
+    {
+      "url": "https://www.dozameh.com/",
+      "timestamps": [
+        "20240629081816",
+        "20240713205630",
+        "20240909084934",
+        "20250104190747",
+        "20250303185848"
+      ],
+      "first_seen": "20240629081816",
+      "last_seen": "20250303185848",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200,
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/ai-plugin.json",
+      "timestamps": [
+        "20230610040927",
+        "20230714185021",
+        "20231203043529",
+        "20241001212921",
+        "20241122113521",
+        "20250508075802"
+      ],
+      "first_seen": "20230610040927",
+      "last_seen": "20250508075802",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        200,
+        404
+      ],
+      "mime_types_seen": [
+        "application/json",
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/ai-plugin.json",
+      "timestamps": [
+        "20230714084816"
+      ],
+      "first_seen": "20230714084816",
+      "last_seen": "20230714084816",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/json"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/assetlinks.json",
+      "timestamps": [
+        "20230610041521",
+        "20230714121531",
+        "20231203043409",
+        "20241001225116",
+        "20241122114319",
+        "20250508092947"
+      ],
+      "first_seen": "20230610041521",
+      "last_seen": "20250508092947",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/assetlinks.json",
+      "timestamps": [
+        "20230714084812"
+      ],
+      "first_seen": "20230714084812",
+      "last_seen": "20230714084812",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/json"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/dnt-policy.txt",
+      "timestamps": [
+        "20230610041244",
+        "20230714183728",
+        "20231203043617",
+        "20241001204215",
+        "20241122113410",
+        "20250508073228"
+      ],
+      "first_seen": "20230610041244",
+      "last_seen": "20250508073228",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/dnt-policy.txt",
+      "timestamps": [
+        "20230714084903"
+      ],
+      "first_seen": "20230714084903",
+      "last_seen": "20230714084903",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/gpc.json",
+      "timestamps": [
+        "20230610040937",
+        "20230714130508",
+        "20230714212013",
+        "20231203044108",
+        "20241001214605",
+        "20241122114525",
+        "20250510074506"
+      ],
+      "first_seen": "20230610040937",
+      "last_seen": "20250510074506",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/gpc.json",
+      "timestamps": [
+        "20230714130440"
+      ],
+      "first_seen": "20230714130440",
+      "last_seen": "20230714130440",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/nodeinfo",
+      "timestamps": [
+        "20230610041125",
+        "20230714114950",
+        "20230714170218",
+        "20231203043357",
+        "20241001224514",
+        "20241122132815",
+        "20250508084156"
+      ],
+      "first_seen": "20230610041125",
+      "last_seen": "20250508084156",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200,
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/nodeinfo",
+      "timestamps": [
+        "20230714114549"
+      ],
+      "first_seen": "20230714114549",
+      "last_seen": "20230714114549",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/openid-configuration",
+      "timestamps": [
+        "20230610041024",
+        "20231203043606",
+        "20241001225812",
+        "20241122115851",
+        "20250508090203"
+      ],
+      "first_seen": "20230610041024",
+      "last_seen": "20250508090203",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/openid-configuration",
+      "timestamps": [
+        "20230714084852"
+      ],
+      "first_seen": "20230714084852",
+      "last_seen": "20230714084852",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/security.txt",
+      "timestamps": [
+        "20230610041339",
+        "20230714084923",
+        "20230714173541",
+        "20231203044248",
+        "20241003035608",
+        "20241122124423",
+        "20250510181213"
+      ],
+      "first_seen": "20230610041339",
+      "last_seen": "20250510181213",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/security.txt",
+      "timestamps": [
+        "20230714084811"
+      ],
+      "first_seen": "20230714084811",
+      "last_seen": "20230714084811",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        301
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/.well-known/trust.txt",
+      "timestamps": [
+        "20230610041834",
+        "20230714182607",
+        "20231203043746",
+        "20241001214003",
+        "20241122121305",
+        "20250510082509"
+      ],
+      "first_seen": "20230610041834",
+      "last_seen": "20250510082509",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        200,
+        404
+      ],
+      "mime_types_seen": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/.well-known/trust.txt",
+      "timestamps": [
+        "20230714182116"
+      ],
+      "first_seen": "20230714182116",
+      "last_seen": "20230714182116",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/311_oooo.plus.png",
+      "timestamps": [
+        "20220326034135",
+        "20250304010517",
+        "20260201013116"
+      ],
+      "first_seen": "20220326034135",
+      "last_seen": "20260201013116",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/403.shtml",
+      "timestamps": [
+        "20230714171638"
+      ],
+      "first_seen": "20230714171638",
+      "last_seen": "20230714171638",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/about-us.html",
+      "timestamps": [
+        "20190717012511",
+        "20190820192338",
+        "20191016081852",
+        "20191115012147",
+        "20191215124402",
+        "20200804105722",
+        "20201021013555",
+        "20210903014744",
+        "20220924160835",
+        "20230610041906",
+        "20230714120101",
+        "20230927212508",
+        "20231203043423",
+        "20240228022443",
+        "20240712233624",
+        "20240724050335",
+        "20241001220217",
+        "20241104235131",
+        "20241122122129",
+        "20250315041117",
+        "20250508091804"
+      ],
+      "first_seen": "20190717012511",
+      "last_seen": "20250508091804",
+      "snapshots_count": 21,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/ads.txt",
+      "timestamps": [
+        "20230610041243",
+        "20230714123003",
+        "20231203043823",
+        "20241001225305",
+        "20241122205438",
+        "20250509135821"
+      ],
+      "first_seen": "20230610041243",
+      "last_seen": "20250509135821",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/ads.txt",
+      "timestamps": [
+        "20230714084900"
+      ],
+      "first_seen": "20230714084900",
+      "last_seen": "20230714084900",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/app-ads.txt",
+      "timestamps": [
+        "20230610041000",
+        "20230714173438",
+        "20231203044134",
+        "20241001211349",
+        "20241122122247",
+        "20250508075337"
+      ],
+      "first_seen": "20230610041000",
+      "last_seen": "20250508075337",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "http://dozameh.com/app-ads.txt",
+      "timestamps": [
+        "20230714084837"
+      ],
+      "first_seen": "20230714084837",
+      "last_seen": "20230714084837",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/plain"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/css/default.css",
+      "timestamps": [
+        "20190202044703",
+        "20190723195840",
+        "20220315095142",
+        "20220331014021",
+        "20230610041319",
+        "20250304010610",
+        "20260201013119"
+      ],
+      "first_seen": "20190202044703",
+      "last_seen": "20260201013119",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/css/lib/jquery.jgrowl.min.css",
+      "timestamps": [
+        "20190226071535",
+        "20190723195842",
+        "20220401212346",
+        "20260201013136"
+      ],
+      "first_seen": "20190226071535",
+      "last_seen": "20260201013136",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/js/'%20+%20afConfig['assetsUrl']%20+%20'js/lib/jquery.form.min.js",
+      "timestamps": [
+        "20260201013138"
+      ],
+      "first_seen": "20260201013138",
+      "last_seen": "20260201013138",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/js/default.js",
+      "timestamps": [
+        "20190204033841",
+        "20190723195842",
+        "20220331014031",
+        "20220425022259",
+        "20230610041234",
+        "20250304010548",
+        "20260201013130"
+      ],
+      "first_seen": "20190204033841",
+      "last_seen": "20260201013130",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/js/lib/jquery.form.min.js",
+      "timestamps": [
+        "20190120212514"
+      ],
+      "first_seen": "20190120212514",
+      "last_seen": "20190120212514",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/js/lib/jquery.jgrowl.map",
+      "timestamps": [
+        "20190120212521"
+      ],
+      "first_seen": "20190120212521",
+      "last_seen": "20190120212521",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "unk"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/ajaxform/js/lib/jquery.jgrowl.min.js",
+      "timestamps": [
+        "20190120212514"
+      ],
+      "first_seen": "20190120212514",
+      "last_seen": "20190120212514",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/pdotools/css/pdopage.min.css",
+      "timestamps": [
+        "20230610041408"
+      ],
+      "first_seen": "20230610041408",
+      "last_seen": "20230610041408",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/pdotools/js/pdopage.min.js",
+      "timestamps": [
+        "20230610041415"
+      ],
+      "first_seen": "20230610041415",
+      "last_seen": "20230610041415",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/javascript"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/1-15-400.1c343435e69abceb13c418d680fe8d8b.jpg",
+      "timestamps": [
+        "20190204224437",
+        "20220717044316",
+        "20230610041313",
+        "20250304010526",
+        "20260201013132"
+      ],
+      "first_seen": "20190204224437",
+      "last_seen": "20260201013132",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/119-2.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508054125"
+      ],
+      "first_seen": "20250508054125",
+      "last_seen": "20250508054125",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/119-3.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508050432"
+      ],
+      "first_seen": "20250508050432",
+      "last_seen": "20250508050432",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/119-4.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508053225"
+      ],
+      "first_seen": "20250508053225",
+      "last_seen": "20250508053225",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/1207_normal.61a12bc177809b755ac84ed816a7b99d.jpg",
+      "timestamps": [
+        "20250508072014"
+      ],
+      "first_seen": "20250508072014",
+      "last_seen": "20250508072014",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/1353_normal.61a12bc177809b755ac84ed816a7b99d.jpg",
+      "timestamps": [
+        "20250508045424"
+      ],
+      "first_seen": "20250508045424",
+      "last_seen": "20250508045424",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/15.000__2.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20231203043454"
+      ],
+      "first_seen": "20231203043454",
+      "last_seen": "20231203043454",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/2.689ad3990253386d5dfc944f00a6fabb.jpg",
+      "timestamps": [
+        "20250404041037"
+      ],
+      "first_seen": "20250404041037",
+      "last_seen": "20250404041037",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/2.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508053158"
+      ],
+      "first_seen": "20250508053158",
+      "last_seen": "20250508053158",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/20180223_123456.1edd48d8ecd41ca675a89d6d5124660f.jpg",
+      "timestamps": [
+        "20250508064912"
+      ],
+      "first_seen": "20250508064912",
+      "last_seen": "20250508064912",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/2019_day1_1.28f0bc068fc001b69bf092b34a874850.jpg",
+      "timestamps": [
+        "20230610042235"
+      ],
+      "first_seen": "20230610042235",
+      "last_seen": "20230610042235",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/3.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508060958"
+      ],
+      "first_seen": "20250508060958",
+      "last_seen": "20250508060958",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/51.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20260304060216",
+        "20260304060227"
+      ],
+      "first_seen": "20260304060216",
+      "last_seen": "20260304060227",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200,
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca1cecacc550_image_1.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20220412110243",
+        "20230610041331",
+        "20250304010508",
+        "20250509214337",
+        "20260201013129"
+      ],
+      "first_seen": "20220412110243",
+      "last_seen": "20260201013129",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca1d21dc5e011_schema-linii.1edd48d8ecd41ca675a89d6d5124660f.jpg",
+      "timestamps": [
+        "20250508054341"
+      ],
+      "first_seen": "20250508054341",
+      "last_seen": "20250508054341",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca1d34a864ec_c570d8d1c16bbf55444d2a682d137977628a8f090d2a1607dc25.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20220515084039",
+        "20230610041448",
+        "20250304010517",
+        "20260201013121"
+      ],
+      "first_seen": "20220515084039",
+      "last_seen": "20260201013121",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca32266266ce_drobilka-22-kvt.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20220421014145",
+        "20230610041327",
+        "20250304010517",
+        "20260201013131"
+      ],
+      "first_seen": "20220421014145",
+      "last_seen": "20260201013131",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca4710003bbf_t449_2.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20220306111723",
+        "20230610041427",
+        "20250304010517",
+        "20260201013122"
+      ],
+      "first_seen": "20220306111723",
+      "last_seen": "20260201013122",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca49140cc651_20150217_193824.61a12bc177809b755ac84ed816a7b99d.jpg",
+      "timestamps": [
+        "20250508055202"
+      ],
+      "first_seen": "20250508055202",
+      "last_seen": "20250508055202",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca49140d6dfc_20150217_193923.61a12bc177809b755ac84ed816a7b99d.jpg",
+      "timestamps": [
+        "20250508045229"
+      ],
+      "first_seen": "20250508045229",
+      "last_seen": "20250508045229",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca4929e12605_30kw.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20190723195913"
+      ],
+      "first_seen": "20190723195913",
+      "last_seen": "20190723195913",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca4929e12605_30kw.1500367dec6925378948e7b67f50d69d.jpg",
+      "timestamps": [
+        "20250508051840"
+      ],
+      "first_seen": "20250508051840",
+      "last_seen": "20250508051840",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca4978439276_dsc_0176copy.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20220412110241",
+        "20230610041241",
+        "20250304010517",
+        "20260201013126"
+      ],
+      "first_seen": "20220412110241",
+      "last_seen": "20260201013126",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5dd3513ede_home_1_03.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20231203043452"
+      ],
+      "first_seen": "20231203043452",
+      "last_seen": "20231203043452",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e32849802_dsc_0244copy.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20230714151640"
+      ],
+      "first_seen": "20230714151640",
+      "last_seen": "20230714151640",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e32849802_dsc_0244copy.463603694d4a63f7e42669bdaa31928f.jpg",
+      "timestamps": [
+        "20230714212900"
+      ],
+      "first_seen": "20230714212900",
+      "last_seen": "20230714212900",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e3284d016_111111111111111111111111111111111111.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20230714151714"
+      ],
+      "first_seen": "20230714151714",
+      "last_seen": "20230714151714",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e3284d016_111111111111111111111111111111111111.463603694d4a63f7e42669bdaa31928f.jpg",
+      "timestamps": [
+        "20230714151447"
+      ],
+      "first_seen": "20230714151447",
+      "last_seen": "20230714151447",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e69d4ad3c_sushilka.f60720cedd5189715c7b0e0ecf76227c.jpg",
+      "timestamps": [
+        "20230714211713"
+      ],
+      "first_seen": "20230714211713",
+      "last_seen": "20230714211713",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e69d69175_13082010114.f60720cedd5189715c7b0e0ecf76227c.jpg",
+      "timestamps": [
+        "20230714151453"
+      ],
+      "first_seen": "20230714151453",
+      "last_seen": "20230714151453",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5e7f01b55c_image.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20231203043206"
+      ],
+      "first_seen": "20231203043206",
+      "last_seen": "20231203043206",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5ec243682e_vesy.46219fba94f33a5cbf3920b7c9330546.jpg",
+      "timestamps": [
+        "20231203043415"
+      ],
+      "first_seen": "20231203043415",
+      "last_seen": "20231203043415",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5f082a6787_ustanovka-vvoda-zhira-ntp.46219fba94f33a5cbf3920b7c9330546.jpg",
+      "timestamps": [
+        "20231203043650"
+      ],
+      "first_seen": "20231203043650",
+      "last_seen": "20231203043650",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5ca5f51076313_tn_f1.02dfcb32c546ee7deda690090af1a9dd.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20231203043522"
+      ],
+      "first_seen": "20231203043522",
+      "last_seen": "20231203043522",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5cb0968fe4c2d_dsc_0083-copy.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20250508045812"
+      ],
+      "first_seen": "20250508045812",
+      "last_seen": "20250508045812",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5cb0969053145_dsc_0091-copy.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20231203043410"
+      ],
+      "first_seen": "20231203043410",
+      "last_seen": "20231203043410",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5d0c9eb226a20_Risunok30.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20260304055903"
+      ],
+      "first_seen": "20260304055903",
+      "last_seen": "20260304055903",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5d0c9eb38990b_Risunok32.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20260304055852"
+      ],
+      "first_seen": "20260304055852",
+      "last_seen": "20260304055852",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5d0c9f38b166c_Risunok15.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20250508055706"
+      ],
+      "first_seen": "20250508055706",
+      "last_seen": "20250508055706",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5d0c9f38b2060_Risunok17.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20250508054054"
+      ],
+      "first_seen": "20250508054054",
+      "last_seen": "20250508054054",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/5d0c9f3d93d4f_Risunok33.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20260304055917"
+      ],
+      "first_seen": "20260304055917",
+      "last_seen": "20260304055917",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/___MG__2488.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20231203043756"
+      ],
+      "first_seen": "20231203043756",
+      "last_seen": "20231203043756",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/a2.14ab1a1d7eb2a90432f95c0d04d18093.jpg",
+      "timestamps": [
+        "20260304060236",
+        "20260304060448"
+      ],
+      "first_seen": "20260304060236",
+      "last_seen": "20260304060448",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200,
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/a2.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20250509005625"
+      ],
+      "first_seen": "20250509005625",
+      "last_seen": "20250509005625",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/barabannyj-proseivatel1.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20250404041059"
+      ],
+      "first_seen": "20250404041059",
+      "last_seen": "20250404041059",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/belagro2018.1b5927aa3a848e6951cd05a68270a0c6.png",
+      "timestamps": [
+        "20230610041725"
+      ],
+      "first_seen": "20230610041725",
+      "last_seen": "20230610041725",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/booklogo.1c343435e69abceb13c418d680fe8d8b.jpg",
+      "timestamps": [
+        "20190130143114",
+        "20220306111719",
+        "20230610041253",
+        "20250304010526",
+        "20260201013125"
+      ],
+      "first_seen": "20190130143114",
+      "last_seen": "20260201013125",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/c570d8d1c16bbf554d2a682d137977628a8f090d2a1607dc25ec1325450e2da8.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20190129214108"
+      ],
+      "first_seen": "20190129214108",
+      "last_seen": "20190129214108",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/default.1500367dec6925378948e7b67f50d69d.jpg",
+      "timestamps": [
+        "20190723195843",
+        "20250508075549"
+      ],
+      "first_seen": "20190723195843",
+      "last_seen": "20250508075549",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilka-22-kvt.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20190130205838"
+      ],
+      "first_seen": "20190130205838",
+      "last_seen": "20190130205838",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilka3.14ab1a1d7eb2a90432f95c0d04d18093.jpg",
+      "timestamps": [
+        "20250508050639"
+      ],
+      "first_seen": "20250508050639",
+      "last_seen": "20250508050639",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilka3.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20250508060447"
+      ],
+      "first_seen": "20250508060447",
+      "last_seen": "20250508060447",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilka_sena.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20231203043527"
+      ],
+      "first_seen": "20231203043527",
+      "last_seen": "20231203043527",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilki.25d375a9439b49ed3e913493f5b65a01.jpg",
+      "timestamps": [
+        "20250508045800"
+      ],
+      "first_seen": "20250508045800",
+      "last_seen": "20250508045800",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilki1.1500367dec6925378948e7b67f50d69d.jpg",
+      "timestamps": [
+        "20250508072054"
+      ],
+      "first_seen": "20250508072054",
+      "last_seen": "20250508072054",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/drobilki2.1500367dec6925378948e7b67f50d69d.jpg",
+      "timestamps": [
+        "20250508045524"
+      ],
+      "first_seen": "20250508045524",
+      "last_seen": "20250508045524",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/dsc_0176copy.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20190201012214"
+      ],
+      "first_seen": "20190201012214",
+      "last_seen": "20190201012214",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/eas.4974fd97ec792dbe9b5caac4be120793.png",
+      "timestamps": [
+        "20230610041816",
+        "20250508105014"
+      ],
+      "first_seen": "20230610041816",
+      "last_seen": "20250508105014",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/home_1_03.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20190128221101"
+      ],
+      "first_seen": "20190128221101",
+      "last_seen": "20190128221101",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/image_1.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20190130021704"
+      ],
+      "first_seen": "20190130021704",
+      "last_seen": "20190130021704",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/kombikorm-4.f5d5bbe0d5d1ca0e640be14f5c9219cd.jpg",
+      "timestamps": [
+        "20250508074743"
+      ],
+      "first_seen": "20250508074743",
+      "last_seen": "20250508074743",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/kombikorm1.1edd48d8ecd41ca675a89d6d5124660f.jpg",
+      "timestamps": [
+        "20250508053626"
+      ],
+      "first_seen": "20250508053626",
+      "last_seen": "20250508053626",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/kombikorm2.1edd48d8ecd41ca675a89d6d5124660f.jpg",
+      "timestamps": [
+        "20250509040715"
+      ],
+      "first_seen": "20250509040715",
+      "last_seen": "20250509040715",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/kombikormovye-linii0001.8a566cc235d733f84bb770ce0affd6c8.jpg",
+      "timestamps": [
+        "20260304055852"
+      ],
+      "first_seen": "20260304055852",
+      "last_seen": "20260304055852",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/kormoceh-3.17d7cad1732f69876cf0a99a9147589a.jpg",
+      "timestamps": [
+        "20230610041442"
+      ],
+      "first_seen": "20230610041442",
+      "last_seen": "20230610041442",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/linia-so-shlangom.25d375a9439b49ed3e913493f5b65a01.jpg",
+      "timestamps": [
+        "20260304055928"
+      ],
+      "first_seen": "20260304055928",
+      "last_seen": "20260304055928",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/linia11.37319a368276447d99045bbf1c66f934.jpg",
+      "timestamps": [
+        "20260304055903"
+      ],
+      "first_seen": "20260304055903",
+      "last_seen": "20260304055903",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/maxresdefault.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20231203043142"
+      ],
+      "first_seen": "20231203043142",
+      "last_seen": "20231203043142",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/meyer_lohne.1c343435e69abceb13c418d680fe8d8b.jpg",
+      "timestamps": [
+        "20190201003054",
+        "20220412110240",
+        "20230610041757",
+        "20250304010527",
+        "20260201013128"
+      ],
+      "first_seen": "20190201003054",
+      "last_seen": "20260201013128",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/photo_2019-07-22_09-28-18.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508051333"
+      ],
+      "first_seen": "20250508051333",
+      "last_seen": "20250508051333",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/protravlivatel-semyan.463603694d4a63f7e42669bdaa31928f.jpg",
+      "timestamps": [
+        "20260304061105"
+      ],
+      "first_seen": "20260304061105",
+      "last_seen": "20260304061105",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/rasseivatel1.463603694d4a63f7e42669bdaa31928f.jpg",
+      "timestamps": [
+        "20231203043502"
+      ],
+      "first_seen": "20231203043502",
+      "last_seen": "20231203043502",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/rezchik_silosa1.c8553dacd75870723071efff051f6583.jpg",
+      "timestamps": [
+        "20231203043808"
+      ],
+      "first_seen": "20231203043808",
+      "last_seen": "20231203043808",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/Rozdrabniacz_30Kw.61a12bc177809b755ac84ed816a7b99d.jpg",
+      "timestamps": [
+        "20250508052509"
+      ],
+      "first_seen": "20250508052509",
+      "last_seen": "20250508052509",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/Rozdrabniacz_30Kw.690018036d9fd240cfdea31d8ece8c1d.jpg",
+      "timestamps": [
+        "20250508050501"
+      ],
+      "first_seen": "20250508050501",
+      "last_seen": "20250508050501",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/santamaria__logo.1c343435e69abceb13c418d680fe8d8b.jpg",
+      "timestamps": [
+        "20190130192311",
+        "20220328100938",
+        "20230610041451",
+        "20250304010527",
+        "20260201013134"
+      ],
+      "first_seen": "20190130192311",
+      "last_seen": "20260201013134",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/Screenshot_1.f6af4e5791047cf491039b1682e5df14.png",
+      "timestamps": [
+        "20231203043659"
+      ],
+      "first_seen": "20231203043659",
+      "last_seen": "20231203043659",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/semena-lna.17d7cad1732f69876cf0a99a9147589a.jpg",
+      "timestamps": [
+        "20230610041616"
+      ],
+      "first_seen": "20230610041616",
+      "last_seen": "20230610041616",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/shema_1.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20260304055852"
+      ],
+      "first_seen": "20260304055852",
+      "last_seen": "20260304055852",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/silos-zernovoi.3dfea74b3a6a21a7e3417e970fe45f52.jpg",
+      "timestamps": [
+        "20220412110242",
+        "20230610041304",
+        "20250304010508",
+        "20250508081034",
+        "20260201013135"
+      ],
+      "first_seen": "20220412110242",
+      "last_seen": "20260201013135",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/soloma-seno.25d375a9439b49ed3e913493f5b65a01.jpg",
+      "timestamps": [
+        "20190723195935",
+        "20250508045502"
+      ],
+      "first_seen": "20190723195935",
+      "last_seen": "20250508045502",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/ss11.02dfcb32c546ee7deda690090af1a9dd.jpg",
+      "timestamps": [
+        "20260304061105"
+      ],
+      "first_seen": "20260304061105",
+      "last_seen": "20260304061105",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/sushilka2.f60720cedd5189715c7b0e0ecf76227c.jpg",
+      "timestamps": [
+        "20230714213004"
+      ],
+      "first_seen": "20230714213004",
+      "last_seen": "20230714213004",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/Suszarnia2.0cb500c9a59ec402304ec6f89a5891dd.jpg",
+      "timestamps": [
+        "20230714185548"
+      ],
+      "first_seen": "20230714185548",
+      "last_seen": "20230714185548",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/Suszarnia2.f60720cedd5189715c7b0e0ecf76227c.jpg",
+      "timestamps": [
+        "20230714204615"
+      ],
+      "first_seen": "20230714204615",
+      "last_seen": "20230714204615",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/t449_2.fc57021284dd577697db988825e59e13.png",
+      "timestamps": [
+        "20190128221106"
+      ],
+      "first_seen": "20190128221106",
+      "last_seen": "20190128221106",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/wanna.f60720cedd5189715c7b0e0ecf76227c.jpg",
+      "timestamps": [
+        "20230714151517"
+      ],
+      "first_seen": "20230714151517",
+      "last_seen": "20230714151517",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/components/phpthumbof/cache/zernoochistitel.14ab1a1d7eb2a90432f95c0d04d18093.jpg",
+      "timestamps": [
+        "20231203043143"
+      ],
+      "first_seen": "20231203043143",
+      "last_seen": "20231203043143",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/sprites.png",
+      "timestamps": [
+        "20220401212345"
+      ],
+      "first_seen": "20220401212345",
+      "last_seen": "20220401212345",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        404
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/bootstrap-theme.min.css",
+      "timestamps": [
+        "20190126030625",
+        "20190723195840",
+        "20220331014025",
+        "20220425022301",
+        "20230610041447",
+        "20250304010559",
+        "20260201013117"
+      ],
+      "first_seen": "20190126030625",
+      "last_seen": "20260201013117",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/bootstrap.min.css",
+      "timestamps": [
+        "20190129031316",
+        "20190723195840",
+        "20220331014018",
+        "20220515084041",
+        "20230610041341",
+        "20250304010550",
+        "20260201013121"
+      ],
+      "first_seen": "20190129031316",
+      "last_seen": "20260201013121",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/font-awesome.min.css",
+      "timestamps": [
+        "20190201210237",
+        "20190723195840",
+        "20220331014033",
+        "20220425022258",
+        "20230610041251",
+        "20250304010600",
+        "20260201013134"
+      ],
+      "first_seen": "20190201210237",
+      "last_seen": "20260201013134",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/owl.carousel.min.css",
+      "timestamps": [
+        "20190129031310",
+        "20190723195840",
+        "20220306111724",
+        "20220331014032",
+        "20230610041236",
+        "20250304010559",
+        "20260201013118"
+      ],
+      "first_seen": "20190129031310",
+      "last_seen": "20260201013118",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/owl.theme.default.min.css",
+      "timestamps": [
+        "20190201012218",
+        "20190723195840",
+        "20220331014020",
+        "20220715103026",
+        "20230610041947",
+        "20250304010601",
+        "20260201013134"
+      ],
+      "first_seen": "20190201012218",
+      "last_seen": "20260201013134",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/owl.video.play.png",
+      "timestamps": [
+        "20190210184801",
+        "20220401212350",
+        "20260201013135"
+      ],
+      "first_seen": "20190210184801",
+      "last_seen": "20260201013135",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/style.css",
+      "timestamps": [
+        "20190127124104",
+        "20190723195840",
+        "20220306111721",
+        "20220331014031",
+        "20230610041255",
+        "20250304010600",
+        "20260201013124"
+      ],
+      "first_seen": "20190127124104",
+      "last_seen": "20260201013124",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/css/threesixty.css",
+      "timestamps": [
+        "20190723195840",
+        "20220331014018",
+        "20231203043332"
+      ],
+      "first_seen": "20190723195840",
+      "last_seen": "20231203043332",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/css",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.eot",
+      "timestamps": [
+        "20190209035740",
+        "20220401212354",
+        "20260201013138"
+      ],
+      "first_seen": "20190209035740",
+      "last_seen": "20260201013138",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/vnd.ms-fontobject"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.eot?v=4.7.0",
+      "timestamps": [
+        "20190215204241",
+        "20220401212354",
+        "20260201013139"
+      ],
+      "first_seen": "20190215204241",
+      "last_seen": "20260201013139",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/vnd.ms-fontobject"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.svg?v=4.7.0",
+      "timestamps": [
+        "20190223203530",
+        "20190227220024",
+        "20220401212351",
+        "20260201013138"
+      ],
+      "first_seen": "20190223203530",
+      "last_seen": "20260201013138",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.ttf?v=4.7.0",
+      "timestamps": [
+        "20190219135925",
+        "20220401212352",
+        "20260201013139"
+      ],
+      "first_seen": "20190219135925",
+      "last_seen": "20260201013139",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/octet-stream"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.woff2?v=4.7.0",
+      "timestamps": [
+        "20190216030255",
+        "20220401212355",
+        "20260201013138"
+      ],
+      "first_seen": "20190216030255",
+      "last_seen": "20260201013138",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "font/woff2",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/fontawesome-webfont.woff?v=4.7.0",
+      "timestamps": [
+        "20190218002801",
+        "20220401212354",
+        "20260201013138"
+      ],
+      "first_seen": "20190218002801",
+      "last_seen": "20260201013138",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/font-woff",
+        "font/woff"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/glyphicons-halflings-regular.eot",
+      "timestamps": [
+        "20190211223907",
+        "20220401212342",
+        "20260201013136"
+      ],
+      "first_seen": "20190211223907",
+      "last_seen": "20260201013136",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/vnd.ms-fontobject"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/glyphicons-halflings-regular.svg",
+      "timestamps": [
+        "20190221063136",
+        "20220401212343",
+        "20260201013137"
+      ],
+      "first_seen": "20190221063136",
+      "last_seen": "20260201013137",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/glyphicons-halflings-regular.ttf",
+      "timestamps": [
+        "20190212025907",
+        "20220401212344",
+        "20260201013137"
+      ],
+      "first_seen": "20190212025907",
+      "last_seen": "20260201013137",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/octet-stream"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/glyphicons-halflings-regular.woff",
+      "timestamps": [
+        "20190215102205",
+        "20220401212341",
+        "20260201013137"
+      ],
+      "first_seen": "20190215102205",
+      "last_seen": "20260201013137",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "application/font-woff",
+        "font/woff"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/fonts/glyphicons-halflings-regular.woff2",
+      "timestamps": [
+        "20190213185808",
+        "20220401212343",
+        "20260201013137"
+      ],
+      "first_seen": "20190213185808",
+      "last_seen": "20260201013137",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "font/woff2",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/2019_day1_1.jpg",
+      "timestamps": [
+        "20260304060512"
+      ],
+      "first_seen": "20260304060512",
+      "last_seen": "20260304060512",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/573cba58.jpg",
+      "timestamps": [
+        "20190122195830",
+        "20220425022301",
+        "20230610041450",
+        "20250304010526",
+        "20260201013134"
+      ],
+      "first_seen": "20190122195830",
+      "last_seen": "20260201013134",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/5ca5e32849802_dsc_0244copy.jpg",
+      "timestamps": [
+        "20230714151436"
+      ],
+      "first_seen": "20230714151436",
+      "last_seen": "20230714151436",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/5ca5e3284d016_111111111111111111111111111111111111.jpg",
+      "timestamps": [
+        "20230714164153"
+      ],
+      "first_seen": "20230714164153",
+      "last_seen": "20230714164153",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/a2.jpg",
+      "timestamps": [
+        "20250508045419"
+      ],
+      "first_seen": "20250508045419",
+      "last_seen": "20250508045419",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/bg.png",
+      "timestamps": [
+        "20190218083535",
+        "20220401212350",
+        "20220706195750",
+        "20260201013137"
+      ],
+      "first_seen": "20190218083535",
+      "last_seen": "20260201013137",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/bottom_boxes.png",
+      "timestamps": [
+        "20190205151440",
+        "20220401212349",
+        "20260201013138"
+      ],
+      "first_seen": "20190205151440",
+      "last_seen": "20260201013138",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/drobilka3.jpg",
+      "timestamps": [
+        "20250404042027",
+        "20250509082952"
+      ],
+      "first_seen": "20250404042027",
+      "last_seen": "20250509082952",
+      "snapshots_count": 2,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/dryer.jpg",
+      "timestamps": [
+        "20190123003434"
+      ],
+      "first_seen": "20190123003434",
+      "last_seen": "20190123003434",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/e7498979.jpg",
+      "timestamps": [
+        "20190202221503",
+        "20220715103025",
+        "20230610041210",
+        "20250304010526",
+        "20260201013117"
+      ],
+      "first_seen": "20190202221503",
+      "last_seen": "20260201013117",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/flexible.svg",
+      "timestamps": [
+        "20220515084040",
+        "20230610041827",
+        "20250304010517",
+        "20260201013135"
+      ],
+      "first_seen": "20220515084040",
+      "last_seen": "20260201013135",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/1-min.jpg",
+      "timestamps": [
+        "20260304055901"
+      ],
+      "first_seen": "20260304055901",
+      "last_seen": "20260304055901",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/2-min.jpg",
+      "timestamps": [
+        "20260304055902"
+      ],
+      "first_seen": "20260304055902",
+      "last_seen": "20260304055902",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/3-min.jpg",
+      "timestamps": [
+        "20260304055903"
+      ],
+      "first_seen": "20260304055903",
+      "last_seen": "20260304055903",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/5cb050cac2a9c_photo.jpg",
+      "timestamps": [
+        "20241001201135"
+      ],
+      "first_seen": "20241001201135",
+      "last_seen": "20241001201135",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/5cb0968fe4c2d_dsc_0083-copy.jpg",
+      "timestamps": [
+        "20260304061131"
+      ],
+      "first_seen": "20260304061131",
+      "last_seen": "20260304061131",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "text/html"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/drobilki1.jpg",
+      "timestamps": [
+        "20250508125246"
+      ],
+      "first_seen": "20250508125246",
+      "last_seen": "20250508125246",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/drobilki2.jpg",
+      "timestamps": [
+        "20250508053527"
+      ],
+      "first_seen": "20250508053527",
+      "last_seen": "20250508053527",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/granulator4-baner1.jpg",
+      "timestamps": [
+        "20190201213121"
+      ],
+      "first_seen": "20190201213121",
+      "last_seen": "20190201213121",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/kombikorm-linii2.jpg",
+      "timestamps": [
+        "20190131121700"
+      ],
+      "first_seen": "20190131121700",
+      "last_seen": "20190131121700",
+      "snapshots_count": 1,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/from_old_site/viber.png",
+      "timestamps": [
+        "20190723195843",
+        "20220331014027",
+        "20220515084041",
+        "20230610041416",
+        "20250304010508",
+        "20260201013124"
+      ],
+      "first_seen": "20190723195843",
+      "last_seen": "20260201013124",
+      "snapshots_count": 6,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/grizzly.png",
+      "timestamps": [
+        "20190129093416",
+        "20190723195844",
+        "20220331014020",
+        "20220715103024",
+        "20230610041504",
+        "20250304010536",
+        "20260201013127"
+      ],
+      "first_seen": "20190129093416",
+      "last_seen": "20260201013127",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/homepage_products_bg.png",
+      "timestamps": [
+        "20190214091220",
+        "20220401212350",
+        "20260201013137"
+      ],
+      "first_seen": "20190214091220",
+      "last_seen": "20260201013137",
+      "snapshots_count": 3,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/logo.png",
+      "timestamps": [
+        "20190130033620",
+        "20190723195843",
+        "20220326034134",
+        "20220331014018",
+        "20230610041423",
+        "20250304010508",
+        "20250508053608",
+        "20260201013116"
+      ],
+      "first_seen": "20190130033620",
+      "last_seen": "20260201013116",
+      "snapshots_count": 8,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/plus.png",
+      "timestamps": [
+        "20190130211348",
+        "20190723195844"
+      ],
+      "first_seen": "20190130211348",
+      "last_seen": "20190723195844",
+      "snapshots_count": 2,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/razbrasyvatel-udobrenij.jpg",
+      "timestamps": [
+        "20240929183833"
+      ],
+      "first_seen": "20240929183833",
+      "last_seen": "20240929183833",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/reliability.svg",
+      "timestamps": [
+        "20220328100937",
+        "20230610041450",
+        "20250304010517",
+        "20260201013126"
+      ],
+      "first_seen": "20220328100937",
+      "last_seen": "20260201013126",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/Slide_1.png",
+      "timestamps": [
+        "20220328100936",
+        "20230610041257",
+        "20250304010508",
+        "20250508074507",
+        "20260201013127"
+      ],
+      "first_seen": "20220328100936",
+      "last_seen": "20260201013127",
+      "snapshots_count": 5,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/slide_2.png",
+      "timestamps": [
+        "20220717044315",
+        "20230610041340",
+        "20250304010508",
+        "20260201013134"
+      ],
+      "first_seen": "20220717044315",
+      "last_seen": "20260201013134",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/slide_3.png",
+      "timestamps": [
+        "20220715103027",
+        "20230610041633",
+        "20250304010508",
+        "20260201013123"
+      ],
+      "first_seen": "20220715103027",
+      "last_seen": "20260201013123",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/slide_4.png",
+      "timestamps": [
+        "20220412110243",
+        "20230610041157",
+        "20250304010508",
+        "20260201013119"
+      ],
+      "first_seen": "20220412110243",
+      "last_seen": "20260201013119",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/soloma-seno.jpg",
+      "timestamps": [
+        "20250508051633"
+      ],
+      "first_seen": "20250508051633",
+      "last_seen": "20250508051633",
+      "snapshots_count": 1,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/jpeg"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/unique.svg",
+      "timestamps": [
+        "20220315095144",
+        "20230610041641",
+        "20250304010517",
+        "20260201013135"
+      ],
+      "first_seen": "20220315095144",
+      "last_seen": "20260201013135",
+      "snapshots_count": 4,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/svg+xml"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/images/yt.png",
+      "timestamps": [
+        "20190201210636",
+        "20190723195844",
+        "20220331014034",
+        "20220715103025",
+        "20230610041609",
+        "20250304010527",
+        "20260201013135"
+      ],
+      "first_seen": "20190201210636",
+      "last_seen": "20260201013135",
+      "snapshots_count": 7,
+      "status_codes_seen": [
+        200
+      ],
+      "mime_types_seen": [
+        "image/png",
+        "warc/revisit"
+      ]
+    },
+    {
+      "url": "https://dozameh.com/assets/templates/js/bootstrap.min.js",
+      "timestamps": [
+        "20190130033615",
+        "20190723195841"
+      ],
+      "first_seen": "20190130033615",
+      "last_seen": "20190723195841",
+      "snapshots_count": 2,
+      "status_codes_seen": [],
+      "mime_types_seen": [
+        "warc/revisit"
+      ]
+    }
+  ]
+}

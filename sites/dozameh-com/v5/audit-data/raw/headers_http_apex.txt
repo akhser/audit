@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Server: nginx/1.30.2
+Date: Sat, 08 Aug 2026 06:03:26 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+X-Powered-By: MODX Revolution
+Set-Cookie: PHPSESSID=b8709aab71b30f8a21316b8260f18a56; expires=Sat, 15-Aug-2026 06:03:26 GMT; Max-Age=604800; path=/; HttpOnly
+Vary: Accept-Encoding
+Cache-Control: max-age=0, private, must-revalidate
+

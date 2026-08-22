@@ -1,0 +1,28 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T06:20:00Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_byte_scan_of_live_assets_retire_js_style_ruleset",
+  "note": "No schema registered for retire_js.json (not a gate_check.py blocking gate; maps to CATEGORY_DEFAULTS security cat10). Retire.js itself was not installed in this sandbox; this artifact applies the same methodology by hand -- fetch each JS asset actually loaded by the page (per runtime_fast.json network_log / homepage <script src> enumeration), byte-scan for embedded version banners, and cross-reference against OSV.dev (see cve_exposure.json for the CVE detail; this file is the asset-level inventory).",
+  "assets_scanned": [
+    {"url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js", "library": "jquery", "version": "1.12.4", "version_source": "cdn_url_path", "vulnerable": true, "vuln_count": 4, "cve_exposure_ref": "jquery@1.12.4"},
+    {"url": "https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js", "library": "html5shiv", "version": "3.7.3", "version_source": "cdn_url_path", "vulnerable": false, "vuln_count": 0},
+    {"url": "https://oss.maxcdn.com/respond/1.4.2/respond.min.js", "library": "respond.js", "version": "1.4.2", "version_source": "cdn_url_path", "vulnerable": false, "vuln_count": 0},
+    {"url": "https://dozameh.com/assets/templates/js/bootstrap.min.js", "library": "bootstrap", "version": "3.3.7", "version_source": "byte_scan_banner ('Bootstrap v3.3.7' at file offset ~0)", "vulnerable": true, "vuln_count": 7, "cve_exposure_ref": "bootstrap@3.3.7"},
+    {"url": "https://dozameh.com/assets/templates/js/owl.carousel.min.js", "library": "owl.carousel", "version": "2.2.1", "version_source": "byte_scan_banner ('Owl Carousel v2.2.1')", "vulnerable": false, "vuln_count": 0},
+    {"url": "https://dozameh.com/assets/templates/js/fancybox/jquery.fancybox.min.js", "library": "fancybox", "version": "3.3.5", "version_source": "byte_scan_banner ('v3.3.5')", "vulnerable": false, "vuln_count": 0},
+    {"url": "https://dozameh.com/assets/templates/js/jquery.wmuSlider.js", "library": "jquery.wmuSlider", "version": "2.1", "version_source": "byte_scan_banner ('v2.1')", "vulnerable": "unknown", "vuln_count": null, "note": "no OSV.dev ecosystem package for this niche plugin; not independently checkable through the AA.2 open-sources fetcher set"},
+    {"url": "https://dozameh.com/assets/templates/js/readmore.min.js", "library": "readmore.js", "version": null, "version_source": "no_banner_found_in_scanned_prefix", "vulnerable": "unknown", "vuln_count": null},
+    {"url": "https://dozameh.com/assets/templates/js/script.js", "library": "first_party_custom", "version": null, "vulnerable": false, "vuln_count": 0, "note": "1.4KB first-party carousel-init + AjaxForm-completion handler; statically reviewed in full (see app_crypto_audit.json), no dangerous sinks, no crypto, no localStorage use."},
+    {"url": "https://dozameh.com/assets/components/ajaxform/js/default.js", "library": "modx_ajaxform_component", "version": null, "vulnerable": "not_independently_scored", "vuln_count": null, "note": "MODX-bundled component (not an OSV-tracked npm package); statically reviewed for XSS/CSRF-relevant patterns in security/input_surface.json."}
+  ],
+  "aggregate": {
+    "assets_scanned_count": 10,
+    "vulnerable_library_count": 2,
+    "clean_library_count": 5,
+    "unscoreable_count": 3,
+    "total_known_cves_across_libraries": 11
+  },
+  "finding_refs": ["SEC-SUPPLY-BOOTSTRAP-XSS", "SEC-SUPPLY-JQUERY-XSS"]
+}

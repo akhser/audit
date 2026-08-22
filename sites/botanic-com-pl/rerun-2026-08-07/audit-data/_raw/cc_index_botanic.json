@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "source": "common_crawl_CC-MAIN-2026-30",
+  "url": "https://index.commoncrawl.org/CC-MAIN-2026-30-index?url=botanic.com.pl%2F%2A&output=json",
+  "method": "GET",
+  "http_status": 200,
+  "body": {
+    "urlkey": "pl,com,botanic)/robots.txt",
+    "timestamp": "20260721063308",
+    "url": "https://botanic.com.pl/robots.txt",
+    "mime": "text/plain",
+    "mime-detected": "text/x-robots",
+    "status": "200",
+    "digest": "Z3MRCZDL4N7QGBJITBH373CP5U3OTSWJ",
+    "length": "1465",
+    "offset": "359949",
+    "filename": "crawl-data/CC-MAIN-2026-30/segments/1783664243000.95/robotstxt/CC-MAIN-20260721063229-20260721093229-00329.warc.gz",
+    "recordid": "019f8360-d2c9-791e-a6d6-4e7714a21fac"
+  },
+  "error": null,
+  "fetched_at": "2026-08-07T16:18:01.418554+00:00",
+  "cached": false
+}

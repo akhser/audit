@@ -1,0 +1,416 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T08:21:52Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "browser_crawl_pages_cache_extract",
+  "origin": "https://dozameh.com",
+  "robots_txt": {
+    "reachable": true,
+    "http_status": 200,
+    "disallow_rules": [
+      "/manager/",
+      "*/users",
+      "*/search",
+      "*/assets/components/",
+      "/core/",
+      "/mgr/",
+      "/connectors/",
+      "/index.php",
+      "/main.html",
+      "*/thumb",
+      "*/error",
+      "*?view=*"
+    ],
+    "sitemap_declared": [
+      "https://dozameh.com/sitemap.xml"
+    ]
+  },
+  "sitemap_xml": {
+    "reachable": true,
+    "http_status": 200,
+    "url_count": 208,
+    "sample_urls": [
+      "https://dozameh.com/",
+      "https://dozameh.com/products/",
+      "https://dozameh.com/products/cilosy-dlja-zerna.html",
+      "https://dozameh.com/products/kombikormovye-linii/",
+      "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "https://dozameh.com/products/kombikormovye-linii/liniya-rassypnogo-i-granulirovannogo-kombikorma.html",
+      "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-4-5tch.html",
+      "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html"
+    ]
+  },
+  "pages_observed": 12,
+  "observations": [
+    {
+      "url": "https://dozameh.com/",
+      "template": "home_desktop",
+      "title": {
+        "present": true,
+        "len": 59,
+        "value": "Сельхозоборудование в Беларуси, продажа сельхозоборудования",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "«ДозаМех»: сельхозоборудование без наценок и посредников"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 214
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "BreadcrumbList"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "template": "category_desktop",
+      "title": {
+        "present": true,
+        "len": 38,
+        "value": "Каталог сельхозоборудования БелДозаМех",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Продукция компании БелДозаМех"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 142
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "template": "category_desktop",
+      "title": {
+        "present": true,
+        "len": 68,
+        "value": "Комбикормовая линия, купить оборудование для производства комбикорма",
+        "recommended": false
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Линии по производству комбикорма"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 146
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 53,
+        "value": "Купить комбикормовую линию производительностью до 4 т",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Комбикормовая линия производительностью до 4 т/ч"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 151
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 49,
+        "value": "Купить зернодробилку всасывающую H-119/0 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мельница для зерна (дробилка) всасывающая H-119/0 7,5 кВт"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 165
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 49,
+        "value": "Купить зернодробилку всасывающую H-119/1 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мельница для зерна (дробилка) всасывающая H-119/1 11 кВт"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 161
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 49,
+        "value": "Купить зернодробилку всасывающую H-119/2 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мельница для зерна (дробилка) всасывающая H-119/2 15 кВт"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 165
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 57,
+        "value": "Купить мини-комбикормовый завод в комплектации 1 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мини-комбикормовый завод, комплектация 1"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 196
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 57,
+        "value": "Купить мини-комбикормовый завод в комплектации 2 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мини-комбикормовый завод, комплектация 2"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 189
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "template": "product_desktop",
+      "title": {
+        "present": true,
+        "len": 57,
+        "value": "Купить мини-комбикормовый завод в комплектации 3 в Минске",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Мини-комбикормовый завод, комплектация 3"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 175
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness",
+        "Product"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "template": "other",
+      "title": {
+        "present": true,
+        "len": 61,
+        "value": "Технология производства комбикормов, необходимое оборудование",
+        "recommended": false
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "Технология производства комбикормов"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 75
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "reported": "ok"
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "template": "other",
+      "title": {
+        "present": true,
+        "len": 40,
+        "value": "Компания полного производственного цикла",
+        "recommended": true
+      },
+      "h1": {
+        "count": 1,
+        "texts": [
+          "БелДозаМех: компания полного производственного цикла"
+        ]
+      },
+      "meta_description": {
+        "present": true,
+        "len": 107
+      },
+      "meta_robots": null,
+      "canonical": null,
+      "html_lang": "ru",
+      "viewport": "width=device-width, initial-scale=1",
+      "jsonld_types": [
+        "WebSite",
+        "LocalBusiness"
+      ],
+      "reported": "ok"
+    }
+  ],
+  "summary": {
+    "titles_in_30_60": 10,
+    "titles_total": 12,
+    "h1_single": 12,
+    "meta_description_present": 12,
+    "canonical_present": 0,
+    "jsonld_on_all": true,
+    "viewport_present": 12,
+    "html_lang_ru": 12,
+    "distinct_urls_observed": 12
+  }
+}

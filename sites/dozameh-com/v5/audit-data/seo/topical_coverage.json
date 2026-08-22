@@ -1,0 +1,1011 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T16:32:39Z",
+  "status": "BLK-PASS",
+  "reason": "sentence_transformers_unavailable_or_failed",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "corpus_size": 200,
+  "clusters": [],
+  "rows": [
+    {
+      "url": "https://dozameh.com/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/cilosy-dlja-zerna.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-do-4-t-ch.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/liniya-rassypnogo-i-granulirovannogo-kombikorma.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/kombikormovaya-liniya-4-5tch.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/minikombikormovy-zavod-komplektatsiya-3.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-4.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/uzel-zatarki-dlja-kombikormovyh-linij.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-5.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-6.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-7.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kombikormovye-linii/mini-kombikormovyy-zavod-komplektatsiya-8.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/kormotsekh-s-rassypchatym-i-granulirovannym-kormom.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-250.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/uzel-zatarki-dlja-granuljatorov.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-300.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-360.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-400.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/granulirovaniye-kombikormov/granulyator-kombikorma-gran-400-duos.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t207-electro.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t-378-1-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t207-nagnetatelnie.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t-449-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t-450-electro.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t470.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t450-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t480.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/pnevmotransporter/t449.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-0.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilkavsasyvayushchaya-h-1191.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-119-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-1193.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyivayushhaya-h-1194.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-vsasyvayushchaya-h-1195.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1190z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1191z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1192z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1193z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasypnaja-h-1194z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/zernodrobilka-zasyipnaya-h-1195z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-11-kvt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-15-185-kvt.html.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-22-kvt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/remkomplekt-drobilki-30-kvt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-11-kvt-smesitel-1-tonnyy-vesy-mekhanicheskiye-shnek-100-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-15-kvt-smesitel-1-5-tonnyy-vesy-elektronnyye-shnek-100-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-18-5-kvt-smesitel-2-tonnyy-vesy-mekhanicheskiye-shnek-100-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-18-5-kvt-smesitel-2-tonnyy-vesy-elektronnyye-shnek-130-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-22-kvt-smesitel-2-tonnyy-vesy-mekhanicheskiye-shnek-130-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilki/komplektatsiya-drobilka-30-kvt-smesitel-2-tonnyy-2-shtuki-vesy-elektronnyye-shnek-100-mm-6-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyij-transporter-t-403-dvigatel-vverhu.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyj-transporter-t-403-dvigatel-vnizu.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-2-2-kvt-4-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-3-0-kvt-6-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-3-0-kvt-8-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-4-0-kvt-10-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalnyy-t-403-p/shnekovyij-vertikalnyij-transporter-t-403-p-4-0-kvt-12-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp/shnekovyij-vertikalno-gorizontalnyij-transporter-t-403-pp-2-2-kvt-4-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp/shnekovyij-vertikalno-gorizontalnyij-transporter-t-403-pr-3-0-kvt-6-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp/shnekovyij-vertikalno-gorizontalnyij-transporter-t-403-pr-3-0-kvt-8-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp/shnekovyij-vertikalno-gorizontalnyij-transporter-t-403-pr-4-0-kvt-10-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/transporter-vertikalno-gorizontalnyy-t-403-pp/shnekovyij-vertikalno-gorizontalnyij-transporter-t-403-pr-4-0-kvt-12-2-m.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyij-transporter-ocinkovan/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/shnekovyj-transporter-t403h.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/pogruzochno-razgruzochnaya-vanna-wrz5-6.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/shnekovyj-transporter/protravlivatel-semyan.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zernosushilka/zernosushilka-sm-3.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-22.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-30-kvt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/drobilka-dlya-sena-n119-sn/drobilka-dlya-sena-n119sn-37-kvt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-mt.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-mt-d-s-frezoy.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-mv.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-mv-duplo.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/pricepnyje-kormorazdatchiki/serija-vn.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/serija-duplomix-mvs.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mts.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mbs.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-mms.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/kormorazdatchiki/samohodnye-kormorzdatchiki/seriya-belmix-mvs.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/gorizontalnye-smesiteli/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/gorizontalnye-smesiteli/gorizontalny-smesitel-mp-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/gorizontalnye-smesiteli/gorizontalny-smesitel-mp-2.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/gorizontalnye-smesiteli/gorizontalny-smesitel-pmp-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-1.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-kormov-h-033.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-2-2-35.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-3.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-4.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/smesiteli/vertikalnye-smesiteli/vertikalny-smesitel-h-033-2-2-55.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/vesy.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zernoochistitel.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/ustanovka-vvoda-zhira-ntp.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/separatory.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvatel-udobrenij-rwn-3.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/rezchik-silosa.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-organicheskikh-udobreniy/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-organicheskikh-udobreniy/vakuumnogo-tipa.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-organicheskikh-udobreniy/nasosnogo-tipa.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-tverdykh-organicheskikh-udobreniy/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-tverdykh-organicheskikh-udobreniy/seriya-h-95.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/razbrasyvateli-tverdykh-organicheskikh-udobreniy/seriya-magnum.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/remontnye-zapchasti-dlja-drobilok.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/udarnye-molotki-dlja-drobilok.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/sita-dlja-drobilok.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/shlangi-pvh.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/razdeliteli-dlja-shlangov.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/nakladka-na-vygruzku.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/korpus-drobilki-n119234.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/korpus-drobilki.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/zagruzochnaya-gorlovina.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/stanina-pod-elektrodvigatiel-k-drobilke-n119234.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-drobilok/stanina-drobilki.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kozhux-shnekovogo-transportera.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kreplenie-shneka-verxnee.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kryishka-so-vtulkoj-dlya-shneka.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/stanina-pod-dvigatel-dlya-shneka.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/tyilnaya-stenka-shneka-s-podshipnikom.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/vitok-shneka.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-shnekov/kreplenie-shneka.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/blok-aspiracii.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/vertik-smesitelya.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/kreplenie-shneka-smesitelya.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlja-smesitelej/remen-klinovidnyij-k-elektrodvig.-smesitelyu-vertik.-shnekam.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/val-pnevmotransportera-t420.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/zaslonka-pnevmotransportera-t420.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/korpus-nagnetatelya-pnevmotransportera-t420.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/products/zapasnye-chasti/zapchasti-dlya-pnevmotransporterov/opora-pod-transportiruyushhuyu-trassu-pnevmotransportera.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/kompaniya-polnogo-proizvodstvennogo-czikla.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/liniya-granulirovaniya-kombikormov.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/avtomaticheskie-linii-po-proizvodstvu-kombikormov.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/novinka-samoxodnyie-kormorazdatchiki-tatoma.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/akcziya-nam-15-let.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/v-prodazhe-novaya-drobilka-1195z.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/novaya-minikombikormovaya-liniya-beldozamex.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/modernizirovannoe-sito-dozamech.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/novaya-usluga-predlagayem-kormotsekha-pod-klyuch.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/beldozameh-primet-uchastiye-v-vystavke-belagro-2019.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/vystavka-belagro-2018.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/produkcziya-beldozamex-sertificzirovana-v-sootvetstvii-s-trebovaniyami-tamozhennogo-soyuza.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/news/beldozamech-na-vystavke-belagro-2019.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnologiya-proizvodstva-kombikormov.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/zachem-nuzhen-granulyator.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/shnekovyj-transporter-konstrukciya-i-princip-raboty.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/princip-raboty-zernodrobilki.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/zernosushilka-princip-raboty.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/mini-kombikormovyj-zavod.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/pnevmotransportery-princip-raboty.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/kakim-dolzhen-byt-kachestvenny-kombikorm.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/preimushchestva-granulirovannogo-kombikorma.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/chto-takoye-kormovaya-yedinitsa.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/novaya-tekhnika-v-beldozamech-aerodinamicheskiy-separator.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/kak-vybrat-granulyator-kombikorma.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/uzel-upakovki-rassypnogo-i-granulirovannogo-kombikorma-v-meshk.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/izverzhiteli-solomy-vidy-i-primeneniye.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/pomogaem-razobratsja-v-tipah-zernosushilok.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/kak-pravilno-vybrat-izmelchitel-sena.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/plyushchilka-dlya-zerna-alternativa-granulyatoru.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/alternativa-napolnomu-skladu-i-betonnomu-silosu.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/kak-odnovremenno-obrabatyvat-do-7-vidov-zernovykh.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/vybirayem-shnekovyy-transporter-iz-otsinkovannoy-ili-obychnoy-stali.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/ekstrudirovaniye-ili-granulirovaniye.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/pochemu-proizvodstvo-kombikormov-mozhet-stat-pribylnym-bisnesom.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/gidravlicheskiy-shnekovyy-transporter-printsip-raboty-i-sfera-primeneniya.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/sposob-vvoda-zhirov-v-korm-dlya-zhivotnykh.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/oborudovanie-dlya-rybnogo-khozyaystva.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/tekhnika-dlya-prigotovleniya-kombikorma.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/smesiteli-dlya-kombikorma-ikh-vidy-i-primeneniye.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/vybirayem-zernodrobilku.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/dostoinstva-pnevmoperegruzhatelya-dozamech.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/preimushchestva-mobilnoy-zernosushilki-dozamech.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/chetyre-prichiny-vybrat-originalnye-zapchasti-dlya-selkhoztekhniki.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/razrushaem-legendu-pro-medlennuju-dostavku-agrotehniki-iz-za-granicy.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    },
+    {
+      "url": "https://dozameh.com/stati/osnovnye-principy-raboty-kombikormovyh-linij.html",
+      "cluster_id": -1,
+      "intent": "unknown"
+    }
+  ]
+}

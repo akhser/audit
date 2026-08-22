@@ -1,0 +1,79 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-07T18:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "policy_urls": [
+    "https://botanic.com.pl/polityka-prywatnosci"
+  ],
+  "elements": {
+    "controller_identity": {
+      "present": true,
+      "evidence": "BOTANIC S.C., ul. Usługowa 33, 15-521 Zaścianki (Białystok), NIP 9662185546, REGON 526871549",
+      "confidence": "high"
+    },
+    "controller_contact": {
+      "present": true,
+      "evidence": "botanic.agro@gmail.com + postal address of the registered seat",
+      "confidence": "high"
+    },
+    "dpo_contact": {
+      "present": false,
+      "evidence": null,
+      "confidence": "high"
+    },
+    "purposes_of_processing": {
+      "present": true,
+      "evidence": "Table enumerating order fulfilment, contact/complaints, reviews, accounting, newsletter, analytics, marketing purposes.",
+      "confidence": "high"
+    },
+    "legal_basis": {
+      "present": true,
+      "evidence": "Each purpose cites Art. 6(1)(a)/(b)/(c)/(f) RODO explicitly in the same table.",
+      "confidence": "high"
+    },
+    "recipients_of_data": {
+      "present": true,
+      "evidence": "Załącznik nr 1 names Google Analytics, Google Ads, Shoper (platform vendor), Facebook/Instagram, YouTube as recipients/processors.",
+      "confidence": "medium"
+    },
+    "international_transfers": {
+      "present": true,
+      "evidence": "\"dane osobowe mogą być przekazywane do państw trzecich... Data Privacy Framework\" — explicit third-country transfer + safeguard (EU-US DPF) disclosure.",
+      "confidence": "high"
+    },
+    "retention_period": {
+      "present": true,
+      "evidence": "General purpose-linked retention rule + accounting-law-driven retention + explicit 18-month newsletter-inactivity rule.",
+      "confidence": "medium"
+    },
+    "data_subject_rights": {
+      "present": true,
+      "evidence": "Full Art.15-21 rights list (access, rectification, erasure, restrict, object, withdraw consent) plus explicit right to complain to the Polish DPA (Prezes UODO).",
+      "confidence": "high"
+    },
+    "automated_decision_making": {
+      "present": true,
+      "evidence": "\"Twoje dane nie są przez nas wykorzystywane do podejmowania decyzji opartych na zautomatyzowanym przetwarzaniu danych...\" — explicit statement no Art.22 profiling with legal effect occurs.",
+      "confidence": "high"
+    }
+  },
+  "processor_reconciliation": {
+    "declared_processors": [
+      "Google Analytics",
+      "Google Ads",
+      "Shoper (shoper.pl)",
+      "Facebook/Instagram",
+      "YouTube"
+    ],
+    "observed_processors": [
+      "googletagmanager.com (GA4 G-59ZWDP9ZH4 + GTM-T8QMQW9)"
+    ],
+    "declared_not_observed": [
+      "Google Ads (no live ad-pixel network call captured in this pass)",
+      "Facebook/Instagram (no Meta Pixel network call observed)"
+    ],
+    "observed_not_declared": []
+  },
+  "completeness_score_pct": 90.0
+}

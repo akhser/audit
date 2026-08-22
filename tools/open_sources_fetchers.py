@@ -449,18 +449,29 @@ def fetch_schema_validator(
 ) -> FetchResult:
     """validator.schema.org — open, no key.
 
-    If the argument looks like a URL, asks the validator to fetch it.
-    Otherwise submits the JSON-LD snippet.
+    If the argument looks like a URL, asks the validator to fetch it (this
+    GET path currently 405s against Google's front end as of 2026-08 — kept
+    for when it's restored). Otherwise wraps the JSON-LD snippet in a
+    minimal HTML document and POSTs it form-encoded, which is the contract
+    the live endpoint actually accepts (verified empirically 2026-08-07;
+    the '{"code": ...}' JSON-body shape used previously always returned
+    fetchError=NOT_FOUND).
     """
     if jsonld_or_url.startswith(("http://", "https://")):
         qs = urllib.parse.urlencode({"url": jsonld_or_url})
         url = f"https://validator.schema.org/validate?{qs}"
         return _http("GET", url, site_root=site_root, source="validator_schema_org")
-    payload = {"code": jsonld_or_url}
+    html_doc = (
+        "<html><head><script type=\"application/ld+json\">"
+        + jsonld_or_url
+        + "</script></head><body></body></html>"
+    )
+    payload = urllib.parse.urlencode({"html": html_doc, "contentType": "text/html"}).encode("utf-8")
     return _http(
         "POST",
         "https://validator.schema.org/validate",
-        body=json.dumps(payload).encode("utf-8"),
+        body=payload,
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
         site_root=site_root,
         source="validator_schema_org",
     )

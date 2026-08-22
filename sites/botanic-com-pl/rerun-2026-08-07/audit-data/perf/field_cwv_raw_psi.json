@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "source": "psi_unkeyed",
+  "url": "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fbotanic.com.pl%2F&strategy=mobile&category=performance",
+  "method": "GET",
+  "http_status": null,
+  "body": null,
+  "error": "HTTP 429: Too Many Requests",
+  "fetched_at": "2026-08-07T16:12:50.156730+00:00",
+  "cached": false
+}

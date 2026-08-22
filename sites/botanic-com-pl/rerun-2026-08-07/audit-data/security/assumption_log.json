@@ -1,0 +1,38 @@
+{
+  "schema_version": "v5.0",
+  "generated_at": "2026-08-08T09:11:52Z",
+  "status": "FULL",
+  "reason": null,
+  "source": "manual_threat_model_assumption_log",
+  "note": "Shostack S2 assumption log for the botanic.com.pl v5 run. Every finding is qualified by the assumptions that were in force during the outside_observer probe.",
+  "assumptions": [
+    {
+      "id": "A1",
+      "statement": "botanic.com.pl runs Shoper (DCSaaS) e-commerce platform; all observed responses carry 'x-powered-by: DCSaaS' and 'server: DCSaaS/httpd'.",
+      "basis": "observatory scan response_headers + page HTML attribution"
+    },
+    {
+      "id": "A2",
+      "statement": "TLS grade A on both IPv4 endpoints reflects the platform edge (Shoper/DCS), not a serverbot-administered certificate.",
+      "basis": "SSL Labs two endpoints A/A"
+    },
+    {
+      "id": "A3",
+      "statement": "Session/auth is handled entirely by the Shoper platform; the bakery is not self-hosting a login stack.",
+      "basis": "cookies_all names (rngstHash, rngst) plus platform fingerprint"
+    },
+    {
+      "id": "A4",
+      "statement": "Observatory grade F (score 0) is driven by CSP/security-header absence, representative of the whole product surface.",
+      "basis": "single-URL observatory scan 2026-08-07"
+    },
+    {
+      "id": "A5",
+      "statement": "Input surface enumeration is representative: 12 forms identified across home/category/product/cart templates during crawl.",
+      "basis": "extracted.json forms"
+    }
+  ],
+  "finding_refs": [
+    "H7"
+  ]
+}
