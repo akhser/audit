@@ -1,0 +1,15 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:32:00Z",
+  "status": "BLK-PASS",
+  "reason": "sbom_probe.json (this run) found no publicly served SBOM and no versioned open-source npm/PyPI/etc. package identifiable from the passively-fetched homepage HTML — the storefront ships as content-hashed, minified Shoper (DCSaaS) proprietary bundle chunks with no embedded semver strings. OSV.dev (api.osv.dev) requires an {ecosystem, name[, version]} triple per query; with zero concretely-named, versioned open-source packages recovered, there is nothing meaningful to query. This is a genuine open-internet, outside-observer coverage limit (proprietary SaaS platform, not a repo/registry-backed OSS stack), not a silent skip of the CVE-exposure gate. If owner-scope access to the underlying repo/build manifest becomes available, this artifact should be re-run FULL.",
+  "source": "osv.dev",
+  "queries": [],
+  "aggregate": {
+    "packages_checked": 0,
+    "packages_with_vulns": 0,
+    "vulns_total": 0,
+    "vulns_critical": 0,
+    "vulns_high": 0
+  }
+}

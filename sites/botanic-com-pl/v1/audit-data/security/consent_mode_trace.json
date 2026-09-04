@@ -1,0 +1,62 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:26:02Z",
+  "status": "FULL",
+  "reason": "Captured live via runners/consent_probe.js (Playwright/Chromium, mobile viewport 390x844) against three real templates. window.dataLayer.push was hooked before navigation so every 'consent' command (default/update) was observed from t=0. No consent-banner button could be located/clicked (no 'Send to Claude'-style automation issue — the on-page widget is a custom <consents-modal> web component, not a standard button/link the generic selector heuristics matched), so only the pre-interaction (default) phase was captured this run; that is recorded explicitly via '_debug_clicked_accept: false' on every page rather than silently assumed.",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "consent_events": [
+        { "type": "default", "t_ms": 0,   "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 289, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 413, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } }
+      ],
+      "verdicts": {
+        "has_default_before_update": true,
+        "ad_storage_default": "denied",
+        "analytics_storage_default": "denied",
+        "ad_user_data_declared": true,
+        "ad_personalization_declared": true,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "consent_events": [
+        { "type": "default", "t_ms": 0,   "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 277, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 403, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } }
+      ],
+      "verdicts": {
+        "has_default_before_update": true,
+        "ad_storage_default": "denied",
+        "analytics_storage_default": "denied",
+        "ad_user_data_declared": true,
+        "ad_personalization_declared": true,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "template": "product_mobile",
+      "consent_events": [
+        { "type": "default", "t_ms": 0,   "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 572, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } },
+        { "type": "default", "t_ms": 698, "values": { "ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied", "analytics_storage": "denied" } }
+      ],
+      "verdicts": {
+        "has_default_before_update": true,
+        "ad_storage_default": "denied",
+        "analytics_storage_default": "denied",
+        "ad_user_data_declared": true,
+        "ad_personalization_declared": true,
+        "ads_fired_before_update": true,
+        "analytics_fired_before_update": true
+      }
+    }
+  ]
+}

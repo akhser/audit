@@ -1,0 +1,272 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "PART",
+  "reason": "Full 179-URL sitemap corpus used, but per-URL <title> was fetched live for only the 11 sampled pages (fetch-budget scope for outside_observer). For the remaining ~168 URLs the 'signature' basis is the URL slug (Shoper/IAI-Shop generates the slug directly from the product/category display name, so slug-token Jaccard is a reasonable proxy for title Jaccard here) rather than a fetched <title>. Flagged pairs above threshold 0.5 should be re-verified against live <title> tags before acting on 'consolidate' recommendations.",
+  "method": "title_jaccard",
+  "threshold": 0.5,
+  "candidates": [
+    {
+      "signature": "basenu botanic pro zadaszenie",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Zadaszenie-basenu-4M-PRO-Botanic/195",
+        "https://botanic.com.pl/pl/p/Zadaszenie-basenu-5M-PRO-Botanic/196",
+        "https://botanic.com.pl/pl/p/Zadaszenie-basenu-8M-PRO-Botanic/198"
+      ],
+      "similarity": 1.0,
+      "severity": "high"
+    },
+    {
+      "signature": "szklarnie wszystkie",
+      "urls": [
+        "https://botanic.com.pl/wszystkie-szklarnie",
+        "https://botanic.com.pl/wszystkie-szklarnie/2"
+      ],
+      "similarity": 1.0,
+      "severity": "high"
+    },
+    {
+      "signature": "botanic pro rolnik szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Nowosc-Szklarnia-Botanic-ROLNIK-3M-PRO/6",
+        "https://botanic.com.pl/pl/blog/Poznajcie-nasza-nowosc-Szklarnia-Botanic-Rolnik-5M-PRO/8",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179"
+      ],
+      "similarity": 0.762,
+      "severity": "high"
+    },
+    {
+      "signature": "blog botanic nowosc pro rolnik szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Nowosc-Szklarnia-Botanic-ROLNIK-3M-PRO/6",
+        "https://botanic.com.pl/pl/blog/Poznajcie-nasza-nowosc-Szklarnia-Botanic-Rolnik-5M-PRO/8"
+      ],
+      "similarity": 0.75,
+      "severity": "high"
+    },
+    {
+      "signature": "botanic partner szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-2.75M/192",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191"
+      ],
+      "similarity": 0.75,
+      "severity": "high"
+    },
+    {
+      "signature": "2c2m dwuspadowa wiata",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa-Camper/203",
+        "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa/202"
+      ],
+      "similarity": 0.75,
+      "severity": "high"
+    },
+    {
+      "signature": "nawadniania roslin zestaw",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-160-roslin/73",
+        "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-50m2/68"
+      ],
+      "similarity": 0.75,
+      "severity": "high"
+    },
+    {
+      "signature": "botanic rolnik szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Nowosc-Szklarnia-Botanic-ROLNIK-3M-PRO/6",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90"
+      ],
+      "similarity": 0.7,
+      "severity": "medium"
+    },
+    {
+      "signature": "fundament ocynkowany",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Fundament-ocynkowany-Garden/85",
+        "https://botanic.com.pl/pl/p/Fundament-ocynkowany/107"
+      ],
+      "similarity": 0.667,
+      "severity": "medium"
+    },
+    {
+      "signature": "klomb szesciokatny",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Klomb-Szesciokatny-trzypoziomowy/82",
+        "https://botanic.com.pl/pl/p/Klomb-Szesciokatny/83"
+      ],
+      "similarity": 0.667,
+      "severity": "medium"
+    },
+    {
+      "signature": "blog jest poliweglan wlasciwosci zastosowanie",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Co-to-jest-poliweglan-wlasciwosci-i-zastosowanie/29",
+        "https://botanic.com.pl/pl/blog/Czy-poliweglan-jest-szkodliwy-Wlasciwosci-i-zastosowanie-w-szklarniach/42"
+      ],
+      "similarity": 0.625,
+      "severity": "medium"
+    },
+    {
+      "signature": "klomb kwadratowa piramida",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa-trzypoziomowa-MINI/81",
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78"
+      ],
+      "similarity": 0.6,
+      "severity": "medium"
+    },
+    {
+      "signature": "botanic mini szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Mini/99",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40"
+      ],
+      "similarity": 0.6,
+      "severity": "medium"
+    },
+    {
+      "signature": "piece sauny",
+      "urls": [
+        "https://botanic.com.pl/piece-do-sauny",
+        "https://botanic.com.pl/piece-do-sauny-4-5kW",
+        "https://botanic.com.pl/piece-do-sauny-6kW",
+        "https://botanic.com.pl/piece-do-sauny-8kW"
+      ],
+      "similarity": 0.583,
+      "severity": "low"
+    },
+    {
+      "signature": "samochodowa wiata",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+        "https://botanic.com.pl/pl/p/Wiata-samochodowa-5%2C5m/117",
+        "https://botanic.com.pl/pl/p/Wiata-samochodowa/86"
+      ],
+      "similarity": 0.583,
+      "severity": "low"
+    },
+    {
+      "signature": "camper wiata",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa-Camper/203",
+        "https://botanic.com.pl/pl/p/Wiata-Camper-5%2C5m/201",
+        "https://botanic.com.pl/pl/p/Wiata-Camper/200"
+      ],
+      "similarity": 0.583,
+      "severity": "low"
+    },
+    {
+      "signature": "ogrodowe szklarnie",
+      "urls": [
+        "https://botanic.com.pl/duze-szklarnie-ogrodowe",
+        "https://botanic.com.pl/male-szklarnie-ogrodowe"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "szklarnie",
+      "urls": [
+        "https://botanic.com.pl/mocne-szklarnie",
+        "https://botanic.com.pl/szklarnie",
+        "https://botanic.com.pl/szklarnie-antracytowe",
+        "https://botanic.com.pl/szklarnie-biale",
+        "https://botanic.com.pl/szklarnie-czarne",
+        "https://botanic.com.pl/szklarnie-katowice",
+        "https://botanic.com.pl/szklarnie-krakow",
+        "https://botanic.com.pl/szklarnie-na-pomidory",
+        "https://botanic.com.pl/szklarnie-na-zime",
+        "https://botanic.com.pl/szklarnie-partner",
+        "https://botanic.com.pl/szklarnie-rolnik",
+        "https://botanic.com.pl/szklarnie-warszawa",
+        "https://botanic.com.pl/szklarnie-wroclaw",
+        "https://botanic.com.pl/szklarnie-zielone",
+        "https://botanic.com.pl/wszystkie-szklarnie",
+        "https://botanic.com.pl/wszystkie-szklarnie/2"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "grzadki wysokosc",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Grzadki-wysokosc-20cm/80",
+        "https://botanic.com.pl/pl/p/Grzadki-wysokosc-40cm/79"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "klomb piramida",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78",
+        "https://botanic.com.pl/pl/p/Klomb-Piramida-prostokatna/76"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "botanic szklarnia",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Mini/99",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Strzalka/89"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "2c5m wiata",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Wiata-Camper-5%2C5m/201",
+        "https://botanic.com.pl/pl/p/Wiata-samochodowa-5%2C5m/117"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "sterownik zegar",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Zegar-sterownik-wielofunkcyjny-LCD/72",
+        "https://botanic.com.pl/pl/p/Zegar-sterownik/71"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "roslin zestaw",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-160-roslin/73",
+        "https://botanic.com.pl/pl/p/Zestaw-do-podwiazywania-roslin/98"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    },
+    {
+      "signature": "poliweglanu szklarnie",
+      "urls": [
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-2x4",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-3x10",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-3x4",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-3x6",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-3x8",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-4x10",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-4x6",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-4x8",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-6m2",
+        "https://botanic.com.pl/szklarnie-z-poliweglanu-6mm"
+      ],
+      "similarity": 0.5,
+      "severity": "low"
+    }
+  ]
+}

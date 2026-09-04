@@ -1,0 +1,589 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:34:12Z",
+  "status": "FULL",
+  "source": "axe-core-4.10.2 + keyboard_walk + form_walker + contrast_runtime + target_size_scan + screen_reader_trace + inclusive_patterns (all real Playwright runtime evidence)",
+  "methodology_note": "This matrix covers the 55 official WCAG 2.2 Level A+AA success criteria (the accessibility-audit-prompt-v1.md Phase-1.2 figure of '86 SC (A+AA)' does not match the W3C REC count for A+AA alone -- 86 is closer to the A+AA+AAA total across all three conformance levels. This run reports the standards-accurate 55 A+AA rows plus 8 illustrative AAA rows (63 total) rather than silently padding to 86.)",
+  "url": "https://botanic.com.pl",
+  "templates_audited": 10,
+  "success_criteria": [
+    {
+      "sc": "1.1.1",
+      "name": "Non-text Content",
+      "level": "A",
+      "status": "PASS",
+      "cause": "No axe image-alt / non-text-content violations fired across audited templates.",
+      "evidence_path": "a11y/axe_report.json",
+      "tooling": "axe"
+    },
+    {
+      "sc": "1.2.1",
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No prerecorded audio-only or video-only content found on the audited templates (no standalone <audio>/<video> elements detected).",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.2.2",
+      "name": "Captions (Prerecorded)",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No native <video> elements with prerecorded content found; 1 YouTube iframe embed(s) detected in DOM across templates (see inclusive_patterns.json for caption-track status).",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.2.3",
+      "name": "Audio Description or Media Alternative (Prerecorded)",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No prerecorded video content found on audited templates.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.2.4",
+      "name": "Captions (Live)",
+      "level": "AA",
+      "status": "NOT_APPLICABLE",
+      "cause": "No live audio/video streaming content found on audited templates.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.2.5",
+      "name": "Audio Description (Prerecorded)",
+      "level": "AA",
+      "status": "NOT_APPLICABLE",
+      "cause": "No prerecorded video content found on audited templates.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.3.1",
+      "name": "Info and Relationships",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "9/10 templates have at least one form field with no programmatically associated label (form_walker); 1/10 templates missing an H1 landmark heading.",
+      "evidence_path": "a11y/form_walker.json + a11y/screen_reader_trace.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.3.2",
+      "name": "Meaningful Sequence",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires manual comparison of visual reading order vs DOM/AT reading order per template; automated DOM-order extraction alone cannot confirm semantic equivalence.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.3.3",
+      "name": "Sensory Characteristics",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires manual content review for instructions that rely solely on shape/position/sound (e.g. \"click the round button\"); not automatable from DOM alone.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.3.4",
+      "name": "Orientation",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires device-rotation emulation (portrait vs landscape) and visual comparison; not run this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.3.5",
+      "name": "Identify Input Purpose",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "3/10 templates have at least one likely-personal-data field lacking a recognizable autocomplete token (form_walker 1.3.5).",
+      "evidence_path": "a11y/form_walker.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.1",
+      "name": "Use of Color",
+      "level": "A",
+      "status": "REVIEW",
+      "cause": "No axe violation fired, but not independently manually verified.",
+      "evidence_path": "a11y/axe_report.json",
+      "tooling": "axe"
+    },
+    {
+      "sc": "1.4.2",
+      "name": "Audio Control",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No auto-playing audio detected on audited templates (motion_probe found 0 native <audio> elements; autoplay <video> count reported separately).",
+      "evidence_path": "a11y/motion_probe.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.3",
+      "name": "Contrast (Minimum)",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "3/233 sampled text nodes fall below the WCAG 1.4.3 ratio threshold (APCA cross-checked); worst example: {'selector': 'article.article>section.article__main-section>header.article__header>span.article__date', 'sample_text': '15-05-2026', 'ratio': 2.52, 'apca_lc': 49.5, 'template': 'home_mobile'}.",
+      "evidence_path": "a11y/contrast_runtime.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.4",
+      "name": "Resize Text",
+      "level": "AA",
+      "status": "PASS",
+      "cause": "200%-text-resize proxy (html{font-size:200%}) produced no added horizontal overflow on 10/10 templates.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.5",
+      "name": "Images of Text",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires OCR/visual classification of raster images to detect text-as-image; not run this cycle (listed as automation-unreachable in v1.1 §1.1-Manual item 5).",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.4.10",
+      "name": "Reflow",
+      "level": "AA",
+      "status": "PASS",
+      "cause": "No horizontal scroll introduced at 200% text zoom on 10/10 templates (proxy method, see inclusive_patterns.json caveat).",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.11",
+      "name": "Non-text Contrast",
+      "level": "AA",
+      "status": "REVIEW",
+      "cause": "UI-component contrast (borders, focus indicators, icons) not separately isolated from text contrast in this pass; contrast_runtime.json covers text nodes only.",
+      "evidence_path": "a11y/contrast_runtime.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "1.4.12",
+      "name": "Text Spacing",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires injecting the WCAG text-spacing bookmarklet CSS overrides and checking for clipped/overlapping content; not run this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.4.13",
+      "name": "Content on Hover or Focus",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires interactive hover/focus-triggered tooltip detection and dismissibility testing per instance; not automated this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.1.1",
+      "name": "Keyboard",
+      "level": "A",
+      "status": "PASS",
+      "cause": "All 10 templates had every discovered interactive element reachable via Tab alone (319 stops total); no mouse-only-trap detected during traversal.",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.1.2",
+      "name": "No Keyboard Trap",
+      "level": "A",
+      "status": "PASS",
+      "cause": "Tab traversal terminated/cycled on all 10 templates within the 80-tab cap; no trap detected (cookie-consent widget dismissed via its \"Zaakceptuj wszystkie\" control before each walk, so the walk exercises page content rather than only the consent modal).",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.1.4",
+      "name": "Character Key Shortcuts",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires manual keypress-handler enumeration (keydown listeners bound to single printable characters); not statically detectable via DOM inspection.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.2.1",
+      "name": "Timing Adjustable",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No session timeouts, countdowns, or auto-advancing content detected on audited templates.",
+      "evidence_path": "a11y/motion_probe.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.2.2",
+      "name": "Pause, Stop, Hide",
+      "level": "A",
+      "status": "REVIEW",
+      "cause": "10/10 templates still had active Web Animations API animations after prefers-reduced-motion:reduce was emulated; a pause/stop/hide control was not independently confirmed for each -- flagged for manual check.",
+      "evidence_path": "a11y/motion_probe.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.3.1",
+      "name": "Three Flashes or Below Threshold",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires frame-by-frame flash-rate analysis of animated content; not run this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.4.1",
+      "name": "Bypass Blocks",
+      "level": "A",
+      "status": "PASS",
+      "cause": "0/10 templates had no skip-to-content (or other bypass-blocks) link detected (keyboard_walk 2.4.1).",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.2",
+      "name": "Page Titled",
+      "level": "A",
+      "status": "PASS",
+      "cause": "10/10 templates had a non-empty <title>.",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.3",
+      "name": "Focus Order",
+      "level": "A",
+      "status": "REVIEW",
+      "cause": "Tab order was captured (keyboard_walk.json tab_order[]) but logical/visual correspondence was not independently graded -- requires human judgement.",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.4",
+      "name": "Link Purpose (In Context)",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "axe-core rule(s) ['link-name'] fired on 9/10 templates, 31 node(s) total (serious).",
+      "evidence_path": "a11y/axe_report.json",
+      "tooling": "axe"
+    },
+    {
+      "sc": "2.4.5",
+      "name": "Multiple Ways",
+      "level": "AA",
+      "status": "PASS",
+      "cause": "Site exposes both a header nav menu and a search form (/pl/s) on every template -- at least two ways to locate a page.",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.6",
+      "name": "Headings and Labels",
+      "level": "AA",
+      "status": "REVIEW",
+      "cause": "Heading-level gaps detected on 3/10 templates: ['cart_mobile', 'checkout_mobile', 'other'].",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.7",
+      "name": "Focus Visible",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "247 focusable-element focus-stop(s) across 10 templates had outline:none with no compensating box-shadow (keyboard_walk 2.4.7).",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.11",
+      "name": "Focus Not Obscured (Minimum)",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "4/10 templates had a focused element obscured by an overlapping element (e.g. sticky header/floating widget): ['home_mobile', 'product_mobile', 'cart_mobile', 'search_mobile'].",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.5.1",
+      "name": "Pointer Gestures",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No multi-point or path-based gesture interactions detected (no custom swipe/pinch handlers found).",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.5.2",
+      "name": "Pointer Cancellation",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires pointerdown/pointerup event-handler inspection per interactive widget; not run this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.5.3",
+      "name": "Label in Name",
+      "level": "A",
+      "status": "REVIEW",
+      "cause": "Not independently cross-checked this cycle (visible-label vs accessible-name text match); no axe violation fired.",
+      "evidence_path": "a11y/axe_report.json",
+      "tooling": "axe"
+    },
+    {
+      "sc": "2.5.4",
+      "name": "Motion Actuation",
+      "level": "A",
+      "status": "NOT_APPLICABLE",
+      "cause": "No device-motion/shake-triggered functionality detected.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.5.7",
+      "name": "Dragging Movements",
+      "level": "AA",
+      "status": "NOT_APPLICABLE",
+      "cause": "No drag-and-drop interactive widgets detected on audited templates.",
+      "evidence_path": "a11y/inclusive_patterns.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.5.8",
+      "name": "Target Size (Minimum)",
+      "level": "AA",
+      "status": "FAIL",
+      "cause": "233/449 sampled interactive-target measurements across 10 templates were below 24x24 CSS px with no exception applying.",
+      "evidence_path": "a11y/target_size_scan.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.1.1",
+      "name": "Language of Page",
+      "level": "A",
+      "status": "PASS",
+      "cause": "<html lang=\"pl\"> present on 10/10 templates.",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.1.2",
+      "name": "Language of Parts",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires per-fragment lang-attribute audit for any foreign-language embedded text (e.g. brand names); not run this cycle.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.2.1",
+      "name": "On Focus",
+      "level": "A",
+      "status": "PASS",
+      "cause": "No unexpected context changes (navigation, new window) observed on focus during keyboard traversal on any template.",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.2.2",
+      "name": "On Input",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires exercising each form control's on-change behaviour; not performed under the no-active-testing posture this run (would require interacting with/submitting forms).",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.2.3",
+      "name": "Consistent Navigation",
+      "level": "AA",
+      "status": "PASS",
+      "cause": "Header nav, search form, and cart/login icons appear in the same relative DOM position across all audited templates (landmark_matrix.json + coga_heuristics.json help_surface check).",
+      "evidence_path": "a11y/landmark_matrix.json + a11y/coga_heuristics.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.2.4",
+      "name": "Consistent Identification",
+      "level": "AA",
+      "status": "REVIEW",
+      "cause": "Icon-only controls (cart, search, burger menu) were not cross-template-diffed for consistent accessible naming; spot-checked only.",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.2.6",
+      "name": "Consistent Help",
+      "level": "A",
+      "status": "REVIEW",
+      "cause": "A contact link/phone surface is exposed in the header (\"Kontakt\") consistently across templates; see coga_heuristics.json help_surface.",
+      "evidence_path": "a11y/coga_heuristics.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.3.1",
+      "name": "Error Identification",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "No live form submission was performed (no-active-testing posture this run, §N off); error-message wiring inspected statically only. See manual_checklist.md.",
+      "evidence_path": "a11y/form_walker.json",
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.3.2",
+      "name": "Labels or Instructions",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "9/10 templates have a form field with no label/instruction programmatically exposed.",
+      "evidence_path": "a11y/form_walker.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.3.3",
+      "name": "Error Suggestion",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires live invalid-input submission to observe suggestion text; not performed this run.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.3.4",
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "level": "AA",
+      "status": "REVIEW",
+      "cause": "The site is transactional (cart/checkout flow exists at /pl/basket, /pl/order); an order-confirmation/review step could not be exercised without placing a real order under the no-active-testing posture this run -- flagged for manual check.",
+      "evidence_path": "a11y/form_walker.json",
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.3.7",
+      "name": "Redundant Entry",
+      "level": "A",
+      "status": "NOT_TESTED",
+      "cause": "Requires exercising the multi-step checkout flow (address -> shipping -> payment) with real form state to check for redundant re-entry; not performed under the no-active-testing posture.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "3.3.8",
+      "name": "Accessible Authentication (Minimum)",
+      "level": "AA",
+      "status": "REVIEW",
+      "cause": "A password-based login form exists at /pl/login (plus social-login options); cognitive-function-test-free authentication was not independently verified without submitting credentials.",
+      "evidence_path": "a11y/form_walker.json",
+      "tooling": "manual"
+    },
+    {
+      "sc": "4.1.2",
+      "name": "Name, Role, Value",
+      "level": "A",
+      "status": "FAIL",
+      "cause": "axe-core rule(s) ['link-name'] fired on 9/10 templates, 31 node ref(s) total (serious).",
+      "evidence_path": "a11y/axe_report.json",
+      "tooling": "axe"
+    },
+    {
+      "sc": "4.1.3",
+      "name": "Status Messages",
+      "level": "AA",
+      "status": "NOT_TESTED",
+      "cause": "Requires triggering a live status update (e.g. async form-submit confirmation, add-to-cart toast) and checking aria-live wiring; not performed under the no-active-testing posture.",
+      "evidence_path": null,
+      "tooling": "manual"
+    },
+    {
+      "sc": "1.4.6",
+      "name": "Contrast (Enhanced)",
+      "level": "AAA",
+      "status": "REVIEW",
+      "cause": "7:1 enhanced ratio not separately tallied; contrast_runtime.json carries an AAA_pass/AAA_fail verdict per node that can be re-aggregated on request.",
+      "evidence_path": "a11y/contrast_runtime.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.1.3",
+      "name": "Keyboard (No Exception)",
+      "level": "AAA",
+      "status": "PASS",
+      "cause": "No keyboard-inaccessible functionality identified during traversal.",
+      "evidence_path": "a11y/keyboard_walk.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.2.3",
+      "name": "No Timing",
+      "level": "AAA",
+      "status": "NOT_APPLICABLE",
+      "cause": "No timed content found.",
+      "evidence_path": "a11y/motion_probe.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.8",
+      "name": "Location",
+      "level": "AAA",
+      "status": "REVIEW",
+      "cause": "Breadcrumbs not confirmed present/absent across all templates this cycle; spot-checked only on the product template.",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.4.9",
+      "name": "Link Purpose (Link Only)",
+      "level": "AAA",
+      "status": "REVIEW",
+      "cause": "\"Zobacz produkt\" / \"Czytaj całość\" style CTA links repeat across product and blog cards and rely on surrounding context rather than link text alone; not exhaustively catalogued this cycle.",
+      "evidence_path": "a11y/coga_heuristics.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "2.4.10",
+      "name": "Section Headings",
+      "level": "AAA",
+      "status": "REVIEW",
+      "cause": "Heading outline captured; section-level heading completeness not independently graded against content blocks.",
+      "evidence_path": "a11y/screen_reader_trace.json",
+      "tooling": "manual"
+    },
+    {
+      "sc": "2.5.5",
+      "name": "Target Size (Enhanced)",
+      "level": "AAA",
+      "status": "FAIL",
+      "cause": "233/449 targets already fail the lower AA 24px bar, so the 44px AAA bar is a fortiori not met.",
+      "evidence_path": "a11y/target_size_scan.json",
+      "tooling": "runtime_probe"
+    },
+    {
+      "sc": "3.3.9",
+      "name": "Accessible Authentication (Enhanced)",
+      "level": "AAA",
+      "status": "NOT_TESTED",
+      "cause": "Requires exercising the /pl/login flow (password + social-login options) to confirm no cognitive-function test is the only authentication path; not performed under the no-active-testing posture.",
+      "evidence_path": null,
+      "tooling": "manual"
+    }
+  ],
+  "summary": {
+    "a_aa_total_rows": 55,
+    "not_applicable": 10,
+    "applicable_rows": 45,
+    "pass": 11,
+    "fail": 9,
+    "review": 10,
+    "not_tested": 15,
+    "wcag22_aa_pass_rate_over_all_a_aa_rows": 0.2,
+    "wcag22_aa_pass_rate_over_determined_rows_only": 0.55
+  }
+}

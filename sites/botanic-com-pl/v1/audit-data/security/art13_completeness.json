@@ -1,0 +1,93 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:33:00Z",
+  "status": "FULL",
+  "reason": null,
+  "policy_urls": [
+    "https://botanic.com.pl/polityka-prywatnosci"
+  ],
+  "elements": {
+    "controller_identity": {
+      "present": true,
+      "evidence": "\"Administratorem danych jest BOTANIC Spółka Cywilna, ul. Usługowa 33, 15-521 Zaścianki.\"",
+      "confidence": "high"
+    },
+    "contact_details": {
+      "present": true,
+      "evidence": "\"...możesz kontaktować się z nami pod adresem e-mail: botanic.agro@gmail.com. Możliwy jest też kontakt pisemny pod adresem siedziby...\" — note: contact channel is a free consumer gmail.com mailbox rather than a corporate domain address, unusual but not itself a GDPR non-compliance.",
+      "confidence": "high"
+    },
+    "purposes_of_processing": {
+      "present": true,
+      "evidence": "\"Umowa zawarta z Tobą jako klientem Sklepu\", \"Kontakt z Tobą, obsługa zapytań\", plus a dedicated 'Pozostałe cele przetwarzania danych osobowych użytkowników Sklepu' section.",
+      "confidence": "high"
+    },
+    "legal_basis": {
+      "present": true,
+      "evidence": "\"Umowa zawarta z Tobą jako klientem Sklepu - art. 6 ust. 1 lit. b) RODO\" — explicit GDPR Art.6 citation per purpose.",
+      "confidence": "high"
+    },
+    "retention_period": {
+      "present": true,
+      "evidence": "\"Jak długo przetwarzamy dane? Twoje dane związane ze złożeniem w Sklepie zamówienia przetwarzamy tak długo, jak jest to konieczne do wykonania zamówienia, a także według przepisów księgowo-podatkowych.\"",
+      "confidence": "high"
+    },
+    "right_to_access": {
+      "present": true,
+      "evidence": "\"masz prawo do: żądania od Nas dostępu do danych, które posiadamy odnośnie Twojej osoby\"",
+      "confidence": "high"
+    },
+    "right_to_rectification": {
+      "present": true,
+      "evidence": "\"sprostowania swoich danych\"",
+      "confidence": "high"
+    },
+    "right_to_erasure": {
+      "present": true,
+      "evidence": "\"usunięcia swoich danych, jeżeli nie będą już one potrzebne do celów, do których były przetwarzane\"",
+      "confidence": "high"
+    },
+    "right_to_restrict_processing": {
+      "present": true,
+      "evidence": "\"ograniczenia przetwarzania danych\"",
+      "confidence": "high"
+    },
+    "right_to_object": {
+      "present": true,
+      "evidence": "\"wniesienia sprzeciwu co do przetwarzania Twoich danych, jeśli przetwarzamy je na podstawie prawnie uzasadnionego interesu\"",
+      "confidence": "high"
+    },
+    "right_to_withdraw_consent": {
+      "present": true,
+      "evidence": "\"cofnięcia zgody na przetwarzanie Twoich danych osobowych, jeśli taką wyraziłeś\"",
+      "confidence": "high"
+    },
+    "right_to_data_portability": {
+      "present": false,
+      "evidence": null,
+      "confidence": "medium"
+    },
+    "right_to_lodge_complaint": {
+      "present": true,
+      "evidence": "\"wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, jeżeli uważasz, że Twoje dane są przez nas przetwarzane...\"",
+      "confidence": "high"
+    },
+    "international_transfers_disclosed": {
+      "present": true,
+      "evidence": "\"dane osobowe mogą być przekazywane do państw trzecich, niebędących członkami Unii Europejskiej. Odpowiedni stopień ochrony Twoich danych zapewnia przy tym program Data Privacy Framework\" — cites the EU-US Data Privacy Framework as the transfer mechanism.",
+      "confidence": "high"
+    },
+    "dpo_contact": {
+      "present": false,
+      "evidence": null,
+      "confidence": "medium"
+    }
+  },
+  "processor_reconciliation": {
+    "declared_processors": ["Google", "Facebook / Meta Platforms", "Ringostat", "Shoper", "Stripe", "InPost"],
+    "observed_processors": ["Google (googletagmanager.com, google-analytics, fonts.gstatic.com)", "Meta/Facebook (Business Extension pixel, pixelId 447975941356148)", "Ringostat (script.ringostat.com)", "Shoper (DCSaaS platform + dcsaascdn.net storefront assets)"],
+    "declared_not_observed": ["Stripe", "InPost"],
+    "observed_not_declared": []
+  },
+  "completeness_score_pct": 85.7
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "FULL",
+  "reason": null,
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [
+          "sitelinks_search_box"
+        ],
+        "errors": [],
+        "warnings": [
+          "search.google.com/test/rich-results automated access forbidden by Google ToS (elite-additions-v1.md sec AA.2); eligibility below is derived by applying Google's published structured-data requirement documentation to the validator.schema.org round-trip, not by calling RRT.",
+          "Homepage carries only a single OnlineStore JSON-LD block (no Organization, no WebSite, no SearchAction potentialAction). Google's Sitelinks-search-box guidance requires WebSite + SearchAction; OnlineStore alone does not satisfy it."
+        ]
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "OnlineStore"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [
+          "product_snippet"
+        ],
+        "features_ineligible": [
+          "merchant_listing_aggregate_rating"
+        ],
+        "errors": [],
+        "warnings": [
+          "search.google.com/test/rich-results automated access forbidden by Google ToS (elite-additions-v1.md sec AA.2); eligibility below is derived by applying Google's published structured-data requirement documentation to the validator.schema.org round-trip, not by calling RRT.",
+          "Product/Offer/price/availability/sku present in raw HTML (server-rendered, not client-side JS) -- avoids the AUTO-CRITICAL client-side-schema failure mode called out in seo-audit-prompt-v1.md sec 2.2. Single Review present but no AggregateRating -- Merchant Listing rich result requires aggregateRating OR >=1 review; a lone Review is the documented minimum but AggregateRating is the resilient path Google recommends for scale.",
+          "gtin/mpn left as empty strings rather than omitted -- schema.org treats '' as a present-but-empty value, which validator.schema.org does not flag as an error but Google's Merchant Center feed quality checks do penalize."
+        ]
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [
+          "UNKNOWN_FIELD: ['valueAddedTaxIncluded', 'Offer']",
+          "UNKNOWN_FIELD: ['valueAddedTaxIncluded', 'Product']"
+        ],
+        "types_validated": [
+          "BreadcrumbList",
+          "OnlineStore",
+          "Product / Offer"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [
+          "faq_rich_result"
+        ],
+        "errors": [
+          "Page content is a Q&A list (visible mainQuestion/answer structure in raw HTML) but JSON-LD @type is 'Article', not 'FAQPage'/'Question'/'Answer'. FAQPage rich result requires the FAQPage/Question/acceptedAnswer schema explicitly -- Article markup does not qualify no matter how FAQ-shaped the visible content is."
+        ],
+        "warnings": [
+          "search.google.com/test/rich-results automated access forbidden by Google ToS (elite-additions-v1.md sec AA.2); eligibility below is derived by applying Google's published structured-data requirement documentation to the validator.schema.org round-trip, not by calling RRT."
+        ]
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [
+          "Observed @type on this URL: Article, BreadcrumbList, OnlineStore"
+        ],
+        "types_validated": [
+          "Article",
+          "BreadcrumbList",
+          "OnlineStore"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [
+          "article_rich_result"
+        ],
+        "errors": [
+          "Article JSON-LD present but missing required/recommended fields: dateModified. Google's Article structured-data minimum requires headline + image + author + datePublished; without them the page is ineligible for the Article rich result / Top Stories carousel even though @type: Article is declared."
+        ],
+        "warnings": [
+          "search.google.com/test/rich-results automated access forbidden by Google ToS (elite-additions-v1.md sec AA.2); eligibility below is derived by applying Google's published structured-data requirement documentation to the validator.schema.org round-trip, not by calling RRT."
+        ]
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "Article"
+        ]
+      }
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "rrt": {
+        "fetch_status": "blocked_by_robots",
+        "features_eligible": [],
+        "features_ineligible": [
+          "article_rich_result"
+        ],
+        "errors": [
+          "Article JSON-LD present but missing required/recommended fields: dateModified. Google's Article structured-data minimum requires headline + image + author + datePublished; without them the page is ineligible for the Article rich result / Top Stories carousel even though @type: Article is declared."
+        ],
+        "warnings": [
+          "search.google.com/test/rich-results automated access forbidden by Google ToS (elite-additions-v1.md sec AA.2); eligibility below is derived by applying Google's published structured-data requirement documentation to the validator.schema.org round-trip, not by calling RRT."
+        ]
+      },
+      "schema_org": {
+        "fetch_status": "ok",
+        "errors": [],
+        "warnings": [],
+        "types_validated": [
+          "Article"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3446 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "lang_attribute": "pl",
+      "title": "Szklarnie ogrodowe z poliwęglanu od producenta z montażem - Botanic",
+      "heading_outline": [
+        {
+          "level": 2,
+          "text": "Twój ogród zasługuje na więcej",
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>h2.bn-hero__title"
+        },
+        {
+          "level": 2,
+          "text": "Jedna decyzja. Lata spokoju.",
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>h2.bn-hero__title"
+        },
+        {
+          "level": 2,
+          "text": "Stwórz swoją strefę relaksu",
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>h2.bn-hero__title"
+        },
+        {
+          "level": 2,
+          "text": "Polecane produkty",
+          "selector": "div.bn-prods__wrap>div.bn-prods__header>div.bn-prods__htext>h2.bn-prods__title"
+        },
+        {
+          "level": 2,
+          "text": "Dlaczego Botanic",
+          "selector": "section.bn-why>div.bn-why__wrap>div.bn-why__header>h2.bn-why__title"
+        },
+        {
+          "level": 3,
+          "text": "Wytrzymałość na trudne warunki atmosferyczne",
+          "selector": "div.bn-why__wrap>div.bn-why__grid>article.bn-benefit>h3.bn-benefit__title"
+        },
+        {
+          "level": 3,
+          "text": "Gwarancja bezpiecznej dostawy",
+          "selector": "div.bn-why__wrap>div.bn-why__grid>article.bn-benefit>h3.bn-benefit__title"
+        },
+        {
+          "level": 3,
+          "text": "Odporne na uszkodzenia materiały",
+          "selector": "div.bn-why__wrap>div.bn-why__grid>article.bn-benefit>h3.bn-benefit__title"
+        },
+        {
+          "level": 3,
+          "text": "Maksymalna ochrona przed korozją",
+          "selector": "div.bn-why__wrap>div.bn-why__grid>article.bn-benefit>h3.bn-benefit__title"
+        },
+        {
+          "level": 2,
+          "text": "Najnowsze artykuły\n                                \n                            \n\n                  ",
+          "selector": "div.grid__col>div.module>div.blog-articles-slider>h2.header_h2"
+        },
+        {
+          "level": 3,
+          "text": "Jak postawić szklarnię ogrodową z poliwęglanu – poradnik krok po kroku",
+          "selector": "article.article>section.article__main-section>a.link>h3.article__title"
+        },
+        {
+          "level": 3,
+          "text": "Porównanie: mała szklarnia vs duża – świadomy wybór na lata",
+          "selector": "article.article>section.article__main-section>a.link>h3.article__title"
+        },
+        {
+          "level": 3,
+          "text": "Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026",
+          "selector": "article.article>section.article__main-section>a.link>h3.article__title"
+        },
+        {
+          "level": 3,
+          "text": "Jak założyć i prowadzić przydomowy kompostownik: Kompletny przewodnik po naturalnym nawożeniu",
+          "selector": "article.article>section.article__main-section>a.link>h3.article__title"
+        },
+        {
+          "level": 4,
+          "text": "Bezpieczeństwo",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Dostawa",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Płatność",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Montaż",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Darmowa wysyłka",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 2,
+          "text": "Producent szklarni, który myśli długoterminowo",
+          "selector": "div.bn-about__wrap>div.bn-about__grid>div.bn-about__text>h2.bn-about__title"
+        },
+        {
+          "level": 2,
+          "text": "Wybierz konstrukcję dla siebie",
+          "selector": "div.bn-about__models>div.bn-about__wrap>div.bn-about__models-header>h2.bn-about__models-title"
+        },
+        {
+          "level": 3,
+          "text": "Partner — funkcjonalność i estetyka",
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>h3.bn-model__title"
+        },
+        {
+          "level": 3,
+          "text": "Rolnik — wytrzymałość i skala",
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>h3.bn-model__title"
+        },
+        {
+          "level": 2,
+          "text": "Szklarnie z poliwęglanu — idealne rozwiązanie dla pasjonatów ogrodnictwa",
+          "selector": "section.bn-guide>div.bn-guide__wrap>div.bn-guide__header>h2.bn-guide__title"
+        },
+        {
+          "level": 2,
+          "text": "Bądź na bieżąco",
+          "selector": "section.bn-nl>div.bn-nl__wrap>div.bn-nl__content>h2.bn-nl__title"
+        },
+        {
+          "level": 2,
+          "text": "Dołącz do naszej społeczności",
+          "selector": "div.grid__col>div.module>div.fr-view>h2.gc__global__header"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 0,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "region",
+        "presentation",
+        "group",
+        "img",
+        "contentinfo",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#9d4fa486-5002-47a3-80a6-024933846602",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "h-slider#slider-articles-slider-4290",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "ul#slider-articles-slider-4290-list",
+          "accessible_name": null
+        },
+        {
+          "role": "group",
+          "selector": "li#slider-articles-slider-4290-slide01",
+          "accessible_name": "1 z 4"
+        },
+        {
+          "role": "group",
+          "selector": "li#slider-articles-slider-4290-slide02",
+          "accessible_name": "2 z 4"
+        },
+        {
+          "role": "group",
+          "selector": "li#slider-articles-slider-4290-slide03",
+          "accessible_name": "3 z 4"
+        },
+        {
+          "role": "group",
+          "selector": "li#slider-articles-slider-4290-slide04",
+          "accessible_name": "4 z 4"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Bezpieczeństwo"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Dostawa"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Płatność"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Montaż"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Darmowa wysyłka"
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "home"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "lang_attribute": "pl",
+      "title": "Zadaszenia basenowe 1 - Botanic",
+      "heading_outline": [
+        {
+          "level": 2,
+          "text": "Kategorie",
+          "selector": "div.grid__col>div.module>aside.side-menu-categories>h2.header"
+        },
+        {
+          "level": 3,
+          "text": "Wybrane",
+          "selector": "section.filters-vertical__filters>div.grid__row>div.grid__col>h3.filters-vertical__title"
+        },
+        {
+          "level": 4,
+          "text": "Cena",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 4,
+          "text": "Promocja",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 1,
+          "text": "Zadaszenia basenowe",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Lista produktów",
+          "selector": "div.grid__row>div.grid__col>div.module>h2.sr-only"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 4M PRO Botanic",
+          "selector": "product-link#195>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 5M PRO Botanic",
+          "selector": "product-link#196>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 8M PRO Botanic",
+          "selector": "product-link#198>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Wybrane",
+          "selector": "section.filters-vertical__filters>div.grid__row>div.grid__col>h3.filters-vertical__title"
+        },
+        {
+          "level": 4,
+          "text": "Cena",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 4,
+          "text": "Promocja",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "heading",
+        "article",
+        "textbox",
+        "listbox",
+        "option",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html.bn-cat-ready>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html.bn-cat-ready>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#6ed0bdfb-36f7-4ca7-ab24-152e6d9fa6f8",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>nav.breadcrumbs",
+          "accessible_name": "Ścieżka nawigacyjna"
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>aside.side-menu-categories",
+          "accessible_name": "Menu boczne (Kategorie)"
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_not-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_on-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "article",
+          "selector": "div.grid__row>div.grid__col>div.module>product-list.product-list",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.grid__col>div.module>product-list.product-list>header.product-list__header",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-dropdown#16950161-d778-439d-a374-bc2172bcc552>h-dropdown-toggler.dropdown__toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "textbox",
+          "selector": "h-dropdown#16950161-d778-439d-a374-bc2172bcc552>h-dropdown-toggler.dropdown__toggler>h-select-toggler.select-toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-dropdown#16950161-d778-439d-a374-bc2172bcc552>h-portal>h-dropdown-content.select__content",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "h-dropdown#16950161-d778-439d-a374-bc2172bcc552>h-portal>h-dropdown-content.select__content>h-select-close-btn.select__close-mobile-btn",
+          "accessible_name": "close select"
+        },
+        {
+          "role": "listbox",
+          "selector": "h-options#9438a0e9-159d-4a99-94f8-a31dfc84d3f3",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#1",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#9",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#2",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#3",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#4",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "div.grid__col>div.module>product-list.product-list>footer.product-list__footer",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_not-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_on-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html.bn-cat-ready>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "category (Zadaszenia basenowe)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "lang_attribute": "pl",
+      "title": "Zadaszenia basenowe 1 - Botanic",
+      "heading_outline": [
+        {
+          "level": 2,
+          "text": "Kategorie",
+          "selector": "div.grid__col>div.module>aside.side-menu-categories>h2.header"
+        },
+        {
+          "level": 3,
+          "text": "Wybrane",
+          "selector": "section.filters-vertical__filters>div.grid__row>div.grid__col>h3.filters-vertical__title"
+        },
+        {
+          "level": 4,
+          "text": "Cena",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 4,
+          "text": "Promocja",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 1,
+          "text": "Zadaszenia basenowe",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Lista produktów",
+          "selector": "div.grid__row>div.grid__col>div.module>h2.sr-only"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 4M PRO Botanic",
+          "selector": "product-link#195>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 5M PRO Botanic",
+          "selector": "product-link#196>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Zadaszenie basenu 8M PRO Botanic",
+          "selector": "product-link#198>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Wybrane",
+          "selector": "section.filters-vertical__filters>div.grid__row>div.grid__col>h3.filters-vertical__title"
+        },
+        {
+          "level": 4,
+          "text": "Cena",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 4,
+          "text": "Promocja",
+          "selector": "filters-group>section.filters-vertical__filters>section.filters-vertical__filter-group>h4.overline"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "heading",
+        "article",
+        "textbox",
+        "listbox",
+        "option",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html.bn-cat-ready>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html.bn-cat-ready>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#d7cb231c-8dad-4738-ad01-a2393826b151",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>nav.breadcrumbs",
+          "accessible_name": "Ścieżka nawigacyjna"
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>aside.side-menu-categories",
+          "accessible_name": "Menu boczne (Kategorie)"
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_not-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_on-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "article",
+          "selector": "div.grid__row>div.grid__col>div.module>product-list.product-list",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.grid__col>div.module>product-list.product-list>header.product-list__header",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-dropdown#17206254-91c3-4509-a278-a7312d753bde>h-dropdown-toggler.dropdown__toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "textbox",
+          "selector": "h-dropdown#17206254-91c3-4509-a278-a7312d753bde>h-dropdown-toggler.dropdown__toggler>h-select-toggler.select-toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-dropdown#17206254-91c3-4509-a278-a7312d753bde>h-portal>h-dropdown-content.select__content",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "h-dropdown#17206254-91c3-4509-a278-a7312d753bde>h-portal>h-dropdown-content.select__content>h-select-close-btn.select__close-mobile-btn",
+          "accessible_name": "close select"
+        },
+        {
+          "role": "listbox",
+          "selector": "h-options#f2ef313c-78cb-4edf-a636-db6664e0266c",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#1",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#9",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#2",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#3",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#4",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "div.grid__col>div.module>product-list.product-list>footer.product-list__footer",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_not-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "heading",
+          "selector": "div.filters-vertical__header>div.grid__col>div.filters-vertical_on-layer>div.secondary-header",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html.bn-cat-ready>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "category, price-sorted view"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "lang_attribute": "pl",
+      "title": "Szklarnia Botanic Rolnik – wysoka jakość kupić w Polska",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Szklarnia Botanic Rolnik",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Koszty dostawy wybranego produktu",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>h2.h2"
+        },
+        {
+          "level": 2,
+          "text": "Zapytaj o produkt",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>h2.h2"
+        },
+        {
+          "level": 2,
+          "text": "Udostępnianie karty produktu",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>h2.h2"
+        },
+        {
+          "level": 2,
+          "text": "Cechy produktu",
+          "selector": "h2#product-attributes-heading-4352"
+        },
+        {
+          "level": 3,
+          "text": "Szklarnie",
+          "selector": "div.grid__col>div.product-attributes__groups>div.product-attributes__group>h3.product-attributes__group-header"
+        },
+        {
+          "level": 3,
+          "text": "Filtrowanie",
+          "selector": "div.grid__col>div.product-attributes__groups>div.product-attributes__group>h3.product-attributes__group-header"
+        },
+        {
+          "level": 2,
+          "text": "Opis",
+          "selector": "h2#product-description-heading-4353"
+        },
+        {
+          "level": 3,
+          "text": "Montaż",
+          "selector": "div#user_wse_custom-tab-1>div.boxhead>h3"
+        },
+        {
+          "level": 3,
+          "text": "Dostawa",
+          "selector": "div#user_wse_custom-tab-2>div.boxhead>h3"
+        },
+        {
+          "level": 3,
+          "text": "Dane techniczne",
+          "selector": "div#user_wse_custom-tab-3>div.boxhead>h3"
+        },
+        {
+          "level": 3,
+          "text": "Akcesoria",
+          "selector": "div#user_wse_custom-tab-4>div.boxhead>h3"
+        },
+        {
+          "level": 4,
+          "text": "Odkryj dodatkowe akcesoria dostępne w naszym sklepie:",
+          "selector": "div.innerbox>div.resetcss>div.additional-accessories>h4"
+        },
+        {
+          "level": 3,
+          "text": "Zalety",
+          "selector": "div#user_wse_custom-tab-5>div.boxhead>h3"
+        },
+        {
+          "level": 4,
+          "text": "Botanic to solidna konstrukcja:",
+          "selector": "div.innerbox>div.resetcss>div.additional-accessories>h4"
+        },
+        {
+          "level": 3,
+          "text": "Malowanie",
+          "selector": "div#user_wse_custom-tab-7>div.boxhead>h3"
+        },
+        {
+          "level": 4,
+          "text": "Dodatkowo u nas jest opcja malowania:",
+          "selector": "div.innerbox>div.resetcss>div.additional-accessories>h4"
+        },
+        {
+          "level": 3,
+          "text": "Poliwęglan",
+          "selector": "div#user_wse_custom-tab-8>div.boxhead>h3"
+        },
+        {
+          "level": 4,
+          "text": "Odkryj zalety poliwęglanu :",
+          "selector": "div.innerbox>div.resetcss>div.additional-accessories>h4"
+        },
+        {
+          "level": 2,
+          "text": "Pliki do pobrania",
+          "selector": "h2#product-files-heading-4354"
+        },
+        {
+          "level": 2,
+          "text": "Opinie",
+          "selector": "h2#product-reviews-heading-4361"
+        },
+        {
+          "level": 2,
+          "text": "Wystaw opinię o produkcie",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>h2.h2"
+        },
+        {
+          "level": 2,
+          "text": "Dobrze się komponuje",
+          "selector": "div.grid__col>div.module>div.related-products>h2.header"
+        },
+        {
+          "level": 3,
+          "text": "Automatyczny otwieracz okna do szklarni „Univent\"",
+          "selector": "product-link#138>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Dodatkowy lufcik do szklarni",
+          "selector": "product-link#129>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Taśma paroprzepuszczalna 25mm/33m do poliwęglanów komorowych",
+          "selector": "product-link#106>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 3,
+          "text": "Zestaw do podwiązywania roślin",
+          "selector": "product-link#98>a.link_no-underline>h3.product-tile__name"
+        },
+        {
+          "level": 4,
+          "text": "Bezpieczeństwo",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Dostawa",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Płatność",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Montaż",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Darmowa wysyłka",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 2,
+          "text": "Opinie klientów, takich jak Ty",
+          "selector": "h2#gc__opinions_header_4425"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "body>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "region",
+        "presentation",
+        "img",
+        "tooltip",
+        "tabpanel",
+        "textbox",
+        "listbox",
+        "option",
+        "none",
+        "status",
+        "contentinfo",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#2b3ae889-481a-479e-8b13-b1f9022cb958",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>nav.breadcrumbs",
+          "accessible_name": "Ścieżka nawigacyjna"
+        },
+        {
+          "role": "region",
+          "selector": "h-slider#product-main-photo-4355",
+          "accessible_name": "Galeria produktu"
+        },
+        {
+          "role": "presentation",
+          "selector": "ul#product-main-photo-4355-list",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "h-slider#product-thumbnails-4355",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "ul#product-thumbnails-4355-list",
+          "accessible_name": null
+        },
+        {
+          "role": "img",
+          "selector": "div#gc__second__trust__badges>div.gc__icontext__item>div.gc__icontext__icon-container>svg",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.module>product-rating.product-rating>div>h-scroll-to.product-rating__content",
+          "accessible_name": "0.00 (Oceny: 0 Recenzje: 2) Przejdź do sekcji Opinie Przejdź"
+        },
+        {
+          "role": "tooltip",
+          "selector": "span#da24cb82-5949-494a-973b-b735b6a271a1",
+          "accessible_name": null
+        },
+        {
+          "role": "tooltip",
+          "selector": "h-scroll-to.product-rating__content>h-hint.product-rating__element>h-portal>h-hint-content.hint__content",
+          "accessible_name": null
+        },
+        {
+          "role": "tabpanel",
+          "selector": "div.grid__col>div.module>product-price.product-prices>h-tab-panel.js__product-price-net",
+          "accessible_name": null
+        },
+        {
+          "role": "tabpanel",
+          "selector": "div.module>product-price.product-prices>h-tab-panel.js__product-price-net>h-tab-panel.js__product-price",
+          "accessible_name": null
+        },
+        {
+          "role": "tabpanel",
+          "selector": "div.grid__col>div.module>product-price.product-prices>h-tab-panel.js__product-price-gross",
+          "accessible_name": null
+        },
+        {
+          "role": "tabpanel",
+          "selector": "div.module>product-price.product-prices>h-tab-panel.js__product-price-gross>h-tab-panel.js__product-price",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>product-short-description.product-short-description__content>h-scroll-to.link",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-dropdown-toggler.dropdown__toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "textbox",
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-dropdown-toggler.dropdown__toggler>h-select-toggler.select-toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-portal>h-dropdown-content.select__content",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-portal>h-dropdown-content.select__content>h-select-close-btn.select__close-mobile-btn",
+          "accessible_name": "close select"
+        },
+        {
+          "role": "listbox",
+          "selector": "h-options#04afdaf4-75a2-4712-9991-8b03946b4313",
+          "accessible_name": null
+        },
+        {
+          "role": "option",
+          "selector": "h-option#option_14-1",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-dropdown#fa6ddbaf-0f83-4a36-9787-64e9099a7178>h-dropdown-toggler.dropdown__toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "textbox",
+          "selector": "h-dropdown#fa6ddbaf-0f83-4a36-9787-64e9099a7178>h-dropdown-toggler.dropdown__toggler>h-select-toggler.select-toggler",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-dropdown#fa6ddbaf-0f83-4a36-9787-64e9099a7178>h-portal>h-dropdown-content.select__content",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "product detail (Szklarnia Botanic Rolnik)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "lang_attribute": "pl",
+      "title": "Twój koszyk - Botanic",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Twój koszyk",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 1,
+          "text": "Twój koszyk jest pusty.",
+          "selector": "h1#gc-basket-empty-state-title"
+        },
+        {
+          "level": 2,
+          "text": "Masz już konto?",
+          "selector": "div.basket-module>div.basket-module__content>div.grid__col>h2.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Masz już konto?",
+          "selector": "div.basket-module__content>div.grid__row>div.grid__col>h2.section-title"
+        },
+        {
+          "level": 4,
+          "text": "Bezpieczeństwo",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Dostawa",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Płatność",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Montaż",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 4,
+          "text": "Darmowa wysyłka",
+          "selector": "div.gc__trustbadges__scroll-wrapper>div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>h4.gc__trustbadges__item__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        }
+      ],
+      "heading_gaps": [
+        "h2 -> h4 at \"Bezpieczeństwo\""
+      ],
+      "h1_count": 2,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "status",
+        "img",
+        "presentation",
+        "region",
+        "alert",
+        "complementary",
+        "contentinfo"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body.gc-basket-is-empty>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body.gc-basket-is-empty>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#23213c16-55e9-4539-a612-8dee2762d2cf",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "status",
+          "selector": "div.grid__col>div.module>section.gc-basket-empty-state>div.gc-basket-empty-state__message",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.basket-module>div.basket-module__content>div.grid__col>login-modal-opener.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.basket-module__content>div.grid__row>div.grid__col>login-modal-opener.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Bezpieczeństwo"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Dostawa"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Płatność"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Montaż"
+        },
+        {
+          "role": "img",
+          "selector": "div.gc__trustbadges__body--nowoczesny>div.gc__trustbadges__item--nowoczesny>div.gc__trustbadges__item__icon-wrapper>svg",
+          "accessible_name": "Darmowa wysyłka"
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body.gc-basket-is-empty>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body.gc-basket-is-empty>footer.bn-footer",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body.gc-basket-is-empty>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "cart (basket)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "lang_attribute": "pl",
+      "title": "Szklarnie ogrodowe z poliwęglanu od producenta z montażem - Botanic",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Wyniki wyszukiwania \"\"",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 1,
+          "text": "Wyniki wyszukiwania \"\"",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Lista produktów",
+          "selector": "div.grid__row>div.grid__col>div.module>h2.sr-only"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 2,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#5b3c8c65-cd53-44c8-b7f0-f87b20bcfba7",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "search results"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "lang_attribute": "pl",
+      "title": "404 Nie znaleziono strony - Botanic",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Strona o podanym adresie nie istnieje",
+          "selector": "div.grid__col>div.module>div.page-not-found>h1.page-not-found__title"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h3 at \"Kategorie\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#52e1bd79-767b-4480-a79a-b97db39ee21f",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "checkout-to-payment (order, empty cart)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "lang_attribute": "pl",
+      "title": "Zaloguj się - Botanic",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Zaloguj się",
+          "selector": "div.grid__row>div.grid__col>div.info-box>h1.font_semibold"
+        },
+        {
+          "level": 2,
+          "text": "Posiadasz konto Shoper One",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#e680ce36-530a-4f9a-8ffe-25993fd9f02f",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_s>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>h-modal-close.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal__container>h-modal-header.modal__header>h-modal-close.btn>h-icon",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "login"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "lang_attribute": "pl",
+      "title": "Szklarnia ogrodowa z poliwęglanu – Poradnik, Zalety i Trendy 2026",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Szklarnia ogrodowa z poliwęglanu: praktyczny przewodnik 2026",
+          "selector": "div.grid__row>div.grid__col>div.module>h1.section-title"
+        },
+        {
+          "level": 2,
+          "text": "Dlaczego warto wybrać szklarnie z poliwęglanu?",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h2"
+        },
+        {
+          "level": 2,
+          "text": "Co wyróżnia szklarnie z poliwęglanu?",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h2"
+        },
+        {
+          "level": 2,
+          "text": "Jak wybrać szklarnię do swojego ogrodu?",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h2"
+        },
+        {
+          "level": 3,
+          "text": "Wentylacja vs ocieplenie – co sprawdzi się lepiej?",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h3"
+        },
+        {
+          "level": 2,
+          "text": "Korzyści z użytkowania szklarni poliwęglanowej",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h2"
+        },
+        {
+          "level": 3,
+          "text": "Zobacz nasze produkty:",
+          "selector": "div.grid__col>article.resetcss>div.section-see-products-box>h3"
+        },
+        {
+          "level": 2,
+          "text": "Zamów szklarnię poliwęglanową na botanic.com.pl",
+          "selector": "section.blog-article__content>div.grid__col>article.resetcss>h2"
+        },
+        {
+          "level": 2,
+          "text": "Tagi",
+          "selector": "h2#blog-article-tags-heading-4282"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "none",
+        "region",
+        "contentinfo",
+        "presentation",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#4c684b78-7e01-4057-bf95-c81c7c37caad",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.module>nav.breadcrumbs",
+          "accessible_name": "Ścieżka nawigacyjna"
+        },
+        {
+          "role": "none",
+          "selector": "div.grid__row>div.grid__col>div.module>h-accordion.accordion",
+          "accessible_name": null
+        },
+        {
+          "role": "none",
+          "selector": "div.grid__col>div.module>h-accordion.accordion>h-accordion-group",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28>div.blog-article-tags>a.blog-article-tags__tag>h-tag.tag",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "blog/info (poradnik article)"
+    },
+    {
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "lang_attribute": "pl",
+      "title": "404 Nie znaleziono strony - Botanic",
+      "heading_outline": [
+        {
+          "level": 1,
+          "text": "Strona o podanym adresie nie istnieje",
+          "selector": "div.grid__col>div.module>div.page-not-found>h1.page-not-found__title"
+        },
+        {
+          "level": 3,
+          "text": "Kategorie",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Informacje",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 3,
+          "text": "Pomoc",
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>h3.bn-footer__title"
+        },
+        {
+          "level": 2,
+          "text": "Ustawienia plików cookies",
+          "selector": "div.modal__container>h-modal-header.modal__header>header>h2.font_semibold"
+        },
+        {
+          "level": 3,
+          "text": "Porozmawiaj z doradcą",
+          "selector": "div.module_type-integration>div.bn-consult-overlay>div.bn-consult-modal>h3"
+        }
+      ],
+      "heading_gaps": [
+        "h1 -> h3 at \"Kategorie\""
+      ],
+      "h1_count": 1,
+      "landmark_roles_present": [
+        "banner",
+        "search",
+        "navigation",
+        "button",
+        "dialog",
+        "combobox",
+        "grid",
+        "main",
+        "contentinfo",
+        "presentation",
+        "region",
+        "alert",
+        "complementary"
+      ],
+      "landmark_inventory": [
+        {
+          "role": "banner",
+          "selector": "html>body>header.bn-hdr",
+          "accessible_name": null
+        },
+        {
+          "role": "search",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+          "accessible_name": null
+        },
+        {
+          "role": "navigation",
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>nav.bn-actions",
+          "accessible_name": "Konto i koszyk"
+        },
+        {
+          "role": "navigation",
+          "selector": "html>body>header.bn-hdr>nav.bn-nav",
+          "accessible_name": "Główna nawigacja"
+        },
+        {
+          "role": "banner",
+          "selector": "header#main-header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__row>div.grid__col>div.module>h-sheet-opener.gc__search__opener",
+          "accessible_name": "Szukaj"
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#gc__search__sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet__container>h-sheet-header.sheet__header>div.gc__search__modal__header>h-sheet-close.gc__search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-close.search__close",
+          "accessible_name": null
+        },
+        {
+          "role": "combobox",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "form.search__dropdown-form>h-search.search>div.search__bar>h-search-submit.search__submit",
+          "accessible_name": null
+        },
+        {
+          "role": "grid",
+          "selector": "div#30f801dc-2fb9-463c-86ed-22c94b76e893",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>basket-preview>h-sheet-opener",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-sheet#basket-preview-sheet>h-portal>div.sheet-wrapper>div.sheet",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.sheet>div.sheet__container>h-sheet-header.sheet__header>h-sheet-close.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.grid__col>div.module>auth-controller>login-modal-opener.user-menu",
+          "accessible_name": null
+        },
+        {
+          "role": "main",
+          "selector": "main#main",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "html>body>footer.bn-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "contentinfo",
+          "selector": "footer#main-footer",
+          "accessible_name": null
+        },
+        {
+          "role": "presentation",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "accessible_name": null
+        },
+        {
+          "role": "region",
+          "selector": "div#aria-live-polite",
+          "accessible_name": null
+        },
+        {
+          "role": "alert",
+          "selector": "div#aria-live-assertive",
+          "accessible_name": null
+        },
+        {
+          "role": "complementary",
+          "selector": "html>body>aside.js__footer-extension",
+          "accessible_name": null
+        },
+        {
+          "role": "dialog",
+          "selector": "h-modal.modal-wrapper_l>h-portal>div.modal-wrapper>div.modal",
+          "accessible_name": null
+        },
+        {
+          "role": "banner",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>header",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-header.modal__header>consents-show-base.btn",
+          "accessible_name": "Zamknij okno"
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-show-base.btn",
+          "accessible_name": null
+        },
+        {
+          "role": "button",
+          "selector": "div.modal>div.modal__container>h-modal-footer.modal__footer>consents-save.btn",
+          "accessible_name": null
+        }
+      ],
+      "first_10_announcements": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "announcement": "Przejdź do głównej treści"
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "announcement": "Botanic — strona główna"
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "announcement": "Wyszukiwarka produktów"
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "announcement": "Szukaj"
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Kontakt"
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "announcement": "Zaloguj"
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "announcement": "0Koszyk"
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "announcement": "Menu"
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Opinie klientów"
+        },
+        {
+          "index": 9,
+          "selector": "div.grid__col>div.bn-hdr__inner>div.bn-nav__item>a.bn-nav__link",
+          "role": "a",
+          "announcement": "Szklarnie ogrodowe"
+        }
+      ],
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

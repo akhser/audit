@@ -1,0 +1,146 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "PART",
+  "reason": "Single most-recent Common Crawl monthly index (CC-MAIN-2026-34, August 2026) queried via index.commoncrawl.org for url-pattern botanic.com.pl/* -- API returned a capped page of matching records (this is Common Crawl's own pagination behaviour, not a fetcher failure), so this is a partial proxy for true server-log crawl-budget analysis (S10.1, owner_only in universe/v1_universe.json), not a complete crawl census. Status PART, not FULL, for that reason.",
+  "indexes_queried": [
+    "CC-MAIN-2026-34"
+  ],
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/contact",
+      "status": 200,
+      "timestamp": "20260811054506",
+      "mime": "text/html",
+      "length": 633,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Akcesoria-do-szklarni-jak-wykorzystac-ich-potencjal/9",
+      "status": 200,
+      "timestamp": "20260811052634",
+      "mime": "text/html",
+      "length": 673,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-odkazic-ziemie-w-szklarni-na-nowy-sezon-uprawy/20",
+      "status": 200,
+      "timestamp": "20260811055642",
+      "mime": "text/html",
+      "length": 674,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Sauny-finskie-sprawdzony-sposob-na-relaks-w-domowym-zaciszu/3",
+      "status": 200,
+      "timestamp": "20260811054441",
+      "mime": "text/html",
+      "length": 673,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-Proste-Sciany-ultramocna-konstrukcja/10",
+      "status": 200,
+      "timestamp": "20260811045624",
+      "mime": "text/html",
+      "length": 667,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/kompostowanie",
+      "status": 200,
+      "timestamp": "20260811051803",
+      "mime": "text/html",
+      "length": 643,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/pomidory",
+      "status": 200,
+      "timestamp": "20260811043243",
+      "mime": "text/html",
+      "length": 639,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/tag/uprawa-owocow",
+      "status": 200,
+      "timestamp": "20260811050017",
+      "mime": "text/html",
+      "length": 646,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Wybor-fundamentu-pod-szklarnie-z-poliweglanu/15",
+      "status": 200,
+      "timestamp": "20260811045023",
+      "mime": "text/html",
+      "length": 667,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Malowanie-konstrukcji/23",
+      "status": 200,
+      "timestamp": "20260811051728",
+      "mime": "text/html",
+      "length": 647,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Profil-zamykajacy-U-Profil-2%2C1m/77",
+      "status": 200,
+      "timestamp": "20260811054532",
+      "mime": "text/html",
+      "length": 655,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+      "status": 200,
+      "timestamp": "20260811052729",
+      "mime": "text/html",
+      "length": 659,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa/86",
+      "status": 200,
+      "timestamp": "20260811042250",
+      "mime": "text/html",
+      "length": 648,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "status": 200,
+      "timestamp": "20260811052040",
+      "mime": "text/html",
+      "length": 635,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-biale",
+      "status": 200,
+      "timestamp": "20260811045238",
+      "mime": "text/html",
+      "length": 639,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x4",
+      "status": 200,
+      "timestamp": "20260811045434",
+      "mime": "text/html",
+      "length": 648,
+      "digest": "4ED5RE2HWTVK24563HLBA2B4VLDYD26G"
+    }
+  ],
+  "aggregate": {
+    "urls_seen": 16,
+    "status_distribution": {
+      "200": 16
+    },
+    "crawl_depth_inferred": null
+  }
+}

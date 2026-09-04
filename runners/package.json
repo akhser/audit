@@ -14,6 +14,6 @@
   "type": "commonjs",
   "dependencies": {
     "axe-core": "^4.10.2",
-    "playwright": "^1.59.1"
+    "playwright": "^1.62.1"
   }
 }

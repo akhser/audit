@@ -1,0 +1,222 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "FULL",
+  "reason": null,
+  "blocks": [
+    {
+      "url": "https://botanic.com.pl/",
+      "types": [
+        "OnlineStore"
+      ],
+      "ids": [
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 1,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "types": [
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 2,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+      "types": [
+        "BreadcrumbList",
+        "OnlineStore",
+        "Product",
+        "http://schema.org/Product"
+      ],
+      "ids": [
+        "/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 15,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "types": [
+        "BreadcrumbList",
+        "OnlineStore",
+        "Product",
+        "http://schema.org/Product"
+      ],
+      "ids": [
+        "/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 17,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "/pl/blog/Co-oferuje-wiata-samochodowa/2",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 7,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 7,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/o-nas",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "/o-nas",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 4,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "/faq",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 4,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/contact",
+      "types": [
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 4,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/formy-platnosci",
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "OnlineStore"
+      ],
+      "ids": [
+        "/formy-platnosci",
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 4,
+      "parse_errors": []
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-ogrodowe",
+      "types": [
+        "OnlineStore"
+      ],
+      "ids": [
+        "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3"
+      ],
+      "graph_count": 1,
+      "parse_errors": []
+    }
+  ],
+  "id_consistency": [
+    {
+      "id": "22bdbcb658ad0f939a54f364776fb2a1bdb0f3f3",
+      "verdict": "consistent",
+      "urls": [
+        "https://botanic.com.pl/",
+        "https://botanic.com.pl/contact",
+        "https://botanic.com.pl/faq",
+        "https://botanic.com.pl/formy-platnosci",
+        "https://botanic.com.pl/o-nas",
+        "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+        "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+        "https://botanic.com.pl/sauny-ogrodowe",
+        "https://botanic.com.pl/szklarnie"
+      ]
+    },
+    {
+      "id": "/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+      "verdict": "mismatched_type",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40"
+      ]
+    },
+    {
+      "id": "/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "verdict": "mismatched_type",
+      "urls": [
+        "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65"
+      ]
+    },
+    {
+      "id": "/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "verdict": "orphan_reference",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2"
+      ]
+    },
+    {
+      "id": "/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "verdict": "orphan_reference",
+      "urls": [
+        "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4"
+      ]
+    },
+    {
+      "id": "/o-nas",
+      "verdict": "orphan_reference",
+      "urls": [
+        "https://botanic.com.pl/o-nas"
+      ]
+    },
+    {
+      "id": "/faq",
+      "verdict": "orphan_reference",
+      "urls": [
+        "https://botanic.com.pl/faq"
+      ]
+    },
+    {
+      "id": "/formy-platnosci",
+      "verdict": "orphan_reference",
+      "urls": [
+        "https://botanic.com.pl/formy-platnosci"
+      ]
+    }
+  ]
+}

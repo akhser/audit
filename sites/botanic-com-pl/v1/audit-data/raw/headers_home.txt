@@ -1,0 +1,10 @@
+HTTP/2 200 
+date: Fri, 04 Sep 2026 18:24:56 GMT
+content-type: text/html; charset="utf-8"
+strict-transport-security: max-age=60; includeSubdomains
+x-cache-namespace: 31608
+x-xss-protection: 1; mode=block
+x-powered-by: DCSaaS
+server: DCSaaS/httpd
+x-content-type-options: nosniff
+

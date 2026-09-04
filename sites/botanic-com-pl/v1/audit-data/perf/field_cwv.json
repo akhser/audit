@@ -1,0 +1,8 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:21:52Z",
+  "source": "psi_unkeyed",
+  "url": "https://botanic.com.pl/",
+  "status": "BLK-PASS",
+  "reason": "psi_unavailable: HTTP 429: Too Many Requests"
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "landmark_keys": [
+    "banner",
+    "navigation",
+    "main",
+    "contentinfo",
+    "search",
+    "complementary"
+  ],
+  "matrix": [
+    {
+      "template": "home_mobile",
+      "template_label": "home",
+      "url": "https://botanic.com.pl/",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "category_mobile",
+      "template_label": "category (Zadaszenia basenowe)",
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "filtered_category_mobile",
+      "template_label": "category, price-sorted view",
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "product_mobile",
+      "template_label": "product detail (Szklarnia Botanic Rolnik)",
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "cart_mobile",
+      "template_label": "cart (basket)",
+      "url": "https://botanic.com.pl/pl/basket",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "search_mobile",
+      "template_label": "search results",
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "checkout_mobile",
+      "template_label": "checkout-to-payment (order, empty cart)",
+      "url": "https://botanic.com.pl/pl/order",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "login_mobile",
+      "template_label": "login",
+      "url": "https://botanic.com.pl/pl/login",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "other",
+      "template_label": "blog/info (poradnik article)",
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    },
+    {
+      "template": "other",
+      "template_label": "404 (nonexistent path)",
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "banner": true,
+      "navigation": true,
+      "main": true,
+      "contentinfo": true,
+      "search": true,
+      "complementary": true
+    }
+  ]
+}

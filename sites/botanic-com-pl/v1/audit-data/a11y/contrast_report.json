@@ -1,0 +1,34 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:34:12Z",
+  "status": "FULL",
+  "source": "cross-check subset of a11y/contrast_runtime.json (v1 Phase 1.3 retained artifact name)",
+  "url": "https://botanic.com.pl",
+  "total_text_nodes_sampled": 233,
+  "body_copy_contrast_failures": 3,
+  "body_copy_fail_rate": 0.0129,
+  "p0_finding": true,
+  "worst_examples": [
+    {
+      "selector": "article.article>section.article__main-section>header.article__header>span.article__date",
+      "sample_text": "15-05-2026",
+      "ratio": 2.52,
+      "apca_lc": 49.5,
+      "template": "home_mobile"
+    },
+    {
+      "selector": "div.checkbox>div.checkbox__content>label.label>span.label__optional",
+      "sample_text": "Opcjonalne",
+      "ratio": 4.49,
+      "apca_lc": 69.5,
+      "template": "product_mobile"
+    },
+    {
+      "selector": "div.module>article.blog-article>ul.blog-article-details>li.blog-article-details__item",
+      "sample_text": "dodano: 11-02-2026",
+      "ratio": 2.52,
+      "apca_lc": 49.5,
+      "template": "other"
+    }
+  ]
+}

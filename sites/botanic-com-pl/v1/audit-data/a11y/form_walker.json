@@ -1,0 +1,1177 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "reason": null,
+  "forms": [
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "section.bn-nl>div.bn-nl__wrap>div.bn-nl__content>form.bn-nl__form",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "div.bn-nl__wrap>div.bn-nl__content>form.bn-nl__form>input.bn-nl__input",
+          "type": "email",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": true,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "np. anna@example.com",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "1 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "div.bn-nl__wrap>div.bn-nl__content>form.bn-nl__form>input.bn-nl__input"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "review",
+          "detail": "1 HTML-required field(s) do not also expose aria-required=\"true\" (not a hard failure per APG, but reduces AT redundancy)."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "form#product-ask-questions-form-4419",
+      "form_action": "/webapi/front/pl_PL/products/90/ask-question/",
+      "fields": [
+        {
+          "selector": "input#product-ask-questions-email-4419",
+          "type": "email",
+          "name": "mail",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "textarea#product-ask-questions-question-4419",
+          "type": "textarea",
+          "name": "question",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "form#product-ask-questions-form-4419>div>input",
+          "type": "text",
+          "name": "email_verify",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/3 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "form#product-ask-questions-form-4419>div>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "1 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "form#product-ask-questions-form-4419>div>input"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 3,
+      "form_selector": "form#product-rate-and-review-form-4361",
+      "form_action": "/webapi/front/pl_PL/products/90/review/",
+      "fields": [
+        {
+          "selector": "textarea#rating-and-review-review-4361",
+          "type": "textarea",
+          "name": "review",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": false,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#rating-and-review-reviewer-4361",
+          "type": "text",
+          "name": "reviewer",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": false,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "form#product-rate-and-review-form-4361>div>input",
+          "type": "text",
+          "name": "email_verify",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/3 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "form#product-rate-and-review-form-4361>div>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "1 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "form#product-rate-and-review-form-4361>div>input"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 2,
+      "form_selector": "form#form-56039234-0fc1-4805-89d6-c9a6fd4f346f",
+      "form_action": null,
+      "fields": [
+        {
+          "selector": "input#email-1c305d24-fdd4-4e9f-a752-c26434a86f19",
+          "type": "text",
+          "name": "email",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        },
+        {
+          "selector": "input#password-4d8df330-e6c5-401d-9451-62d2e80803e2",
+          "type": "password",
+          "name": "password",
+          "has_label": true,
+          "label_assoc_method": "for_id",
+          "required": false,
+          "aria_required": true,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": null,
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 2 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "fail",
+          "detail": "1 likely-personal-data field(s) (name/phone/email) missing a recognizable autocomplete token.",
+          "selector": "input#email-1c305d24-fdd4-4e9f-a752-c26434a86f19"
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 0,
+      "form_selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>form.bn-search",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "type": "search",
+          "name": "search",
+          "has_label": true,
+          "label_assoc_method": "aria_label",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": null,
+          "placeholder": "Wpisz, czego szukasz",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "pass",
+          "detail": "All 1 field(s) have an associated label.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    },
+    {
+      "form_index": 1,
+      "form_selector": "h-sheet-body.sheet__body>div.gc__search__modal__body>h-storefront-search.storefront-search>form.search__dropdown-form",
+      "form_action": "/pl/s",
+      "fields": [
+        {
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input",
+          "type": "search",
+          "name": "search",
+          "has_label": false,
+          "label_assoc_method": "none",
+          "required": false,
+          "aria_required": null,
+          "aria_invalid": null,
+          "autocomplete": "off",
+          "placeholder": "Szukaj",
+          "described_by_selector": null
+        }
+      ],
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "findings": [
+        {
+          "wcag_sc": "1.3.1",
+          "verdict": "fail",
+          "detail": "1/1 field(s) have no programmatically associated label (checked for=id, wrapping <label>, aria-label, aria-labelledby).",
+          "selector": "h-search.search>div.search__bar>h-search-input.search__input>input"
+        },
+        {
+          "wcag_sc": "1.3.5",
+          "verdict": "pass",
+          "detail": "No autocomplete gaps detected on fields whose name/placeholder implies a recognizable personal-data purpose.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "3.3.1",
+          "verdict": "review",
+          "detail": "Error-identification wiring not dynamically tested (no form submission performed under this outside_observer + no-active-testing run per elite-additions-v5 §AA/§N). Requires manual submission test — see manual_checklist.md."
+        },
+        {
+          "wcag_sc": "4.1.2",
+          "verdict": "pass",
+          "detail": "Required-state exposure looks consistent between HTML validation and ARIA."
+        }
+      ]
+    }
+  ]
+}

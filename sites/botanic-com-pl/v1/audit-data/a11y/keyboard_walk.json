@@ -1,0 +1,4945 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "role": "a",
+          "accessible_name": "Sprawdź",
+          "bounding_rect": {
+            "x": 8,
+            "y": 732,
+            "w": 139,
+            "h": 49
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "role": "a",
+          "accessible_name": "Sprawdź",
+          "bounding_rect": {
+            "x": 8,
+            "y": 705,
+            "w": 139,
+            "h": 49
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "role": "a",
+          "accessible_name": "Sprawdź",
+          "bounding_rect": {
+            "x": 8,
+            "y": 678,
+            "w": 139,
+            "h": 49
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "role": "button",
+          "accessible_name": "Slajd 1",
+          "bounding_rect": {
+            "x": 147,
+            "y": 815,
+            "w": 28,
+            "h": 10
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "role": "button",
+          "accessible_name": "Slajd 2",
+          "bounding_rect": {
+            "x": 183,
+            "y": 815,
+            "w": 10,
+            "h": 10
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "role": "button",
+          "accessible_name": "Slajd 3",
+          "bounding_rect": {
+            "x": 201,
+            "y": 815,
+            "w": 10,
+            "h": 10
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "section.bn-prods>div.bn-prods__wrap>div.bn-prods__header>a.bn-prods__all",
+          "role": "a",
+          "accessible_name": "Zobacz wszystkie szklarnie →",
+          "bounding_rect": {
+            "x": 8,
+            "y": 452,
+            "w": 215,
+            "h": 18
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 9,
+            "y": 511,
+            "w": 340,
+            "h": 227
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Rolnik 3M PRO",
+          "bounding_rect": {
+            "x": 27,
+            "y": 756,
+            "w": 248,
+            "h": 44
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 201,
+            "y": 794,
+            "w": 130,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 9,
+            "y": 348,
+            "w": 340,
+            "h": 227
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Partner 3M",
+          "bounding_rect": {
+            "x": 27,
+            "y": 592,
+            "w": 218,
+            "h": 44
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 201,
+            "y": 650,
+            "w": 130,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 9,
+            "y": 601,
+            "w": 340,
+            "h": 227
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Rolnik 4M PRO",
+          "bounding_rect": {
+            "x": 27,
+            "y": 439,
+            "w": 248,
+            "h": 44
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 201,
+            "y": 497,
+            "w": 130,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 9,
+            "y": 577,
+            "w": 340,
+            "h": 227
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Partner 2.75M",
+          "bounding_rect": {
+            "x": 27,
+            "y": 784,
+            "w": 240,
+            "h": 44
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 201,
+            "y": 444,
+            "w": 130,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "h2.header_h2>span.accordion__toggler>span.module__link-wrapper>a.module__link",
+          "role": "a",
+          "accessible_name": "Przejdź do bloga",
+          "bounding_rect": {
+            "x": 40,
+            "y": 453,
+            "w": 290,
+            "h": 16
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "li#slider-articles-slider-4290-slide01>article.article>a",
+          "role": "a",
+          "accessible_name": "Przejdź do wpisu Jak postawić szklarnię ogrodową z poliwęglanu – poradnik krok p",
+          "bounding_rect": {
+            "x": 56,
+            "y": 512,
+            "w": 278,
+            "h": 180
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "li#slider-articles-slider-4290-slide01>article.article>section.article__main-section>a.link",
+          "role": "a",
+          "accessible_name": "Jak postawić szklarnię ogrodową z poliwęglanu – poradnik krok po kroku",
+          "bounding_rect": {
+            "x": 72,
+            "y": 749,
+            "w": 246,
+            "h": 41
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.slider__content>div.splide__arrows>div.slider__arrow>button.splide__arrow",
+          "role": "button",
+          "accessible_name": "Następne wpisy",
+          "bounding_rect": {
+            "x": 303,
+            "y": 441,
+            "w": 40,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>a.bn-model__cta",
+          "role": "a",
+          "accessible_name": "Zobacz model Partner →",
+          "bounding_rect": {
+            "x": 37,
+            "y": 452,
+            "w": 178,
+            "h": 18
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>a.bn-model__cta",
+          "role": "a",
+          "accessible_name": "Zobacz model Rolnik →",
+          "bounding_rect": {
+            "x": 37,
+            "y": 452,
+            "w": 170,
+            "h": 18
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "27/33 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "1 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 33 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "33 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "home",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Przejdź do: Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 229,
+            "w": 111,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "h-dropdown#16950161-d778-439d-a374-bc2172bcc552>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "Domyślne",
+          "bounding_rect": {
+            "x": 24,
+            "y": 325,
+            "w": 342,
+            "h": 54
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "input#pagination-page-number-list-context-products-pagination-top-4325",
+          "role": "input",
+          "accessible_name": "Strona 1 z 1. Wpisz numer, żeby przejść do innej strony. Strona przeładuje się p",
+          "bounding_rect": {
+            "x": 191,
+            "y": 409,
+            "w": 40,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "product-link#195>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 4M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 488,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "product-link#195>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 4M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 706,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "product-tile#195-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 789,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "product-link#196>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 5M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 356,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "product-link#196>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 5M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 574,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "product-tile#196-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 686,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "product-link#198>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 8M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 617,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "product-link#198>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 8M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 439,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "product-tile#198-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 552,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "input#pagination-page-number-list-context-products-pagination-bottom-4325",
+          "role": "input",
+          "accessible_name": "Strona 1 z 1. Wpisz numer, żeby przejść do innej strony. Strona przeładuje się p",
+          "bounding_rect": {
+            "x": 191,
+            "y": 651,
+            "w": 40,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 788,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 510,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 539,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 658,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 687,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 716,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 775,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 804,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 33,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 450,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 34,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Pomiń menu z kategoriami produktów",
+          "href": "#skip-side-menu-categories-4417",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "30/35 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 35 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 35 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "2 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "35 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "category (Zadaszenia basenowe)",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Przejdź do: Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 229,
+            "w": 111,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "h-dropdown#17206254-91c3-4509-a278-a7312d753bde>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "Domyślne",
+          "bounding_rect": {
+            "x": 24,
+            "y": 325,
+            "w": 342,
+            "h": 54
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "input#pagination-page-number-list-context-products-pagination-top-4325",
+          "role": "input",
+          "accessible_name": "Strona 1 z 1. Wpisz numer, żeby przejść do innej strony. Strona przeładuje się p",
+          "bounding_rect": {
+            "x": 191,
+            "y": 409,
+            "w": 40,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "product-link#195>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 4M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 488,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "product-link#195>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 4M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 706,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "product-tile#195-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 789,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "product-link#196>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 5M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 356,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "product-link#196>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 5M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 574,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "product-tile#196-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 686,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "product-link#198>a",
+          "role": "a",
+          "accessible_name": "Przejdź do produktu Zadaszenie basenu 8M PRO Botanic.",
+          "bounding_rect": {
+            "x": 37,
+            "y": 617,
+            "w": 316,
+            "h": 211
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "product-link#198>a.link_no-underline",
+          "role": "a",
+          "accessible_name": "Zadaszenie basenu 8M PRO Botanic",
+          "bounding_rect": {
+            "x": 37,
+            "y": 439,
+            "w": 316,
+            "h": 43
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "product-tile#198-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "role": "a",
+          "accessible_name": "Zobacz produkt",
+          "bounding_rect": {
+            "x": 55,
+            "y": 552,
+            "w": 162,
+            "h": 39
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "input#pagination-page-number-list-context-products-pagination-bottom-4325",
+          "role": "input",
+          "accessible_name": "Strona 1 z 1. Wpisz numer, żeby przejść do innej strony. Strona przeładuje się p",
+          "bounding_rect": {
+            "x": 191,
+            "y": 651,
+            "w": 40,
+            "h": 40
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 788,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 510,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 539,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 658,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 687,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 716,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 775,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 804,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 33,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 450,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 34,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        },
+        {
+          "text": "Pomiń menu z kategoriami produktów",
+          "href": "#skip-side-menu-categories-4417",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "30/35 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 35 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 35 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "2 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "35 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "category, price-sorted view",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 18,
+            "y": 224,
+            "w": 45,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Szklarnie ogrodowe",
+          "bounding_rect": {
+            "x": 87,
+            "y": 224,
+            "w": 117,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 228,
+            "y": 224,
+            "w": 138,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "li#product-main-photo-4355-slide01>a.js__gallery-anchor-image",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Rolnik z poliwęglanu i stali ocynkowanej Steruj strzałkami w p",
+          "bounding_rect": {
+            "x": 28,
+            "y": 263,
+            "w": 335,
+            "h": 223
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "4 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 461,
+            "w": 150,
+            "h": 0
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 13,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "4 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 465,
+            "w": 59,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "h-dropdown#fa6ddbaf-0f83-4a36-9787-64e9099a7178>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "4 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 549,
+            "w": 150,
+            "h": 0
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 15,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "4 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 553,
+            "w": 59,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "6 m",
+          "bounding_rect": {
+            "x": 103,
+            "y": 553,
+            "w": 59,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "8 m",
+          "bounding_rect": {
+            "x": 170,
+            "y": 553,
+            "w": 59,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "10 m",
+          "bounding_rect": {
+            "x": 238,
+            "y": 553,
+            "w": 64,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "12 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 599,
+            "w": 63,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "14 m",
+          "bounding_rect": {
+            "x": 107,
+            "y": 599,
+            "w": 64,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "16 m",
+          "bounding_rect": {
+            "x": 179,
+            "y": 599,
+            "w": 64,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "18 m",
+          "bounding_rect": {
+            "x": 251,
+            "y": 599,
+            "w": 64,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "20 m",
+          "bounding_rect": {
+            "x": 36,
+            "y": 645,
+            "w": 67,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "h-dropdown#bd46f61f-1572-404f-8ee7-fb680ac4f017>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "2.26 m",
+          "bounding_rect": {
+            "x": 203,
+            "y": 461,
+            "w": 151,
+            "h": 0
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 25,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "2.26 m",
+          "bounding_rect": {
+            "x": 203,
+            "y": 465,
+            "w": 79,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "h-dropdown#760ae514-4e99-4bb8-bd5c-577a761858ac>h-dropdown-toggler.dropdown__toggler",
+          "role": "combobox",
+          "accessible_name": "4mm / 0.54kg/m2 (standard)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 729,
+            "w": 318,
+            "h": 0
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 27,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "4mm / 0.54kg/m2 (standard)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 733,
+            "w": 245,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "4mm / 0.7kg/m2 (Premium)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 779,
+            "w": 234,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "6mm / 0.9kg/m2 (standard)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 789,
+            "w": 235,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "6mm / 1.1kg/m2 (Premium)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 442,
+            "w": 226,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "8mm / 1,3 kg/m2 (Premium)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 488,
+            "w": 233,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "brak (tylko konstrukcja)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 534,
+            "w": 201,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 33,
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "role": "button",
+          "accessible_name": "10mm / 1,5kgm2 (Premium)",
+          "bounding_rect": {
+            "x": 36,
+            "y": 580,
+            "w": 228,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 34,
+          "selector": "input#option-115-4365",
+          "role": "input",
+          "accessible_name": "1",
+          "bounding_rect": {
+            "x": 36,
+            "y": 636,
+            "w": 21,
+            "h": 21
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 35,
+          "selector": "input#option-116-4365",
+          "role": "input",
+          "accessible_name": "1",
+          "bounding_rect": {
+            "x": 36,
+            "y": 698,
+            "w": 21,
+            "h": 21
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 36,
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-4404>h-input-stepper.input-stepper>h-button-stepper.input-stepper__button",
+          "role": "button",
+          "accessible_name": "Zmniejsz ilość",
+          "bounding_rect": {
+            "x": 38,
+            "y": 790,
+            "w": 44,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 37,
+          "selector": "input#product-quantity-product-quantity-and-availability-4404",
+          "role": "input",
+          "accessible_name": "Ilość produktów",
+          "bounding_rect": {
+            "x": 83,
+            "y": 798,
+            "w": 48,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 38,
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-4404>h-input-stepper.input-stepper>h-button-stepper.input-stepper__button",
+          "role": "button",
+          "accessible_name": "Zwiększ ilość",
+          "bounding_rect": {
+            "x": 157,
+            "y": 790,
+            "w": 44,
+            "h": 38
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 39,
+          "selector": "div>buy-button.product-actions__buy-button>div.product-actions__add-to-basket>button.btn",
+          "role": "button",
+          "accessible_name": "Dodaj do koszyka",
+          "bounding_rect": {
+            "x": 37,
+            "y": 435,
+            "w": 316,
+            "h": 52
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 40,
+          "selector": "div.grid__row>div.grid__col>div.module>button.bn-consult-btn",
+          "role": "button",
+          "accessible_name": "Porozmawiaj",
+          "bounding_rect": {
+            "x": 37,
+            "y": 497,
+            "w": 316,
+            "h": 58
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 41,
+          "selector": "product-shipping-prices.product-shipping-prices>div.product-shipping-prices>div.product-shipping-prices__shipping-method-wrapper>h-modal-opener.product-shipping-prices__shipping-info",
+          "role": "button",
+          "accessible_name": "od 0,00 zł\n            \n         - Dostawa przez producenta",
+          "bounding_rect": {
+            "x": 146,
+            "y": 690,
+            "w": 220,
+            "h": 39
+          },
+          "focus_visible": true,
+          "focus_obscured": true
+        },
+        {
+          "index": 42,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Opis",
+          "bounding_rect": {
+            "x": 24,
+            "y": 779,
+            "w": 64,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 43,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Montaż",
+          "bounding_rect": {
+            "x": 90,
+            "y": 779,
+            "w": 84,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 44,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Dostawa",
+          "bounding_rect": {
+            "x": 175,
+            "y": 779,
+            "w": 94,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 45,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Dane techniczne",
+          "bounding_rect": {
+            "x": 271,
+            "y": 779,
+            "w": 150,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 46,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Akcesoria",
+          "bounding_rect": {
+            "x": 144,
+            "y": 779,
+            "w": 102,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 47,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Zalety",
+          "bounding_rect": {
+            "x": 248,
+            "y": 779,
+            "w": 75,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 48,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Malowanie",
+          "bounding_rect": {
+            "x": 325,
+            "y": 779,
+            "w": 109,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 49,
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "role": "button",
+          "accessible_name": "Poliwęglan",
+          "bounding_rect": {
+            "x": 257,
+            "y": 779,
+            "w": 109,
+            "h": 49
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 50,
+          "selector": "div.bn-ptabs__panel>div.product-description__content>p>iframe",
+          "role": "iframe",
+          "accessible_name": "YouTube video player",
+          "bounding_rect": {
+            "x": 42,
+            "y": 3184,
+            "w": 560,
+            "h": 315
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        },
+        {
+          "index": 51,
+          "selector": "div.bn-ptabs__panel>div.product-description__content>p>iframe",
+          "role": "iframe",
+          "accessible_name": "YouTube video player",
+          "bounding_rect": {
+            "x": 42,
+            "y": 3184,
+            "w": 560,
+            "h": 315
+          },
+          "focus_visible": false,
+          "focus_obscured": true,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "13/52 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "7 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "h-dropdown#71385ed5-78c1-4280-93be-b0ae685114dc>h-dropdown-toggler.dropdown__toggler"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 52 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "52 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "product detail (Szklarnia Botanic Rolnik)",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body.gc-basket-is-empty>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.module>section.gc-basket-empty-state>a.btn",
+          "role": "a",
+          "accessible_name": "Wróć do zakupów",
+          "bounding_rect": {
+            "x": 45,
+            "y": 537,
+            "w": 300,
+            "h": 48
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "role": "presentation",
+          "accessible_name": "reCAPTCHA",
+          "bounding_rect": {
+            "x": 320,
+            "y": 770,
+            "w": 256,
+            "h": 60
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        },
+        {
+          "index": 10,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 788,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 510,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 539,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 657,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 687,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 716,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 775,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 804,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "21/23 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "1 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 23 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "23 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "cart (basket)",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 461,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 733,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 762,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 791,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 808,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 509,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 539,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 568,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 597,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 627,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 656,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 685,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Mapa strony",
+          "bounding_rect": {
+            "x": 24,
+            "y": 715,
+            "w": 78,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 744,
+            "w": 49,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zwroty i reklamacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 528,
+            "w": 121,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Program afiliacyjny Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 557,
+            "w": 170,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "FAQ",
+          "bounding_rect": {
+            "x": 24,
+            "y": 587,
+            "w": 27,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Regulamin sklepu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 616,
+            "w": 111,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Polityka prywatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 645,
+            "w": 129,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak kupić na raty?",
+          "bounding_rect": {
+            "x": 24,
+            "y": 675,
+            "w": 114,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zostań Partnerem B2B",
+          "bounding_rect": {
+            "x": 24,
+            "y": 704,
+            "w": 143,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "role": "button",
+          "accessible_name": "Przewiń do góry",
+          "bounding_rect": {
+            "x": 318,
+            "y": 772,
+            "w": 48,
+            "h": 48
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 32,
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe",
+          "role": "presentation",
+          "accessible_name": "reCAPTCHA",
+          "bounding_rect": {
+            "x": 320,
+            "y": 770,
+            "w": 256,
+            "h": 60
+          },
+          "focus_visible": false,
+          "focus_obscured": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "30/33 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "fail",
+          "detail": "1 focused element(s) were fully or partially obscured by another element at focus time (e.g. sticky header/overlay covering the focus target).",
+          "selector": "div#my-grecaptcha-badge>div.grecaptcha-badge>div.grecaptcha-logo>iframe"
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 33 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "33 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "search results",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.module>div.page-not-found>a.product-not-found__button",
+          "role": "a",
+          "accessible_name": "Przejdź do Strony głównej",
+          "bounding_rect": {
+            "x": 92,
+            "y": 600,
+            "w": 206,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 765,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 450,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 509,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 538,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 657,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 686,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 715,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 774,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 803,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "21/23 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 23 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 23 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "23 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "checkout-to-payment (order, empty cart)",
+      "http_status": 404,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "input#email-1c305d24-fdd4-4e9f-a752-c26434a86f19",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 53,
+            "y": 403,
+            "w": 284,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "input#password-4d8df330-e6c5-401d-9451-62d2e80803e2",
+          "role": "input",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 53,
+            "y": 487,
+            "w": 284,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "form#form-56039234-0fc1-4805-89d6-c9a6fd4f346f>p.align_right>span.link",
+          "role": "span",
+          "accessible_name": "Nie pamiętasz hasła?",
+          "bounding_rect": {
+            "x": 211,
+            "y": 533,
+            "w": 139,
+            "h": 19
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "form#form-56039234-0fc1-4805-89d6-c9a6fd4f346f>button.btn",
+          "role": "button",
+          "accessible_name": "Zaloguj się",
+          "bounding_rect": {
+            "x": 40,
+            "y": 568,
+            "w": 310,
+            "h": 34
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "role": "a",
+          "accessible_name": "Zaloguj przez",
+          "bounding_rect": {
+            "x": 40,
+            "y": 648,
+            "w": 310,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "role": "a",
+          "accessible_name": "Zaloguj przez Facebooka",
+          "bounding_rect": {
+            "x": 40,
+            "y": 697,
+            "w": 310,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "role": "a",
+          "accessible_name": "Zaloguj przez Google",
+          "bounding_rect": {
+            "x": 40,
+            "y": 746,
+            "w": 310,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.info-box>login-form>p.font_size-s>span.link",
+          "role": "span",
+          "accessible_name": "Zarejestruj się",
+          "bounding_rect": {
+            "x": 227,
+            "y": 451,
+            "w": 95,
+            "h": 19
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 566,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 510,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 539,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 658,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 687,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 716,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 746,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 775,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 804,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 450,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "25/30 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 30 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 30 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "30 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "login",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 224,
+            "w": 45,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 93,
+            "y": 224,
+            "w": 26,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.grid__col>article.resetcss>p>a",
+          "role": "a",
+          "accessible_name": "Szklarnia ogrodowa z poliwęglanu",
+          "bounding_rect": {
+            "x": 65,
+            "y": 437,
+            "w": 232,
+            "h": 47
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 65,
+            "y": 315,
+            "w": 260,
+            "h": 291
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Rolnik",
+          "bounding_rect": {
+            "x": 65,
+            "y": 607,
+            "w": 260,
+            "h": 26
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 65,
+            "y": 537,
+            "w": 260,
+            "h": 291
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Rolnik 8M PRO",
+          "bounding_rect": {
+            "x": 65,
+            "y": 448,
+            "w": 260,
+            "h": 26
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "role": "a",
+          "accessible_name": null,
+          "bounding_rect": {
+            "x": 65,
+            "y": 514,
+            "w": 260,
+            "h": 291
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "role": "a",
+          "accessible_name": "Szklarnia Botanic Sławianka o profilu 40x20",
+          "bounding_rect": {
+            "x": 65,
+            "y": 775,
+            "w": 260,
+            "h": 53
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28>div.blog-article-tags>a.blog-article-tags__tag",
+          "role": "a",
+          "accessible_name": "Wyposażenie ogrodu",
+          "bounding_rect": {
+            "x": 32,
+            "y": 447,
+            "w": 153,
+            "h": 28
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28>div.blog-article-tags>a.blog-article-tags__tag>h-tag.tag",
+          "role": "button",
+          "accessible_name": "Wyposażenie ogrodu",
+          "bounding_rect": {
+            "x": 32,
+            "y": 447,
+            "w": 153,
+            "h": 28
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 623,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 509,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 23,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 538,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 24,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 25,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 657,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 26,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 686,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 27,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 716,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 28,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 29,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 774,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 30,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 804,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 31,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "29/32 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 32 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 32 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "32 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "blog/info (poradnik article)",
+      "http_status": 200,
+      "consent_dismissed_before_walk": true
+    },
+    {
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "tab_order": [
+        {
+          "index": 0,
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "role": "a",
+          "accessible_name": "Przejdź do głównej treści",
+          "bounding_rect": {
+            "x": 0,
+            "y": 0,
+            "w": 210,
+            "h": 55
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 1,
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "role": "a",
+          "accessible_name": "Botanic — strona główna",
+          "bounding_rect": {
+            "x": 24,
+            "y": 50,
+            "w": 175,
+            "h": 38
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 2,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "role": "input",
+          "accessible_name": "Wyszukiwarka produktów",
+          "bounding_rect": {
+            "x": 47,
+            "y": 162,
+            "w": 271,
+            "h": 24
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 3,
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "role": "button",
+          "accessible_name": "Szukaj",
+          "bounding_rect": {
+            "x": 318,
+            "y": 153,
+            "w": 42,
+            "h": 42
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 4,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Kontakt",
+          "bounding_rect": {
+            "x": 24,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 5,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "role": "a",
+          "accessible_name": "Zaloguj",
+          "bounding_rect": {
+            "x": 63,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 6,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "role": "a",
+          "accessible_name": "0Koszyk",
+          "bounding_rect": {
+            "x": 102,
+            "y": 109,
+            "w": 23,
+            "h": 23
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 7,
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "role": "button",
+          "accessible_name": "Menu",
+          "bounding_rect": {
+            "x": 141,
+            "y": 98,
+            "w": 44,
+            "h": 44
+          },
+          "focus_visible": true,
+          "focus_obscured": false
+        },
+        {
+          "index": 8,
+          "selector": "div.grid__col>div.module>div.page-not-found>a.product-not-found__button",
+          "role": "a",
+          "accessible_name": "Przejdź do Strony głównej",
+          "bounding_rect": {
+            "x": 92,
+            "y": 600,
+            "w": 206,
+            "h": 34
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 9,
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "role": "a",
+          "accessible_name": "Botanic",
+          "bounding_rect": {
+            "x": 24,
+            "y": 765,
+            "w": 184,
+            "h": 40
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 10,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Szklarnie z poliwęglanu",
+          "bounding_rect": {
+            "x": 24,
+            "y": 450,
+            "w": 146,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 11,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Wiaty samochodowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 131,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 12,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Grządki i klomby",
+          "bounding_rect": {
+            "x": 24,
+            "y": 509,
+            "w": 105,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 13,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Zadaszenia basenowe",
+          "bounding_rect": {
+            "x": 24,
+            "y": 538,
+            "w": 140,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 14,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "O nas",
+          "bounding_rect": {
+            "x": 24,
+            "y": 628,
+            "w": 37,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 15,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Jak wybrać szklarnię. Poradnik",
+          "bounding_rect": {
+            "x": 24,
+            "y": 657,
+            "w": 194,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 16,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Malowanie konstrukcji",
+          "bounding_rect": {
+            "x": 24,
+            "y": 686,
+            "w": 139,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 17,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Taśmy i profile",
+          "bounding_rect": {
+            "x": 24,
+            "y": 715,
+            "w": 89,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 18,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Formy płatności",
+          "bounding_rect": {
+            "x": 24,
+            "y": 745,
+            "w": 100,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 19,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Blog",
+          "bounding_rect": {
+            "x": 24,
+            "y": 774,
+            "w": 29,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 20,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Realizacje",
+          "bounding_rect": {
+            "x": 24,
+            "y": 803,
+            "w": 63,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 21,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Montaż szklarni",
+          "bounding_rect": {
+            "x": 24,
+            "y": 451,
+            "w": 98,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false
+        },
+        {
+          "index": 22,
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "role": "a",
+          "accessible_name": "Nasi Partnerzy",
+          "bounding_rect": {
+            "x": 24,
+            "y": 480,
+            "w": 91,
+            "h": 20
+          },
+          "focus_visible": false,
+          "focus_obscured": false,
+          "_wrap_detected": true
+        }
+      ],
+      "skip_links": [
+        {
+          "text": "Przejdź do głównej treści",
+          "href": "#main",
+          "target_found": true,
+          "visible_on_focus": true
+        }
+      ],
+      "findings": [
+        {
+          "wcag_sc": "2.4.7",
+          "verdict": "fail",
+          "detail": "21/23 focusable elements had no visible focus indicator (outline:none with no compensating box-shadow)."
+        },
+        {
+          "wcag_sc": "2.4.11",
+          "verdict": "pass",
+          "detail": "All 23 focus stops were fully visible (not covered by another painted element) when focused.",
+          "selector": null
+        },
+        {
+          "wcag_sc": "2.1.2",
+          "verdict": "pass",
+          "detail": "Tab sequence completed and returned to a previously-seen stop after 23 distinct focus stops — no keyboard trap detected."
+        },
+        {
+          "wcag_sc": "2.4.1",
+          "verdict": "pass",
+          "detail": "1 in-page skip/anchor link(s) found (e.g. \"Przejdź do głównej treści\")."
+        },
+        {
+          "wcag_sc": "2.1.1",
+          "verdict": "pass",
+          "detail": "23 elements reachable via keyboard Tab alone; no mouse-only trap encountered during traversal."
+        }
+      ],
+      "template_label": "404 (nonexistent path)",
+      "http_status": 404,
+      "consent_dismissed_before_walk": true
+    }
+  ]
+}

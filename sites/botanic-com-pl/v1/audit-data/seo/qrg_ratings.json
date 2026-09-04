@@ -1,0 +1,75 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "FULL",
+  "reason": null,
+  "qrg_version": "2024-03-05",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_desktop",
+      "assumed_query": null,
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "Homepage word count ~2405 (mostly nav/category tiles, thin unique copy).",
+        "H1 is 'Twój koszyk jest pusty.' (empty-cart UI string) -- the only H1 on the page is not about the page's actual purpose/topic, a strong Low-quality signal under QRG 'purpose of the page' guidance.",
+        "Title + meta description are well-formed and topically on-brand (offsets some of the H1 defect).",
+        "Only OnlineStore JSON-LD -- no Organization/trust markup visible to a rater checking About/contact signals from structured data alone."
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Homepage correctly routes to category hubs (glasshouses, saunas, accessories) satisfying a navigational/brand query, but the broken H1 and thin on-page copy limit confidence it 'fully' meets a first-time visitor's need to understand what Botanic sells within one screen."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "template": "product_desktop",
+      "assumed_query": null,
+      "pq_rating": "High",
+      "pq_reasons": [
+        "Substantial unique product copy (~1129 words extracted incl. specs, installation options, accessories, warranty).",
+        "Real (if thin: n=1) customer review with named author and date -- some E-E-A-T signal, though a single review is a weak sample for a Highest rating.",
+        "Structured technical specifications (dimensions, steel gauge, snow load, polycarbonate density) read as first-hand manufacturer knowledge, not generic AI filler.",
+        "Price, shipping, availability all present server-side (raw HTML) -- transactionally trustworthy."
+      ],
+      "nm_rating": "HighlyMeets",
+      "nm_reasons": [
+        "A visitor querying this exact product model gets price, dimensions, delivery, installation options, and accessories on one page -- close to fully meeting a transactional/commercial-investigation need. Held back from FullyMeets by the single-review social-proof gap and no size/price comparison table."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "template": "other",
+      "assumed_query": null,
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "Genuine Q&A content addressing real purchase-process questions (installation, assembly).",
+        "JSON-LD @type is 'Article', mismatched to the actual FAQ content shape -- a rater following structured-data-assisted review would flag the metadata/content mismatch.",
+        "Word count ~3323 across the visible FAQ content."
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Answers real pre-purchase questions but the page groups a small number of Q&A pairs without deep individual answers -- moderately, not highly, satisfies an information-seeking need on any single sub-question."
+      ],
+      "ymyl_flag": false
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "template": "other",
+      "assumed_query": null,
+      "pq_rating": "Medium",
+      "pq_reasons": [
+        "~1694 words of seasonal-buying-advice content -- topically relevant, moderately developed.",
+        "No visible author byline, no author schema, no dateModified -- E-E-A-T expertise signals absent for a content/advice page (see qrg 4.6 relative E-E-A-T check).",
+        "Article JSON-LD present but missing datePublished/author/image -- rater cannot corroborate freshness or authorship even if they wanted to credit it."
+      ],
+      "nm_rating": "ModeratelyMeets",
+      "nm_reasons": [
+        "Answers the implied query ('why buy a greenhouse in autumn') directly and with some specific seasonal reasoning, but lacks the depth, data, or authorship signals to be a definitive answer."
+      ],
+      "ymyl_flag": false
+    }
+  ]
+}

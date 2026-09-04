@@ -1,0 +1,15 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:19:04Z",
+  "site": "botanic.com.pl",
+  "run_id": "botanic.com.pl-20260904T181904Z-606101",
+  "mode": "outside_observer",
+  "egress": "clean",
+  "sources_posture": "open_internet_only",
+  "ceilings": {
+    "outside": 65.0,
+    "plus_N": 72.0,
+    "owner": 80.0,
+    "absolute_this_posture": 65.0
+  }
+}

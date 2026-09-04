@@ -1,0 +1,195 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "PART",
+  "reason": "Content is Polish; Flesch-Kincaid/SMOG/Gunning-Fog are English-syllable-calibrated formulas and are not valid for Polish text, so those three fields are left null per page (honesty constraint, cf. seo-audit-prompt-v1.md [KING] entity-salience precedent). LIX (language-agnostic long-word ratio), sentence/word counts, a lexical passive-marker heuristic, and a 4-gram repetition signal ARE computed from the raw fetched HTML of the 11 sampled URLs -- not the full ~179-URL corpus (fetch-budget scope limit for an outside_observer run).",
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_desktop",
+      "lang": "pl",
+      "word_count": 2316,
+      "sentence_count": 154,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 61.4,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 15.6,
+      "avg_sentence_length": 15.0,
+      "repeated_phrase_signal": 0.053,
+      "score": 67.5
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "template": "category_desktop",
+      "lang": "pl",
+      "word_count": 2284,
+      "sentence_count": 159,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 59.5,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 11.9,
+      "avg_sentence_length": 14.4,
+      "repeated_phrase_signal": 0.132,
+      "score": 67.8
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+      "template": "product_desktop",
+      "lang": "pl",
+      "word_count": 889,
+      "sentence_count": 49,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 66.6,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 26.5,
+      "avg_sentence_length": 18.1,
+      "repeated_phrase_signal": 0.128,
+      "score": 55.0
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "template": "product_desktop",
+      "lang": "pl",
+      "word_count": 996,
+      "sentence_count": 51,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 67.2,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 25.5,
+      "avg_sentence_length": 19.5,
+      "repeated_phrase_signal": 0.13,
+      "score": 54.5
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 1655,
+      "sentence_count": 110,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 58.1,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 16.4,
+      "avg_sentence_length": 15.0,
+      "repeated_phrase_signal": 0.172,
+      "score": 66.5
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 1638,
+      "sentence_count": 112,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 57.0,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 17.9,
+      "avg_sentence_length": 14.6,
+      "repeated_phrase_signal": 0.109,
+      "score": 69.9
+    },
+    {
+      "url": "https://botanic.com.pl/o-nas",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 1904,
+      "sentence_count": 127,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 60.0,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 18.9,
+      "avg_sentence_length": 15.0,
+      "repeated_phrase_signal": 0.325,
+      "score": 57.3
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 3150,
+      "sentence_count": 159,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 64.3,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 36.5,
+      "avg_sentence_length": 19.8,
+      "repeated_phrase_signal": 0.034,
+      "score": 58.5
+    },
+    {
+      "url": "https://botanic.com.pl/contact",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 1229,
+      "sentence_count": 90,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 55.5,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 20.0,
+      "avg_sentence_length": 13.7,
+      "repeated_phrase_signal": 0.06,
+      "score": 73.0
+    },
+    {
+      "url": "https://botanic.com.pl/formy-platnosci",
+      "template": "other",
+      "lang": "pl",
+      "word_count": 1635,
+      "sentence_count": 106,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 58.3,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 19.8,
+      "avg_sentence_length": 15.4,
+      "repeated_phrase_signal": 0.064,
+      "score": 69.5
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-ogrodowe",
+      "template": "category_desktop",
+      "lang": "pl",
+      "word_count": 2316,
+      "sentence_count": 154,
+      "readability": {
+        "flesch_kincaid_grade": null,
+        "smog_index": null,
+        "lix": 61.4,
+        "gunning_fog": null
+      },
+      "passive_voice_pct": 15.6,
+      "avg_sentence_length": 15.0,
+      "repeated_phrase_signal": 0.053,
+      "score": 67.5
+    }
+  ]
+}

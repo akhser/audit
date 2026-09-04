@@ -1,0 +1,74 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:34:00Z",
+  "status": "PART",
+  "reason": "Forms and their fields were captured from the passively-fetched homepage HTML (high confidence). The API surface these forms actually POST to could not be observed this run: all three forms are JS-driven (no plain 'action' attribute on the newsletter/contact forms; fields addressed via 'data-nl-form'/'data-f' attributes for client-side submission handling), and phase 1 did not capture a network-request waterfall for form-submission traffic (only the consent_probe.js run captured network hits, and it observed ad/analytics beacons, not first-party form POSTs, since no form was submitted this run — submitting a real form would be a Tier-3/active-testing action outside this passive outside_observer scope). api_surface below is therefore limited to the third-party marketing/analytics endpoints independently confirmed firing (from consent_mode_trace.json), not the first-party checkout/contact/newsletter backend. Field-level over-collection verdicts for the first-party endpoints are recorded as purpose_unclear pending that owner-scope/active-testing evidence, rather than being silently omitted.",
+  "forms": [
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "bn-nl__form (newsletter signup)",
+      "action": null,
+      "fields": [
+        { "name": "email", "type": "email", "required": true, "autocomplete": null }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "bn-ct__form (contact form)",
+      "action": null,
+      "fields": [
+        { "name": "name", "type": "text", "required": true, "autocomplete": "name" },
+        { "name": "email", "type": "email", "required": true, "autocomplete": "email" },
+        { "name": "phone", "type": "tel", "required": true, "autocomplete": "tel" },
+        { "name": "category", "type": "select", "required": true, "autocomplete": null },
+        { "name": "message", "type": "textarea", "required": true, "autocomplete": null },
+        { "name": "consent", "type": "checkbox", "required": true, "autocomplete": null }
+      ]
+    },
+    {
+      "url": "https://botanic.com.pl/",
+      "form_id": "bn-search (product search)",
+      "action": "/pl/s",
+      "fields": [
+        { "name": "search", "type": "search", "required": false, "autocomplete": null }
+      ]
+    }
+  ],
+  "api_surface": [
+    {
+      "endpoint": "www.googletagmanager.com/gtag/js (GA4 loader, id=G-59ZWDP9ZH4)",
+      "method": "GET",
+      "request_keys_seen": []
+    },
+    {
+      "endpoint": "google-analytics/analytics collect (G-59ZWDP9ZH4, G-3Q5ZV276CY, container GTM-5KCPK6FS)",
+      "method": "GET",
+      "request_keys_seen": []
+    },
+    {
+      "endpoint": "Meta/Facebook Business Extension pixel beacon (pixelId 447975941356148)",
+      "method": "GET",
+      "request_keys_seen": []
+    }
+  ],
+  "findings": [
+    {
+      "field_name": "phone",
+      "source_form": "bn-ct__form (contact form)",
+      "verdict": "purpose_unclear",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "category",
+      "source_form": "bn-ct__form (contact form)",
+      "verdict": "used",
+      "third_party_hosts": []
+    },
+    {
+      "field_name": "email",
+      "source_form": "bn-nl__form (newsletter signup)",
+      "verdict": "used",
+      "third_party_hosts": []
+    }
+  ]
+}

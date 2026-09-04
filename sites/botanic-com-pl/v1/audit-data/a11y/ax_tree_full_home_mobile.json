@@ -1,0 +1,3793 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:34:03Z",
+  "status": "FULL",
+  "source": "CDP Accessibility.getFullAXTree (Chromium)",
+  "url": "https://botanic.com.pl/",
+  "template": "home_mobile",
+  "node_count": 456,
+  "nodes": [
+    {
+      "nodeId": "2",
+      "role": "RootWebArea",
+      "name": "Szklarnie ogrodowe z poliwęglanu od producenta z montażem - Botanic",
+      "ignored": false,
+      "childIds": [
+        "37"
+      ]
+    },
+    {
+      "nodeId": "37",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "163"
+      ]
+    },
+    {
+      "nodeId": "163",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "164",
+        "166",
+        "300",
+        "314",
+        "323",
+        "326",
+        "335",
+        "340",
+        "341",
+        "351",
+        "366",
+        "377",
+        "393",
+        "402",
+        "413",
+        "420",
+        "906",
+        "1005",
+        "1020",
+        "1023",
+        "1024",
+        "1032",
+        "1034",
+        "1036",
+        "1039",
+        "1040",
+        "1042",
+        "1145",
+        "1146",
+        "1148",
+        "1149",
+        "1151",
+        "1153",
+        "1154",
+        "1155",
+        "1160",
+        "1172",
+        "1173",
+        "1227",
+        "1228",
+        "1230",
+        "1232",
+        "1272"
+      ]
+    },
+    {
+      "nodeId": "164",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "165"
+      ]
+    },
+    {
+      "nodeId": "165",
+      "role": "link",
+      "name": "Przejdź do głównej treści",
+      "ignored": false,
+      "childIds": [
+        "1282"
+      ]
+    },
+    {
+      "nodeId": "166",
+      "role": "banner",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "167",
+        "188"
+      ]
+    },
+    {
+      "nodeId": "300",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "314",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "323",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1310"
+      ]
+    },
+    {
+      "nodeId": "1310",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "326",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "335",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "340",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "341",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "351",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "366",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "377",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "393",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "402",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "413",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "420",
+      "role": "main",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "421",
+        "461",
+        "466",
+        "544",
+        "575",
+        "726",
+        "775",
+        "843",
+        "883",
+        "889",
+        "894"
+      ]
+    },
+    {
+      "nodeId": "906",
+      "role": "contentinfo",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "907"
+      ]
+    },
+    {
+      "nodeId": "1005",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1006"
+      ]
+    },
+    {
+      "nodeId": "1020",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1021"
+      ]
+    },
+    {
+      "nodeId": "1023",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1024",
+      "role": "alert",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1032",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1034",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1036",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1039",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1040",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1042",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1058",
+        "1072",
+        "1074",
+        "1083",
+        "1085",
+        "1096",
+        "1098",
+        "1109",
+        "1111",
+        "1122",
+        "1124",
+        "1135",
+        "1137"
+      ]
+    },
+    {
+      "nodeId": "1058",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1072",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1074",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1404"
+      ]
+    },
+    {
+      "nodeId": "1404",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1083",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1085",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1405"
+      ]
+    },
+    {
+      "nodeId": "1405",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1096",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1098",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1407"
+      ]
+    },
+    {
+      "nodeId": "1407",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1109",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1111",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1409"
+      ]
+    },
+    {
+      "nodeId": "1409",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1122",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1124",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1411"
+      ]
+    },
+    {
+      "nodeId": "1411",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1135",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1137",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1415"
+      ]
+    },
+    {
+      "nodeId": "1415",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1145",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1146",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1148",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1149",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1151",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1153",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1154",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1155",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1156"
+      ]
+    },
+    {
+      "nodeId": "1156",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1160",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1172",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1173",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1227",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1228",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1230",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1232",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1272",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1273",
+        "1274",
+        "1275",
+        "1276",
+        "1277"
+      ]
+    },
+    {
+      "nodeId": "1282",
+      "role": "StaticText",
+      "name": "Przejdź do głównej treści",
+      "ignored": false,
+      "childIds": [
+        "-1000000002"
+      ]
+    },
+    {
+      "nodeId": "167",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "168"
+      ]
+    },
+    {
+      "nodeId": "168",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "169"
+      ]
+    },
+    {
+      "nodeId": "169",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "170"
+      ]
+    },
+    {
+      "nodeId": "170",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "171"
+      ]
+    },
+    {
+      "nodeId": "171",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "172"
+      ]
+    },
+    {
+      "nodeId": "172",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "173",
+        "1283"
+      ]
+    },
+    {
+      "nodeId": "173",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1283",
+      "role": "StaticText",
+      "name": "Producent szklarni ogrodowych, wiat i zadaszeń basenowych",
+      "ignored": false,
+      "childIds": [
+        "-1000000003",
+        "-1000000004"
+      ]
+    },
+    {
+      "nodeId": "188",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "189"
+      ]
+    },
+    {
+      "nodeId": "189",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "190"
+      ]
+    },
+    {
+      "nodeId": "190",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "191"
+      ]
+    },
+    {
+      "nodeId": "191",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "192"
+      ]
+    },
+    {
+      "nodeId": "192",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "193",
+        "203",
+        "213"
+      ]
+    },
+    {
+      "nodeId": "193",
+      "role": "link",
+      "name": "Botanic — strona główna",
+      "ignored": false,
+      "childIds": [
+        "194"
+      ]
+    },
+    {
+      "nodeId": "203",
+      "role": "search",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "204",
+        "209"
+      ]
+    },
+    {
+      "nodeId": "213",
+      "role": "navigation",
+      "name": "Konto i koszyk",
+      "ignored": false,
+      "childIds": [
+        "214",
+        "219",
+        "224",
+        "231"
+      ]
+    },
+    {
+      "nodeId": "421",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "422"
+      ]
+    },
+    {
+      "nodeId": "422",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "423"
+      ]
+    },
+    {
+      "nodeId": "423",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "424"
+      ]
+    },
+    {
+      "nodeId": "424",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "426"
+      ]
+    },
+    {
+      "nodeId": "426",
+      "role": "generic",
+      "name": "Baner główny",
+      "ignored": false,
+      "childIds": [
+        "427",
+        "456"
+      ]
+    },
+    {
+      "nodeId": "461",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "462"
+      ]
+    },
+    {
+      "nodeId": "462",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "463"
+      ]
+    },
+    {
+      "nodeId": "463",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "464"
+      ]
+    },
+    {
+      "nodeId": "464",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "466",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "467"
+      ]
+    },
+    {
+      "nodeId": "467",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "468"
+      ]
+    },
+    {
+      "nodeId": "468",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "469"
+      ]
+    },
+    {
+      "nodeId": "469",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "471"
+      ]
+    },
+    {
+      "nodeId": "471",
+      "role": "region",
+      "name": "Polecane produkty",
+      "ignored": false,
+      "childIds": [
+        "472"
+      ]
+    },
+    {
+      "nodeId": "544",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "575",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "726",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "775",
+      "role": "region",
+      "name": "Poradnik",
+      "ignored": false,
+      "childIds": [
+        "776"
+      ]
+    },
+    {
+      "nodeId": "843",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "883",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1370"
+      ]
+    },
+    {
+      "nodeId": "1370",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "889",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "894",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "907",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "908",
+        "972"
+      ]
+    },
+    {
+      "nodeId": "908",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "909",
+        "919",
+        "930",
+        "955"
+      ]
+    },
+    {
+      "nodeId": "909",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "910",
+        "912",
+        "913"
+      ]
+    },
+    {
+      "nodeId": "910",
+      "role": "link",
+      "name": "Botanic",
+      "ignored": false,
+      "childIds": [
+        "911"
+      ]
+    },
+    {
+      "nodeId": "912",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1373"
+      ]
+    },
+    {
+      "nodeId": "913",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "914",
+        "918"
+      ]
+    },
+    {
+      "nodeId": "914",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "915"
+      ]
+    },
+    {
+      "nodeId": "915",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "916",
+        "1374"
+      ]
+    },
+    {
+      "nodeId": "918",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1375"
+      ]
+    },
+    {
+      "nodeId": "919",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "920",
+        "921"
+      ]
+    },
+    {
+      "nodeId": "920",
+      "role": "heading",
+      "name": "KATEGORIE",
+      "ignored": false,
+      "childIds": [
+        "1376"
+      ]
+    },
+    {
+      "nodeId": "921",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "922",
+        "924",
+        "926",
+        "928"
+      ]
+    },
+    {
+      "nodeId": "930",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "931",
+        "932"
+      ]
+    },
+    {
+      "nodeId": "931",
+      "role": "heading",
+      "name": "INFORMACJE",
+      "ignored": false,
+      "childIds": [
+        "1381"
+      ]
+    },
+    {
+      "nodeId": "932",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "933",
+        "935",
+        "937",
+        "939",
+        "941",
+        "943",
+        "945",
+        "947",
+        "949",
+        "951",
+        "953"
+      ]
+    },
+    {
+      "nodeId": "955",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "956",
+        "957"
+      ]
+    },
+    {
+      "nodeId": "956",
+      "role": "heading",
+      "name": "POMOC",
+      "ignored": false,
+      "childIds": [
+        "1393"
+      ]
+    },
+    {
+      "nodeId": "957",
+      "role": "list",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "958",
+        "960",
+        "962",
+        "964",
+        "966",
+        "968",
+        "970"
+      ]
+    },
+    {
+      "nodeId": "972",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "973"
+      ]
+    },
+    {
+      "nodeId": "973",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1401"
+      ]
+    },
+    {
+      "nodeId": "1006",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1007",
+        "1009",
+        "1011"
+      ]
+    },
+    {
+      "nodeId": "1021",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1022"
+      ]
+    },
+    {
+      "nodeId": "1273",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1274",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1275",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1276",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1277",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000002",
+      "role": "InlineTextBox",
+      "name": "Przejdź do głównej treści",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000003",
+      "role": "InlineTextBox",
+      "name": "Producent szklarni ogrodowych, wiat i zadaszeń ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000004",
+      "role": "InlineTextBox",
+      "name": "basenowych",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "194",
+      "role": "image",
+      "name": "Botanic",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "204",
+      "role": "searchbox",
+      "name": "Wyszukiwarka produktów",
+      "ignored": false,
+      "childIds": [
+        "8",
+        "205"
+      ]
+    },
+    {
+      "nodeId": "209",
+      "role": "button",
+      "name": "Szukaj",
+      "ignored": false,
+      "childIds": [
+        "210"
+      ]
+    },
+    {
+      "nodeId": "214",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "215"
+      ]
+    },
+    {
+      "nodeId": "219",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "220"
+      ]
+    },
+    {
+      "nodeId": "224",
+      "role": "link",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "225"
+      ]
+    },
+    {
+      "nodeId": "231",
+      "role": "button",
+      "name": "Menu",
+      "ignored": false,
+      "childIds": [
+        "232"
+      ]
+    },
+    {
+      "nodeId": "427",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "428",
+        "434",
+        "442"
+      ]
+    },
+    {
+      "nodeId": "456",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "457",
+        "458",
+        "459"
+      ]
+    },
+    {
+      "nodeId": "457",
+      "role": "button",
+      "name": "Slajd 1",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "458",
+      "role": "button",
+      "name": "Slajd 2",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "459",
+      "role": "button",
+      "name": "Slajd 3",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "472",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "473",
+        "478"
+      ]
+    },
+    {
+      "nodeId": "473",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "474",
+        "477"
+      ]
+    },
+    {
+      "nodeId": "474",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "475",
+        "476"
+      ]
+    },
+    {
+      "nodeId": "475",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1333"
+      ]
+    },
+    {
+      "nodeId": "476",
+      "role": "heading",
+      "name": "Polecane produkty",
+      "ignored": false,
+      "childIds": [
+        "1334"
+      ]
+    },
+    {
+      "nodeId": "477",
+      "role": "link",
+      "name": "Zobacz wszystkie szklarnie →",
+      "ignored": false,
+      "childIds": [
+        "1335"
+      ]
+    },
+    {
+      "nodeId": "478",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "479",
+        "487",
+        "495",
+        "503"
+      ]
+    },
+    {
+      "nodeId": "479",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "480",
+        "482"
+      ]
+    },
+    {
+      "nodeId": "487",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "488",
+        "490"
+      ]
+    },
+    {
+      "nodeId": "495",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "496",
+        "498"
+      ]
+    },
+    {
+      "nodeId": "503",
+      "role": "article",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "504",
+        "506"
+      ]
+    },
+    {
+      "nodeId": "776",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "777",
+        "781"
+      ]
+    },
+    {
+      "nodeId": "777",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "778",
+        "779",
+        "780"
+      ]
+    },
+    {
+      "nodeId": "778",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1360"
+      ]
+    },
+    {
+      "nodeId": "779",
+      "role": "heading",
+      "name": "Szklarnie z poliwęglanu — idealne rozwiązanie dla pasjonatów ogrodnictwa",
+      "ignored": false,
+      "childIds": [
+        "1361"
+      ]
+    },
+    {
+      "nodeId": "780",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1362"
+      ]
+    },
+    {
+      "nodeId": "781",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "782",
+        "794",
+        "808",
+        "820",
+        "832"
+      ]
+    },
+    {
+      "nodeId": "782",
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "783",
+        "785"
+      ]
+    },
+    {
+      "nodeId": "794",
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "795",
+        "797"
+      ]
+    },
+    {
+      "nodeId": "808",
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "809",
+        "811"
+      ]
+    },
+    {
+      "nodeId": "820",
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "821",
+        "823"
+      ]
+    },
+    {
+      "nodeId": "832",
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "833",
+        "835"
+      ]
+    },
+    {
+      "nodeId": "911",
+      "role": "image",
+      "name": "Botanic",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1373",
+      "role": "StaticText",
+      "name": "Producent szklarni ogrodowych z poliwęglanu, wiat samochodowych i zadaszeń basenowych.",
+      "ignored": false,
+      "childIds": [
+        "-1000000058",
+        "-1000000059",
+        "-1000000060"
+      ]
+    },
+    {
+      "nodeId": "916",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1374",
+      "role": "StaticText",
+      "name": " +48 pokaż numer",
+      "ignored": false,
+      "childIds": [
+        "-1000000061"
+      ]
+    },
+    {
+      "nodeId": "1375",
+      "role": "StaticText",
+      "name": "Pon.–Pt. 8:00–17:00",
+      "ignored": false,
+      "childIds": [
+        "-1000000062"
+      ]
+    },
+    {
+      "nodeId": "1376",
+      "role": "StaticText",
+      "name": "KATEGORIE",
+      "ignored": false,
+      "childIds": [
+        "-1000000063"
+      ]
+    },
+    {
+      "nodeId": "922",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "923"
+      ]
+    },
+    {
+      "nodeId": "924",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "925"
+      ]
+    },
+    {
+      "nodeId": "926",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "927"
+      ]
+    },
+    {
+      "nodeId": "928",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "929"
+      ]
+    },
+    {
+      "nodeId": "1381",
+      "role": "StaticText",
+      "name": "INFORMACJE",
+      "ignored": false,
+      "childIds": [
+        "-1000000068"
+      ]
+    },
+    {
+      "nodeId": "933",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "934"
+      ]
+    },
+    {
+      "nodeId": "935",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "936"
+      ]
+    },
+    {
+      "nodeId": "937",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "938"
+      ]
+    },
+    {
+      "nodeId": "939",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "940"
+      ]
+    },
+    {
+      "nodeId": "941",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "942"
+      ]
+    },
+    {
+      "nodeId": "943",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "944"
+      ]
+    },
+    {
+      "nodeId": "945",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "946"
+      ]
+    },
+    {
+      "nodeId": "947",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "948"
+      ]
+    },
+    {
+      "nodeId": "949",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "950"
+      ]
+    },
+    {
+      "nodeId": "951",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "952"
+      ]
+    },
+    {
+      "nodeId": "953",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "954"
+      ]
+    },
+    {
+      "nodeId": "1393",
+      "role": "StaticText",
+      "name": "POMOC",
+      "ignored": false,
+      "childIds": [
+        "-1000000080"
+      ]
+    },
+    {
+      "nodeId": "958",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "959"
+      ]
+    },
+    {
+      "nodeId": "960",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "961"
+      ]
+    },
+    {
+      "nodeId": "962",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "963"
+      ]
+    },
+    {
+      "nodeId": "964",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "965"
+      ]
+    },
+    {
+      "nodeId": "966",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "967"
+      ]
+    },
+    {
+      "nodeId": "968",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "969"
+      ]
+    },
+    {
+      "nodeId": "970",
+      "role": "listitem",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "971"
+      ]
+    },
+    {
+      "nodeId": "1401",
+      "role": "StaticText",
+      "name": "© 2026 Botanic. Wszystkie prawa zastrzeżone.",
+      "ignored": false,
+      "childIds": [
+        "-1000000088"
+      ]
+    },
+    {
+      "nodeId": "1007",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1008"
+      ]
+    },
+    {
+      "nodeId": "1009",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1011",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "1022",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "8",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "205",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "207"
+      ]
+    },
+    {
+      "nodeId": "207",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "210",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "215",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "220",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "225",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "232",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "428",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "429",
+        "7"
+      ]
+    },
+    {
+      "nodeId": "434",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "435",
+        "437"
+      ]
+    },
+    {
+      "nodeId": "442",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "443",
+        "445"
+      ]
+    },
+    {
+      "nodeId": "1333",
+      "role": "StaticText",
+      "name": "NASZE SZKLARNIE",
+      "ignored": false,
+      "childIds": [
+        "-1000000026"
+      ]
+    },
+    {
+      "nodeId": "1334",
+      "role": "StaticText",
+      "name": "Polecane produkty",
+      "ignored": false,
+      "childIds": [
+        "-1000000027"
+      ]
+    },
+    {
+      "nodeId": "1335",
+      "role": "StaticText",
+      "name": "Zobacz wszystkie szklarnie →",
+      "ignored": false,
+      "childIds": [
+        "-1000000028"
+      ]
+    },
+    {
+      "nodeId": "480",
+      "role": "link",
+      "name": "Szklarnia Botanic Rolnik 3M PRO",
+      "ignored": false,
+      "childIds": [
+        "481"
+      ]
+    },
+    {
+      "nodeId": "482",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "483",
+        "484"
+      ]
+    },
+    {
+      "nodeId": "483",
+      "role": "link",
+      "name": "Szklarnia Botanic Rolnik 3M PRO",
+      "ignored": false,
+      "childIds": [
+        "1336"
+      ]
+    },
+    {
+      "nodeId": "484",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "485",
+        "486"
+      ]
+    },
+    {
+      "nodeId": "485",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1337"
+      ]
+    },
+    {
+      "nodeId": "1337",
+      "role": "StaticText",
+      "name": "od 4 260 zł",
+      "ignored": false,
+      "childIds": [
+        "-1000000030"
+      ]
+    },
+    {
+      "nodeId": "486",
+      "role": "link",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "1338"
+      ]
+    },
+    {
+      "nodeId": "488",
+      "role": "link",
+      "name": "Szklarnia Botanic Partner 3M",
+      "ignored": false,
+      "childIds": [
+        "489"
+      ]
+    },
+    {
+      "nodeId": "490",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "491",
+        "492"
+      ]
+    },
+    {
+      "nodeId": "491",
+      "role": "link",
+      "name": "Szklarnia Botanic Partner 3M",
+      "ignored": false,
+      "childIds": [
+        "1339"
+      ]
+    },
+    {
+      "nodeId": "492",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "493",
+        "494"
+      ]
+    },
+    {
+      "nodeId": "493",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1340"
+      ]
+    },
+    {
+      "nodeId": "1340",
+      "role": "StaticText",
+      "name": "od 3 900 zł",
+      "ignored": false,
+      "childIds": [
+        "-1000000033"
+      ]
+    },
+    {
+      "nodeId": "494",
+      "role": "link",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "1341"
+      ]
+    },
+    {
+      "nodeId": "496",
+      "role": "link",
+      "name": "Szklarnia Botanic Rolnik 4M PRO",
+      "ignored": false,
+      "childIds": [
+        "497"
+      ]
+    },
+    {
+      "nodeId": "498",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "499",
+        "500"
+      ]
+    },
+    {
+      "nodeId": "499",
+      "role": "link",
+      "name": "Szklarnia Botanic Rolnik 4M PRO",
+      "ignored": false,
+      "childIds": [
+        "1342"
+      ]
+    },
+    {
+      "nodeId": "500",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "501",
+        "502"
+      ]
+    },
+    {
+      "nodeId": "501",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1343"
+      ]
+    },
+    {
+      "nodeId": "1343",
+      "role": "StaticText",
+      "name": "od 5 350 zł",
+      "ignored": false,
+      "childIds": [
+        "-1000000036"
+      ]
+    },
+    {
+      "nodeId": "502",
+      "role": "link",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "1344"
+      ]
+    },
+    {
+      "nodeId": "504",
+      "role": "link",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": [
+        "505"
+      ]
+    },
+    {
+      "nodeId": "506",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "507",
+        "508"
+      ]
+    },
+    {
+      "nodeId": "507",
+      "role": "link",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": [
+        "1345"
+      ]
+    },
+    {
+      "nodeId": "508",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "509",
+        "510"
+      ]
+    },
+    {
+      "nodeId": "509",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1346"
+      ]
+    },
+    {
+      "nodeId": "1346",
+      "role": "StaticText",
+      "name": "od 3 300 zł",
+      "ignored": false,
+      "childIds": [
+        "-1000000039"
+      ]
+    },
+    {
+      "nodeId": "510",
+      "role": "link",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "1347"
+      ]
+    },
+    {
+      "nodeId": "1360",
+      "role": "StaticText",
+      "name": "PORADNIK",
+      "ignored": false,
+      "childIds": [
+        "-1000000041"
+      ]
+    },
+    {
+      "nodeId": "1361",
+      "role": "StaticText",
+      "name": "Szklarnie z poliwęglanu — idealne rozwiązanie dla pasjonatów ogrodnictwa",
+      "ignored": false,
+      "childIds": [
+        "-1000000042",
+        "-1000000043",
+        "-1000000044"
+      ]
+    },
+    {
+      "nodeId": "1362",
+      "role": "StaticText",
+      "name": "Szklarnie z poliwęglanu cieszą się coraz większą popularnością wśród ogrodników-amatorów oraz profesjonalistów. Grupa docelowa dla tego produktu to osoby, które cenią sobie jakość, trwałość i funkcjonalność w swoim ogrodzie — zarówno właściciele małych przydomowych ogródków, jak i większych działek.",
+      "ignored": false,
+      "childIds": [
+        "-1000000045",
+        "-1000000046",
+        "-1000000047",
+        "-1000000048",
+        "-1000000049",
+        "-1000000050",
+        "-1000000051",
+        "-1000000052"
+      ]
+    },
+    {
+      "nodeId": "783",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "787"
+      ]
+    },
+    {
+      "nodeId": "787",
+      "role": "DisclosureTriangle",
+      "name": "Zalety szklarni poliwęglanowych",
+      "ignored": false,
+      "childIds": [
+        "788",
+        "789"
+      ]
+    },
+    {
+      "nodeId": "785",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "795",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "799"
+      ]
+    },
+    {
+      "nodeId": "799",
+      "role": "DisclosureTriangle",
+      "name": "Różnorodność modeli szklarni",
+      "ignored": false,
+      "childIds": [
+        "800",
+        "801"
+      ]
+    },
+    {
+      "nodeId": "797",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "809",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "813"
+      ]
+    },
+    {
+      "nodeId": "813",
+      "role": "DisclosureTriangle",
+      "name": "Montaż i użytkowanie szklarni",
+      "ignored": false,
+      "childIds": [
+        "814",
+        "815"
+      ]
+    },
+    {
+      "nodeId": "811",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "821",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "825"
+      ]
+    },
+    {
+      "nodeId": "825",
+      "role": "DisclosureTriangle",
+      "name": "Porównanie z innymi rozwiązaniami",
+      "ignored": false,
+      "childIds": [
+        "826",
+        "827"
+      ]
+    },
+    {
+      "nodeId": "823",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "833",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "837"
+      ]
+    },
+    {
+      "nodeId": "837",
+      "role": "DisclosureTriangle",
+      "name": "Gwarancja i wsparcie klienta",
+      "ignored": false,
+      "childIds": [
+        "838",
+        "839"
+      ]
+    },
+    {
+      "nodeId": "835",
+      "role": "none",
+      "ignored": true,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000058",
+      "role": "InlineTextBox",
+      "name": "Producent szklarni ogrodowych z ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000059",
+      "role": "InlineTextBox",
+      "name": "poliwęglanu, wiat samochodowych ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000060",
+      "role": "InlineTextBox",
+      "name": "i zadaszeń basenowych.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000061",
+      "role": "InlineTextBox",
+      "name": " +48 pokaż numer",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000062",
+      "role": "InlineTextBox",
+      "name": "Pon.–Pt. 8:00–17:00",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000063",
+      "role": "InlineTextBox",
+      "name": "KATEGORIE",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "923",
+      "role": "link",
+      "name": "Szklarnie z poliwęglanu",
+      "ignored": false,
+      "childIds": [
+        "1377"
+      ]
+    },
+    {
+      "nodeId": "925",
+      "role": "link",
+      "name": "Wiaty samochodowe",
+      "ignored": false,
+      "childIds": [
+        "1378"
+      ]
+    },
+    {
+      "nodeId": "927",
+      "role": "link",
+      "name": "Grządki i klomby",
+      "ignored": false,
+      "childIds": [
+        "1379"
+      ]
+    },
+    {
+      "nodeId": "929",
+      "role": "link",
+      "name": "Zadaszenia basenowe",
+      "ignored": false,
+      "childIds": [
+        "1380"
+      ]
+    },
+    {
+      "nodeId": "-1000000068",
+      "role": "InlineTextBox",
+      "name": "INFORMACJE",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "934",
+      "role": "link",
+      "name": "O nas",
+      "ignored": false,
+      "childIds": [
+        "1382"
+      ]
+    },
+    {
+      "nodeId": "936",
+      "role": "link",
+      "name": "Jak wybrać szklarnię. Poradnik",
+      "ignored": false,
+      "childIds": [
+        "1383"
+      ]
+    },
+    {
+      "nodeId": "938",
+      "role": "link",
+      "name": "Malowanie konstrukcji",
+      "ignored": false,
+      "childIds": [
+        "1384"
+      ]
+    },
+    {
+      "nodeId": "940",
+      "role": "link",
+      "name": "Taśmy i profile",
+      "ignored": false,
+      "childIds": [
+        "1385"
+      ]
+    },
+    {
+      "nodeId": "942",
+      "role": "link",
+      "name": "Formy płatności",
+      "ignored": false,
+      "childIds": [
+        "1386"
+      ]
+    },
+    {
+      "nodeId": "944",
+      "role": "link",
+      "name": "Blog",
+      "ignored": false,
+      "childIds": [
+        "1387"
+      ]
+    },
+    {
+      "nodeId": "946",
+      "role": "link",
+      "name": "Realizacje",
+      "ignored": false,
+      "childIds": [
+        "1388"
+      ]
+    },
+    {
+      "nodeId": "948",
+      "role": "link",
+      "name": "Montaż szklarni",
+      "ignored": false,
+      "childIds": [
+        "1389"
+      ]
+    },
+    {
+      "nodeId": "950",
+      "role": "link",
+      "name": "Nasi Partnerzy",
+      "ignored": false,
+      "childIds": [
+        "1390"
+      ]
+    },
+    {
+      "nodeId": "952",
+      "role": "link",
+      "name": "Mapa strony",
+      "ignored": false,
+      "childIds": [
+        "1391"
+      ]
+    },
+    {
+      "nodeId": "954",
+      "role": "link",
+      "name": "Kontakt",
+      "ignored": false,
+      "childIds": [
+        "1392"
+      ]
+    },
+    {
+      "nodeId": "-1000000080",
+      "role": "InlineTextBox",
+      "name": "POMOC",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "959",
+      "role": "link",
+      "name": "Zwroty i reklamacje",
+      "ignored": false,
+      "childIds": [
+        "1394"
+      ]
+    },
+    {
+      "nodeId": "961",
+      "role": "link",
+      "name": "Program afiliacyjny Botanic",
+      "ignored": false,
+      "childIds": [
+        "1395"
+      ]
+    },
+    {
+      "nodeId": "963",
+      "role": "link",
+      "name": "FAQ",
+      "ignored": false,
+      "childIds": [
+        "1396"
+      ]
+    },
+    {
+      "nodeId": "965",
+      "role": "link",
+      "name": "Regulamin sklepu",
+      "ignored": false,
+      "childIds": [
+        "1397"
+      ]
+    },
+    {
+      "nodeId": "967",
+      "role": "link",
+      "name": "Polityka prywatności",
+      "ignored": false,
+      "childIds": [
+        "1398"
+      ]
+    },
+    {
+      "nodeId": "969",
+      "role": "link",
+      "name": "Jak kupić na raty?",
+      "ignored": false,
+      "childIds": [
+        "1399"
+      ]
+    },
+    {
+      "nodeId": "971",
+      "role": "link",
+      "name": "Zostań Partnerem B2B",
+      "ignored": false,
+      "childIds": [
+        "1400"
+      ]
+    },
+    {
+      "nodeId": "-1000000088",
+      "role": "InlineTextBox",
+      "name": "© 2026 Botanic. Wszystkie prawa zastrzeżone.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1008",
+      "role": "IframePresentational",
+      "name": "reCAPTCHA",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "429",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "6"
+      ]
+    },
+    {
+      "nodeId": "7",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "430",
+        "431",
+        "432",
+        "433"
+      ]
+    },
+    {
+      "nodeId": "430",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1322"
+      ]
+    },
+    {
+      "nodeId": "431",
+      "role": "heading",
+      "name": "Twój ogród zasługuje na więcej",
+      "ignored": false,
+      "childIds": [
+        "9"
+      ]
+    },
+    {
+      "nodeId": "432",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1323"
+      ]
+    },
+    {
+      "nodeId": "433",
+      "role": "link",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "1324"
+      ]
+    },
+    {
+      "nodeId": "435",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "436"
+      ]
+    },
+    {
+      "nodeId": "437",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "438",
+        "439",
+        "440",
+        "441"
+      ]
+    },
+    {
+      "nodeId": "438",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1325"
+      ]
+    },
+    {
+      "nodeId": "439",
+      "role": "heading",
+      "name": "Jedna decyzja. Lata spokoju.",
+      "ignored": false,
+      "childIds": [
+        "1326"
+      ]
+    },
+    {
+      "nodeId": "440",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1327"
+      ]
+    },
+    {
+      "nodeId": "441",
+      "role": "link",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "1328"
+      ]
+    },
+    {
+      "nodeId": "443",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "444"
+      ]
+    },
+    {
+      "nodeId": "445",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "446",
+        "447",
+        "448",
+        "449"
+      ]
+    },
+    {
+      "nodeId": "446",
+      "role": "generic",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1329"
+      ]
+    },
+    {
+      "nodeId": "447",
+      "role": "heading",
+      "name": "Stwórz swoją strefę relaksu",
+      "ignored": false,
+      "childIds": [
+        "1330"
+      ]
+    },
+    {
+      "nodeId": "448",
+      "role": "paragraph",
+      "name": "",
+      "ignored": false,
+      "childIds": [
+        "1331"
+      ]
+    },
+    {
+      "nodeId": "449",
+      "role": "link",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "1332"
+      ]
+    },
+    {
+      "nodeId": "-1000000026",
+      "role": "InlineTextBox",
+      "name": "NASZE SZKLARNIE",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000027",
+      "role": "InlineTextBox",
+      "name": "Polecane produkty",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000028",
+      "role": "InlineTextBox",
+      "name": "Zobacz wszystkie szklarnie →",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "481",
+      "role": "image",
+      "name": "Szklarnia Botanic Rolnik 3M PRO",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1336",
+      "role": "StaticText",
+      "name": "Szklarnia Botanic Rolnik 3M PRO",
+      "ignored": false,
+      "childIds": [
+        "-1000000029"
+      ]
+    },
+    {
+      "nodeId": "-1000000030",
+      "role": "InlineTextBox",
+      "name": "od 4 260 zł",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1338",
+      "role": "StaticText",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "-1000000031"
+      ]
+    },
+    {
+      "nodeId": "489",
+      "role": "image",
+      "name": "Szklarnia Botanic Partner 3M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1339",
+      "role": "StaticText",
+      "name": "Szklarnia Botanic Partner 3M",
+      "ignored": false,
+      "childIds": [
+        "-1000000032"
+      ]
+    },
+    {
+      "nodeId": "-1000000033",
+      "role": "InlineTextBox",
+      "name": "od 3 900 zł",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1341",
+      "role": "StaticText",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "-1000000034"
+      ]
+    },
+    {
+      "nodeId": "497",
+      "role": "image",
+      "name": "Szklarnia Botanic Rolnik 4M PRO",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1342",
+      "role": "StaticText",
+      "name": "Szklarnia Botanic Rolnik 4M PRO",
+      "ignored": false,
+      "childIds": [
+        "-1000000035"
+      ]
+    },
+    {
+      "nodeId": "-1000000036",
+      "role": "InlineTextBox",
+      "name": "od 5 350 zł",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1344",
+      "role": "StaticText",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "-1000000037"
+      ]
+    },
+    {
+      "nodeId": "505",
+      "role": "image",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1345",
+      "role": "StaticText",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": [
+        "-1000000038"
+      ]
+    },
+    {
+      "nodeId": "-1000000039",
+      "role": "InlineTextBox",
+      "name": "od 3 300 zł",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1347",
+      "role": "StaticText",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": [
+        "-1000000040"
+      ]
+    },
+    {
+      "nodeId": "-1000000041",
+      "role": "InlineTextBox",
+      "name": "PORADNIK",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000042",
+      "role": "InlineTextBox",
+      "name": "Szklarnie z poliwęglanu — ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000043",
+      "role": "InlineTextBox",
+      "name": "idealne rozwiązanie dla ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000044",
+      "role": "InlineTextBox",
+      "name": "pasjonatów ogrodnictwa",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000045",
+      "role": "InlineTextBox",
+      "name": "Szklarnie z poliwęglanu cieszą się coraz ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000046",
+      "role": "InlineTextBox",
+      "name": "większą popularnością wśród ogrodników-",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000047",
+      "role": "InlineTextBox",
+      "name": "amatorów oraz profesjonalistów. Grupa ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000048",
+      "role": "InlineTextBox",
+      "name": "docelowa dla tego produktu to osoby, które ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000049",
+      "role": "InlineTextBox",
+      "name": "cenią sobie jakość, trwałość i funkcjonalność ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000050",
+      "role": "InlineTextBox",
+      "name": "w swoim ogrodzie — zarówno właściciele ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000051",
+      "role": "InlineTextBox",
+      "name": "małych przydomowych ogródków, jak ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000052",
+      "role": "InlineTextBox",
+      "name": "i większych działek.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "788",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1363"
+      ]
+    },
+    {
+      "nodeId": "1363",
+      "role": "StaticText",
+      "name": "Zalety szklarni poliwęglanowych",
+      "ignored": false,
+      "childIds": [
+        "-1000000053"
+      ]
+    },
+    {
+      "nodeId": "789",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "800",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1364"
+      ]
+    },
+    {
+      "nodeId": "1364",
+      "role": "StaticText",
+      "name": "Różnorodność modeli szklarni",
+      "ignored": false,
+      "childIds": [
+        "-1000000054"
+      ]
+    },
+    {
+      "nodeId": "801",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "814",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1365"
+      ]
+    },
+    {
+      "nodeId": "1365",
+      "role": "StaticText",
+      "name": "Montaż i użytkowanie szklarni",
+      "ignored": false,
+      "childIds": [
+        "-1000000055"
+      ]
+    },
+    {
+      "nodeId": "815",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "826",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1366"
+      ]
+    },
+    {
+      "nodeId": "1366",
+      "role": "StaticText",
+      "name": "Porównanie z innymi rozwiązaniami",
+      "ignored": false,
+      "childIds": [
+        "-1000000056"
+      ]
+    },
+    {
+      "nodeId": "827",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "838",
+      "role": "none",
+      "ignored": true,
+      "childIds": [
+        "1367"
+      ]
+    },
+    {
+      "nodeId": "1367",
+      "role": "StaticText",
+      "name": "Gwarancja i wsparcie klienta",
+      "ignored": false,
+      "childIds": [
+        "-1000000057"
+      ]
+    },
+    {
+      "nodeId": "839",
+      "role": "image",
+      "name": "",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1377",
+      "role": "StaticText",
+      "name": "Szklarnie z poliwęglanu",
+      "ignored": false,
+      "childIds": [
+        "-1000000064"
+      ]
+    },
+    {
+      "nodeId": "1378",
+      "role": "StaticText",
+      "name": "Wiaty samochodowe",
+      "ignored": false,
+      "childIds": [
+        "-1000000065"
+      ]
+    },
+    {
+      "nodeId": "1379",
+      "role": "StaticText",
+      "name": "Grządki i klomby",
+      "ignored": false,
+      "childIds": [
+        "-1000000066"
+      ]
+    },
+    {
+      "nodeId": "1380",
+      "role": "StaticText",
+      "name": "Zadaszenia basenowe",
+      "ignored": false,
+      "childIds": [
+        "-1000000067"
+      ]
+    },
+    {
+      "nodeId": "1382",
+      "role": "StaticText",
+      "name": "O nas",
+      "ignored": false,
+      "childIds": [
+        "-1000000069"
+      ]
+    },
+    {
+      "nodeId": "1383",
+      "role": "StaticText",
+      "name": "Jak wybrać szklarnię. Poradnik",
+      "ignored": false,
+      "childIds": [
+        "-1000000070"
+      ]
+    },
+    {
+      "nodeId": "1384",
+      "role": "StaticText",
+      "name": "Malowanie konstrukcji",
+      "ignored": false,
+      "childIds": [
+        "-1000000071"
+      ]
+    },
+    {
+      "nodeId": "1385",
+      "role": "StaticText",
+      "name": "Taśmy i profile",
+      "ignored": false,
+      "childIds": [
+        "-1000000072"
+      ]
+    },
+    {
+      "nodeId": "1386",
+      "role": "StaticText",
+      "name": "Formy płatności",
+      "ignored": false,
+      "childIds": [
+        "-1000000073"
+      ]
+    },
+    {
+      "nodeId": "1387",
+      "role": "StaticText",
+      "name": "Blog",
+      "ignored": false,
+      "childIds": [
+        "-1000000074"
+      ]
+    },
+    {
+      "nodeId": "1388",
+      "role": "StaticText",
+      "name": "Realizacje",
+      "ignored": false,
+      "childIds": [
+        "-1000000075"
+      ]
+    },
+    {
+      "nodeId": "1389",
+      "role": "StaticText",
+      "name": "Montaż szklarni",
+      "ignored": false,
+      "childIds": [
+        "-1000000076"
+      ]
+    },
+    {
+      "nodeId": "1390",
+      "role": "StaticText",
+      "name": "Nasi Partnerzy",
+      "ignored": false,
+      "childIds": [
+        "-1000000077"
+      ]
+    },
+    {
+      "nodeId": "1391",
+      "role": "StaticText",
+      "name": "Mapa strony",
+      "ignored": false,
+      "childIds": [
+        "-1000000078"
+      ]
+    },
+    {
+      "nodeId": "1392",
+      "role": "StaticText",
+      "name": "Kontakt",
+      "ignored": false,
+      "childIds": [
+        "-1000000079"
+      ]
+    },
+    {
+      "nodeId": "1394",
+      "role": "StaticText",
+      "name": "Zwroty i reklamacje",
+      "ignored": false,
+      "childIds": [
+        "-1000000081"
+      ]
+    },
+    {
+      "nodeId": "1395",
+      "role": "StaticText",
+      "name": "Program afiliacyjny Botanic",
+      "ignored": false,
+      "childIds": [
+        "-1000000082"
+      ]
+    },
+    {
+      "nodeId": "1396",
+      "role": "StaticText",
+      "name": "FAQ",
+      "ignored": false,
+      "childIds": [
+        "-1000000083"
+      ]
+    },
+    {
+      "nodeId": "1397",
+      "role": "StaticText",
+      "name": "Regulamin sklepu",
+      "ignored": false,
+      "childIds": [
+        "-1000000084"
+      ]
+    },
+    {
+      "nodeId": "1398",
+      "role": "StaticText",
+      "name": "Polityka prywatności",
+      "ignored": false,
+      "childIds": [
+        "-1000000085"
+      ]
+    },
+    {
+      "nodeId": "1399",
+      "role": "StaticText",
+      "name": "Jak kupić na raty?",
+      "ignored": false,
+      "childIds": [
+        "-1000000086"
+      ]
+    },
+    {
+      "nodeId": "1400",
+      "role": "StaticText",
+      "name": "Zostań Partnerem B2B",
+      "ignored": false,
+      "childIds": [
+        "-1000000087"
+      ]
+    },
+    {
+      "nodeId": "6",
+      "role": "image",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1322",
+      "role": "StaticText",
+      "name": "SZKLARNIA PARTNER 2.75M",
+      "ignored": false,
+      "childIds": [
+        "-1000000005"
+      ]
+    },
+    {
+      "nodeId": "9",
+      "role": "StaticText",
+      "name": "Twój ogród zasługuje na więcej",
+      "ignored": false,
+      "childIds": [
+        "-1000000006",
+        "-1000000007"
+      ]
+    },
+    {
+      "nodeId": "1323",
+      "role": "StaticText",
+      "name": "Stwórz przestrzeń pełną życia, świeżych warzyw i kwiatów przez cały sezon. Profesjonalne warunki uprawy przy Twoim domu.",
+      "ignored": false,
+      "childIds": [
+        "-1000000008",
+        "-1000000009",
+        "-1000000010",
+        "-1000000011"
+      ]
+    },
+    {
+      "nodeId": "1324",
+      "role": "StaticText",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "-1000000012"
+      ]
+    },
+    {
+      "nodeId": "436",
+      "role": "image",
+      "name": "Wiata samochodowa z poliwęglanu Botanic",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1325",
+      "role": "StaticText",
+      "name": "WIATA CAMPER 5,5M",
+      "ignored": false,
+      "childIds": [
+        "-1000000013"
+      ]
+    },
+    {
+      "nodeId": "1326",
+      "role": "StaticText",
+      "name": "Jedna decyzja. Lata spokoju.",
+      "ignored": false,
+      "childIds": [
+        "-1000000014",
+        "-1000000015"
+      ]
+    },
+    {
+      "nodeId": "1327",
+      "role": "StaticText",
+      "name": "Zmień swój komfort na co dzień. Nowoczesna wiata z poliwęglanu, która chroni Twój samochód przez cały rok.",
+      "ignored": false,
+      "childIds": [
+        "-1000000016",
+        "-1000000017",
+        "-1000000018"
+      ]
+    },
+    {
+      "nodeId": "1328",
+      "role": "StaticText",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "-1000000019"
+      ]
+    },
+    {
+      "nodeId": "444",
+      "role": "image",
+      "name": "Zadaszenie basenu Botanic — strefa relaksu",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "1329",
+      "role": "StaticText",
+      "name": "ZADASZENIA BASENOWE",
+      "ignored": false,
+      "childIds": [
+        "-1000000020"
+      ]
+    },
+    {
+      "nodeId": "1330",
+      "role": "StaticText",
+      "name": "Stwórz swoją strefę relaksu",
+      "ignored": false,
+      "childIds": [
+        "-1000000021",
+        "-1000000022"
+      ]
+    },
+    {
+      "nodeId": "1331",
+      "role": "StaticText",
+      "name": "Przygotuj swoją przestrzeń basenową i korzystaj z relaksu niezależnie od pogody.",
+      "ignored": false,
+      "childIds": [
+        "-1000000023",
+        "-1000000024"
+      ]
+    },
+    {
+      "nodeId": "1332",
+      "role": "StaticText",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": [
+        "-1000000025"
+      ]
+    },
+    {
+      "nodeId": "-1000000029",
+      "role": "InlineTextBox",
+      "name": "Szklarnia Botanic Rolnik 3M PRO",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000031",
+      "role": "InlineTextBox",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000032",
+      "role": "InlineTextBox",
+      "name": "Szklarnia Botanic Partner 3M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000034",
+      "role": "InlineTextBox",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000035",
+      "role": "InlineTextBox",
+      "name": "Szklarnia Botanic Rolnik 4M PRO",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000037",
+      "role": "InlineTextBox",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000038",
+      "role": "InlineTextBox",
+      "name": "Szklarnia Botanic Partner 2.75M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000040",
+      "role": "InlineTextBox",
+      "name": "Zobacz produkt",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000053",
+      "role": "InlineTextBox",
+      "name": "Zalety szklarni poliwęglanowych",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000054",
+      "role": "InlineTextBox",
+      "name": "Różnorodność modeli szklarni",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000055",
+      "role": "InlineTextBox",
+      "name": "Montaż i użytkowanie szklarni",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000056",
+      "role": "InlineTextBox",
+      "name": "Porównanie z innymi rozwiązaniami",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000057",
+      "role": "InlineTextBox",
+      "name": "Gwarancja i wsparcie klienta",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000064",
+      "role": "InlineTextBox",
+      "name": "Szklarnie z poliwęglanu",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000065",
+      "role": "InlineTextBox",
+      "name": "Wiaty samochodowe",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000066",
+      "role": "InlineTextBox",
+      "name": "Grządki i klomby",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000067",
+      "role": "InlineTextBox",
+      "name": "Zadaszenia basenowe",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000069",
+      "role": "InlineTextBox",
+      "name": "O nas",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000070",
+      "role": "InlineTextBox",
+      "name": "Jak wybrać szklarnię. Poradnik",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000071",
+      "role": "InlineTextBox",
+      "name": "Malowanie konstrukcji",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000072",
+      "role": "InlineTextBox",
+      "name": "Taśmy i profile",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000073",
+      "role": "InlineTextBox",
+      "name": "Formy płatności",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000074",
+      "role": "InlineTextBox",
+      "name": "Blog",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000075",
+      "role": "InlineTextBox",
+      "name": "Realizacje",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000076",
+      "role": "InlineTextBox",
+      "name": "Montaż szklarni",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000077",
+      "role": "InlineTextBox",
+      "name": "Nasi Partnerzy",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000078",
+      "role": "InlineTextBox",
+      "name": "Mapa strony",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000079",
+      "role": "InlineTextBox",
+      "name": "Kontakt",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000081",
+      "role": "InlineTextBox",
+      "name": "Zwroty i reklamacje",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000082",
+      "role": "InlineTextBox",
+      "name": "Program afiliacyjny Botanic",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000083",
+      "role": "InlineTextBox",
+      "name": "FAQ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000084",
+      "role": "InlineTextBox",
+      "name": "Regulamin sklepu",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000085",
+      "role": "InlineTextBox",
+      "name": "Polityka prywatności",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000086",
+      "role": "InlineTextBox",
+      "name": "Jak kupić na raty?",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000087",
+      "role": "InlineTextBox",
+      "name": "Zostań Partnerem B2B",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000005",
+      "role": "InlineTextBox",
+      "name": "SZKLARNIA PARTNER 2.75M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000006",
+      "role": "InlineTextBox",
+      "name": "Twój ogród zasługuje ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000007",
+      "role": "InlineTextBox",
+      "name": "na więcej",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000008",
+      "role": "InlineTextBox",
+      "name": "Stwórz przestrzeń pełną życia, świeżych ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000009",
+      "role": "InlineTextBox",
+      "name": "warzyw i kwiatów przez cały sezon. ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000010",
+      "role": "InlineTextBox",
+      "name": "Profesjonalne warunki uprawy przy Twoim ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000011",
+      "role": "InlineTextBox",
+      "name": "domu.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000012",
+      "role": "InlineTextBox",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000013",
+      "role": "InlineTextBox",
+      "name": "WIATA CAMPER 5,5M",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000014",
+      "role": "InlineTextBox",
+      "name": "Jedna decyzja. Lata ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000015",
+      "role": "InlineTextBox",
+      "name": "spokoju.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000016",
+      "role": "InlineTextBox",
+      "name": "Zmień swój komfort na co dzień. ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000017",
+      "role": "InlineTextBox",
+      "name": "Nowoczesna wiata z poliwęglanu, która ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000018",
+      "role": "InlineTextBox",
+      "name": "chroni Twój samochód przez cały rok.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000019",
+      "role": "InlineTextBox",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000020",
+      "role": "InlineTextBox",
+      "name": "ZADASZENIA BASENOWE",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000021",
+      "role": "InlineTextBox",
+      "name": "Stwórz swoją strefę ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000022",
+      "role": "InlineTextBox",
+      "name": "relaksu",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000023",
+      "role": "InlineTextBox",
+      "name": "Przygotuj swoją przestrzeń basenową i ",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000024",
+      "role": "InlineTextBox",
+      "name": "korzystaj z relaksu niezależnie od pogody.",
+      "ignored": false,
+      "childIds": []
+    },
+    {
+      "nodeId": "-1000000025",
+      "role": "InlineTextBox",
+      "name": "Sprawdź",
+      "ignored": false,
+      "childIds": []
+    }
+  ]
+}

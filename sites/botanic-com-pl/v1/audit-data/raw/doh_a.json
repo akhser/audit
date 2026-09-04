@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "source": "cloudflare_doh",
+  "url": "https://cloudflare-dns.com/dns-query?name=botanic.com.pl&type=A",
+  "method": "GET",
+  "http_status": 200,
+  "body": {
+    "Status": 0,
+    "TC": false,
+    "RD": true,
+    "RA": true,
+    "AD": false,
+    "CD": false,
+    "Question": [
+      {
+        "name": "botanic.com.pl",
+        "type": 1
+      }
+    ],
+    "Answer": [
+      {
+        "name": "botanic.com.pl",
+        "type": 1,
+        "TTL": 600,
+        "data": "77.79.221.151"
+      },
+      {
+        "name": "botanic.com.pl",
+        "type": 1,
+        "TTL": 600,
+        "data": "77.79.221.183"
+      }
+    ]
+  },
+  "error": null,
+  "fetched_at": "2026-09-04T18:26:10.223418+00:00",
+  "cached": false
+}

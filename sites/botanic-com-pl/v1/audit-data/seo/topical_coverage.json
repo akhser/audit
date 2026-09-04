@@ -1,0 +1,1146 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:13Z",
+  "status": "PART",
+  "reason": "sentence-transformers / scikit-learn not installed in this execution environment (verified via import check), so the embeddings+HDBSCAN/k-means path in tools/seo_topical_cluster.py could not run. Per that tool's own documented degraded-path contract, this uses a deterministic URL-taxonomy + regex-intent fallback over the full 179-URL sitemap corpus (products/categories/producers/news/info/collections sitemap children) instead of embeddings. topical_authority_score is left null because it depends on the embedding centroid distance this fallback does not compute.",
+  "model": "sentence-transformers/all-MiniLM-L6-v2 (unavailable in this environment -- URL-taxonomy fallback used)",
+  "corpus_size": 179,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "label": "akcesoria_product",
+      "size": 7,
+      "center_url": "https://botanic.com.pl/pl/p/Fundament-ocynkowany-Garden/85"
+    },
+    {
+      "cluster_id": 1,
+      "label": "basen_product",
+      "size": 3,
+      "center_url": "https://botanic.com.pl/pl/p/Zadaszenie-basenu-4M-PRO-Botanic/195"
+    },
+    {
+      "cluster_id": 2,
+      "label": "blog",
+      "size": 52,
+      "center_url": "https://botanic.com.pl/pl/blog/Akcesoria-do-szklarni-jak-wykorzystac-ich-potencjal/9"
+    },
+    {
+      "cluster_id": 3,
+      "label": "category_hub",
+      "size": 61,
+      "center_url": "https://botanic.com.pl/akcesoria-do-sauny"
+    },
+    {
+      "cluster_id": 4,
+      "label": "collections",
+      "size": 2,
+      "center_url": "https://botanic.com.pl/pl/c/Podaruj-radosc-z-Bonem-Podarunkowym-Botanic/43"
+    },
+    {
+      "cluster_id": 5,
+      "label": "grzadki_klomby_product",
+      "size": 7,
+      "center_url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-20cm/80"
+    },
+    {
+      "cluster_id": 6,
+      "label": "info_faq_legal",
+      "size": 14,
+      "center_url": "https://botanic.com.pl/pl/i/Czas-i-koszty-dostawy/4"
+    },
+    {
+      "cluster_id": 7,
+      "label": "other",
+      "size": 13,
+      "center_url": "https://botanic.com.pl/piece-do-sauny-4-5kW"
+    },
+    {
+      "cluster_id": 8,
+      "label": "szklarnie_product",
+      "size": 14,
+      "center_url": "https://botanic.com.pl/pl/p/Automatyczny-otwieracz-okna-do-szklarni-%E2%80%9EUnivent/138"
+    },
+    {
+      "cluster_id": 9,
+      "label": "wiaty_product",
+      "size": 6,
+      "center_url": "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa-Camper/203"
+    }
+  ],
+  "rows": [
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-do-szklarni",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/akcesoria-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/altany-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/domki-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/duze-szklarnie-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/faq",
+      "cluster_id": 3,
+      "intent": "navigational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/formy-platnosci",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-i-klomby",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/grzadki-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/hustawki-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/jak-kupic-na-raty",
+      "cluster_id": 3,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/klomby-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/kompostowniki",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/kontakt",
+      "cluster_id": 3,
+      "intent": "navigational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/lawki-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/lezaki-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/male-szklarnie-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/mapa-strony",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/mocne-szklarnie",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/montaz-szklarni",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/o-nas",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/oparcia-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-4-5kW",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-6kW",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/piece-do-sauny-8kW",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Akcesoria-do-szklarni-jak-wykorzystac-ich-potencjal/9",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Budowa-wiaty-czy-potrzebne-jest-pozwolenie/48",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oferuje-wiata-samochodowa/2",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-oplaca-sie-uprawiac-w-szklarni-Od-tego-zacznij/24",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-sadzic-w-szklarni-jesienia/50",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-jest-kompostowanie/37",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-jest-poliweglan-wlasciwosci-i-zastosowanie/29",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Co-to-sa-nowalijki/25",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Czego-nie-wolno-wrzucac-do-kompostownika/38",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Czy-poliweglan-jest-szkodliwy-Wlasciwosci-i-zastosowanie-w-szklarniach/42",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Dlaczego-warto-kupic-szklarnie-jesienia/4",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Fundament-pod-szklarnie-z-bloczkow-betonowych-jak-go-zrobic/34",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-czesto-podlewac-pomidory-w-szklarni/28",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-odkazic-ziemie-w-szklarni-na-nowy-sezon-uprawy/20",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-oszczedzac-wode-w-szklarni-Inteligentne-nawadnianie-i-inne-triki/55",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-postawic-szklarnie-do-slonca/33",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-postawic-szklarnie-ogrodowa-z-poliweglanu-poradnik-krok-po-kroku/64",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-przygotowac-idealne-podloze-pod-pomidory-w-szklarni/41",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-urzadzic-wnetrze-szklarni-pomysly-i-inspiracje/21",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-wkomponowac-szklarnie-w-ogrod%2C-aby-stala-sie-ozdoba-przestrzeni/57",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zalozyc-i-prowadzic-przydomowy-kompostownik-Kompletny-przewodnik-po-naturalnym-nawozeniu/60",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zapewnic-odpowiednia-wentylacje-w-szklarni/16",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jak-zapylac-pomidory-w-szklarni-poznaj-sprawdzone-metody/22",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-grubosc-poliweglanu-wybrac-naszklarnie/30",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-roslina-uzyznia-glebe-w-szklarni-Naturalne-metody-na-zdrowa-i-zyzna-ziemie/59",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jaka-szklarnie-ogrodowa-wybrac/19",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Jakie-warzywa-sadzic-obok-siebie-Uprawa-wspolrzedna/18",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Kiedy-rozrzucac-kompost-poradnik-dla-ogrodnikow/39",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Mala-szklarnia-dla-poczatkujacych-Przedstawiamy-Botanic-Mini/17",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Montaz-szklarni-z-poliweglanu-jak-zrobic-to-szybko-i-solidnie/56",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Najsmaczniejsze-odmiany-pomidorow-do-uprawy-w-szklarni-i-tunelu-foliowym/44",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Nowosc-Szklarnia-Botanic-ROLNIK-3M-PRO/6",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Nowosci-w-ofercie-Botanic-odkryj-wyjatkowe-produkty-do-Twojego-ogrodu/11",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Ogrzewanie-szklarni-z-poliweglanu-czy-jest-taka-koniecznosc/53",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Plan-ogrodka-warzywnego-dla-poczatkujacych-jak-zaczac-uprawe-w-malej-szklarni/47",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Podwiazywanie-pomidorow-w-szklarni-jak-sie-za-to-zabrac/23",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Poliweglan-mleczny-czy-przezroczysty-ktory-wybrac-na-szklarnie/32",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Porownanie-mala-szklarnia-vs-duza-swiadomy-wybor-na-lata/63",
+      "cluster_id": 2,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Poznajcie-nasza-nowosc-Szklarnia-Botanic-Rolnik-5M-PRO/8",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Przygotowanie-szklarni-na-wiosne-jak-to-zrobic/5",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Sadzenie-roslin-w-komposcie-czy-to-dobry-pomysl/52",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-Proste-Sciany-ultramocna-konstrukcja/10",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-do-uprawy-roslin-tropikalnych-jak-stworzyc-egzotyczny-raj-w-twoim-ogrodzie/54",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-do-uprawy-rozsad-jak-stworzyc-idealne-warunki-do-wzrostu-roslin/27",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Temperatura-w-szklarni-z-poliweglanu-klucz-do-zdrowych-plonow-przez-caly-rok/58",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-arbuza-w-szklarni-sadzenie%2C-pielegnacja-i-zbiory/43",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-marchwi-w-szklarni-poradnik-dla-ogrodnikow/31",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-melona-w-szklarni-nie-taka-trudna-jak-sie-wydaje/26",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-truskawek-w-pojemnikach-jak-sadzic-truskawki-w-skrzynkach/36",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Uprawa-zima-w-szklarni-jak-cieszyc-sie-swiezymi-warzywami-przez-caly-rok/49",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Wybor-fundamentu-pod-szklarnie-z-poliweglanu/15",
+      "cluster_id": 2,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Podaruj-radosc-z-Bonem-Podarunkowym-Botanic/43",
+      "cluster_id": 4,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "cluster_id": 4,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/collection/Kurniki/35",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/collection/Rolnik/34",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Czas-i-koszty-dostawy/4",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Czas-realizacji-zamowienia/5",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Jak-kupowac/2",
+      "cluster_id": 6,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Jak-wybrac-szklarnie.-Poradnik/33",
+      "cluster_id": 6,
+      "intent": "informational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Malowanie-konstrukcji/23",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Nagrody-i-wyroznienia/12",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Nasi-Partnerzy/36",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Opinie-klientow/24",
+      "cluster_id": 6,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Poliweglan-Premium-4mm-0.7kgm2-oraz-6mm-1.1kgm2/17",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Program-afiliacyjny-Botanic/21",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Regulamin-Polec%2C-Zyskaj-Grzadke/26",
+      "cluster_id": 6,
+      "intent": "navigational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Tasmy-i-profile/37",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Zostan-Partnerem-B2B/35",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/i/Zwroty-i-reklamacje/7",
+      "cluster_id": 6,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Automatyczny-otwieracz-okna-do-szklarni-%E2%80%9EUnivent/138",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Bon-Podarunkowy/178",
+      "cluster_id": 7,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Dodatkowy-lufcik-do-szklarni/129",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Fundament-ocynkowany-Garden/85",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Fundament-ocynkowany/107",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-20cm/80",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Grzadki-wysokosc-40cm/79",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa-trzypoziomowa-MINI/81",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-kwadratowa/78",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Piramida-prostokatna/76",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Szesciokatny-trzypoziomowy/82",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Klomb-Szesciokatny/83",
+      "cluster_id": 5,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Kompostownik-ogrodowy/95",
+      "cluster_id": 7,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Profil-zamykajacy-U-Profil-2%2C1m/77",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Luks-Krab/65",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Mini/99",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-2.75M/192",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Partner-3M/191",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-3M-PRO/113",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-4M-PRO/75",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-5M-PRO/69",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik-8M-PRO/179",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Slawianka-o-profilu-40x20/105",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Strzalka/89",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Tulipan-Mini-2x1.2x1.2/40",
+      "cluster_id": 8,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szopa-ogrodowa-Botanic/84",
+      "cluster_id": 7,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Tasma-paroprzepuszczalna-25mm33m-do-poliweglanow-komorowych/106",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa-Camper/203",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-5%2C2m-dwuspadowa/202",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-Camper-5%2C5m/201",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-Camper/200",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa-5%2C5m/117",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Wiata-samochodowa/86",
+      "cluster_id": 9,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zadaszenie-basenu-4M-PRO-Botanic/195",
+      "cluster_id": 1,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zadaszenie-basenu-5M-PRO-Botanic/196",
+      "cluster_id": 1,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zadaszenie-basenu-8M-PRO-Botanic/198",
+      "cluster_id": 1,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zegar-sterownik-wielofunkcyjny-LCD/72",
+      "cluster_id": 7,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zegar-sterownik/71",
+      "cluster_id": 7,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-160-roslin/73",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-do-nawadniania-roslin-50m2/68",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Zestaw-do-podwiazywania-roslin/98",
+      "cluster_id": 0,
+      "intent": "transactional",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Botanic/13",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/pl/producer/Megiw/14",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/polityka-prywatnosci",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/polityka-zwrotow",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/prysznice-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/realizacje",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/regulamin",
+      "cluster_id": 3,
+      "intent": "navigational",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/rekrutacja",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-domowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/sauny-ogrodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-antracytowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-biale",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-czarne",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-do-hodowli-roslin-egzotycznych",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-katowice",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-krakow",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-na-pomidory",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-na-zime",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-nowy-sacz",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-partner",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-rolnik",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-warszawa",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-wroclaw",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-2x4",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x10",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x4",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x6",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-3x8",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-4x10",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-4x6",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-4x8",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-6m2",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-z-poliweglanu-6mm",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/szklarnie-zielone",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/tunele-ogrodowe-z-poliweglanu",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/wiaty-samochodowe",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/wszystkie-szklarnie/2",
+      "cluster_id": 7,
+      "intent": "unknown",
+      "topical_authority_score": null
+    },
+    {
+      "url": "https://botanic.com.pl/zaglowki-do-sauny",
+      "cluster_id": 3,
+      "intent": "commercial",
+      "topical_authority_score": null
+    }
+  ]
+}

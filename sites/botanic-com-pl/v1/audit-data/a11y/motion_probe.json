@@ -1,0 +1,167 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 8,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "8 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "home"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "category (Zadaszenia basenowe)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "category, price-sorted view"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 16,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 43,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "16 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "product detail (Szklarnia Botanic Rolnik)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 8,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "8 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "cart (basket)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "search results"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "checkout-to-payment (order, empty cart)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "login"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "blog/info (poradnik article)"
+    },
+    {
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "reduced_motion_emulated": true,
+      "animated_elements": 2,
+      "autoplay_videos": 0,
+      "transition_all_rule_count": 39,
+      "findings": [
+        {
+          "code": "A11Y-MOTION-REDUCED-IGNORED",
+          "severity": "serious",
+          "detail": "2 element(s) still had active Web Animations API animations running after prefers-reduced-motion:reduce was emulated."
+        }
+      ],
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

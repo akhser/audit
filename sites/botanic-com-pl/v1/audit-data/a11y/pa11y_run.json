@@ -1,0 +1,7 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:35:00Z",
+  "status": "BLK-PASS",
+  "reason": "pa11y_not_installed_in_offline_runners_node_modules; installing it would require a live npm-registry fetch, which is outside the elite-additions-v1 §AA.2 open-sources fetcher whitelist for this run's data-collection posture -- axe-core (already vendored in runners/node_modules) was used as the OSS AT-approximation ruleset instead, and its results are cross-referenced against the WCAG matrix in wcag22_matrix.json per §1.1-SR-Walk item 2 (\"divergence between axe and pa11y for the same SC -> review verdict\"; with pa11y unavailable, no divergence can be computed this run, so no rows are silently marked pass on pa11y's behalf).",
+  "pages": []
+}

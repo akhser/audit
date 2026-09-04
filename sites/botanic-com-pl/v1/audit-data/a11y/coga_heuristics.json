@@ -1,0 +1,237 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "caveat": "Flesch-Kincaid grade is an English-calibrated readability formula; botanic.com.pl content is Polish. The grade below is a rough cross-lingual proxy (sentence/word length), NOT a validated Polish readability score (e.g. Gunning FOG / Pisarek Jasnopis would be the correct Polish-calibrated instruments). Treated as directional only.",
+  "pages": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 17.2,
+        "sentences": 15,
+        "words": 286
+      },
+      "cta_check": {
+        "checked": 7,
+        "vague_count": 2,
+        "vague_examples": [
+          "Zamknij okno",
+          "Dołącz do newslettera"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "home"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 21.7,
+        "sentences": 6,
+        "words": 122
+      },
+      "cta_check": {
+        "checked": 10,
+        "vague_count": 7,
+        "vague_examples": [
+          "Zamknij okno",
+          "Filtry",
+          "Anuluj"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "category (Zadaszenia basenowe)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 21.7,
+        "sentences": 6,
+        "words": 122
+      },
+      "cta_check": {
+        "checked": 10,
+        "vague_count": 7,
+        "vague_examples": [
+          "Zamknij okno",
+          "Filtry",
+          "Anuluj"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "category, price-sorted view"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 21.1,
+        "sentences": 3,
+        "words": 59
+      },
+      "cta_check": {
+        "checked": 13,
+        "vague_count": 13,
+        "vague_examples": [
+          "Zamknij okno",
+          "Poprzednie miniatury",
+          "Następne miniatury"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "product detail (Szklarnia Botanic Rolnik)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 14.2,
+        "sentences": 11,
+        "words": 103
+      },
+      "cta_check": {
+        "checked": 8,
+        "vague_count": 6,
+        "vague_examples": [
+          "Zamknij okno",
+          "Zaloguj się",
+          "Zaloguj się"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "cart (basket)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 19.2,
+        "sentences": 12,
+        "words": 202
+      },
+      "cta_check": {
+        "checked": 5,
+        "vague_count": 4,
+        "vague_examples": [
+          "Zamknij okno",
+          "Anuluj",
+          "Back to top"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "search results"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 17.8,
+        "sentences": 15,
+        "words": 216
+      },
+      "cta_check": {
+        "checked": 6,
+        "vague_count": 4,
+        "vague_examples": [
+          "Zamknij okno",
+          "Anuluj",
+          "Back to top"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "checkout-to-payment (order, empty cart)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "flesch_kincaid_approx": {
+        "grade": 18.3,
+        "sentences": 12,
+        "words": 169
+      },
+      "cta_check": {
+        "checked": 10,
+        "vague_count": 9,
+        "vague_examples": [
+          "Zamknij okno",
+          "Zaloguj się",
+          "Zaloguj przez"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "login"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "flesch_kincaid_approx": {
+        "grade": 17.1,
+        "sentences": 37,
+        "words": 479
+      },
+      "cta_check": {
+        "checked": 8,
+        "vague_count": 4,
+        "vague_examples": [
+          "Zamknij okno",
+          "Anuluj",
+          "Back to top"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "blog/info (poradnik article)"
+    },
+    {
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "flesch_kincaid_approx": {
+        "grade": 17.8,
+        "sentences": 15,
+        "words": 216
+      },
+      "cta_check": {
+        "checked": 6,
+        "vague_count": 4,
+        "vague_examples": [
+          "Zamknij okno",
+          "Anuluj",
+          "Back to top"
+        ]
+      },
+      "help_surface": {
+        "has_phone_link": false,
+        "phone_in_header": false
+      },
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

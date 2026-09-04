@@ -1,0 +1,32 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:30:00Z",
+  "status": "FULL",
+  "reason": null,
+  "providers": [
+    {
+      "kind": "origin",
+      "name": "Shoper DCSaaS platform (server: DCSaaS/httpd, x-powered-by: DCSaaS) — the site is a hosted storefront on the Shoper e-commerce SaaS; TLS is also issued by Shoper's own sub-CA (\"Shoper S.A. / Shoper DV TLS G2 R34 CA\"), confirming Shoper as the infrastructure operator.",
+      "confidence": "high",
+      "evidence_headers": [
+        "server: DCSaaS/httpd",
+        "x-powered-by: DCSaaS",
+        "x-cache-namespace: 31608",
+        "tls issuer: C=PL, O=Shoper S.A., CN=Shoper DV TLS G2 R34 CA (openssl s_client, this run)"
+      ]
+    },
+    {
+      "kind": "cdn",
+      "name": "dcsaascdn.net (Shoper-operated static asset CDN, referenced for /application/assets/storefront/* bundles)",
+      "confidence": "medium",
+      "evidence_headers": [
+        "html reference: script src //botanic.com.pl/... resolves storefront module chunks; sibling asset host dcsaascdn.net observed in page markup"
+      ]
+    }
+  ],
+  "waf_rule_bypass_risk_hints": [
+    "No third-party edge-WAF or DDoS-scrubbing header fingerprint (cf-ray, cf-cache-status, x-akamai-*, akamai-grn, x-amz-cf-id, x-amz-cf-pop, x-served-by, fastly-debug, x-azure-ref, x-iinfo, x-sucuri-id, via) was observed on the direct GET of https://botanic.com.pl/, nor in the Mozilla Observatory v2 scan's echoed response_headers block (independent second vantage point, this run). The only caching signal is the platform-internal 'x-cache-namespace' header, which is DCSaaS-origin, not a public CDN/WAF edge.",
+    "securityheaders.com (third planned vantage point) returned HTTP 403 with a Cloudflare 'Just a moment...' interstitial/challenge page when queried this run — this reflects Cloudflare protecting securityheaders.com itself, not evidence that botanic.com.pl sits behind Cloudflare; it is recorded as a failed source, not treated as a WAF signal for the target.",
+    "Because no edge WAF/CDN was fingerprinted, there is no compensating perimeter control observed in front of the origin's own header gaps (missing CSP, missing X-Frame-Options, HSTS max-age=60s — see art13/headers evidence in the security report) — every application-layer gap is directly exposed at the DCSaaS origin from an outside-observer vantage point."
+  ]
+}

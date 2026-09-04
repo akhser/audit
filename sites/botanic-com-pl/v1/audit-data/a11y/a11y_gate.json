@@ -1,0 +1,55 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:34:12Z",
+  "status": "FULL",
+  "axe_serious_critical_count": 50,
+  "wcag22_aa_pass_rate": 0.2,
+  "heuristic_min_score": 3,
+  "contrast_body_fail_count": 3,
+  "inclusive_patterns_honored": 3,
+  "inclusive_patterns_total": 7,
+  "verdict": "FAIL",
+  "verdict_reasons": [
+    "axe serious+critical nodes = 50 (threshold 0)",
+    "WCAG 2.2 AA pass rate = 0.2 (threshold >= 0.90)",
+    "body-copy contrast failures = 3 (threshold 0)"
+  ],
+  "gate_criteria": {
+    "axe_serious_critical": {
+      "threshold": 0,
+      "actual": 50,
+      "pass": false
+    },
+    "wcag22_aa_pass_rate": {
+      "threshold": 0.9,
+      "actual": 0.2,
+      "pass": false
+    },
+    "body_copy_contrast_failures": {
+      "threshold": 0,
+      "actual": 3,
+      "pass": false
+    },
+    "nielsen_heuristics_min": {
+      "threshold": 3.0,
+      "actual": 3,
+      "pass": true,
+      "note": "scored in report §6 (model-rendered against observed home + primary-task flow per v1 §1.6)"
+    },
+    "inclusive_patterns_honored": {
+      "threshold": ">=4/7 (majority)",
+      "actual": "3/7",
+      "pass": false,
+      "note": "reduced-motion, dark-mode, and focus-visible patterns not honored; skip-links, skip-link targets, and 200pct reflow are honored; the single YouTube embed caption-track status could not be verified from the parent DOM this run."
+    }
+  },
+  "critical_blockers": [
+    "9/10 templates have a form field with no programmatically associated label (WCAG 1.3.1 / 3.3.2)",
+    "3 text node(s) sampled below WCAG 1.4.3 contrast minimum",
+    "233 interactive target(s) below the 24x24 CSS px minimum (WCAG 2.5.8)",
+    "247 focus stop(s) with no visible focus indicator (WCAG 2.4.7)",
+    "4 template(s) with a focused element obscured by overlapping UI (WCAG 2.4.11)",
+    "axe-core: 50 serious/critical node(s) across rule(s) ['color-contrast', 'link-name', 'target-size']"
+  ],
+  "coverage_note": "Real Playwright-driven axe-core + keyboard-walk + form-walker + contrast(APCA+WCAG) + target-size + screen-reader-trace probes executed against the live site (outside_observer, open_internet_only, no active testing / §N off), across the §R-min template set (home, category, filtered-category, product, cart, search, checkout-to-payment, login, 404, blog/info). See coverage_self.json for the artifact-presence coverage metric and manual_checklist.md for the automation-unreachable remainder."
+}

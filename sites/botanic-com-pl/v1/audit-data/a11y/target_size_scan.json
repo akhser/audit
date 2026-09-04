@@ -1,0 +1,4119 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:54Z",
+  "status": "FULL",
+  "reason": null,
+  "templates": [
+    {
+      "url": "https://botanic.com.pl/",
+      "template": "home_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "w": 139,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "w": 139,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-hero__wrap>div.bn-hero__slide>div.bn-hero__text>a.bn-hero__btn",
+          "w": 139,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "w": 28,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": 27,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "w": 10,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": 18,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.module>div.bn-hero>div.bn-hero__dots>button.bn-hero__dot",
+          "w": 10,
+          "h": 10,
+          "min_side": 10,
+          "spacing_px": 18,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "section.bn-prods>div.bn-prods__wrap>div.bn-prods__header>a.bn-prods__all",
+          "w": 215,
+          "h": 18,
+          "min_side": 18,
+          "spacing_px": 175,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "w": 248,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "w": 130,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "w": 218,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "w": 130,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "w": 248,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "w": 130,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__wrap>div.bn-prods__grid>article.bn-prod>a.bn-prod__media",
+          "w": 340,
+          "h": 227,
+          "min_side": 227,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-prods__grid>article.bn-prod>div.bn-prod__body>a.bn-prod__name",
+          "w": 240,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "article.bn-prod>div.bn-prod__body>div.bn-prod__foot>a.bn-prod__cta",
+          "w": 130,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "h2.header_h2>span.accordion__toggler>span.module__link-wrapper>a.module__link",
+          "w": 290,
+          "h": 16,
+          "min_side": 16,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide01>article.article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide01>article.article>section.article__main-section>a.link",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide02>article.article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide02>article.article>section.article__main-section>a.link",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide03>article.article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide03>article.article>section.article__main-section>a.link",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide04>article.article>a",
+          "w": 278,
+          "h": 180,
+          "min_side": 180,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#slider-articles-slider-4290-slide04>article.article>section.article__main-section>a.link",
+          "w": 246,
+          "h": 41,
+          "min_side": 41,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.slider__content>div.splide__arrows>div.slider__arrow>button.splide__arrow",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>a.bn-model__cta",
+          "w": 178,
+          "h": 18,
+          "min_side": 18,
+          "spacing_px": 613,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-about__models-grid>article.bn-model>div.bn-model__body>a.bn-model__cta",
+          "w": 170,
+          "h": 18,
+          "min_side": 18,
+          "spacing_px": 128,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-about__models>div.bn-about__wrap>div.bn-about__cta-wrap>a.bn-about__btn",
+          "w": 316,
+          "h": 50,
+          "min_side": 50,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-guide__wrap>div.bn-guide__acc>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-guide__wrap>div.bn-guide__acc>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "details>div.bn-guide__body>p>a",
+          "w": 48,
+          "h": 19,
+          "min_side": 19,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "details>div.bn-guide__body>p>a",
+          "w": 57,
+          "h": 19,
+          "min_side": 19,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-guide__wrap>div.bn-guide__acc>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-guide__wrap>div.bn-guide__acc>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-guide__wrap>div.bn-guide__acc>details>summary",
+          "w": 342,
+          "h": 64,
+          "min_side": 64,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-nl__wrap>div.bn-nl__content>form.bn-nl__form>input.bn-nl__input",
+          "w": 328,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-nl__wrap>div.bn-nl__content>form.bn-nl__form>button.bn-nl__btn",
+          "w": 328,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-nl__wrap>div.bn-nl__content>p.bn-nl__note>a",
+          "w": 110,
+          "h": 14,
+          "min_side": 14,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "home"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50",
+      "template": "category_mobile",
+      "targets": [
+        {
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 119,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-top-4325",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#195-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#196-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#198-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-bottom-4325",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html.bn-cat-ready>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "category (Zadaszenia basenowe)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/c/Zadaszenia-basenowe/50?sort=price_asc",
+      "template": "filtered_category_mobile",
+      "targets": [
+        {
+          "selector": "html.bn-cat-ready>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 119,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-top-4325",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#195>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#195-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#196>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#196-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a",
+          "w": 316,
+          "h": 211,
+          "min_side": 211,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-link#198>a.link_no-underline",
+          "w": 316,
+          "h": 43,
+          "min_side": 43,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-tile#198-list_context_products-4325>div.product-tile__footer>a.bn-tile-cta",
+          "w": 162,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#pagination-page-number-list-context-products-pagination-bottom-4325",
+          "w": 40,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html.bn-cat-ready>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "category, price-sorted view"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/p/Szklarnia-Botanic-Rolnik/90",
+      "template": "product_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 45,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 105,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 117,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 70,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 138,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 73,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide01>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide02>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide03>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide04>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide05>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "li#product-main-photo-4355-slide06>a.js__gallery-anchor-image",
+          "w": 335,
+          "h": 223,
+          "min_side": 223,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 59,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 63,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 64,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 67,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 79,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 245,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 234,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 235,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 226,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 233,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 201,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-variants.product-variants>select-variant-option.control>div.bn-vtiles>button.bn-vtile",
+          "w": 228,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#option-115-4365",
+          "w": 21,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "user_agent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#option-116-4365",
+          "w": 21,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": null,
+          "exception": "user_agent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-4404>h-input-stepper.input-stepper>h-button-stepper.input-stepper__button",
+          "w": 44,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#product-quantity-product-quantity-and-availability-4404",
+          "w": 48,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-quantity#product-quantity-product-quantity-and-availability-4404>h-input-stepper.input-stepper>h-button-stepper.input-stepper__button",
+          "w": 44,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div>buy-button.product-actions__buy-button>div.product-actions__add-to-basket>button.btn",
+          "w": 316,
+          "h": 52,
+          "min_side": 52,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.module>button.bn-consult-btn",
+          "w": 316,
+          "h": 58,
+          "min_side": 58,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-shipping-prices.product-shipping-prices>div.product-shipping-prices>div.product-shipping-prices__shipping-method-wrapper>h-modal-opener.product-shipping-prices__shipping-info",
+          "w": 220,
+          "h": 39,
+          "min_side": 39,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 64,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 84,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 94,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 150,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 102,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 75,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 109,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "product-description.product-description>div.bn-ptabs>div.bn-ptabs__list>button.bn-ptabs__btn",
+          "w": 109,
+          "h": 49,
+          "min_side": 49,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-ptabs__panel>div.product-description__content>p>a",
+          "w": 200,
+          "h": 21,
+          "min_side": 21,
+          "spacing_px": 2974,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "product detail (Szklarnia Botanic Rolnik)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/basket",
+      "template": "cart_mobile",
+      "targets": [
+        {
+          "selector": "html>body.gc-basket-is-empty>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.module>section.gc-basket-empty-state>a.btn",
+          "w": 300,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        }
+      ],
+      "template_label": "cart (basket)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/s?q=szklarnia",
+      "template": "search_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "search results"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/order",
+      "template": "checkout_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.module>div.page-not-found>a.product-not-found__button",
+          "w": 206,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "checkout-to-payment (order, empty cart)"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/login",
+      "template": "login_mobile",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#email-1c305d24-fdd4-4e9f-a752-c26434a86f19",
+          "w": 284,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 84,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "input#password-4d8df330-e6c5-401d-9451-62d2e80803e2",
+          "w": 284,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 84,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "form#form-56039234-0fc1-4805-89d6-c9a6fd4f346f>button.btn",
+          "w": 310,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "w": 310,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "w": 310,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.info-box>login-form>div.social-login-providers>a.btn",
+          "w": 310,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "login"
+    },
+    {
+      "url": "https://botanic.com.pl/pl/blog/Szklarnia-ogrodowa-z-poliweglanu-praktyczny-przewodnik-2026/62",
+      "template": "other",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 45,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 60,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "nav.breadcrumbs>ol.breadcrumbs__list>li.breadcrumbs__list-item>a.link",
+          "w": 26,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 60,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>article.resetcss>p>a",
+          "w": 232,
+          "h": 47,
+          "min_side": 47,
+          "spacing_px": null,
+          "exception": "inline_in_sentence",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "w": 260,
+          "h": 291,
+          "min_side": 260,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "w": 260,
+          "h": 26,
+          "min_side": 26,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "w": 260,
+          "h": 291,
+          "min_side": 260,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "w": 260,
+          "h": 26,
+          "min_side": 26,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.section-see-products>div.product>div.product-inner-wrap>a.prodimage",
+          "w": 260,
+          "h": 291,
+          "min_side": 260,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.product>div.product-inner-wrap>div.product-bottom-wrap>a.prodname",
+          "w": 260,
+          "h": 53,
+          "min_side": 53,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28>div.blog-article-tags>a.blog-article-tags__tag",
+          "w": 153,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "h-accordion-content#3421c87c-ca13-47e5-a32f-c3641e1dee28>div.blog-article-tags>a.blog-article-tags__tag>h-tag.tag",
+          "w": 153,
+          "h": 28,
+          "min_side": 28,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "blog/info (poradnik article)"
+    },
+    {
+      "url": "https://botanic.com.pl/this-page-does-not-exist-a11y-audit-404test",
+      "template": "other",
+      "targets": [
+        {
+          "selector": "html>body>div.grid>a.link__skip-link",
+          "w": 210,
+          "h": 55,
+          "min_side": 55,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__row>div.grid__col>div.bn-hdr__inner>a.bn-logo",
+          "w": 175,
+          "h": 38,
+          "min_side": 38,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>input",
+          "w": 271,
+          "h": 24,
+          "min_side": 24,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>form.bn-search>button",
+          "w": 42,
+          "h": 42,
+          "min_side": 42,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>a.bn-cart",
+          "w": 23,
+          "h": 23,
+          "min_side": 23,
+          "spacing_px": 39,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.grid__col>div.bn-hdr__inner>nav.bn-actions>button.bn-burger",
+          "w": 44,
+          "h": 44,
+          "min_side": 44,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.grid__col>div.module>div.page-not-found>a.product-not-found__button",
+          "w": 206,
+          "h": 34,
+          "min_side": 34,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-fwrap>div.bn-footer__main>div.bn-footer__col>a.bn-footer__logo",
+          "w": 184,
+          "h": 40,
+          "min_side": 40,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 146,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 131,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 105,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 32,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 140,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 37,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 78,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 194,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 40,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 139,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 89,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 100,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 29,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 63,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 34,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 98,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 91,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 78,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 49,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 121,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 170,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 38,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 27,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 51,
+          "exception": "equivalent",
+          "verdict": "pass"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 111,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 31,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 129,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 114,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 30,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "div.bn-footer__col>ul.bn-footer__list>li>a",
+          "w": 143,
+          "h": 20,
+          "min_side": 20,
+          "spacing_px": 33,
+          "exception": "none",
+          "verdict": "fail"
+        },
+        {
+          "selector": "html>body>footer.bn-footer>button.bn-totop",
+          "w": 48,
+          "h": 48,
+          "min_side": 48,
+          "spacing_px": null,
+          "exception": "none",
+          "verdict": "pass"
+        }
+      ],
+      "template_label": "404 (nonexistent path)"
+    }
+  ]
+}

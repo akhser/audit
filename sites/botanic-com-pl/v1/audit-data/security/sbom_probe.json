@@ -1,0 +1,44 @@
+{
+  "schema_version": "v1.0",
+  "generated_at": "2026-09-04T18:31:00Z",
+  "status": "PART",
+  "reason": "All well-known SBOM manifest paths returned HTTP 404 (SPA fallback page, not a 404 handler distinguishable from a real 404 by status code alone) — no machine-readable SBOM is served. The storefront is a proprietary Shoper (DCSaaS) SaaS bundle: script filenames under /application/assets/storefront/ and /userdata/public/storefront/js/ are content-hashed, minified ES module chunks (e.g. storefrontApp.Bb4i9LoG.min.js) with no embedded package name/version strings reachable via a passive outside-observer GET, so no versioned open-source dependency graph could be reconstructed from the HTML alone. This is recorded as a genuine coverage limit of the open_internet_only, outside_observer posture (no bundle source maps or repo access), not a silent skip.",
+  "probes": [
+    { "path": "/sbom.json", "http_status": 404, "content_type": "text/html; charset=\"utf-8\"", "format": "not_sbom", "size_bytes": 260321 },
+    { "path": "/.well-known/sbom", "http_status": 404, "content_type": "text/html", "format": "not_sbom", "size_bytes": 4999 },
+    { "path": "/.well-known/cyclonedx.json", "http_status": 404, "content_type": "text/html", "format": "not_sbom", "size_bytes": 4999 },
+    { "path": "/package.json", "http_status": 404, "content_type": "text/html; charset=\"utf-8\"", "format": "not_sbom", "size_bytes": 260321 },
+    { "path": "/composer.json", "http_status": 404, "content_type": "text/html; charset=\"utf-8\"", "format": "not_sbom", "size_bytes": 260321 },
+    { "path": "/composer.lock", "http_status": 404, "content_type": "text/html; charset=\"utf-8\"", "format": "not_sbom", "size_bytes": 260321 }
+  ],
+  "dependencies": [
+    {
+      "ecosystem": "unknown",
+      "name": "Shoper storefront (\"phoenixComponents\") — proprietary DCSaaS storefront runtime",
+      "version": null,
+      "source": "url_pattern",
+      "purl": null
+    },
+    {
+      "ecosystem": "unknown",
+      "name": "Ringostat call-tracking widget (script.ringostat.com)",
+      "version": null,
+      "source": "url_pattern",
+      "purl": null
+    },
+    {
+      "ecosystem": "unknown",
+      "name": "Google tag (gtag.js loader, googletagmanager.com/gtag/js, container GTM-5KCPK6FS + direct-loaded G-59ZWDP9ZH4)",
+      "version": null,
+      "source": "url_pattern",
+      "purl": null
+    },
+    {
+      "ecosystem": "unknown",
+      "name": "Meta/Facebook Business Extension pixel (pixelId 447975941356148)",
+      "version": null,
+      "source": "url_pattern",
+      "purl": null
+    }
+  ]
+}
