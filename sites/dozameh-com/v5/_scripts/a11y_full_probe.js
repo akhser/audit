@@ -761,19 +761,19 @@ async function main() {
   const write = (name, obj) => fs.writeFileSync(path.join(outDir, name), JSON.stringify(obj, null, 2));
 
   write('keyboard_walk.json', {
-    schema_version: 'v5.0', generated_at: gen, status: kwTemplates.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: kwTemplates.length ? 'FULL' : 'BLK-PASS',
     reason: kwTemplates.length ? null : 'no_templates_loaded', templates: kwTemplates,
   });
   write('form_walker.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL',
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL',
     reason: formResults.length ? null : null, forms: formResults,
   });
   write('target_size_scan.json', {
-    schema_version: 'v5.0', generated_at: gen, status: tsTemplates.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: tsTemplates.length ? 'FULL' : 'BLK-PASS',
     reason: tsTemplates.length ? null : 'no_templates_loaded', templates: tsTemplates,
   });
   write('contrast_runtime.json', {
-    schema_version: 'v5.0', generated_at: gen, status: contrastPages.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: contrastPages.length ? 'FULL' : 'BLK-PASS',
     reason: contrastPages.length ? null : 'no_templates_loaded',
     pages: contrastPages, custom_properties_seen: Array.from(customPropsAgg.values()),
   });
@@ -781,7 +781,7 @@ async function main() {
   const axeTotals = { critical: 0, serious: 0, moderate: 0, minor: 0 };
   for (const p of axePages) for (const k of Object.keys(axeTotals)) axeTotals[k] += p.counts[k] || 0;
   const axeDoc = {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL', source: 'axe-core-4.10.2-playwright',
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL', source: 'axe-core-4.10.2-playwright',
     axe_version: '4.10.2', ruleset: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'],
     pages: axePages, totals: axeTotals,
   };
@@ -789,7 +789,7 @@ async function main() {
   write('axe_core_violations.json', axeDoc); // v1/v1.1 legacy name retained per spec §1.1-A
 
   write('screen_reader_trace.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL', pages: srTraces,
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL', pages: srTraces,
   });
 
   const landmarkKeys = ['banner', 'navigation', 'main', 'contentinfo', 'search', 'complementary'];
@@ -799,19 +799,19 @@ async function main() {
     return row;
   });
   write('landmark_matrix.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL', landmark_keys: landmarkKeys, matrix: landmarkMatrix,
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL', landmark_keys: landmarkKeys, matrix: landmarkMatrix,
   });
 
   write('motion_probe.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL', pages: motionPages,
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL', pages: motionPages,
   });
 
   write('inclusive_patterns.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL', pages: inclusivePages,
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL', pages: inclusivePages,
   });
 
   write('coga_heuristics.json', {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL',
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL',
     caveat: 'Flesch-Kincaid grade is an English-calibrated readability formula; dozameh.com content is Russian. The grade below is a rough cross-lingual proxy (sentence/word length), NOT a validated Russian readability score. Treated as directional only.',
     pages: cogaPages,
   });

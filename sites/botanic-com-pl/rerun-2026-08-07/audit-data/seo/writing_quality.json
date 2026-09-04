@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:30:00Z",
   "status": "PART",
   "reason": "textstat/sentence-transformer OSS libs not available in this run environment; word/sentence counts and LIX (language-neutral readability index) computed directly from extracted visible text. Passive-voice ratio, repeated-phrase signal, and English-syllable-calibrated formulas (Flesch-Kincaid/SMOG/Gunning-Fog) are not meaningfully applicable to Polish without a proper NLP pipeline and are left null rather than guessed.",

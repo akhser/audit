@@ -1,8 +1,0 @@
-{
-  "schema_version": "v5.0",
-  "generated_at": "2026-04-24T18:30:00Z",
-  "status": "BLK-PASS",
-  "reason": "wayback_cdx_api_network_error - web.archive.org unavailable from execution environment",
-  "source": "web.archive.org",
-  "rows": []
-}

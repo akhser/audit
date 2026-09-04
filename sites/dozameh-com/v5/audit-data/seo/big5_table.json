@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T16:47:13Z",
   "status": "PART",
   "reason": "12-URL representative sample (home, 2 category, 6 product variants across 2 product families, 1 blog article, 1 news item) fetched live via direct GET against dozameh.com, out of ~187 URLs in the sitemap-derived corpus (see seo/topical_coverage.json). Sample selected to cover every required §R template type reachable without an authenticated cart/checkout flow (this site has no cart/checkout - phone/WhatsApp order flow only) plus two families of near-duplicate spec-variant product pages for cannibalization analysis. Not exhaustive - PART not FULL.",

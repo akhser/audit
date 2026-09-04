@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T19:00:00Z",
   "status": "FULL",
   "source": "axe-core-4.10.2 + keyboard_walk + form_walker + contrast_runtime + target_size_scan + screen_reader_trace + inclusive_patterns (all real Playwright runtime evidence)",

@@ -141,7 +141,7 @@ for c in candidates:
     del c["confidence"]
 
 out = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": NOW,
     "status": "PART",
     "method": "title_jaccard",

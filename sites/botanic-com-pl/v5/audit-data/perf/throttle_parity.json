@@ -1,9 +1,0 @@
-{
-  "schema_version": "v5.0",
-  "generated_at": "2026-04-24T15:56:10Z",
-  "url": "https://botanic.com.pl",
-  "fast_LCP_p75": 260,
-  "throttled_LCP_p75": 2468,
-  "ratio": 9.49,
-  "note": "Compare throttled_LCP_p75 against Lighthouse mobile LCP; ratio/LH_LCP should fall in [0.5, 2.0]."
-}

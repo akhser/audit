@@ -106,7 +106,7 @@ async function main() {
   }
   await browser.close();
   fs.writeFileSync(outFile, JSON.stringify({
-    schema_version: 'v5.0', generated_at: nowIso(),
+    schema_version: 'v1.0', generated_at: nowIso(),
     status: pages.length ? 'FULL' : 'BLK-PASS',
     reason: pages.length ? null : 'no_templates_loaded',
     pages,

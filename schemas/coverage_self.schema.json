@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "coverage_self.schema.json",
-  "title": "coverage_self.json — v5 per-run coverage declaration vs 547-item universe",
+  "title": "coverage_self.json — v1 per-run coverage declaration vs 547-item universe",
   "description": "Emitted once per run by tools/coverage_self_emit.py. Every universe item gets a status + evidence_path. Per-domain weighted % computed as (FULL*1.0 + PART*0.5) / N.",
   "type": "object",
   "required": [
@@ -18,7 +18,7 @@
   ],
   "additionalProperties": false,
   "properties": {
-    "schema_version": { "const": "v5.0" },
+    "schema_version": { "const": "v1.0" },
     "run_id": { "type": "string", "minLength": 1 },
     "generated_at": { "type": "string", "format": "date-time" },
     "site": { "type": "string", "minLength": 1 },

@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "runtime_throttled.schema.json",
-  "title": "runtime_throttled.json — aggregated output of runtime_browser_probe_v5.js under Lighthouse-equivalent throttling",
-  "description": "Written by runners/runtime_browser_probe_v5.js when --throttle=lh-mobile|lh-desktop|both. See §7.5-1 of performance-audit-prompt-v7.5.md.",
+  "title": "runtime_throttled.json — aggregated output of runtime_browser_probe_v1.js under Lighthouse-equivalent throttling",
+  "description": "Written by runners/runtime_browser_probe_v1.js when --throttle=lh-mobile|lh-desktop|both. See §7.5-1 of performance-audit-prompt-v1.md.",
   "type": "object",
   "required": [
     "schema_version",
@@ -16,7 +16,7 @@
   ],
   "additionalProperties": true,
   "properties": {
-    "schema_version": { "const": "v5.0" },
+    "schema_version": { "const": "v1.0" },
     "generated_at": { "type": "string", "format": "date-time" },
     "status": { "$ref": "_common.schema.json#/definitions/status" },
     "reason": { "type": ["string", "null"] },

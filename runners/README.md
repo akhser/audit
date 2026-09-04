@@ -1,8 +1,10 @@
 # Audit Runners
 
-## runtime_browser_probe.js
+## runtime_browser_probe_v1.js
 
-Playwright + Chromium-based runtime probe. Collects MITM-independent and rich runtime evidence that static-only curl audits cannot produce:
+Playwright + Chromium-based runtime probe, the one `scripts/run_audit.sh` and
+`bin/analyze.py` invoke for every v1 run. Collects MITM-independent and rich
+runtime evidence that static-only curl audits cannot produce:
 
 - Real Core Web Vitals (FCP/LCP/CLS/INP/TTFB) with attribution via injected `web-vitals` v4.
 - LoAF (Long Animation Frame) entries with script attribution.
@@ -13,6 +15,7 @@ Playwright + Chromium-based runtime probe. Collects MITM-independent and rich ru
 - Runtime meta tags + viewport + referrer policy + consent keyword heuristic.
 - JS and CSS coverage summaries.
 - Final redirect chain + console errors.
+- Throttle parity (`--throttle=lh-mobile|lh-desktop|clean|both`), INP trigger safe-list, and JS-coverage/CLS/LCP fixes over v4 (see the file's own header).
 
 ### Usage
 
@@ -21,13 +24,25 @@ cd runners
 npm ci          # installs Playwright
 npx playwright install chromium
 
-node runtime_browser_probe.js <url> <out_dir> <mobile|desktop>
+node runtime_browser_probe_v1.js \
+     --url=https://example.com/ --out=sites/example/v1/audit-data/perf/ \
+     --throttle=both --runs=3 --form-factor=mobile
 ```
 
-Outputs to `<out_dir>/`:
+Outputs to `<out>/`:
 - `probe_summary.json` — human-scale summary.
 - `network_requests.json` — raw CDP requests.
 - `network_responses.json` — raw CDP responses (contains securityDetails).
+
+## a11y_probe.js / consent_probe.js
+
+Companion probes added for the v1 accessibility and consent-mode gates that
+`runtime_browser_probe_v1.js` doesn't cover:
+
+```bash
+node a11y_probe.js <outDir> <template1>=<url1> [<template2>=<url2> ...]
+node consent_probe.js <outFile> <template>=<url> [...]
+```
 
 ### Why this closes the 7→9 gap
 

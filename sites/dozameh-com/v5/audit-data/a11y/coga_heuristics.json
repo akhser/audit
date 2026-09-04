@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T16:46:58Z",
   "status": "FULL",
   "caveat": "Flesch-Kincaid grade is an English-calibrated readability formula; dozameh.com content is Russian. The grade below is a rough cross-lingual proxy (sentence/word length), NOT a validated Russian readability score. Treated as directional only.",

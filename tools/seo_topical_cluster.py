@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """SEO topical clustering via OSS sentence-transformers — emits G5 artifact.
 
-Satisfies Gate G5 of seo-audit-prompt-v3.5.md. Reads a sitemap.xml and a
+Satisfies Gate G5 of seo-audit-prompt-v1.md. Reads a sitemap.xml and a
 locally-cached HTML snapshot (audit-data/seo/pages_cache/<slug>.html), runs
 a local sentence-transformers model over {title + H1 + meta description +
 first 500 chars of visible text}, clusters the embeddings, and labels each
@@ -160,7 +160,7 @@ def main() -> int:
     corpus = [_load_cached_snippet(pages_cache, u) for u in urls]
 
     result: dict = {
-        "schema_version": "v5.0",
+        "schema_version": "v1.0",
         "generated_at": _now_iso(),
         "status": "FULL",
         "reason": None,

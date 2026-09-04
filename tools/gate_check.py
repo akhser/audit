@@ -1,8 +1,8 @@
 """
-gate_check.py — v5 mandatory-artifact gate checker.
+gate_check.py — v1 mandatory-artifact gate checker.
 
-For a given site-run directory (e.g. sites/botanic-com-pl/v5/), verifies that
-every mandatory v5 JSON artifact is:
+For a given site-run directory (e.g. sites/botanic-com-pl/v1/), verifies that
+every mandatory v1 JSON artifact is:
 
   1. Present on disk,
   2. Parseable as JSON,

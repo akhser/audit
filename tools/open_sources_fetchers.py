@@ -1,5 +1,5 @@
 """
-open_sources_fetchers.py — v5 centralised client for open-internet data sources.
+open_sources_fetchers.py — v1 centralised client for open-internet data sources.
 
 Constraint: no owner data, no paid APIs, no required API keys. Every call here
 must be against a public endpoint that an outside observer can reach with a
@@ -12,7 +12,7 @@ Responsibilities:
   3. Uniform return shape {status, source, fetched_at, cached, body|error}.
   4. No third-party dependencies beyond stdlib + optional `requests` fallback.
 
-Used by tools/gate_check.py, runners/runtime_browser_probe_v5.js (via subprocess),
+Used by tools/gate_check.py, runners/runtime_browser_probe_v1.js (via subprocess),
 and per-domain prompts that cite specific artifacts.
 """
 
@@ -37,7 +37,7 @@ from typing import Any
 # ---------------------------------------------------------------------------
 
 CACHE_TTL_SEC = 24 * 60 * 60  # 24 h
-USER_AGENT = "v5-audit-fetcher/1.0 (+https://github.com/siarhei-audit/v5)"
+USER_AGENT = "v1-audit-fetcher/1.0 (+https://github.com/siarhei-audit/v1)"
 DEFAULT_TIMEOUT_S = 20
 DEFAULT_RETRIES = 2
 

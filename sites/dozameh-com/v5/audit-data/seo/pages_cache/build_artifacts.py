@@ -88,7 +88,7 @@ for r in computed:
     })
 
 big5 = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": NOW,
     "status": "PART",
     "reason": "12-URL representative sample (home, 2 category, 6 product variants across 2 product families, 1 blog article, 1 news item) fetched live via direct GET against dozameh.com, out of ~187 URLs in the sitemap-derived corpus (see seo/topical_coverage.json). Sample selected to cover every required §R template type reachable without an authenticated cart/checkout flow (this site has no cart/checkout - phone/WhatsApp order flow only) plus two families of near-duplicate spec-variant product pages for cannibalization analysis. Not exhaustive - PART not FULL.",
@@ -123,7 +123,7 @@ for _id, urls in id_first_seen.items():
     })
 
 schema_graph = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": NOW,
     "status": "PART",
     "reason": "JSON-LD harvested via direct HTML fetch + BeautifulSoup parse of <script type=application/ld+json> blocks on the same 12-URL sample as big5_table.json (Playwright runtime probe runtime_fast.json/runtime_throttled.json does not extract JSON-LD in this deployment of runtime_browser_probe_v5.js - no extractJsonLd() step present - so this artifact is built from direct static-HTML fetch instead, cross-checked against the fact that D1.content_in_raw_html=true for JSON-LD on every sampled page, i.e. no client-side schema injection was observed). id_consistency is empty because @id was never observed on ANY of the 12 sampled pages across WebSite / LocalBusiness / BreadcrumbList / Product blocks - see the corresponding SEO-SCHEMA-NO-ID finding in the report; there is nothing to cross-reference.",
@@ -159,7 +159,7 @@ for r in computed:
     })
 
 writing_quality = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": NOW,
     "status": "PART",
     "reason": "Computed on <main> content text (nav/header/footer boilerplate excluded) from the same 12-URL sample. flesch_kincaid_grade/smog_index/gunning_fog are English-calibrated syllable-count formulas and are left null for Russian content (same convention v5 used for Polish on botanic.com.pl); LIX (language-agnostic word/sentence-length formula) is populated. passive_voice_pct uses a regex heuristic over Russian reflexive/mediopassive verb endings (-ается/-аются/-ился/-илась/-ились/-ялся/-ялась/-ялись/-уется/-уются), a directional proxy comparable in confidence tier to [KING]'s entity-salience-as-proxy framing in seo-audit-prompt-v3.md D7 - not a validated morphological parse (spaCy/pymorphy2 unavailable in this environment). textstat (OSS) is installed and available but its formulas assume English syllable structure.",

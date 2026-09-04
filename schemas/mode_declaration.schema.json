@@ -16,7 +16,7 @@
   ],
   "additionalProperties": false,
   "properties": {
-    "schema_version": { "const": "v5.0" },
+    "schema_version": { "const": "v1.0" },
     "generated_at": { "type": "string", "format": "date-time" },
     "site": { "type": "string" },
     "run_id": { "type": "string" },

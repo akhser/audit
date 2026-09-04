@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_audit.sh — v5 end-to-end audit driver (step 1 of §CC).
+# run_audit.sh — v1 end-to-end audit driver (step 1 of §CC).
 #
 # Produces the raw artifact bundle under $OUT/audit-data/ that
 # tools/coverage_self_emit.py (step 2) and tools/gate_check.py (step 3)
@@ -155,7 +155,7 @@ write_blk_pass() {
 # read from the pinned baseline. Either way, coverage_self.json exists and
 # satisfies gate_check.
 emit_coverage_self() {
-    local universe="$REPO_ROOT/universe/v5_universe.json"
+    local universe="$REPO_ROOT/universe/v1_universe.json"
     local emitter="$REPO_ROOT/tools/coverage_self_emit.py"
     local site_run="$OUT_ABS"
     local cov_out="$OUT_ABS/audit-data/coverage_self.json"
@@ -232,7 +232,7 @@ for key in ("seo", "performance", "security", "accessibility"):
     total_N += N
 
 out = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "run_id": mode["run_id"],
     "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     "site": mode["site"],
@@ -295,7 +295,7 @@ import json, sys, pathlib
 # sources_posture, ceilings]. ceilings.required = [outside, plus_N, owner,
 # absolute_this_posture]. No `status` or `declared_coverage_path`.
 pathlib.Path(path).write_text(json.dumps({
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": now,
     "site": site,
     "run_id": run_id,
@@ -347,7 +347,7 @@ fi
 # 3. Browser probe (runner) — throttle parity.
 # ------------------------------------------------------------
 
-RUNNER="$REPO_ROOT/runners/runtime_browser_probe_v5.js"
+RUNNER="$REPO_ROOT/runners/runtime_browser_probe_v1.js"
 RUNNER_ARGS=(--url="$SITE_URL" --throttle="$THROTTLE" --out="$OUT_ABS/audit-data")
 if [[ "$ALLOW_ACTIVE" == "1" ]]; then
     RUNNER_ARGS+=(--enable-active-testing)
@@ -378,7 +378,7 @@ fi
 
 # The runner has no a11y orchestrator yet (keyboard walk / form walker /
 # target-size scan / contrast runtime) regardless of its own exit code —
-# see runners/runtime_browser_probe_v5.js's own TODO on this. Stamp
+# see runners/runtime_browser_probe_v1.js's own TODO on this. Stamp
 # BLK-PASS unconditionally so these gates are present-but-blocked instead
 # of silently absent (§X discipline), whether or not the runner succeeded.
 for rel in \
@@ -455,7 +455,7 @@ def _transform_field_cwv(result, site):
     # loadingExperience, originLoadingExperience} shape, not the raw
     # FetchResult envelope (which carries body/http_status/etc that
     # additionalProperties:false rejects).
-    base = {"schema_version": "v5.0", "generated_at": _now(),
+    base = {"schema_version": "v1.0", "generated_at": _now(),
             "source": "psi_unkeyed", "url": f"https://{site}/"}
     if not result.ok or not isinstance(result.body, dict):
         reason = ("psi_quota_exhausted" if result.http_status == 429
@@ -483,7 +483,7 @@ def _transform_field_cwv(result, site):
 def _transform_wayback(result):
     # wayback_history.schema.json wants rows grouped by URL with
     # first/last/snapshot-count, not the raw CDX table-of-arrays.
-    base = {"schema_version": "v5.0", "generated_at": _now(), "source": "web.archive.org"}
+    base = {"schema_version": "v1.0", "generated_at": _now(), "source": "web.archive.org"}
     if not result.ok or not isinstance(result.body, list):
         return {**base, "status": "BLK-PASS", "reason": f"wayback_unavailable: {result.error}"}
     raw = result.body

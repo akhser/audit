@@ -7,7 +7,7 @@
   "required": ["schema_version", "generated_at", "status", "source", "rows"],
   "additionalProperties": false,
   "properties": {
-    "schema_version": { "const": "v5.0" },
+    "schema_version": { "const": "v1.0" },
     "generated_at": { "type": "string", "format": "date-time" },
     "status": { "$ref": "_common.schema.json#/definitions/status" },
     "reason": { "type": ["string", "null"] },

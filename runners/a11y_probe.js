@@ -1,5 +1,5 @@
 // a11y_probe.js — real Playwright-driven accessibility probes producing the
-// four v5 mandatory gates that runtime_browser_probe_v5.js does not emit
+// four v1 mandatory gates that runtime_browser_probe_v1.js does not emit
 // (see its own comment: "An a11y orchestrator (to be added...)"):
 //   a11y/keyboard_walk.json, a11y/form_walker.json,
 //   a11y/target_size_scan.json, a11y/contrast_runtime.json
@@ -406,22 +406,22 @@ async function main() {
 
   const gen = nowIso();
   fs.writeFileSync(path.join(outDir, 'keyboard_walk.json'), JSON.stringify({
-    schema_version: 'v5.0', generated_at: gen, status: kwTemplates.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: kwTemplates.length ? 'FULL' : 'BLK-PASS',
     reason: kwTemplates.length ? null : 'no_templates_loaded', templates: kwTemplates,
   }, null, 2));
 
   fs.writeFileSync(path.join(outDir, 'form_walker.json'), JSON.stringify({
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL',
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL',
     reason: formResults.length ? null : 'no_forms_found_on_probed_templates', forms: formResults,
   }, null, 2));
 
   fs.writeFileSync(path.join(outDir, 'target_size_scan.json'), JSON.stringify({
-    schema_version: 'v5.0', generated_at: gen, status: tsTemplates.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: tsTemplates.length ? 'FULL' : 'BLK-PASS',
     reason: tsTemplates.length ? null : 'no_templates_loaded', templates: tsTemplates,
   }, null, 2));
 
   fs.writeFileSync(path.join(outDir, 'contrast_runtime.json'), JSON.stringify({
-    schema_version: 'v5.0', generated_at: gen, status: contrastPages.length ? 'FULL' : 'BLK-PASS',
+    schema_version: 'v1.0', generated_at: gen, status: contrastPages.length ? 'FULL' : 'BLK-PASS',
     reason: contrastPages.length ? null : 'no_templates_loaded',
     pages: contrastPages, custom_properties_seen: Array.from(customPropsAgg.values()),
   }, null, 2));

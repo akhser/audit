@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "_common.schema.json",
-  "title": "Shared v5 artifact fragments",
-  "description": "Common type fragments referenced by other v5 artifact schemas via $ref.",
+  "title": "Shared v1 artifact fragments",
+  "description": "Common type fragments referenced by other v1 artifact schemas via $ref.",
   "type": "object",
   "definitions": {
     "status": {
@@ -13,7 +13,7 @@
       "type": "object",
       "required": ["schema_version", "generated_at", "status"],
       "properties": {
-        "schema_version": { "type": "string", "pattern": "^v5\\.[0-9]+$" },
+        "schema_version": { "type": "string", "pattern": "^v1\\.[0-9]+$" },
         "generated_at": { "type": "string", "format": "date-time" },
         "status": { "$ref": "#/definitions/status" },
         "reason": { "type": ["string", "null"] },

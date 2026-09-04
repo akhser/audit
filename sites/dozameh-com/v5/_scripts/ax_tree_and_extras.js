@@ -23,7 +23,7 @@ async function main() {
 
   const gen = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
   const doc = {
-    schema_version: 'v5.0', generated_at: gen, status: 'FULL',
+    schema_version: 'v1.0', generated_at: gen, status: 'FULL',
     source: 'CDP Accessibility.getFullAXTree (Chromium)',
     url: 'https://dozameh.com/', template: 'home_mobile',
     node_count: tree.nodes.length,

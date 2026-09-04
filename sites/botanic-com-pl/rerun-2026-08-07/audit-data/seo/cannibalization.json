@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:30:00Z",
   "status": "PART",
   "reason": "No Google Search Console query data available under the open-internet-only posture (§AA); cannibalization inferred from title-token Jaccard overlap across only the 4 sampled templates (home/category/product/cart), not a full-site crawl.",

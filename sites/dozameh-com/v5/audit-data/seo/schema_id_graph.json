@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T16:47:13Z",
   "status": "PART",
   "reason": "JSON-LD harvested via direct HTML fetch + BeautifulSoup parse of <script type=application/ld+json> blocks on the same 12-URL sample as big5_table.json (Playwright runtime probe runtime_fast.json/runtime_throttled.json does not extract JSON-LD in this deployment of runtime_browser_probe_v5.js - no extractJsonLd() step present - so this artifact is built from direct static-HTML fetch instead, cross-checked against the fact that D1.content_in_raw_html=true for JSON-LD on every sampled page, i.e. no client-side schema injection was observed). id_consistency is empty because @id was never observed on ANY of the 12 sampled pages across WebSite / LocalBusiness / BreadcrumbList / Product blocks - see the corresponding SEO-SCHEMA-NO-ID finding in the report; there is nothing to cross-reference.",

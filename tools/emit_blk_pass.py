@@ -77,9 +77,9 @@ def build(schema: dict, reason: str) -> dict:
     if not isinstance(inst, dict):
         # Schemas in this repo are all object-typed at the root.
         raise ValueError("root schema is not an object")
-    # Always overwrite status / reason / generated_at — every v5 schema
+    # Always overwrite status / reason / generated_at — every v1 schema
     # inherits these from schemas/_common.schema.json.
-    inst["schema_version"] = "v5.0"
+    inst["schema_version"] = "v1.0"
     inst["generated_at"] = _now_iso()
     inst["status"] = "BLK-PASS"
     inst["reason"] = reason

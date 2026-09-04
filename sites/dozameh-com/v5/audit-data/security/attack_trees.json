@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-08T06:26:00Z",
   "status": "FULL",
   "reason": "3 branching (>=3 OR-branch) Schneier attack/harm trees are rendered below, covering the 3 goals this audit's actual evidence supports as multi-path. A 4th and 5th goal exist in the findings set but resolve to single-path linear kill chains (not artificial branching) -- rendering them as degenerate 1-branch trees would be padding, so they are documented as kill chains in the audit report instead, per Shostack S3's 'attack trees as an alternative to linear kill chains for BRANCHING attacks' framing (trees are not mandated for goals that are not actually branching).",

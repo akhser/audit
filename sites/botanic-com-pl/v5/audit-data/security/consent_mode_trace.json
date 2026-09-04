@@ -1,7 +1,0 @@
-{
-  "schema_version": "v5.0",
-  "generated_at": "2026-04-24T16:16:48Z",
-  "status": "BLK-PASS",
-  "reason": "consent_mode_instrumentation_not_captured — runtime_browser_probe_v5.js did not emit dataLayer consent events; either the site does not use Google Consent Mode v2, or the probe's dataLayer wrapper was not installed before the first consent call; GTM detected on site (www.googletagmanager.com) but consent lifecycle not observable via passive probe",
-  "pages": []
-}

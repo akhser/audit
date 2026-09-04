@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:30:00Z",
   "status": "PART",
   "reason": "No SBOM served at any well-known path (all 404). Storefront runs on Shoper's closed-source DCSaaS platform: every script asset is a custom content-hashed bundle (e.g. storefrontApp.BUK2K7zq.min.js) with no version strings, and grep for common OSS fingerprints (jQuery, Swiper, Bootstrap, FontAwesome version comments) found none client-side. The only concretely versioned, publicly-known component is the GA4/gtag.js loader (Google-hosted, not a dependency of this origin). Dependency surface is therefore genuinely opaque from the outside, not merely unqueried.",

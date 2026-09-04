@@ -222,7 +222,7 @@ pass_rate_strict = round(len(passed) / len(aa_rows), 4)  # PASS / all A+AA rows 
 pass_rate_of_determined = round(len(passed) / (len(passed) + len(failed)), 4) if (passed or failed) else None
 
 matrix_doc = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": GEN,
     "status": "FULL",
     "source": "axe-core-4.10.2 + keyboard_walk + form_walker + contrast_runtime + target_size_scan + screen_reader_trace + inclusive_patterns (all real Playwright runtime evidence)",
@@ -257,7 +257,7 @@ print(json.dumps(matrix_doc["summary"], indent=2))
 # contrast_report.json (v1 baseline cross-check subset of contrast_runtime.json)
 # ---------------------------------------------------------------------------
 contrast_report = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": GEN,
     "status": "FULL",
     "source": "cross-check subset of a11y/contrast_runtime.json (v1 Phase 1.3 retained artifact name)",
@@ -279,7 +279,7 @@ axe_serious_critical = axe["totals"]["critical"] + axe["totals"]["serious"]
 # gate references the report's scores via a fixed pointer since JSON here predates report authorship
 # -- both are filled from the same evidence base and cross-checked when the report is written.
 gate = {
-    "schema_version": "v5.0",
+    "schema_version": "v1.0",
     "generated_at": GEN,
     "status": "FULL",
     "axe_serious_critical_count": axe_serious_critical,

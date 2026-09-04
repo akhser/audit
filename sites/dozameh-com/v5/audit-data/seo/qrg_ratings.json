@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:55:00Z",
   "status": "PART",
   "reason": "QRG Page Quality (PQ) and Needs Met (NM) ratings rendered by the model against the 2024-03-05 Google Quality Rater Guidelines rubric, using the observable page content, JSON-LD, and structural facts collected live from the same 12-URL sample as seo/big5_table.json. This is a directional analyst rating, not a Google-internal rater score - PART because it covers a representative sample (12 of ~187 sitemap URLs), not the full site.",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:58:00Z",
   "status": "PART",
   "reason": "Per elite-additions-v5.md AA.2, the Google Rich Results Test HTML endpoint was removed 2026-04-24 on legality grounds; validator.schema.org (tools/open_sources_fetchers.py::fetch_schema_validator) is the sole sanctioned JSON-LD validation source. That endpoint returned HTTP 429 (Too Many Requests) on 4 separate attempts spaced across this run (immediate, +15s, +30s, +60s-equivalent), so schema_org.fetch_status is 'network_error' for every row below with reason 'validator_schema_org_quota_exhausted' per elite-additions-v5.md SS AA.5 (documented allowed outcome, not a silent drop). In its place this artifact reports a LOCAL JSON-LD syntax/content validation pass (Python json.loads + manual cross-check against schema.org Product/FAQPage/LocalBusiness required-property guidance) over the same 12-URL sample as seo/big5_table.json - recorded in the warnings/errors arrays below and clearly labeled as local, not validator-API-sourced.",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T16:51:22Z",
   "status": "PART",
   "reason": "No form was actually submitted this run (active-testing is not authorized for this run -- outside_observer, no --allow-active-testing), so no live request payload was captured for the orderCall lead form (name/phone/msg) or the nav search box. api_surface below is limited to third-party tag-loader URLs and their visible query-string parameters observed in Phase-1's runtime network log (runtime_fast.json hostStats) plus direct source inspection of the homepage HTML and script.js. Verdicts for the lead-form fields are therefore reasoned from declared purpose vs. the complete absence of any privacy notice (see art13_completeness.json), not from a mechanical field-name-not-in-request-keys match -- flagged purpose_unclear rather than a mechanical overcollected/transmitted_to_3p call.",

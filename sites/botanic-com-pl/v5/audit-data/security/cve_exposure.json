@@ -1,8 +1,0 @@
-{
-  "schema_version": "v5.0",
-  "generated_at": "2026-04-24T16:16:46Z",
-  "status": "BLK-PASS",
-  "source": "osv.dev",
-  "reason": "no_pinned_versions_available — SBOM probe discovered dependencies via URL pattern fingerprinting without version information; OSV.dev requires ecosystem+name+version for vulnerability lookup; outside_observer mode cannot access package-lock.json or similar manifests",
-  "queries": []
-}

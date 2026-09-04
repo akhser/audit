@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T16:47:13Z",
   "status": "PART",
   "reason": "Computed on <main> content text (nav/header/footer boilerplate excluded) from the same 12-URL sample. flesch_kincaid_grade/smog_index/gunning_fog are English-calibrated syllable-count formulas and are left null for Russian content (same convention v5 used for Polish on botanic.com.pl); LIX (language-agnostic word/sentence-length formula) is populated. passive_voice_pct uses a regex heuristic over Russian reflexive/mediopassive verb endings (-ается/-аются/-ился/-илась/-ились/-ялся/-ялась/-ялись/-уется/-уются), a directional proxy comparable in confidence tier to [KING]'s entity-salience-as-proxy framing in seo-audit-prompt-v3.md D7 - not a validated morphological parse (spaCy/pymorphy2 unavailable in this environment). textstat (OSS) is installed and available but its formulas assume English syllable structure.",

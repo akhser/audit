@@ -1,8 +1,8 @@
 """
-coverage_self_emit.py — v5 per-run coverage declaration emitter.
+coverage_self_emit.py — v1 per-run coverage declaration emitter.
 
 Reads:
-  1. universe/v5_universe.json            (pinned 547-item baseline)
+  1. universe/v1_universe.json            (pinned 547-item baseline)
   2. universe/detection_rules.json        (optional; per-item detection recipes)
   3. <site-run>/audit-data/mode_declaration.json
   4. every artifact under <site-run>/audit-data/**/*.json
@@ -22,8 +22,8 @@ that's the entire point of the "present-but-blocked" discipline.
 
 Usage:
     python3 tools/coverage_self_emit.py \
-        --universe universe/v5_universe.json \
-        --site-run sites/botanic-com-pl/v5 \
+        --universe universe/v1_universe.json \
+        --site-run sites/botanic-com-pl/v1 \
         [--detection-rules universe/detection_rules.json]
 
 Exit codes:
@@ -358,7 +358,7 @@ def emit_coverage(
     weighted_overall = round(total_weight / total_N * 100, 1) if total_N else 0.0
 
     out = {
-        "schema_version": "v5.0",
+        "schema_version": "v1.0",
         "run_id": run_id,
         "generated_at": _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "site": site,
@@ -393,7 +393,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--universe", required=True, type=pathlib.Path)
     ap.add_argument("--site-run", required=True, type=pathlib.Path,
-                    help="e.g. sites/botanic-com-pl/v5")
+                    help="e.g. sites/botanic-com-pl/v1")
     ap.add_argument("--detection-rules", type=pathlib.Path, default=None,
                     help="optional universe/detection_rules.json")
     args = ap.parse_args(argv)

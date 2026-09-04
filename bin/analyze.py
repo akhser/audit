@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""bin/analyze.py — single entry point for a full v5 audit.
+"""bin/analyze.py — single entry point for a full v1 audit.
 
 Usage:
     python3 bin/analyze.py <site>
@@ -22,18 +22,18 @@ What it does end-to-end (no mocks, all real):
              content, and writes audit-report/<domain>-audit-report.md.
     Phase 3  re-emit coverage_self.json (now with real FULL/PART/BLK-OWNER statuses)
     Phase 4  gate_check.py — must exit 0.
-    Phase 5  integrated_review_summary.md + strict_panel_30_rescored.md + v4_vs_v5_delta.md
+    Phase 5  integrated_review_summary.md + strict_panel_30_rescored.md
              via one final claude -p pass that reads every per-domain report.
     Phase 6  print a compact final summary table.
 
 Design notes:
     * Sequential runner (Phase 1) then concurrent LLMs (Phase 2).
-    * Each LLM invocation streams its stdout to sites/<site>/v5/logs/<domain>.log
+    * Each LLM invocation streams its stdout to sites/<site>/v1/logs/<domain>.log
       so you can tail it in a second pane.
     * Idempotent: re-running on the same site reuses Phase 1 output unless
       --force-runner is set; --force-llm re-invokes LLMs even if the artifacts
       already read FULL.
-    * Legality-clean: exactly the same constraints as elite-additions-v5.md §AA.
+    * Legality-clean: exactly the same constraints as elite-additions-v1.md §AA.
       §N flags (--allow-active-testing, --scope-auth) pass through to the
       invoked prompts unchanged.
 
@@ -70,10 +70,10 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 # --------------------------------------------------------------------------- #
 
 DOMAIN_PROMPTS: dict[str, str] = {
-    "seo":            "seo-audit-prompt-v3.5.md",
-    "performance":    "performance-audit-prompt-v7.5.md",
-    "security":       "security-audit-prompt-v6.5.md",
-    "accessibility":  "accessibility-audit-prompt-v1.1.md",
+    "seo":            "seo-audit-prompt-v1.md",
+    "performance":    "performance-audit-prompt-v1.md",
+    "security":       "security-audit-prompt-v1.md",
+    "accessibility":  "accessibility-audit-prompt-v1.md",
 }
 
 DOMAIN_REPORT_NAME: dict[str, str] = {
@@ -88,7 +88,7 @@ DOMAIN_REPORT_NAME: dict[str, str] = {
 class Env:
     site: str                    # host-only form, e.g. "botanic.com.pl"
     url: str                     # full URL, e.g. "https://botanic.com.pl"
-    out: pathlib.Path            # sites/<site>/v5
+    out: pathlib.Path            # sites/<site>/v1
     mode: str                    # outside_observer | outside_observer+§N | owner | owner+§N
     sources: str                 # open_internet_only | keyed
     domains: list[str]
@@ -138,7 +138,7 @@ def _normalise_site(raw: str) -> tuple[str, str]:
 def _reachable(url: str, timeout: float = 15.0) -> tuple[bool, int | None, str]:
     """HEAD-then-GET liveness probe — no auth, no cookies."""
     req = urllib.request.Request(url, method="HEAD",
-                                 headers={"User-Agent": "v5-analyze/1.0"})
+                                 headers={"User-Agent": "v1-analyze/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return True, r.status, ""
@@ -146,7 +146,7 @@ def _reachable(url: str, timeout: float = 15.0) -> tuple[bool, int | None, str]:
         # Some sites 405 HEAD — fall back to GET.
         try:
             req2 = urllib.request.Request(url, method="GET",
-                                          headers={"User-Agent": "v5-analyze/1.0"})
+                                          headers={"User-Agent": "v1-analyze/1.0"})
             with urllib.request.urlopen(req2, timeout=timeout) as r:
                 return True, r.status, ""
         except Exception as ge:
@@ -175,7 +175,7 @@ def _ensure_playwright(env: Env) -> bool:
     """Auto-install Playwright + Chromium if missing.
     Returns True if Playwright is runnable afterwards; False on hard failure.
     """
-    probe = REPO / "runners" / "runtime_browser_probe_v5.js"
+    probe = REPO / "runners" / "runtime_browser_probe_v1.js"
     if not probe.exists():
         log_err("env", f"probe not found at {probe}")
         return False
@@ -308,7 +308,7 @@ def _domain_prompt_text(env: Env, domain: str) -> str:
     """Compose the prompt fed to `claude -p` for one domain.
 
     The system-level spec for each domain lives in its own file (e.g.
-    seo-audit-prompt-v3.5.md). This wrapper tells the LLM which site and
+    seo-audit-prompt-v1.md). This wrapper tells the LLM which site and
     which output dir to operate on, and enforces the BLK-PASS overwrite
     discipline.
     """
@@ -316,7 +316,7 @@ def _domain_prompt_text(env: Env, domain: str) -> str:
     report_name = DOMAIN_REPORT_NAME[domain]
 
     return textwrap.dedent(f"""\
-        You are running the v5 {domain.upper()} audit on a live site.
+        You are running the v1 {domain.upper()} audit on a live site.
 
         Site:              {env.url}
         Site (host):       {env.site}
@@ -331,8 +331,8 @@ def _domain_prompt_text(env: Env, domain: str) -> str:
             {prompt_file}
 
         Additional mandatory reading (global gates):
-            elite-additions-v5.md
-            global-review-criteria-v1.5.md
+            elite-additions-v1.md
+            global-review-criteria-v1.md
 
         Working rules:
 
@@ -361,9 +361,9 @@ def _domain_prompt_text(env: Env, domain: str) -> str:
              {env.out}/audit-report/{report_name}
            Opening block must be the §Mode declaration verbatim from
            mode_declaration.json. Evidence-map table (§Z) must cite
-           universe_v5 item IDs and artifact paths.
+           universe_v1 item IDs and artifact paths.
 
-        4. Legality: follow elite-additions-v5.md §AA strictly. The open-
+        4. Legality: follow elite-additions-v1.md §AA strictly. The open-
            sources host allowlist is binding. No RRT HTML-scraping, no config-
            leak HEAD probing, no XSS canary, no GraphQL introspection POSTs
            (all those are §N-only and require --allow-active-testing which
@@ -442,7 +442,7 @@ def phase2(env: Env) -> dict[str, bool]:
 
 def phase3(env: Env) -> bool:
     cmd = ["python3", str(REPO / "tools" / "coverage_self_emit.py"),
-           "--universe", str(REPO / "universe" / "v5_universe.json"),
+           "--universe", str(REPO / "universe" / "v1_universe.json"),
            "--site-run", str(env.out)]
     log("phase3", f"exec: {' '.join(cmd)}")
     if env.dry_run:
@@ -487,7 +487,7 @@ def phase5_integration(env: Env) -> bool:
         return True
     log_path = env.out / "logs" / "phase5_integration.log"
     prompt = textwrap.dedent(f"""\
-        Produce the v5 cross-domain integration artifacts for site {env.url}.
+        Produce the v1 cross-domain integration artifacts for site {env.url}.
 
         Site-run root: {env.out}
 
@@ -501,11 +501,8 @@ def phase5_integration(env: Env) -> bool:
           2. strict_panel_30_rescored.md    — 30-expert panel rescoring that
              cites coverage_self.json and refuses to award FULL to any item
              the file declares NONE or BLK-*.
-          3. v4_vs_v5_delta.md              — honest delta vs the prior v4
-             run at sites/{env.site}/v4/ (coverage %, new findings, removed
-             findings, methodology deltas).
 
-        Follow elite-additions-v5.md §Z (evidence-map) and §AA (open-sources).
+        Follow elite-additions-v1.md §Z (evidence-map) and §AA (open-sources).
         Every rescored row must cite a coverage_self.json line.
 
         When done, end with exactly: INTEGRATION COMPLETE
@@ -544,7 +541,7 @@ def phase5_integration(env: Env) -> bool:
 def phase6_summary(env: Env, phase2_res: dict, gates_ok: bool, gate_summary: dict) -> None:
     print()
     print("=" * 72)
-    print(f"v5 AUDIT — {env.site} — {env.mode} / {env.sources}")
+    print(f"v1 AUDIT — {env.site} — {env.mode} / {env.sources}")
     print("=" * 72)
 
     # Per-domain status.
@@ -606,13 +603,13 @@ def _parse_domains(raw: str) -> list[str]:
 def parse_args(argv: list[str] | None = None) -> Env:
     ap = argparse.ArgumentParser(
         prog="analyze.py",
-        description="Single entry point for a full v5 audit.",
+        description="Single entry point for a full v1 audit.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
     )
     ap.add_argument("site", help="host or URL, e.g. botanic.com.pl or https://example.com")
     ap.add_argument("--out", default=None,
-                    help="output dir (default: sites/<site>/v5)")
+                    help="output dir (default: sites/<site>/v1)")
     ap.add_argument("--mode",
                     default="outside_observer",
                     choices=["outside_observer", "outside_observer+§N", "owner", "owner+§N"])
@@ -649,10 +646,10 @@ def parse_args(argv: list[str] | None = None) -> Env:
         ap.error("--allow-active-testing requires --scope-auth <signed-file>")
 
     host, url = _normalise_site(a.site)
-    # Existing repo convention: sites/<host-with-dots-replaced-by-dashes>/v5
-    # e.g. botanic.com.pl -> sites/botanic-com-pl/v5
+    # Existing repo convention: sites/<host-with-dots-replaced-by-dashes>/v1
+    # e.g. botanic.com.pl -> sites/botanic-com-pl/v1
     dir_slug = host.replace(".", "-")
-    out = pathlib.Path(a.out) if a.out else REPO / "sites" / dir_slug / "v5"
+    out = pathlib.Path(a.out) if a.out else REPO / "sites" / dir_slug / "v1"
     out = out.resolve()
 
     # Resolve parallelism: --sequential forces 1, else --parallel N (default 1).

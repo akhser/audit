@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "probe-v5": "node runtime_browser_probe_v5.js",
-    "probe-v5-syntax": "node --check runtime_browser_probe_v5.js"
+    "probe-v1": "node runtime_browser_probe_v1.js",
+    "probe-v1-syntax": "node --check runtime_browser_probe_v1.js"
   },
   "keywords": [],
   "author": "",

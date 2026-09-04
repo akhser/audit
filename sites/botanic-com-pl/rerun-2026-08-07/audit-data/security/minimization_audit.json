@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:30:00Z",
   "status": "PART",
   "reason": "api_surface is limited to endpoints concretely observed in fetched HTML (GA4/GTM loaders, the sitemap console endpoint) — no form was actually submitted (§N active-testing not enabled this run), so real request payload keys for the newsletter/contact forms were not captured; 'transmitted_to_3p' verdicts below are inferred from GA4/GTM presence on the same templates, not from an observed network payload containing the field value.",

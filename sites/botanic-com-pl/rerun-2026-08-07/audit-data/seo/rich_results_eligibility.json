@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-07T18:30:00Z",
   "status": "PART",
   "reason": "rrt.fetch_status is forced to 'network_error' on every row because the Google RRT source itself was removed for ToS reasons (see elite-additions-v5.md §AA.2) — there is no enum value for 'intentionally not queried'; validator.schema.org (schema_org.*) is the real, live signal here and returned ok on all 4 pages.",

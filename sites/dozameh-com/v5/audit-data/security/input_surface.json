@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-08T06:36:00Z",
   "status": "PART",
   "reason": "Static analysis of the fetched first-party JS (script.js, ajaxform/default.js) plus the D9-style sink/source regex pass v6 specifies. Dynamic confirmation (actually submitting the form, actually triggering a candidate sink) was NOT performed -- active-testing is not authorized this run. Every row below is a passive candidate, not a confirmed exploit; this is stated explicitly per Gate-3 no-fabrication discipline rather than left ambiguous.",

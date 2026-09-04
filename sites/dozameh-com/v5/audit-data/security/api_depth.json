@@ -1,5 +1,5 @@
 {
-  "schema_version": "v5.0",
+  "schema_version": "v1.0",
   "generated_at": "2026-08-08T06:39:00Z",
   "status": "BLK-PASS",
   "reason": "dozameh.com exposes no OAuth-protected API, no JWT-bearing surface, and no versioned REST API of the kind Block M targets -- it is a server-rendered marketing/lead-capture site, not an API product. Every sub-probe below ran and returned a genuine negative, which is the correct and complete result for this target's actual surface, not a blocked measurement.",
